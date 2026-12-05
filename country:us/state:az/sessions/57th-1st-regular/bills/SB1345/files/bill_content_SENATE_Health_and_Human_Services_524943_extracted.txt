@@ -1,0 +1,970 @@
+Title: 
+Official Title: 
+Source: versions - SENATE - Health and Human Services (524943)
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+Fifty-seventh Legislature Health and Human Services
+First Regular Session S.B. 1345
+PROPOSED
+SENATE AMENDMENTS TO S.B. 1345
+(Reference to printed bill)
+Amendment instruction key:
+[GREEN UNDERLINING IN BRACKETS] indicates text added to statute or
+previously enacted session law.
+[Green underlining in brackets] indicates text added to new session law
+or text restoring existing law.
+[GREEN STRIKEOUT IN BRACKETS] indicates new text removed from statute
+or previously enacted session law.
+[Green strikeout in brackets] indicates text removed from existing statute,
+previously enacted session law or new session law.
+<<Green carets>> indicate a section added to the bill.
+<<Green strikeout in carets>> indicates a section removed from the bill.
+1 The bill as proposed to be amended is reprinted as follows:
+2 <<Section 1. Section 36-2201, Arizona Revised Statutes, is amended
+3 to read:
+4 36-2201. Definitions
+5 In this chapter, unless the context otherwise requires:
+6 1. "Administrative medical direction" means supervision of
+7 emergency medical care technicians by a base hospital medical director,
+8 administrative medical director or basic life support medical director.
+9 For the purposes of this paragraph, "administrative medical director"
+10 means a physician who is licensed pursuant to title 32, chapter 13 or 17
+11 and who provides direction within the emergency medical services and
+12 trauma system.
+13 2. "Advanced emergency medical technician" means a person who has
+14 been trained in an advanced emergency medical technician program certified
+15 by the director or in an equivalent training program and who is certified
+16 by the director to render services pursuant to section 36-2205.
+17 3. "Advanced life support" means the level of assessment and care
+18 identified in the scope of practice approved by the director for the
+19 advanced emergency medical technician, emergency medical technician I-99
+20 and paramedic.
+21 4. "Advanced life support base hospital" means a health care
+22 institution that offers general medical and surgical services, that is
+23 certified by the director as an advanced life support base hospital and
+24 that is affiliated by written agreement with a licensed ambulance service,
+25 municipal rescue service, fire department, fire district or health
+26 services district for medical direction, evaluation and control of
+27 emergency medical care technicians.
+28 5. "Ambulance":
+
+Senate Amendments to S.B. 1345
+1 (a) Means any publicly or privately owned surface, water or air
+2 vehicle, including a helicopter, that contains a stretcher and necessary
+3 medical equipment and supplies pursuant to section 36-2202 and that is
+4 especially designed and constructed or modified and equipped to be used,
+5 maintained or operated primarily to transport individuals who are sick,
+6 injured or wounded or who require medical monitoring or aid.
+7 (b) Does not include a surface vehicle that is owned and operated
+8 by a private sole proprietor, partnership, private corporation or
+9 municipal corporation for the emergency transportation and in-transit care
+10 of its employees or a vehicle that is operated to accommodate an
+11 incapacitated person or person with a disability who does not require
+12 medical monitoring, care or treatment during transport and that is not
+13 advertised as having medical equipment and supplies or ambulance
+14 attendants.
+15 6. "Ambulance attendant" means any of the following:
+16 (a) An emergency medical technician, an advanced emergency medical
+17 technician, an emergency medical technician I-99 or a paramedic whose
+18 primary responsibility is the care of patients in an ambulance and who
+19 meets the standards and criteria adopted pursuant to section 36-2204.
+20 (b) An emergency medical responder who is employed by an ambulance
+21 service operating under section 36-2202 and whose primary responsibility
+22 is driving an ambulance.
+23 (c) A physician who is licensed pursuant to title 32, chapter 13
+24 or 17.
+25 (d) A professional nurse who is licensed pursuant to title 32,
+26 chapter 15 and who meets the state board of nursing criteria to care for
+27 patients in the prehospital care system.
+28 (e) A professional nurse who is licensed pursuant to title 32,
+29 chapter 15 and whose primary responsibility is the care of patients in an
+30 ambulance during an interfacility transport.
+31 7. "Ambulance service" means a person who owns and operates one or
+32 more ambulances.
+33 8. "Basic life support" means the level of assessment and care
+34 identified in the scope of practice approved by the director for the
+35 emergency medical responder and emergency medical technician.
+36 9. "Bureau" means the bureau of emergency medical services and
+37 trauma system in the department.
+38 10. "CALL DENSITY" MEANS THE NUMBER OF AMBULANCE CALLS PER SQUARE
+39 MILE WITHIN A DESCRIBED AREA OF SERVICE OVER TWELVE CONSECUTIVE MONTHS.
+40 10. 11. "Centralized medical direction communications center"
+41 means a facility that is housed within a hospital, medical center or
+42 trauma center or a freestanding communication center that meets the
+43 following criteria:
+44 (a) Has the ability to communicate with ambulance services and
+45 emergency medical services providers rendering patient care outside of the
+46 hospital setting via radio and telephone.
+-2-
+
+Senate Amendments to S.B. 1345
+1 (b) Is staffed twenty-four hours a day seven days a week by at
+2 least a physician licensed pursuant to title 32, chapter 13 or 17.
+3 11. 12. "Certificate of necessity" means a certificate that is
+4 issued to an ambulance service by the department and that describes the
+5 following:
+6 (a) The service area.
+7 (b) The level of service.
+8 (c) The type of service.
+9 (d) The hours of operation.
+10 (e) The effective date.
+11 (f) The expiration date.
+12 (g) The legal name and address of the ambulance service.
+13 (h) The any limiting or special provisions the director prescribes.
+14 12. 13. "Council" means the emergency medical services council.
+15 13. 14. "Department" means the department of health services.
+16 14. 15. "Director" means the director of the department of health
+17 services.
+18 15. 16. "Emergency medical care technician" means an individual
+19 who has been certified by the department as an emergency medical
+20 technician, an advanced emergency medical technician, an emergency medical
+21 technician I-99 or a paramedic.
+22 16. 17. "Emergency medical responder" as an ambulance attendant,
+23 whose primary responsibility is driving an ambulance, means a person who
+24 has successfully completed training in an emergency medical responder
+25 program that is certified by the director or is approved by the emergency
+26 medical services provider's administrative medical director on file with
+27 the department or in an equivalent training program.
+28 17. 18. "Emergency medical responder program" means a program that
+29 has been submitted for review by the department and includes at least the
+30 following:
+31 (a) Emergency vehicle driver training.
+32 (b) Cardiopulmonary resuscitation certification.
+33 (c) Automated external defibrillator training.
+34 (d) Training in the use of noninvasive diagnostic devices,
+35 including blood glucose monitors and pulse oximeters.
+36 (e) Training on obtaining a patient's vital signs, including blood
+37 pressure, pulse and respiratory rate.
+38 18. 19. "Emergency medical services" means those services required
+39 following an accident or an emergency medical situation:
+40 (a) For on-site emergency medical care.
+41 (b) To transport the sick or injured by a licensed ground or air
+42 ambulance.
+43 (c) In using emergency communications media.
+44 (d) In using emergency receiving facilities.
+45 (e) In administering initial care and preliminary treatment
+46 procedures by emergency medical care technicians.
+-3-
+
+Senate Amendments to S.B. 1345
+1 19. 20. "Emergency medical services provider" means any
+2 governmental entity, quasi-governmental entity or corporation whether
+3 public or private that renders emergency medical services in this state.
+4 20. 21. "Emergency medical technician" means a person who has been
+5 trained in an emergency medical technician program certified by the
+6 director or in an equivalent training program and who is certified by the
+7 director as qualified to render services pursuant to section 36-2205.
+8 21. 22. "Emergency receiving facility" means a licensed health
+9 care institution that offers emergency medical services, is staffed
+10 twenty-four hours a day and has a physician on call.
+11 22. 23. "Fit and proper" means that the director determines that
+12 an applicant for a certificate of necessity or a certificate holder has
+13 the expertise, integrity, fiscal competence and resources to provide
+14 ambulance service in the service area.
+15 23. 24. "Medical record" means any patient record, including
+16 clinical records, prehospital care records, medical reports, laboratory
+17 reports and statements, any file, film, record or report or oral
+18 statements relating to diagnostic findings, treatment or outcome of
+19 patients, whether written, electronic or recorded, and any information
+20 from which a patient or the patient's family might be identified.
+21 24. 25. "National certification organization" means a national
+22 organization that tests and certifies the ability of an emergency medical
+23 care technician and whose tests are based on national education standards.
+24 25. 26. "National education standards" means the emergency medical
+25 services education standards of the United States department of
+26 transportation or other similar emergency medical services education
+27 standards developed by that department or its successor agency.
+28 26. 27. "Paramedic" means a person who has been trained in a
+29 paramedic program certified by the director or in an equivalent training
+30 program and who is certified by the director to render services pursuant
+31 to section 36-2205.
+32 27. 28. "Physician" means any person licensed pursuant to title
+33 32, chapter 13 or 17.
+34 28. 29. "Police dog":
+35 (a) Means a specially trained dog that is owned or used by a law
+36 enforcement department or agency of this state or any political
+37 subdivision of this state and that is used in the course of the
+38 department's or agency's official work.
+39 (b) Includes a search and rescue dog, service dog, accelerant
+40 detection canine or other dog that is in use by the law enforcement
+41 department or agency for official duties.
+42 29. 30. "Stretcher van" means a vehicle that contains a stretcher
+43 and that is operated to accommodate an incapacitated person or person with
+44 a disability who does not require medical monitoring, aid, care or
+45 treatment during transport.
+46 30. 31. "Suboperation station" means a physical facility or
+47 location at which an ambulance service conducts operations for the
+-4-
+
+Senate Amendments to S.B. 1345
+1 dispatch of ambulances and personnel and that may be staffed twenty-four
+2 hours a day or less as determined by system use.
+3 31. 32. "Trauma center" means any acute care hospital that
+4 provides in-house twenty-four-hour daily dedicated trauma surgical
+5 services that is designated pursuant to section 36-2225.
+6 32. 33. "Trauma registry" means data collected by the department
+7 on trauma patients and on the incidence, causes, severity, outcomes and
+8 operation of a trauma system and its components.
+9 33. 34. "Trauma system" means an integrated and organized
+10 arrangement of health care resources having the specific capability to
+11 perform triage, transport and provide care.
+12 34. 35. "Validated testing procedure" means a testing procedure
+13 that includes practical skills, or attests practical skills proficiency on
+14 a form developed by the department by the educational training program,
+15 identified pursuant to section 36-2204, paragraph 2, that is certified as
+16 valid by an organization capable of determining testing procedure and
+17 testing content validity and that is recommended by the medical direction
+18 commission and the emergency medical services council before the
+19 director's approval.
+20 35. 36. "Wheelchair van" means a vehicle that contains or that is
+21 designed and constructed or modified to contain a wheelchair and that is
+22 operated to accommodate an incapacitated person or person with a
+23 disability who does not require medical monitoring, aid, care or treatment
+24 during transport.
+25 Sec. 2. Section 36-2207, Arizona Revised Statutes, is amended to
+26 read:
+27 36-2207. Authorization for political subdivisions to
+28 participate
+29 Any city, town, county, fire district or health service district of
+30 this state may budget for and expend monies for participation in emergency
+31 paramedic programs and may enter into intergovernmental agreements for the
+32 delivery of such services pursuant to title 11, chapter 7, article 3,
+33 REGARDLESS OF WHETHER THE CITY, TOWN, COUNTY, FIRE DISTRICT OR HEALTH
+34 SERVICE DISTRICT HOLDS A CERTIFICATE OF NECESSITY.>>
+35 <<<<Section 1. Section 36-2213, Arizona Revised Statutes, is
+36 amended to read:
+37 START_STATUTE36-2213. Air ambulance services; rules
+38 The director shall adopt rules to establish minimum standards for
+39 the operation of air ambulance services that are necessary to assure
+40 ensure the public health and safety. The director may use the current
+41 standards adopted by the commission on accreditation of air medical
+42 services. Each rule shall reference the specific authority from this
+43 chapter under which the rule was formulated. The rules shall provide for
+44 the department to do the following:
+45 1. Establish standards and requirements relating to at least the
+46 following:
+-5-
+
+Senate Amendments to S.B. 1345
+1 (a) Medical control plans. These plans shall conform to the
+2 standards adopted pursuant to section 36-2204, paragraph 9.
+3 (b) Qualifications of the medical director of the air ambulance
+4 services.
+5 (c) Operation of only those air ambulances registered pursuant to
+6 section 36-2212 and licensed pursuant to title 28, chapter 25.
+7 2. Establish response times and operation times to assure ensure
+8 that the health and safety needs of the public are met.
+9 3. Establish standards for emergency medical dispatch training,
+10 including prearrival instruction. For the purposes of this paragraph,
+11 "emergency medical dispatch" means the receipt of calls requesting
+12 emergency medical services and the response of appropriate resources to
+13 the appropriate location.
+14 4. Require the filing of run log information.
+15 5. Require the filing of each air ambulance service's rate schedule
+16 and change to the rate schedule with the DEPARTMENT. The department shall
+17 maintain a list on the department's website of the current rate schedules
+18 for each licensed air ambulance service.
+19 5. 6. Issue, transfer, suspend or revoke air ambulance service
+20 licenses under terms and conditions consistent with this chapter. These
+21 rules shall be consistent for all air ambulance services.
+22 6. 7. Investigate the operation of an air ambulance service,
+23 including a person operating an ambulance that has not been issued a
+24 certificate of registration and conduct on-site investigations of
+25 facilities communications equipment, vehicles, procedures, materials and
+26 equipment.
+27 7. 8. Prescribe the terms of the air ambulance service license.
+28 8. 9. Prescribe the criteria for the air ambulance service license
+29 inspection process and for determining an air ambulance service's
+30 compliance with licensure requirements. The director shall accept proof
+31 that an air ambulance service is accredited by the commission on
+32 accreditation of air medical services in lieu of all licensing inspections
+33 required if the director receives a copy of the air>> ambulance service's
+34 accreditation report.>>
+35 <<Section 1. Section 36-2232, Arizona Revised Statutes, is amended
+36 to read:
+37 36-2232. Director; powers and duties; regulation of ambulance
+38 services; inspections; response time compliance;
+39 mileage rate calculation factors
+40 A. The director shall adopt rules to regulate the operation of
+41 ambulances and ambulance services in this state. Each rule shall identify
+42 all sections and subsections of this chapter under which the rule was
+43 formulated. The rules shall provide for the department to do the
+44 following:
+45 1. Consistent with the requirements of subsection H of this
+46 section, determine, fix, alter and regulate just, reasonable and
+47 sufficient rates and charges for the provision of ambulances, including
+-6-
+
+Senate Amendments to S.B. 1345
+1 rates and charges for advanced life support service, basic life support
+2 service, patient loaded mileage, standby waiting, subscription service
+3 contracts and other contracts for services related to the provision of
+4 ambulances. The director shall inform all ambulance services of the
+5 procedures and methodology used to determine ambulance rates or charges.
+6 THE DIRECTOR MAY ESTABLISH ADDITIONAL RATE CATEGORIES BASED ON CURRENT
+7 STANDARDS OF CARE OR SCOPE OF PRACTICE. IF THE DIRECTOR ESTABLISHES A NEW
+8 RATE CATEGORY, EXISTING CERTIFICATE OF NECESSITY HOLDERS MAY APPLY TO ADD
+9 THE NEW RATE TO THEIR EXISTING RATE STRUCTURE WITHOUT CHANGING THE OTHER
+10 RATES AND CHARGES APPROVED FOR THEIR CERTIFICATE OF NECESSITY.
+11 2. Ensure THAT evidence-based quality patient care is the priority
+12 for decision-making.
+13 3. Regulate operating and response times of ambulances to meet the
+14 needs of the public and to ensure adequate service. The rules adopted by
+15 the director for certificated ambulance service response times shall
+16 include uniform standards for urban, suburban, rural and wilderness
+17 geographic areas within the certificate of necessity based on, at a
+18 minimum, population density[, CALL DENSITY] and geographic and medical
+19 considerations. IF THE CERTIFICATED SERVICE AREA OF MULTIPLE CERTIFICATE
+20 OF NECESSITY HOLDERS INCLUDES ALL OR A PORTION OF THE SAME POLITICAL
+21 SUBDIVISION, THE PRIMARY PROVIDER FOR THAT POLITICAL SUBDIVISION IS THE
+22 POLITICAL SUBDIVISION CERTIFICATE OF NECESSITY HOLDER, IF ONE EXISTS, OR
+23 THE CERTIFICATE OF NECESSITY HOLDER THAT IS CONTRACTED AS THE DESIGNATED
+24 911 AMBULANCE PROVIDER FOR THE CERTIFICATED SERVICE AREA. IF A PRIMARY
+25 PROVIDER EXISTS, THE OTHER CERTIFICATE OF NECESSITY HOLDERS WITH A
+26 CERTIFICATED SERVICE AREA THAT INCLUDES ALL OR A PORTION OF THE POLITICAL
+27 SUBDIVISION SHALL BE CONSIDERED SECONDARY PROVIDERS. THE DEPARTMENT RULES
+28 SHALL HAVE LESS STRINGENT RESPONSE TIME REQUIREMENTS FOR SECONDARY
+29 PROVIDERS. The calculation of response times shall begin when the public
+30 safety answering point contacts an ambulance service for dispatch and
+31 conclude when the ambulance service arrives at the dispatched location.
+32 On-scene arrival times for response time measurement shall be documented
+33 by the ambulance service using dispatch or global positioning system data,
+34 or a combination of both, and kept on file. [IF A CERTIFICATE OF NECESSITY
+35 HOLDER REQUESTS MUTUAL AID BY REQUESTING THE AID THROUGH ANOTHER
+36 CERTIFICATE OF NECESSITY HOLDER'S DISPATCH CENTER OR THROUGH AN AUTOMATED
+37 PROCESS, THE REQUESTING CERTIFICATE OF NECESSITY HOLDER SHALL COUNT THAT
+38 CALL IN ITS RESPONSE TIME CALCULATION.] Response time data that is
+39 compliant with the health insurance portability and accountability act of
+40 1996 shall be filed annually with the department. When dispatch or global
+41 positioning system connectivity is not available, the ambulance service
+42 shall manually document on-scene arrival times for response time
+43 measurement. The response time data shall be filed in a
+44 department-approved format, and the department shall make the response
+45 time data publicly available.
+46 4. Review response times established pursuant to paragraph 3 of
+47 this subsection with the ambulance service and update the response times
+-7-
+
+Senate Amendments to S.B. 1345
+1 based on, at a minimum, population density [, CALL DENSITY] and geographic
+2 and medical considerations, and the financial impact on rates and charges,
+3 every six years. [One additional review each six-year period may be
+4 requested by a city, town, fire district or fire authority whose
+5 jurisdictional boundaries in whole or in part are within the service area
+6 of a certificate of necessity or an existing certificate of necessity
+7 holder within the service area of the certificate of necessity.] [A
+8 REQUEST FOR AN ADDITIONAL REVIEW PURSUANT TO THIS PARAGRAPH SHALL BE MADE
+9 IN WRITING TO THE DEPARTMENT AND SHOW CAUSE FOR THE REQUEST. ANY AGENCY
+10 DECISION PURSUANT TO THIS PARAGRAPH IS NOT AN APPEALABLE AGENCY ACTION.]
+11 5. Determine, fix, alter and regulate bases of operation. The
+12 director may issue a certificate of necessity to more than one ambulance
+13 service within any base of operation. For the purposes of this paragraph,
+14 "base of operation" means a service area granted under a certificate of
+15 necessity.
+16 6. Issue, amend, transfer, suspend or revoke certificates of
+17 necessity under terms consistent with this article.
+18 7. Prescribe a uniform system of accounts to be used by ambulance
+19 services that conforms to standard accounting forms and principles for the
+20 ambulance industry and generally accepted accounting principles.
+21 8. Require the filing of an annual financial report and other data.
+22 These rules shall require an ambulance service to file the report with the
+23 department not later than one hundred eighty days after the completion of
+24 its annual accounting period.
+25 9. Regulate ambulance services in all matters affecting services to
+26 the public to the end that this article may be fully carried out.
+27 10. Prescribe bonding requirements, if any, for ambulance services
+28 granted authority to provide any type of subscription service.
+29 11. Offer technical assistance to ambulance services to ensure
+30 compliance with the rules.
+31 12. Offer technical assistance to ambulance services in order to
+32 obtain or to amend a certificate of necessity.
+33 13. Inspect, at a maximum of twelve-month intervals, each ambulance
+34 registered pursuant to section 36-2212 to ensure that the vehicle is
+35 operational and safe and that all required medical equipment is
+36 operational. At the request of the provider, the inspection may be
+37 performed by a facility approved by the director. If a provider requests
+38 that the inspection be performed by a facility approved by the director,
+39 the provider shall pay the cost of the inspection.
+40 B. The director may require any ambulance service offering
+41 subscription service contracts to obtain a bond in an amount determined by
+42 the director that is based on the number of subscription service contract
+43 holders and to file the bond with the director to protect all subscription
+44 service contract holders in this state who are covered under that
+45 subscription contract.
+46 C. An ambulance service shall:
+-8-
+
+Senate Amendments to S.B. 1345
+1 1. Maintain, establish, add, move or delete suboperation stations
+2 within its base of operation to ensure that the ambulance service meets
+3 the established response times or those approved by the director in a
+4 political subdivision contract.
+5 2. Determine the operating hours of its suboperation stations to
+6 provide for coverage of its base of operation.
+7 3. Provide the department with a list of suboperation station
+8 locations.
+9 4. Notify the department not later than thirty days after the
+10 ambulance service makes a change in the number or location of its
+11 suboperation stations.
+12 5. Beginning January 1, 2024, Install and maintain an electronic
+13 global positioning system monitoring device in each vehicle that is used
+14 for transport to record on-scene arrival times for response time
+15 measurement. The department shall provide a waiver on a
+16 department-approved form to an ambulance service that can reasonably
+17 demonstrate it is unable to meet the requirements of this paragraph.
+18 D. At any time, the director or the director's agents may:
+19 1. Inquire into the operation of an ambulance service, including a
+20 person operating an ambulance that has not been issued a certificate of
+21 registration or a person who does not have or is operating outside of a
+22 certificate of necessity.
+23 2. Conduct on-site inspections of facilities, communications
+24 equipment, vehicles, procedures, materials and equipment.
+25 3. Review the qualifications of ambulance attendants.
+26 E. If all ambulance services that have been granted authority to
+27 operate within the same service area or that have overlapping certificates
+28 of necessity apply for uniform rates and charges, the director may
+29 establish uniform rates and charges for the service area. IF THE DIRECTOR
+30 AWARDS A CERTIFICATE OF NECESSITY WITH A SERVICE AREA WITHIN A SERVICE
+31 AREA THAT HAS AN ESTABLISHED UNIFORM RATE, THE DIRECTOR MAY DECLARE THE
+32 NEW CERTIFICATE OF NECESSITY AS PART OF THE UNIFORM RATE GROUP AND
+33 ESTABLISH RATES FOR THE APPLICANT THAT ARE THE SAME AS THE UNIFORM RATE.
+34 IF THE DIRECTOR ESTABLISHES RATES THAT ARE DIFFERENT THAN THE UNIFORM RATE
+35 GROUP IN THAT SERVICE AREA, THE RATE GROUP IS DISSOLVED AND THE RATES FOR
+36 EACH MEMBER OF THE FORMER RATE GROUP SHALL BE THE LAST APPROVED RATES FOR
+37 THE RATE GROUP.
+38 F. In consultation with the medical director of the emergency
+39 medical services and trauma system, the emergency medical services council
+40 and the medical direction commission, the director of the department of
+41 health services shall establish protocols for ambulance services to refer
+42 and advise a patient or transport a patient by the most appropriate means
+43 to the most appropriate provider of medical services based on the
+44 patient's condition. The protocols shall include triage and treatment
+45 protocols that allow all classifications of emergency medical care
+46 technicians responding to a person who has accessed 911, or a similar
+47 public dispatch number, for a condition that does not pose an immediate
+-9-
+
+Senate Amendments to S.B. 1345
+1 threat to life or limb to refer and advise a patient or transport a
+2 patient to the most appropriate health care institution as defined in
+3 section 36-401 based on the patient's condition, taking into consideration
+4 factors including patient choice, the patient's health care provider,
+5 specialized health care facilities and local protocols.
+6 G. The director, when reviewing an ambulance service's response
+7 time compliance with its certificate of necessity, shall consider, in
+8 addition to other factors:
+9 1. The effect of hospital diversion. ,
+10 2. Delayed emergency department admission.
+11 3. THE NUMBER OF AMBULANCE SERVICES SERVING THE AFFECTED AREA.
+12 [4. THE DISPATCH PROTOCOLS FOR THE AFFECTED AREA THAT DETERMINE
+13 WHICH AMBULANCE SERVICE RECEIVES THE CALL.] and
+14 [5.] [4.] The number of ambulances engaged in response or
+15 transport in the affected area.
+16 H. The department shall incorporate all of the following factors
+17 when calculating the proposed mileage rate:
+18 1. The cost of licensure and registration of each ground ambulance
+19 vehicle.
+20 2. The cost of fuel.
+21 3. The cost of ground ambulance vehicle maintenance.
+22 4. The cost of ground ambulance vehicle repair.
+23 5. The cost of tires.
+24 6. The cost of ground ambulance vehicle insurance.
+25 7. The cost of mechanic wages, benefits and payroll taxes.
+26 8. The cost of loan interest related to the ground ambulance
+27 vehicles.
+28 9. The cost of the weighted allocation of overhead.
+29 10. The cost of ground ambulance vehicle depreciation.
+30 11. The cost of reserves for replacement of ground ambulance
+31 vehicles and equipment.
+32 Sec. 2. Section 36-2233, Arizona Revised Statutes, is amended to
+33 read:
+34 36-2233. Certificate of necessity to operate an ambulance
+35 service; notification of interested parties;
+36 required posting; exceptions; service areas
+37 A. Any person wishing to operate an ambulance service in this state
+38 shall apply to the department on a form prescribed by the director for a
+39 certificate of necessity.
+40 B. Within one hundred eighty days after receiving an application
+41 for a certificate of necessity as prescribed in this section, the director
+42 shall make a determination based on whether necessity for the ambulance
+43 service is found to exist and the applicant meets the requirements of
+44 subsection F of this section. If the director requests additional
+45 information from the applicant after initial review, the applicant shall
+46 have thirty business days to respond. On request, the director may give
+47 the applicant one additional period of thirty business days to respond.
+-10-
+
+Senate Amendments to S.B. 1345
+1 If the applicant fails to respond to the director's request for additional
+2 information, the department shall deem the initial or amended application
+3 withdrawn. An application deemed withdrawn is not an appealable agency
+4 action pursuant to title 41, chapter 6, article 10. The applicant may
+5 appeal a denial only pursuant to section 36-2234. The one hundred
+6 eighty-day period for the director to make the determination of necessity
+7 does not include the time the applicant uses to respond to requests for
+8 additional information.
+9 C. On receipt of an initial or amended application for a
+10 certificate of necessity, the department shall post a notice of the
+11 application on its website. THE DEPARTMENT SHALL ALSO POST ON ITS WEBSITE
+12 A NOTICE OF WHETHER THE APPLICATION IS ADMINISTRATIVELY INCOMPLETE, THE
+13 RESPONSES TO A NOTICE OF ADMINISTRATIVE INCOMPLETENESS, A NOTICE OF
+14 WHETHER THE APPLICATION IS ADMINISTRATIVELY COMPLETE, THE RESPONSES TO A
+15 NOTICE OF ADMINISTRATIVE COMPLETENESS, A NOTICE OF WHETHER THE APPLICATION
+16 IS SUBSTANTIVELY INCOMPLETE, THE RESPONSES TO A NOTICE OF SUBSTANTIVE
+17 INCOMPLETENESS, ANY ADDITIONAL REQUESTS BY THE DEPARTMENT FOR INFORMATION
+18 AND THE RESPONSES TO THE REQUESTS FOR INFORMATION WITHIN THREE BUSINESS
+19 DAYS AFTER ISSUING OR RECEIVING ANY OF THOSE ITEMS. Within thirty days
+20 after the department posts a notice pursuant to this subsection THE NOTICE
+21 OF SUBSTANTIVE COMPLETENESS, any interested party may provide information
+22 to the director on a form in a department-approved format for
+23 consideration. THE THIRTY-DAY PERIOD FOR INTERESTED PARTIES TO SUBMIT
+24 INFORMATION FOR THE DIRECTOR'S CONSIDERATION DOES NOT INCLUDE THE TIME THE
+25 APPLICANT USES TO RESPOND TO A REQUEST FOR ADDITIONAL INFORMATION. If an
+26 interested party fails to respond to the notice within sixty THIRTY days
+27 in a department-approved format, the information may not be considered
+28 during the review of the application.
+29 D. For the purposes of this section, a city, town, fire district,
+30 fire authority or tribal government whose jurisdictional boundaries in
+31 whole or in part are within the service area of a certificate of
+32 necessity, an existing certificate of necessity holder within the service
+33 area of the certificate of necessity or a hospital that is licensed
+34 pursuant to chapter 4 of this title and that is located within the service
+35 area of a certificate of necessity is considered to be an interested party
+36 as a matter of law.
+37 E. All interested parties shall be notified of any application for
+38 an initial or amended certificate of necessity within fifteen days after
+39 the application is filed, within fifteen days after the application is
+40 complete and within fifteen days after a decision by the director. The
+41 director's decision pursuant to subsection F of this section is final
+42 unless appealed pursuant to section 36-2234, subsection A.
+43 F. The director shall issue a certificate of necessity if all of
+44 the following apply:
+45 1. The director finds that public necessity requires the service or
+46 any part of the service proposed by the applicant.
+-11-
+
+Senate Amendments to S.B. 1345
+1 2. The director finds that the applicant is fit and proper to
+2 provide the service.
+3 3. The applicant has paid the appropriate fees pursuant to section
+4 36-2240.
+5 4. The applicant has filed a surety bond pursuant to section
+6 36-2237.
+7 G. A certificate of necessity issued pursuant to subsection F of
+8 this section shall be for all or part of the service proposed by the
+9 applicant as determined necessary by the director for public convenience
+10 and necessity.
+11 H. This section does not require a certificate of necessity for:
+12 1. Vehicles and persons that are exempt from a certificate of
+13 registration pursuant to section 36-2217.
+14 2. Ambulance services operating under temporary authority pursuant
+15 to section 36-2242.
+16 I. The director may grant a service area by one or any combination
+17 of the following descriptions:
+18 1. Metes and bounds.
+19 2. A city, town or political subdivision not limited to a specific
+20 date. The merger or consolidation of two or more fire districts pursuant
+21 to section 48-820 or 48-822 does not expand the service area boundaries of
+22 an existing certificate of necessity.
+23 3. A city, town or political subdivision as of a specific date that
+24 does not include annexation.
+25 Sec. 3. Section 36-2234, Arizona Revised Statutes, is amended to
+26 read:
+27 36-2234. Hearings; waiver of hearing; appeals; emergency
+28 action; suspension; judicial review; definition
+29 A. The applicant or any certificate of necessity holder whose
+30 ambulance service area in whole or in part is within the affected service
+31 area of the initial or amended certificate of necessity may appeal
+32 pursuant to title 41, chapter 6, article 10 the director's determination
+33 within thirty days after the decision. If an appeal is made, the director
+34 shall require THAT a public hearing be held within one hundred twenty days
+35 after the hearing notice is issued on the director's determination on the
+36 initial or amended certificate of necessity.
+37 B. For the purposes of any hearing held pursuant to this section, a
+38 city, town, fire district, fire authority or tribal government whose
+39 jurisdictional boundaries in whole or in part are within the service area
+40 of a certificate of necessity, an existing certificate of necessity holder
+41 within the service area of the certificate of necessity or a hospital that
+42 is licensed pursuant to chapter 4 of this title and that is located within
+43 the service area of a certificate of necessity is considered to be an
+44 interested party as a matter of law.
+-12-
+
+Senate Amendments to S.B. 1345
+1 C. The director shall require a public hearing on any proposed
+2 action relating to an adjustment of general public rates, charges or
+3 certificate of necessity transfers unless subsection E, G or O of this
+4 section applies.
+5 D. An appeal pursuant to subsection A of this section or a public
+6 hearing held pursuant to subsection C of this section shall meet the
+7 following requirements:
+8 1. The hearing shall be held pursuant to title 41, chapter 6,
+9 article 10, except as specifically provided in this section.
+10 2. The director shall mail notice of the hearing to every ambulance
+11 service in the affected region and every interested party as specified in
+12 subsection B of this section not later than fifteen days before the
+13 hearing.
+14 3. The director may mail notice to other persons who the director
+15 determines are interested in the hearing.
+16 4. In a hearing or rehearing conducted pursuant to this article, an
+17 ambulance service may be represented by a corporate officer, an employee
+18 or a designee who has been specifically authorized by the ambulance
+19 service to represent it.
+20 5. A certificate of necessity appeal hearing may not last more than
+21 five consecutive business days unless the administrative law judge
+22 determines, in writing, on the final day of the hearing that there is an
+23 extraordinary need for additional hearing days AND THE PARTIES TO THE
+24 HEARING DETERMINE BEFORE THE HEARING OR BEFORE THE END OF THE SCHEDULED
+25 FINAL DAY OF THE HEARING THAT MORE TIME IS REQUIRED. The administrative
+26 law judge in that case may add up to five additional consecutive business
+27 days for the hearing. The additional hearing days shall be calendared
+28 within thirty days after the end of the initial hearing.
+29 6. The administrative law judge of the office of administrative
+30 hearings shall issue a written decision within twenty days after the
+31 hearing is concluded. The written decision shall contain a concise
+32 explanation of the reasons supporting the decision, including the findings
+33 of fact and conclusions of law. The administrative law judge shall serve
+34 a copy of the decision on the department and all parties to the action.
+35 On request of the department, the office of administrative hearings shall
+36 also transmit to the department the record of the hearing as described in
+37 section 12-904. A copy of the administrative law judge's decision is
+38 deemed sent on personal delivery of the decision or five days after the
+39 decision is mailed to the director.
+40 7. Within thirty days after the date the office of administrative
+41 hearings sends a copy of the administrative law judge's decision to the
+42 department, the director shall review the decision and accept, reject or
+43 modify the decision. If the director rejects or modifies the decision,
+44 the director must file with the office of administrative hearings and
+45 serve on all parties a copy of the administrative law judge's decision
+46 with the director's rejection or modification and a written justification
+47 setting forth the reasons for the rejection or modification of each
+-13-
+
+Senate Amendments to S.B. 1345
+1 finding of fact or conclusion of law. If there is a rejection or
+2 modification of a conclusion of law, the written justification shall be
+3 sent to the president of the senate and the speaker of the house of
+4 representatives.
+5 8. If the director does not accept, reject or modify the
+6 administrative law judge's decision within thirty days after the date the
+7 office of administrative hearings sends a copy of the administrative law
+8 judge's decision to the director, as evidenced by receipt of such action
+9 by the office of administrative hearings on or before the thirtieth day,
+10 the office of administrative hearings shall certify the administrative law
+11 judge's decision as the final administrative decision.
+12 9. The decision entered as specifically provided by this subsection
+13 is the final administrative decision.
+14 E. The director may waive the hearing required under subsection C
+15 of this section if notification, including a general description of the
+16 proposed action of the department and the time and manner for any
+17 interested person to request a hearing, is given and all of the following
+18 apply:
+19 1. Notification of the proposed action has been sent to every
+20 ambulance service in the affected region not later than fifteen days
+21 before the action.
+22 2. The director has notified other persons who the director
+23 determines are interested in the proposed action not later than fifteen
+24 days before the action.
+25 3. The director has published notice of the proposed action in a
+26 newspaper of general circulation in the affected region at least once each
+27 week for two consecutive weeks before the action is taken.
+28 4. The director has received no requests within the fifteen-day
+29 notification period for a hearing to be held on the proposed action.
+30 F. If the director receives a request pursuant to subsection E,
+31 paragraph 4 of this section, the director shall hold a hearing in
+32 compliance with subsection D of this section.
+33 G. The director shall not hold a hearing if a person requests a
+34 hearing regarding a rate increase that does not exceed the amount computed
+35 as follows:
+36 1. Determine the percentage growth in the transportation consumer
+37 price index of the United States department of labor, bureau of labor
+38 statistics, from the end of the second preceding calendar year to the
+39 calendar year immediately preceding the calendar year for which the rate
+40 increase is requested.
+41 2. Determine the percentage growth in the medical care consumer
+42 price index of the United States department of labor, bureau of labor
+43 statistics, from the end of the second preceding calendar year to the
+44 calendar year immediately preceding the calendar year for which the rate
+45 increase is requested.
+-14-
+
+Senate Amendments to S.B. 1345
+1 3. Add the amount determined in paragraph 1 of this subsection to
+2 the amount determined in paragraph 2 of this subsection and divide the sum
+3 by two.
+4 H. A rate increase authorized pursuant to subsection G of this
+5 section is deemed to be fixed by the department at the requested level.
+6 Notwithstanding subsection E of this section, the department shall hold a
+7 hearing pursuant to section 36-2232, subsection E for any proposed uniform
+8 rate or charge that exceeds the annual rate increase prescribed in
+9 subsection G of this section. The department shall require the applicants
+10 to submit the following information signed by the designated financial
+11 officer and the chief executive of the ambulance service who has fiduciary
+12 responsibility for providing accurate financial information:
+13 1. A financial statement for the previous twenty-four months
+14 relating to the certificated areas.
+15 2. Any additional information the department requires to analyze
+16 the request.
+17 I. If an ambulance service with an established general public rate
+18 applies for a contract rate or range of rates that is up to thirty percent
+19 less than its established rate, the director shall grant the rate without
+20 a public hearing or waiver, and without any right of intervention, unless
+21 within ninety days after the filing of a completed application the
+22 director determines that the contract rate or range of rates applied for
+23 does not accurately reflect the cost and economics of providing the
+24 contract services, would adversely affect the service available to the
+25 general public in the area of service as designated by its certificate of
+26 necessity or would cause any fixed rate, fare or charge to the general
+27 public to be adversely affected.
+28 J. If the department disallows a proposed contract rate pursuant to
+29 subsection I of this section, the ambulance service has a right to a
+30 hearing for review of the proposed contract rate or range of rates.
+31 K. The director may adopt rules for the establishment of a contract
+32 rate or range of rates that may be implemented and that exceeds the thirty
+33 percent rate variance identified pursuant to subsection I of this section.
+34 L. Subsections I, J and K of this section are limited to contract
+35 rates or a range of rates applied for prescheduled, interfacility or
+36 convalescent transports.
+37 M. A service contract between an ambulance service and a political
+38 subdivision of this state, including local fire districts, REGARDLESS OF
+39 WHETHER THE POLITICAL SUBDIVISION HOLDS A CERTIFICATE OF NECESSITY, shall
+40 be filed with and approved by the department in accordance with the
+41 following requirements:
+42 1. On receipt of the proposed contract, the department has fifteen
+43 days to review the contract and notify the ambulance service of any
+44 additional information the department requires, recommended corrections or
+45 any provision that does or may violate this article.
+-15-
+
+Senate Amendments to S.B. 1345
+1 2. The ambulance service has fifteen days to provide the department
+2 with the information requested or to submit a revised or amended contract
+3 if required under paragraph 1 of this subsection.
+4 3. The contract becomes effective fifteen days after the ambulance
+5 service complies with the department's request unless the department
+6 determines that any rate or charge or other provisions specified in the
+7 contract will cause any fixed rate or charge to the general public rate to
+8 be adversely affected or the contract would be in violation of the
+9 ambulance service's certificate of necessity.
+10 4. If the department disallows a proposed contract pursuant to this
+11 subsection, the ambulance service has a right to a hearing for review of
+12 the proposed contract.
+13 5. The rates and charges contained in the contract are the rates
+14 and charges fixed by the director in a decision or order for the ambulance
+15 service and conform to the ambulance service's current or subsequent
+16 general public rates and charges.
+17 6. The area of response is within the ambulance service's
+18 certificated area.
+19 N. In case of emergency, the director may take action providing for
+20 immediate suspension of a certificate of registration or a certificate of
+21 necessity, or both, under this section without notice or a hearing if the
+22 director determines that a potential threat to the public health and
+23 safety exists. If such an action is taken by the director, the director
+24 shall conduct a hearing within ten days after the date of the director's
+25 action unless the person against whom the action is directed waives the
+26 right to have a hearing held within ten days. If the ten-day hearing
+27 requirement is waived, the director shall set a date mutually agreeable to
+28 the interested parties. The purpose of the hearing is to review the
+29 decision of the director to take such an action. The director shall make
+30 findings of fact and may continue, suspend or modify the director's
+31 action.
+32 O. The director shall waive the hearing required under subsection C
+33 of this section if geographic changes in suboperation stations do not
+34 alter the service area or adversely affect approved response times.
+35 P. Except as provided in section 41-1092.08, subsection H, a final
+36 decision of the director relating to an adjustment of general public
+37 rates, charges or certificate of necessity transfers is subject to
+38 judicial review pursuant to title 12, chapter 7, article 6.
+39 Q. The final administrative decision of the director or the
+40 administrative law judge as prescribed in subsection D of this section for
+41 an initial or amended certificate of necessity is subject to judicial
+42 review pursuant to title 12, chapter 7, article 6.
+43 R. For the purposes of this section, "hearing day":
+44 1. Means any portion of a business day that is used for any
+45 hearing-related activity, including testimony, argument or presentation of
+46 evidence.
+-16-
+
+Senate Amendments to S.B. 1345
+1 2. Does not include prehearing conferences or other administrative
+2 matters that occur before the start of the hearing.
+3 Sec. 4. Section 36-2235, Arizona Revised Statutes, is amended to
+4 read:
+5 36-2235. Terms of certificates of necessity; initial term;
+6 renewal
+7 A. The initial certificate of necessity issued pursuant to section
+8 36-2233 to each ambulance service shall be for a term of one year.
+9 B. IF THE HOLDER OF THE CERTIFICATE OF NECESSITY APPLIES FOR A
+10 RENEWAL AND PAYS THE FEES PRESCRIBED IN SECTION 36-2240 AT LEAST SIXTY
+11 DAYS BEFORE THE EXPIRATION DATE OF THE CERTIFICATE OF NECESSITY, EVEN IF
+12 THE DEPARTMENT HAS NOT COMPLETED THE REVIEW OF THE APPLICATION TO RENEW
+13 THE CERTIFICATE AND THE DIRECTOR HAS NOT MADE A DETERMINATION OF THE
+14 ACTIONS TO BE TAKEN BASED ON THE APPLICATION BEFORE THE EXPIRATION DATE OF
+15 THE CERTIFICATE OF NECESSITY, THE DIRECTOR SHALL ISSUE A RENEWED
+16 CERTIFICATE OF NECESSITY FOR ONE YEAR TO ALLOW TIME TO COMPLETE THE REVIEW
+17 OF THE APPLICATION.
+18 B. C. On the expiration of a certificate of necessity, if the
+19 holder of the certificate meets all requirements, applies for a renewal
+20 and pays the fees prescribed in section 36-2240, the director shall renew
+21 the certificate for a term of three years without public hearing or waiver
+22 unless cause is shown to set a hearing to consider denial or renewal for a
+23 shorter term.
+24 C. D. If the director does not conclude a hearing to show cause
+25 within ninety days of the expiration date of the certificate, the
+26 certificate shall be renewed for a period of not less than one year. The
+27 term of the certificate shall be extended to three years if the director
+28 determines that cause is not established for denial or renewal for a
+29 shorter term. For the purposes of this subsection, "hearing to show
+30 cause" means a hearing ordered by the director pursuant to section 36-2245
+31 to determine if WHETHER any grounds exist to prevent an ambulance service
+32 from carrying out the provisions of subsection B C of this section during
+33 the current term of the certificate.
+34 Sec. 5. Section 36-2239, Arizona Revised Statutes, is amended to
+35 read:
+36 36-2239. Ambulance services; rates; charges; adjustment;
+37 civil penalty
+38 A. An ambulance service that applies to adjust its rates or charges
+39 shall automatically be granted a rate increase equal to the amount
+40 determined under section 36-2234, subsection G, if the ambulance service
+41 is so entitled. An automatic rate adjustment that is granted pursuant to
+42 this subsection and that is filed on or before April 1 is effective June 1
+43 of that year. The department shall notify the applicant and each health
+44 care services organization as defined in section 20-1051 of the rate
+45 adjustment on or before May 1 of that year.
+46 B. Notwithstanding subsection E of this section, if the department
+47 does not hold a hearing within ninety days after an ambulance service
+-17-
+
+Senate Amendments to S.B. 1345
+1 applies to the department to adjust its rates or charges, the ambulance
+2 service may adjust its rates or charges to an amount not to exceed the
+3 amount sought by the ambulance service in its application to the
+4 department. An ambulance service shall not apply to adjust its rates or
+5 charges more than once every six months.
+6 C. At the time the department holds a hearing on the rates or
+7 charges of an ambulance service pursuant to section 36-2234, the
+8 department may adjust the rates or charges adjusted by the ambulance
+9 service pursuant to subsection B of this section, but the adjustment shall
+10 not be retroactive.
+11 D. Except as provided in subsection H of this section, an ambulance
+12 service shall not charge, demand or collect any remuneration for any
+13 service greater or less than or different from the rate or charge
+14 determined and fixed by the department as the rate or charge for that
+15 service. An ambulance service may charge for disposable supplies, medical
+16 supplies and medication and oxygen related costs if the charges do not
+17 exceed the manufacturer's suggested retail price, are uniform throughout
+18 the ambulance service's certificated area and are filed with the director.
+19 An ambulance service shall not refund or limit in any manner or by any
+20 device any portion of the rates or charges for a service that the
+21 department has determined and fixed or ordered as the rate or charge for
+22 that service.
+23 E. The department shall determine and render its decision regarding
+24 all rates or charges within ninety days after commencement of the
+25 applicant's hearing to adjust rates or charges. If the department does
+26 not render its decision as required by this subsection, the ambulance
+27 service may adjust its rates and charges to an amount that does not exceed
+28 the amounts sought by the ambulance service in its application to the
+29 department. If the department renders a decision to adjust the rates or
+30 charges to an amount less than that requested in the application and the
+31 ambulance service has adjusted its rates and charges higher than the
+32 adjustment approved by the department, within thirty days after the
+33 department's decision the ambulance service shall refund to the
+34 appropriate ratepayer the difference between the ambulance service's
+35 adjusted rates and charges and the rates and charges ordered by the
+36 department. The ambulance service shall provide evidence to the
+37 department that the refund has been made. If the ambulance service fails
+38 to comply with this subsection, the director may impose a civil penalty
+39 subject to the limits provided in section 36-2245.
+40 F. An ambulance service shall charge the advanced life support base
+41 rate as prescribed by the director under any of the following
+42 circumstances:
+43 1. A person requests an ambulance by dialing telephone number 911,
+44 or a similarly designated telephone number for emergency calls, and all of
+45 the following apply:
+-18-
+
+Senate Amendments to S.B. 1345
+1 (a) The ambulance is staffed with at least one ambulance attendant
+2 AND ONE AMBULANCE ATTENDANT WHO IS QUALIFIED TO ADMINISTER ADVANCED LIFE
+3 SUPPORT.
+4 (b) The ambulance is equipped with all required advanced life
+5 support medical equipment and supplies for the advanced life support
+6 attendants in the ambulance.
+7 (c) The patient receives advanced life support services or is
+8 transported by the advanced life support unit.
+9 2. Advanced life support is requested by a medical authority or by
+10 the patient.
+11 3. The ambulance attendants administer one or more specialized
+12 treatment activities or procedures as prescribed by the department by
+13 rule.
+14 G. An ambulance service shall charge the basic life support base
+15 rate as prescribed by the director under any of the following
+16 circumstances:
+17 1. A person requests an ambulance by dialing telephone number 911,
+18 or a similarly designated telephone number for emergency calls, and all of
+19 the following apply:
+20 (a) The ambulance is staffed with two ambulance attendants
+21 certified by this state.
+22 (b) The ambulance is equipped with all required basic life support
+23 medical equipment and supplies for the basic life support medical
+24 attendants in the ambulance.
+25 (c) The patient receives basic life support services or is
+26 transported by the basic life support unit.
+27 2. Basic life support transportation or service is requested by a
+28 medical authority or by the patient, unless any provision of subsection F
+29 of this section applies, in which case the advanced life support rate
+30 applies.
+31 3. For an interfacility transport when the ambulance is staffed
+32 with at least one ambulance attendant as defined in section 36-2201,
+33 paragraph 6, subdivision (a), (c), (d) or (e).
+34 H. For each contract year, the Arizona health care cost containment
+35 system administration and its contractors and subcontractors shall provide
+36 remuneration for ambulance services for persons who are enrolled in or
+37 covered by the Arizona health care cost containment system in an amount
+38 equal to 68.59 percent of the amounts as prescribed by the department as
+39 of July 1 of each year for services specified in subsections F and G of
+40 this section and 68.59 percent of the mileage charges as determined by the
+41 department as of July 1 of each year pursuant to section 36-2232. The
+42 Arizona health care cost containment system administration shall annually
+43 adjust the Arizona health care cost containment system fee schedule
+44 according to the department's approved ambulance service rate in effect as
+45 of July 1 of each year. The rate adjustments made pursuant to this
+46 subsection are effective beginning October 1 of each year.
+-19-
+
+Senate Amendments to S.B. 1345
+1 I. In establishing rates and charges, the director shall consider
+2 the following factors:
+3 1. The transportation needs assessment of the medical response
+4 system in a political subdivision.
+5 2. The medical care consumer price index of the United States
+6 department of labor, bureau of labor statistics.
+7 3. Whether a review is made by a local emergency medical services
+8 coordinating system in regions where that system is designated as to the
+9 appropriateness of the proposed service level.
+10 4. The rate of return on gross revenue.
+11 5. Response times pursuant to section 36-2232, subsection A,
+12 paragraphs 3 and 4.
+13 J. Notwithstanding section 36-2234, an ambulance service may charge
+14 an amount for medical assessment, equipment or treatment that exceeds the
+15 requirements of section 36-2205 if requested or required by a medical
+16 provider or patient.
+17 K. Notwithstanding subsections D, F and G of this section, an
+18 ambulance service may provide gratuitous services if an ambulance is
+19 dispatched and the patient subsequently declines to be treated or
+20 transported.
+21 Enroll and engross to conform
+22 Amend title to conform
+THOMAS "T.J." SHOPE
+1345SHOPE.docx
+02/18/2025
+10:07 AM
+C: MH
+1345SHOPE.docx
+02/18/2025
+04:25 PM
+S: MM/slp
+-20-

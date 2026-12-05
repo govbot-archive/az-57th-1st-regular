@@ -1,0 +1,188 @@
+Title: 
+Official Title: 
+Source: versions - HOUSE - Floor Amend to Bill - Gillette - passed
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HOUSE FLOOR AMENDMENT EXPLANATION
+HB 2736
+Bill Number:
+Floor Amendment
+Gillette
+• Allows the Department of Administration or any agency that is apart of the
+Executive Branch or the request of the Legislative Branch or the Department
+of Emergency and Military Affairs Cybersecurity Team to conduct an
+assessment of any technology product.
+• Outlines evaluations that the cybersecurity security evaluation team may
+perform.
+• Allows the cybersecurity team to conduct certain verifications for the
+requesting entity before the entity purchases a technology product.
+• Requires a cybersecurity audit to be conducted in accordance with specified
+laws and standards.
+• Transfers the data encryption and cybersecurity pilot program from the
+Department of Administration to the Arizona Department of Homeland
+Security.
+• Extends the pilot program from five to seven years.
+• Strikes the appropriation section.
+Amendment explanation prepared by Tasja M
+Phone Number 63476
+tm
+3/3/2025
+
+Fifty-seventh Legislature Gillette
+First Regular Session H.B. 2736
+GILLETTE FLOOR AMENDMENT
+HOUSE OF REPRESENTATIVES AMENDMENTS TO H.B. 2736
+(Reference to printed bill)
+Amendment instruction key:
+[GREEN UNDERLINING IN BRACKETS] indicates text added to statute or
+previously enacted session law.
+[Green underlining in brackets] indicates text added to new session law
+or text restoring existing law.
+[GREEN STRIKEOUT IN BRACKETS] indicates new text removed from statute
+or previously enacted session law.
+[Green strikeout in brackets] indicates text removed from existing statute,
+previously enacted session law or new session law.
+<<Green carets>> indicate a section added to the bill.
+<<Green strikeout in carets>> indicates a section removed from the bill.
+1 The bill as proposed to be amended is reprinted as follows:
+2 <<Section 1. Title 26, chapter 1, article 1, Arizona Revised
+3 Statutes, is amended by adding section 26-108, to read:
+4 26-108. Cybersecurity assessments; audits; requests;
+5 authorization; procedures
+6 [A. ON REQUEST OF THE DEPARTMENT OF ADMINISTRATION OR ANY AGENCY
+7 THAT IS PART OF THE EXECUTIVE BRANCH OF GOVERNMENT OR ON THE REQUEST OF
+8 THE LEGISLATIVE BRANCH OF GOVERNMENT, THE DEPARTMENT OF EMERGENCY AND
+9 MILITARY AFFAIRS CYBERSECURITY TEAM SHALL CONDUCT AN ASSESSMENT OF ANY
+10 TECHNOLOGY PRODUCT THAT IS OR MAY BE PURCHASED BY THE REQUESTING ENTITY.
+11 B. THE CYBERSECURITY TEAM MAY PERFORM THE FOLLOWING SECURITY
+12 EVALUATION DURING AN ASSESSMENT PURSUANT TO SUBSECTION A OF THIS SECTION:
+13 1. PENETRATION TESTING TO IDENTIFY VULNERABILITIES AND ASSESS THE
+14 ROBUSTNESS OF CYBERSECURITY DEFENSES.
+15 2. HARDWARE NONDESTRUCTIVE TESTING TO EVALUATE THE INTEGRITY AND
+16 SECURITY COMPLIANCE OF PHYSICAL TECHNOLOGY COMPONENTS.
+17 3. VENDOR-CAPABILITY VERIFICATION TO CONFIRM THAT A VENDOR THAT
+18 CONTRACTS WITH THE REQUESTING ENTITY IS ABLE TO MEET A CONTRACT'S
+19 TECHNICAL OBLIGATIONS AND CYBERSECURITY STANDARDS.
+20 C. BEFORE THE REQUESTING ENTITY MAKES A PROCUREMENT DETERMINATION
+21 TO PURCHASE A TECHNOLOGY PRODUCT, THE CYBERSECURITY TEAM MAY CONDUCT AN
+22 AUDIT, SECURITY REVIEW AND COMPLIANCE VERIFICATION FOR THE ENTITY. THE
+23 REQUESTING ENTITY MAY HAVE THE CYBERSECURITY TEAM CONDUCT AN AUDIT TO
+24 ASSESS THE COST FOR THE ENTITY TO PURCHASE AND USE A DATA ENCRYPTION
+25 SYSTEM ON ALL OF THE ENTITY'S INFORMATION TECHNOLOGY SYSTEMS.
+26 D. A CYBERSECURITY AUDIT MUST BE CONDUCTED IN ACCORDANCE WITH BOTH
+27 OF THE FOLLOWING:
+
+House Amendments to H.B. 2736
+1 1. ALL STATE AND FEDERAL LAWS, INCLUDING THE UNITED STATES
+2 DEPARTMENT OF DEFENSE INSTRUCTION 1100.24, THAT ALLOW THE UNITED STATES
+3 DEPARTMENT OF DEFENSE AND THE DEPARTMENT OF EMERGENCY AND MILITARY AFFAIRS
+4 TO INTERFACE WITH A CIVILIAN ENTITY FOR INFRASTRUCTURE AND TECHNOLOGY
+5 SUPPORT.
+6 2. ALL CYBERSECURITY POLICIES AND BUDGET CONSIDERATIONS THAT ENSURE
+7 THAT THE DEPARTMENT OF EMERGENCY AND MILITARY AFFAIRS ENSURES THAT
+8 RESOURCES ARE ALLOCATED EFFICIENTLY TO SUPPORT THE SECURITY AND INTEGRITY
+9 OF PROCURING TECHNOLOGY IN THIS STATE.]>>
+10 Sec. 2. Data encryption and cybersecurity pilot program;
+11 implementation and system requirements; audit and
+12 testing; reports; delayed repeal
+13 A. The [Arizona] department of [administration] [homeland security]
+14 shall implement a [five-year] [seven-year] data encryption and
+15 cybersecurity pilot program that is designed to protect information
+16 technology data against unauthorized access through the use of a software
+17 and hardware solution and to upgrade the cybersecurity infrastructure of
+18 information technology systems in this state.
+19 B. In fiscal year 2025-2026, [if monies are appropriated for this
+20 pilot program,] the [Arizona] department of [administration] [homeland
+21 security] shall create a plan, choose a vendor and begin the [five-year]
+22 [seven-year] pilot program. The pilot program shall be implemented by the
+23 following entities in the following fiscal years:
+24 1. In fiscal year 2026-2027, the secretary of state shall implement
+25 a data encryption system and upgrade the cybersecurity infrastructure of
+26 the secretary of state's office.
+27 2. In fiscal year 2027-2028, the department of revenue shall
+28 implement a data encryption system and upgrade the cybersecurity
+29 infrastructure of the department.
+30 3. In fiscal year 2028-2029, the department of administration shall
+31 implement a data encryption system and upgrade the cybersecurity
+32 infrastructure of the department.
+33 4. In fiscal year 2029-2030, the legislature shall implement a data
+34 encryption system and upgrade the cybersecurity infrastructure of the
+35 legislature.
+36 C. The data encryption system must meet all of the following
+37 criteria:
+38 1. Have source code that is accessible for review and audit by the
+39 auditor general.
+40 2. Be owned by this state.
+41 3. Be created and maintained by a company located in the United
+42 States that is only owned by United States citizens and has no foreign
+43 owners or investors.
+44 4. Have a shareable code for transparency and audit purposes.
+45 5. Have a key-connected password system that is quantum encryption
+46 proof or future proof to other encryption breaking methodologies.
+-2-
+
+House Amendments to H.B. 2736
+1 6. Be encryption agnostic. For the purposes of this paragraph,
+2 "encryption agnostic" means the system can use any encryption as long as
+3 the encryption can follow key-connected passwords.
+4 7. Be able to reset, including password resets, without having to
+5 go to a third party for key resetting.
+6 8. Have an audit trail for any key reset.
+7 9. Have a master key that can be exchanged or recreated on demand
+8 with a signed and encrypted audit trail for all changes.
+9 10. Allow each key package to contain a signed and encrypted audit
+10 trail.
+11 11. Use technology that is protected by a unique United States
+12 patent.
+13 12. Have United States department of defense-level security that is
+14 evidenced by penetration testing. For the purposes of this paragraph,
+15 "penetration testing" means a simulated cyber attack that is authorized to
+16 evaluate the security of the system.
+17 13. Be purchased from a vendor that:
+18 (a) Collaborates with the state agency that is implementing the
+19 encryption system to ensure seamless integration and compliance with all
+20 state and federal cybersecurity standards.
+21 (b) Provides a United States-sourced encryption system.
+22 (c) Is located and managed in the United States by United States
+23 citizens and that does not have any foreign owners or investors.
+24 (d) Possesses a unique United States patent for the encryption
+25 system.
+26 D. The auditor general may audit the encryption system at each
+27 stage of the implementation and operation of the data encryption system.
+28 After the implementation of the data encryption system is complete, the
+29 auditor general shall conduct an annual audit for [five] [seven] years
+30 beginning in fiscal year 2026-2027 to ensure ongoing compliance with
+31 security standards and to identify potential security vulnerabilities with
+32 the data encryption system.
+33 E. The [Arizona] department of [administration] [homeland security]
+34 shall submit to the legislature an annual report beginning in fiscal year
+35 2026-2027 and continuing for [four] [five] additional fiscal years. The
+36 report must include the status of the data encryption system
+37 implementation, the results of any security assessments that were
+38 completed and whether any implementation or operation issues were
+39 encountered in the previous year. In fiscal year [2030-2031] [2031-2032],
+40 the [Arizona] department of [administration] [homeland security] shall
+41 submit a final report to the legislature that summarizes the overall
+42 effectiveness and security of the data encryption system.
+43 F. This section is repealed from and after June 30, [2032] [2034].
+-3-
+
+House Amendments to H.B. 2736
+1 <<Sec. 3. Appropriations; department of administration; data
+2 encryption system; cybersecurity infrastructure
+3 The sum of $______________ is appropriated from the state general
+4 fund in each of fiscal years 2025-2026, 2026-2027, 2027-2028, 2028-2029
+5 and 2029-2030 to the department of administration for planning, purchasing
+6 and implementing a data encryption system and upgrading the cybersecurity
+7 infrastructure of information technology systems in this state.>>
+8 Enroll and engross to conform
+9 Amend title to conform
+JOHN GILLETTE
+2736FloorGILLETTE.docx
+03/03/2025
+12:26 PM
+C: SP
+-4-

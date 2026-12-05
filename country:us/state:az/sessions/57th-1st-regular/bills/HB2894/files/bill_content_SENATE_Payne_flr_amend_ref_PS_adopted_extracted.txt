@@ -1,0 +1,142 @@
+Title: 
+Official Title: 
+Source: versions - SENATE - Payne flr amend (ref PS) adopted
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+Bill Number: H.B. 2894
+Payne Floor Amendment
+Reference to: PUBLIC SAFETY Committee amendment
+Amendment drafted by: Leg Council
+FLOOR AMENDMENT EXPLANATION
+1. Renames the Safe Alert System as the Seek and Find Alert System.
+2. Makes technical and conforming changes.
+Amendment explanation prepared by Nicholas Gustoff
+04/22/2025
+
+Fifty-seventh Legislature Payne
+First Regular Session H.B. 2894
+PAYNE FLOOR AMENDMENT
+SENATE AMENDMENTS TO H.B. 2894
+(Reference to PUBLIC SAFETY Committee amendment)
+Amendment instruction key:
+[GREEN UPPERCASE UNDERLINING IN BRACKETS] indicates that the amendment is adding text to
+statute
+or previously enacted session law.
+[Green lowercase underlining in brackets] indicates that the amendment is adding text to new
+session law or is restoring previously stricken text to existing statute.
+[GREEN UPPERCASE STRIKEOUT IN BRACKETS] indicates that the amendment is removing new text from
+statute or previously enacted session law.
+[Green lowercase strikeout in brackets] indicates that the amendment is removing text from
+existing statute, previously enacted session law or new session law.
+<<Double green carets enclosing an entire section>> indicates that the amendment is adding the
+section to the bill.
+<<Green strikeout with double green carets enclosing an entire section>> indicates that the
+amendment is removing the section to the bill.
+{{ORANGE UPPERCASE UNDERLINING IN DOUBLE CURLY BRACKETS}} indicates that the amendment to an
+amendment is adding text to statute or previously enacted session law.
+{{Orange lowercase underlining in double curly brackets}} indicates that the amendment to an
+amendment is adding text to new session law or is restoring previously stricken text to
+existing statute.
+{{ORANGE UPPERCASE STRIKEOUT IN DOUBLE CURLY BRACKETS}} indicates that the amendment to an
+amendment is removing new text from statute or previously enacted session law.
+{{Orange lowercase strikeout in double curly brackets}} indicates that the amendment to an
+amendment is removing text from existing statute, previously enacted session law or new
+session law.
+≤≤Double orange underlined carets enclosing an entire section≥≥ indicate that the amendment to
+an amendment is adding the section to the bill.
+≤≤Orange strikeout with double orange underlined carets enclosing an entire section≥≥
+indicates that the amendment to an amendment is removing the section from the bill.
+1 The bill as proposed to be amended is reprinted as follows:
+2 Section 1. Section 41-1728, Arizona Revised Statutes, is amended to
+3 read:
+4 41-1728. Seek and find alert notification system;
+5 requirements; definitions
+6 A. The department shall establish the [silver] {{[SAFE]}} {{SEEK
+7 AND FIND}} alert notification system as a quick response system designed
+8 to issue and coordinate alerts following the report of a missing person
+9 who is sixty-five years of age or older or who has a developmental
+10 disability OR A COGNITIVE DISABILITY, Alzheimer's disease or dementia OR
+11 IS SIXTY-FIVE YEARS OF AGE OR OLDER as described in subsection B of this
+12 section.
+13 B. On the request of an authorized person at a law enforcement
+14 agency that is investigating a report of a missing person who is
+
+Senate Amendments to H.B. 2894
+1 sixty-five years of age or older or who has a developmental disability OR
+2 A COGNITIVE DISABILITY, Alzheimer's disease or dementia OR IS SIXTY-FIVE
+3 YEARS OF AGE OR OLDER, the department shall request an activation of the
+4 emergency alert system and issue a [silver] {{[SAFE]}} {{SEEK AND FIND}}
+5 alert IMMEDIATELY{{,}} [REGARDLESS OF THE MISSING PERSON'S AGE,] if all of
+6 the following conditions are met:
+7 1. The missing person is sixty-five years of age or older or has a
+8 developmental disability OR A COGNITIVE DISABILITY, Alzheimer's disease or
+9 dementia OR IS SIXTY-FIVE YEARS OF AGE OR OLDER.
+10 2. The law enforcement agency investigating the missing person
+11 report:
+12 (a) Has used all available local resources.
+13 (b) Has determined that the person has gone missing under
+14 unexplained or suspicious circumstances.
+15 (c) Believes that the missing person is in danger because of age,
+16 health, mental or physical disability, environment or weather conditions,
+17 that the missing person is in the company of a potentially dangerous
+18 person or that there are other factors indicating that the missing person
+19 may be in peril.
+20 3. There is information available that, if disseminated to the
+21 public, could assist in the safe recovery of the missing person.
+22 4. The department has been designated to use the federally
+23 authorized emergency alert system for the issuance of [silver] {{[SAFE]}}
+24 {{SEEK AND FIND}} alerts.
+25 C. THE DEPARTMENT SHALL REQUEST AN ACTIVATION OF THE EMERGENCY
+26 ALERT SYSTEM AND ISSUE A [SILVER] {{[SAFE]}} {{SEEK AND FIND}} ALERT
+27 IMMEDIATELY PURSUANT TO SUBSECTION B OF THIS SECTION [REGARDLESS OF THE
+28 MISSING PERSON'S AGE]. A [SILVER] {{[SAFE]}} {{SEEK AND FIND}} ALERT MAY
+29 NOT BE DENIED OR DELAYED DUE TO ADMINISTRATIVE PROCESSES, PRIOR MISSING
+30 EPISODES OR DISCRETIONARY ASSESSMENTS THAT ARE UNRELATED TO THE IMMEDIATE
+31 RISK TO THE MISSING PERSON'S SAFETY.
+32 C. D. If the department issues a [silver] {{[SAFE]}} {{SEEK AND
+33 FIND}} alert pursuant to this section, the department shall provide the
+34 [silver] {{[SAFE]}} {{SEEK AND FIND}} alert information to any other
+35 entity that provides similar notifications in this state.
+36 E. ALL LAW ENFORCEMENT AGENCIES IN THIS STATE SHALL DO ALL OF THE
+37 FOLLOWING:
+38 1. DEVELOP, IMPLEMENT AND REGULARLY UPDATE TRAINING CRITERIA [FOR
+39 ALL NEWLY HIRED EMPLOYEES] REGARDING THE [SILVER] {{[SAFE]}} {{SEEK AND
+40 FIND}} ALERT NOTIFICATION SYSTEM PURSUANT TO THIS SECTION. THE TRAINING
+- 2 -
+
+Senate Amendments to H.B. 2894
+1 SHALL BE COMPREHENSIVE AND SHALL CREATE A SOLID FOUNDATION OF KNOWLEDGE
+2 REGARDING THE LEGAL CRITERIA AND PROCESSES INVOLVED IN ISSUING A TIMELY
+3 [SILVER] {{[SAFE]}} {{SEEK AND FIND}} ALERT [PURSUANT TO THIS SECTION].
+4 2. CONDUCT [ANNUAL SILVER] {{[SAFE]}} {{SEEK AND FIND}} ALERT
+5 NOTIFICATION TRAINING FOR ALL [DEPARTMENT] EMPLOYEES [OF A LAW ENFORCEMENT
+6 AGENCY, AT THE TIME OF HIRE AND BIANNUALLY,] WHO HAVE DIRECT [OVERSIGHT
+7 OF] [INVOLVEMENT IN] MISSING PERSON CASES, INCLUDING THE SUPERVISORS OF
+8 THESE EMPLOYEES [AND COMMUNICATION DISPATCHERS]. THE TRAINING SHALL
+9 INCLUDE A REVIEW OF ANY DEPARTMENT AND STATE POLICIES REGARDING LOCATING
+10 MISSING, ABDUCTED OR RUNAWAY PERSONS, WITH A SPECIFIC FOCUS ON [SILVER]
+11 {{[SAFE]}} {{SEEK AND FIND}} ALERT PROCEDURES. THE TRAINING SHALL [ALSO
+12 INCLUDE AN EXAMINATION OF THE LEGAL REQUIREMENTS AND THE NECESSARY ONGOING
+13 EFFORTS REQUIRED TO LOCATE MISSING, ABDUCTED OR RUNAWAY PERSONS IN A
+14 TIMELY AND EFFECTIVE MANNER] [BE COMPREHENSIVE AND SHALL CREATE A SOLID
+15 FOUNDATION OF KNOWLEDGE REGARDING THE LEGAL CRITERIA AND PROCESSES
+16 INVOLVED IN ISSUING A TIMELY {{SAFE}} {{SEEK AND FIND}} ALERT].
+17 D. F. For the purposes of this section, :
+18 1. "COGNITIVE DISABILITY" HAS THE SAME MEANING PRESCRIBED IN
+19 SECTION 36-551.
+20 2. "Developmental disability" has the same meaning prescribed in
+21 section 36-551.
+22 <<≤≤Sec. 2. Short title
+23 [This act may be cited as the "Seek and Find Emergency Alert Act
+24 (SAFE)".]≥≥>>
+25 Enroll and engross to conform
+26 Amend title to conform
+KEVIN PAYNE
+2894FloorPAYNE.docx
+04/10/2025
+4:51 PM
+C: AH
+- 3 -

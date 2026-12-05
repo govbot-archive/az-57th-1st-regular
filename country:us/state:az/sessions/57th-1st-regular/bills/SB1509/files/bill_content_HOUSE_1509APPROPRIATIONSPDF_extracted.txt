@@ -1,0 +1,60 @@
+Title: 
+Official Title: 
+Source: versions - HOUSE - 1509APPROPRIATIONS.PDF
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+Fifty-seventh Legislature
+First Regular Session
+COMMITTEE ON APPROPRIATIONS
+HOUSE OF REPRESENTATIVES AMENDMENTS TO S.B. 1509
+(Reference to Senate engrossed bill)
+1 Strike everything after the enacting clause and insert:
+2 "Section 1. Title 21, chapter 3, article 2, Arizona Revised
+3 Statutes, is amended by adding section 21-316, to read:
+4 21-316. Peremptory challenges
+5 IN A CIVIL ACTION IN THE SUPERIOR COURT, EACH PARTY IS ENTITLED TO
+6 FOUR PEREMPTORY CHALLENGES AS FOLLOWS:
+7 1. BEGINNING WITH THE PLAINTIFF, EACH PARTY SHALL ALTERNATE STRIKING
+8 JURORS UNTIL ALL CHALLENGES ARE USED OR WAIVED. IF A PARTY DOES NOT USE A
+9 PEREMPTORY CHALLENGE, THE PARTY WAIVES ANY REMAINING PEREMPTORY
+10 CHALLENGES. IF A PARTY WAIVES A PEREMPTORY CHALLENGE, THE WAIVER DOES NOT
+11 AFFECT ANY OTHER PARTY'S REMAINING PEREMPTORY CHALLENGES.
+12 2. THE COURT MAY ALLOW A PARTY ADDITIONAL PEREMPTORY CHALLENGES IF
+13 TWO OR MORE PARTIES ON THE SAME SIDE HAVE ADVERSE OR HOSTILE INTERESTS. IF
+14 THE COURT ALLOWS A PARTY ADDITIONAL PEREMPTORY CHALLENGES, THE COURT SHALL
+15 ALLOW AN EQUAL NUMBER OF PEREMPTORY CHALLENGES TO THE PARTY OR PARTIES ON
+16 THE OTHER SIDE. IF ANY PARTY IS UNABLE TO AGREE ON THE DISTRIBUTION OF
+17 PEREMPTORY CHALLENGES, THE COURT SHALL EQUALLY DISTRIBUTE THE ADDITIONAL
+18 PEREMPTORY CHALLENGES.
+19 Sec. 2. Legislative findings
+20 The legislature finds that:
+21 1. The Arizona supreme court accurately stated in State v. Thompson,
+22 68 Ariz. 386 (1949), that peremptory challenges involve a "substantial
+23 rather than a mere procedural or technical right and should be fully
+24 enforced as an aid in securing an impartial jury."
+
+House Amendments to S.B. 1509
+1 2. The Arizona supreme court's elimination of peremptory challenges
+2 in jury selection in civil trials on August 30, 2021 through Rule Petition
+3 No. R-21-0020 has resulted in concerns about increased risk of biased
+4 juries, the potential for strategic manipulation in jury selection and
+5 concerns about fairness and due process, impeding a party's right to a fair
+6 trial especially in complex cases.
+7 3. Based on the findings in paragraph 1 of this section, the
+8 legislature intends to restore a limited number of peremptory strikes in
+9 civil actions to facilitate each side's right to a fair and impartial jury,
+10 retain the protections of Batson v. Kentucky, 476 U.S. 79 (1986), and
+11 require the avowal and finding prescribed by this section without regard to
+12 whether a Batson challenge has been raised."
+13 Amend title to conform
+And, as so amended, it do pass
+DAVID LIVINGSTON
+CHAIRMAN
+1509APPROPRIATIONS.docx
+03/31/2025
+10:33 AM
+C: AS
+-2-

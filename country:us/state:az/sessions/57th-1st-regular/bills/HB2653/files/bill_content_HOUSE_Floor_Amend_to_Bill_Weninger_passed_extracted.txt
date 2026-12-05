@@ -1,0 +1,217 @@
+Title: 
+Official Title: 
+Source: versions - HOUSE - Floor Amend to Bill - Weninger - passed
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HOUSE FLOOR AMENDMENT EXPLANATION
+Bill Number: HB 2653
+Floor Amendment
+Weninger
+• Specifies that if there is a court rule that requires disclosure, then such is
+disclosure is required to the appropriate parties.
+Amendment explanation prepared by Nathan M
+Phone Number x3646
+ls
+2/25/2025
+
+Fifty-seventh Legislature Weninger
+First Regular Session H.B. 2653
+WENINGER FLOOR AMENDMENT
+HOUSE OF REPRESENTATIVES AMENDMENTS TO H.B. 2653
+(Reference to printed bill)
+Amendment instruction key:
+[GREEN UNDERLINING IN BRACKETS] indicates text added to statute or
+previously enacted session law.
+[Green underlining in brackets] indicates text added to new session law
+or text restoring existing law.
+[GREEN STRIKEOUT IN BRACKETS] indicates new text removed from statute
+or previously enacted session law.
+[Green strikeout in brackets] indicates text removed from existing statute,
+previously enacted session law or new session law.
+<<Green carets>> indicate a section added to the bill.
+<<Green strikeout in carets>> indicates a section removed from the bill.
+1 The bill as proposed to be amended is reprinted as follows:
+2 Section 1. Section 8-413, Arizona Revised Statutes, is amended to
+3 read:
+4 8-413. Victim's right to privacy; redaction of victim's name;
+5 exceptions; definitions
+6 A. The victim has the right at any court proceeding not to testify
+7 regarding any identifying or locating information unless the victim
+8 consents or the court orders disclosure on finding that a compelling need
+9 for the information exists. A court proceeding on the motion shall be in
+10 camera.
+11 B. A victim's identifying and locating information that is
+12 obtained, compiled or reported by a law enforcement agency or prosecution
+13 agency shall be redacted by the originating agency and prosecution
+14 agencies from records pertaining to the criminal case involving the
+15 victim, including discovery disclosed to the defendant.
+16 C. Subsection B of this section does not apply to:
+17 1. The victim's name except, if the victim is a minor, the victim's
+18 name may be redacted from public records pertaining to the crime if the
+19 countervailing interests of confidentiality, privacy, the rights of the
+20 minor or the best interests of this state outweigh the public interest in
+21 disclosure.
+22 2. Any records that are transmitted between law enforcement
+23 AGENCIES and prosecution agencies or a court.
+24 3. Any records if the victim or, if the victim is a minor, the
+25 victim's representative as designated under section 8-384 or 13-4403 has
+26 consented to the release of the information.
+27 4. The general location at which the reported crime occurred.
+28 D. ON THE REQUEST OF A VICTIM, THE VICTIM'S NAME THAT IS OBTAINED,
+29 COMPILED OR REPORTED BY A LAW ENFORCEMENT AGENCY OR PROSECUTION AGENCY MAY
+30 BE REDACTED BY THE ORIGINATING AGENCY AND PROSECUTION AGENCIES FROM
+31 RECORDS THAT PERTAIN TO THE CRIMINAL CASE INVOLVING THE VICTIM AND THAT
+32 ARE RELEASED PURSUANT TO A PUBLIC RECORDS REQUEST IF THE AGENCY REASONABLY
+33 EXPECTS THAT THE RELEASE OF THE VICTIM'S NAME WILL RESULT IN HARASSMENT OF
+34 THE VICTIM, THREATS TO THE VICTIM'S SAFETY OR WITNESS TAMPERING.
+
+House Amendments to H.B. 2653
+1 E. SUBSECTION D OF THIS SECTION DOES NOT APPLY TO ANY OF THE
+2 FOLLOWING:
+3 1. ANY RECORD THAT IS TRANSMITTED BETWEEN LAW ENFORCEMENT AGENCIES
+4 AND PROSECUTION AGENCIES OR A COURT OR THAT IS DISCLOSED TO THE DEFENDANT,
+5 THE DEFENDANT'S ATTORNEY OR ANY OF THE ATTORNEY'S STAFF.
+6 2. ANY RECORD REGARDING A VICTIM WHO IS DECEASED.
+7 3. ANY RECORD IF THE VICTIM OR, IF THE VICTIM IS A MINOR OR
+8 VULNERABLE ADULT AS DEFINED IN SECTION 13-3623, THE VICTIM'S
+9 REPRESENTATIVE AS DESIGNATED UNDER SECTION 8-384 OR 13-4403 HAS CONSENTED
+10 TO THE RELEASE OF THE INFORMATION.
+11 4. ANY RECORD THAT A COURT OF COMPETENT JURISDICTION HAS ORDERED TO
+12 BE DISCLOSED [OR A RULE OF PROCEDURE REQUIRES THE RELEASE OF A RECORD TO A
+13 PARTY].
+14 5. ANY RECORD IF THE LAW ENFORCEMENT AGENCY OR PROSECUTION AGENCY
+15 HAS RECEIVED A NOTICE OF FINAL DISPOSITION IN THE CRIMINAL CASE.
+16 D. F. For the purposes of this section:
+17 1. "FINAL DISPOSITION" HAS THE SAME MEANING PRESCRIBED IN SECTION
+18 13-4401.
+19 1. 2. "Identifying information" includes a victim's date of birth,
+20 social security number and official state or government issued driver
+21 license or identification number.
+22 2. 3. "Locating information" includes the victim's address,
+23 telephone number, e-mail EMAIL address and place of employment.
+24 Sec. 2. Section 13-4434, Arizona Revised Statutes, is amended to
+25 read:
+26 13-4434. Victim's right to privacy; redaction of victim's
+27 name; exceptions; definitions
+28 A. The victim has the right at any court proceeding not to testify
+29 regarding any identifying or locating information unless the victim
+30 consents or the court orders disclosure on finding that a compelling need
+31 for the information exists. A court proceeding on the motion shall be in
+32 camera.
+33 B. A victim's identifying and locating information that is
+34 obtained, compiled or reported by a law enforcement agency or prosecution
+35 agency shall be redacted by the originating agency and prosecution
+36 agencies from records pertaining to the criminal case involving the
+37 victim, including discovery disclosed to the defendant, the defendant's
+38 attorney or any of the attorney's staff.
+39 C. Subsection B of this section does not apply to:
+40 1. The victim's name except, if the victim is a minor, the victim's
+41 name may be redacted from public records pertaining to the crime if the
+42 countervailing interests of confidentiality, privacy, the rights of the
+43 minor or the best interests of this state outweigh the public interest in
+44 disclosure.
+45 2. Any records that are transmitted between law enforcement and
+46 prosecution agencies or a court.
+-2-
+
+House Amendments to H.B. 2653
+1 3. Any records if the victim or, if the victim is a minor, the
+2 victim's representative as designated under section 13-4403 has consented
+3 to the release of the information.
+4 4. The general location at which the reported crime occurred.
+5 5. The victim's address, if the victim's address appears in any
+6 body-worn camera footage, photographs or other visual or audio depictions
+7 and there is evidence that the defendant knows the victim's address
+8 because of a relationship set forth in section 13-3601, subsection A.
+9 D. Notwithstanding subsections A and B of this section, a court may
+10 order the victim's identifying and locating information to be disclosed in
+11 a specific case if it is necessary to protect the defendant's
+12 constitutional rights or when the information is not reasonably able to be
+13 redacted because of undue burden or expense. Before the court discloses
+14 the information, the victim must be notified and has the right to be heard
+15 by the court. If the disclosure is made to the defendant's attorney, the
+16 defendant's attorney may not disclose the information to any person other
+17 than the attorney's staff and a designated investigator. The defendant's
+18 attorney may not provide the disclosed information to the defendant
+19 without specific authorization from the court.
+20 E. ON THE REQUEST OF A VICTIM, THE VICTIM'S NAME THAT IS OBTAINED,
+21 COMPILED OR REPORTED BY A LAW ENFORCEMENT AGENCY OR PROSECUTION AGENCY MAY
+22 BE REDACTED BY THE ORIGINATING AGENCY AND PROSECUTION AGENCIES FROM
+23 RECORDS THAT PERTAIN TO THE CRIMINAL CASE INVOLVING THE VICTIM AND THAT
+24 ARE RELEASED PURSUANT TO A PUBLIC RECORDS REQUEST IF THE AGENCY REASONABLY
+25 EXPECTS THAT THE RELEASE OF THE VICTIM'S NAME WILL RESULT IN HARASSMENT OF
+26 THE VICTIM, THREATS TO THE VICTIM'S SAFETY OR WITNESS TAMPERING.
+27 F. SUBSECTION E OF THIS SECTION DOES NOT APPLY TO ANY OF THE
+28 FOLLOWING:
+29 1. ANY RECORD THAT IS TRANSMITTED BETWEEN LAW ENFORCEMENT AGENCIES
+30 AND PROSECUTION AGENCIES OR A COURT OR THAT IS DISCLOSED TO THE DEFENDANT,
+31 THE DEFENDANT'S ATTORNEY OR ANY OF THE ATTORNEY'S STAFF.
+32 2. ANY RECORD REGARDING A VICTIM WHO IS DECEASED.
+33 3. ANY RECORD IF THE VICTIM OR, IF THE VICTIM IS A MINOR OR
+34 VULNERABLE ADULT AS DEFINED IN SECTION 13-3623, THE VICTIM'S
+35 REPRESENTATIVE AS DESIGNATED UNDER SECTION 8-384 OR 13-4403, HAS CONSENTED
+36 TO THE RELEASE OF THE INFORMATION.
+37 4. ANY RECORD THAT A COURT OF COMPETENT JURISDICTION HAS ORDERED TO
+38 BE DISCLOSED [OR A RULE OF PROCEDURE REQUIRES THE RELEASE OF A RECORD TO A
+39 PARTY].
+40 5. ANY RECORD IF THE LAW ENFORCEMENT AGENCY OR PROSECUTION AGENCY
+41 HAS RECEIVED A NOTICE OF FINAL DISPOSITION IN THE CRIMINAL CASE.
+42 E. G. For the purposes of this section:
+43 1. "Identifying information" includes a victim's date of birth,
+44 social security number and official state or government issued driver
+45 license or identification number.
+46 2. "Locating information" includes the victim's address, telephone
+47 number, email address and place of employment.
+-3-
+
+House Amendments to H.B. 2653
+1 Sec. 3. Section 39-123.01, Arizona Revised Statutes, is amended to
+2 read:
+3 39-123.01. Personal identifying information of crime
+4 witnesses; redaction of crime witness's name;
+5 exceptions; confidentiality; definitions
+6 A. The personal identifying information of a witness to a crime
+7 contained in a record that is created or received by a law enforcement or
+8 prosecution agency and that is related to a criminal investigation or
+9 prosecution may not be disclosed by a public body pursuant to this article
+10 unless any of the following applies:
+11 1. The witness consents in writing to the disclosure.
+12 2. A court of competent jurisdiction orders the disclosure.
+13 3. The witness's address is the location where the crime occurred.
+14 B. THE NAME OF A WITNESS TO A CRIME CONTAINED IN A RECORD THAT IS
+15 CREATED OR RECEIVED BY A LAW ENFORCEMENT AGENCY OR PROSECUTION AGENCY AND
+16 THAT IS RELATED TO A CRIMINAL INVESTIGATION OR PROSECUTION MAY BE REDACTED
+17 IN A PUBLIC RECORD BY THE PUBLIC BODY IF THE WITNESS REQUESTS ANONYMITY
+18 AND A LAW ENFORCEMENT AGENCY OR PROSECUTION AGENCY REASONABLY EXPECTS THAT
+19 RELEASING THE WITNESS'S NAME WILL RESULT IN HARASSMENT OF THE WITNESS,
+20 THREATS TO THE WITNESS'S SAFETY OR WITNESS TAMPERING.
+21 C. NOTWITHSTANDING SUBSECTION B OF THIS SECTION, A PUBLIC BODY MAY
+22 DISCLOSE THE NAME OF A WITNESS TO A CRIME IN A PUBLIC RECORD IF ANY OF THE
+23 FOLLOWING APPLIES:
+24 1. THE WITNESS CONSENTS IN WRITING TO THE DISCLOSURE.
+25 2. A COURT OF COMPETENT JURISDICTION ORDERS THE DISCLOSURE [OR A
+26 RULE OF PROCEDURE REQUIRES THE RELEASE OF A RECORD TO A PARTY].
+27 3. THE PUBLIC BODY HAS RECEIVED A NOTICE OF FINAL DISPOSITION IN
+28 THE CRIMINAL CASE.
+29 B. D. This section does not affect any records that are
+30 transmitted between law enforcement and prosecution agencies, a court or a
+31 clerk of the court or any provision of law that governs the discovery
+32 process or the conduct of trials.
+33 C. E. For the purposes of this section: ,
+34 1. "FINAL DISPOSITION" HAS THE SAME MEANING PRESCRIBED IN SECTION
+35 13-4401.
+36 2. "Personal identifying information" includes a witness's date of
+37 birth, social security number, personal telephone number, home address,
+38 personal e-mail EMAIL address and official state or government-issued
+39 driver license or identification number.
+40 Enroll and engross to conform
+41 Amend title to conform
+JEFF WENINGER
+2653FloorWENINGER.docx
+02/25/2025
+08:44 AM
+H: LG/ra
+-4-

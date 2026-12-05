@@ -1,0 +1,742 @@
+Title: 
+Official Title: 
+Source: versions - HOUSE - SUB Floor Amend to GOV - Keshel - passed
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HOUSE FLOOR AMENDMENT EXPLANATION
+HB 2442
+Bill Number:
+Floor Amendment
+Keshel
+• Instructs the Board of Directors, prior to the implementation and assessment
+of an approved budget, to notice and call an informational special meeting to
+answer and address questions of unit owners or members.
+• Prohibits a condo or homeowners association from initiating any litigation
+against any party, including dwelling actions, other than for condominium
+document enforcement or collection purposes, without the prior approval by a
+majority vote of unit owners or members.
+• Prohibits a homeowners association from imposing a regular assessment that
+is more than 10% greater than the immediately preceding fiscal year's
+assessment without the prior approval of a majority of the members voting on
+that issue.
+Amendment explanation prepared by J. Hobbins
+Phone Number 6-3649
+jh
+2/25/2025
+
+Fifty-seventh Legislature Keshel
+First Regular Session H.B. 2442
+KESHEL SUBSTITUTE FLOOR AMENDMENT
+HOUSE OF REPRESENTATIVES AMENDMENTS TO H.B. 2442
+I move the following SUBSTITUTE amendment to the GOVERNMENT Committee Amendment to
+HOUSE BILL 2442 (Reference to printed bill)
+Amendment instruction key:
+[GREEN UNDERLINING IN BRACKETS] indicates text added to statute or
+previously enacted session law.
+[Green underlining in brackets] indicates text added to new session law
+or text restoring existing law.
+[GREEN STRIKEOUT IN BRACKETS] indicates new text removed from statute
+or previously enacted session law.
+[Green strikeout in brackets] indicates text removed from existing statute,
+previously enacted session law or new session law.
+<<Green carets>> indicate a section added to the bill.
+<<Green strikeout in carets>> indicates a section removed from the bill.
+1 The bill as proposed to be amended is reprinted as follows:
+2 Section 1. Section 33-1202, Arizona Revised Statutes, is amended to
+3 read:
+4 33-1202. Definitions
+5 In the condominium documents, unless specifically provided otherwise
+6 or the context otherwise requires, and in this chapter:
+7 1. "Affiliate of a declarant" means any person who controls, is
+8 controlled by or is under common control with a declarant.
+9 2. "Allocated interests" means the undivided interests in the
+10 common elements, the common expense liability and votes in the association
+11 allocated to each unit.
+12 3. "Articles of incorporation" means the instrument by which an
+13 incorporated association or unit owners' association is formed and
+14 organized under this state's corporate statutes.
+15 4. "Assessment" means the share of monies that is required for the
+16 payment of common expenses and that the association assesses periodically
+17 against each unit ASSOCIATION'S CHARGES APPLIED TO EACH UNIT OWNER TO FUND
+18 THE ANTICIPATED COMMON EXPENSES BASED ON THE APPROVED ANNUAL OR
+19 SUPPLEMENTAL BUDGET OR APPROVED SPECIAL EXPENDITURE, AND EACH UNIT OWNER'S
+20 COMMON EXPENSE LIABILITY.
+21 5. "Association" or "unit owners' association" means the unit
+22 owners' association organized under section 33-1241.
+23 6. "Board of directors" means the body, regardless of its name,
+24 designated in the declaration and given general management powers to act
+25 on behalf of the association.
+26 7. "Bylaws" means the bylaws required by section 33-1246.
+
+House Amendments to H.B. 2442
+1 8. "Common elements" means all portions of a condominium other than
+2 the units.
+3 9. "Common expense liability" means the liability for common
+4 expenses allocated to each unit pursuant to section SECTIONS 33-1217 AND
+5 33-1255.
+6 10. "Common expense lien" means the lien for assessments, charges
+7 for late payment of assessments if authorized in the declaration,
+8 reasonable collection fees and costs incurred or applied by the
+9 association and reasonable attorney fees and costs that are incurred with
+10 respect to those assessments, if the attorney fees and costs are awarded
+11 by a court.
+12 11. "Common expenses" means expenditures made by or financial
+13 liabilities of the association, together with any allocations to reserves.
+14 12. "Condominium" means real estate, portions of which are
+15 designated for separate ownership and the remainder of which is designated
+16 for common ownership solely by the owners of the separate portions. Real
+17 estate is not a condominium unless the undivided interests in the common
+18 elements are vested in the unit owners.
+19 13. "Condominium documents" means the declaration, bylaws, articles
+20 of incorporation, if any, and rules, if any.
+21 14. "Declarant" means any person or group of persons who reserves,
+22 is granted or succeeds to any special declarant right.
+23 15. "Declaration" means any instruments, however denominated, that
+24 create a condominium and any amendments to those instruments.
+25 16. "Development rights" means any right or combination of rights
+26 reserved by or granted to a declarant in the declaration to do any of the
+27 following:
+28 (a) Add real estate to a condominium.
+29 (b) Create easements, units, common elements or limited common
+30 elements within a condominium.
+31 (c) Subdivide units, convert units into common elements or convert
+32 common elements into units.
+33 (d) Withdraw real estate from a condominium.
+34 (e) Make the condominium part of a larger condominium or planned
+35 community.
+36 (f) Amend the declaration during any period of declarant control,
+37 pursuant to section 33-1243, subsection E J, to comply with applicable
+38 law or to correct any error or inconsistency in the declaration, if the
+39 amendment does not adversely affect the rights of any unit owner.
+40 (g) Amend the declaration during any period of declarant control,
+41 pursuant to section 33-1243, subsection E J, to comply with the rules or
+42 guidelines, in effect from time to time, of any governmental or
+43 quasi-governmental entity or federal corporation guaranteeing or insuring
+44 mortgage loans or governing transactions involving mortgage instruments.
+45 17. "Identifying number" means a symbol or address that identifies
+46 one unit in a condominium.
+-2-
+
+House Amendments to H.B. 2442
+1 18. "Leasehold condominium" means a condominium in which all or a
+2 portion of the real estate is subject to a lease the expiration or
+3 termination of which will terminate the condominium or reduce its size.
+4 19. "Limited common element" means a portion of the common elements
+5 specifically designated as a limited common element in the declaration and
+6 allocated by the declaration or by operation of section 33-1212, paragraph
+7 2 or 4 for the exclusive use of one or more but fewer than all of the
+8 units.
+9 20. "Person" means:
+10 (a) A natural person, corporation, business trust, estate, trust,
+11 partnership, association, joint venture, government, governmental
+12 subdivision or agency, or other legal or commercial entity.
+13 (b) In the case of a subdivision trust, as defined in section
+14 6-801, the beneficiary of the trust who holds the right to subdivide,
+15 develop or sell the real estate rather than the trust or trustee.
+16 21. "Real estate":
+17 (a) Means any legal, equitable, leasehold or other estate or
+18 interest in, over or under land, including structures, fixtures and other
+19 improvements and interests which by custom, usage or law pass with a
+20 conveyance of land though not described in the contract of sale or
+21 instrument of conveyance.
+22 (b) Includes parcels with or without upper or lower boundaries and
+23 spaces that may be filled with air or water.
+24 22. "Rules" means the provisions, if any, adopted pursuant to the
+25 declaration or bylaws governing maintenance and use of the units and
+26 common elements.
+27 23. "Special declarant rights" means any right or combination of
+28 rights reserved by or granted to a declarant in the declaration to do any
+29 of the following:
+30 (a) Construct improvements provided for in the declaration.
+31 (b) Exercise any development right.
+32 (c) Maintain sales offices, management offices, signs advertising
+33 the condominium, and models.
+34 (d) Use easements through the common elements for the purpose of
+35 making improvements within the condominium or within real estate that may
+36 be added to the condominium.
+37 (e) Appoint or remove any officer of the association or any board
+38 member during any period of declarant control.
+39 24. "Unit" means a portion of the condominium designated for
+40 separate ownership or occupancy.
+41 25. "Unit owner" means:
+42 (a) A declarant or other person who owns a unit or, unless
+43 otherwise provided in the lease, a lessee of a unit in a leasehold
+44 condominium whose lease expires simultaneously with any lease the
+45 expiration or termination of which will remove the unit from the
+46 condominium but does not include a person having an interest in a unit
+47 solely as security for an obligation.
+-3-
+
+House Amendments to H.B. 2442
+1 (b) In the case of a contract for conveyance, as defined in section
+2 33-741, of real property, the purchaser of the unit.
+3 26. "Unit owner expenses":
+4 (a) Means fees, charges, late charges and monetary penalties or
+5 interest that is ARE imposed pursuant to section 33-1242, subsection A,
+6 paragraphs 10, 11 and 12 THE CONDOMINIUM DOCUMENTS.
+7 (b) Does not include any amount that is included in a common
+8 expense lien.
+9 Sec. 2. Section 33-1215, Arizona Revised Statutes, is amended to
+10 read:
+11 33-1215. Contents of declaration
+12 A. The declaration shall contain:
+13 1. The name of the condominium, which shall include the word
+14 "condominium" or be followed by the words "a condominium", and the name of
+15 the association.
+16 2. The name of every county in which any portion of the condominium
+17 is located.
+18 3. A legal description of the real estate included in the
+19 condominium.
+20 4. A description of the boundaries of each unit created by the
+21 declaration, including each unit's identifying number.
+22 5. A description of any limited common elements, other than those
+23 specified in section 33-1212, paragraphs 2 and 4, but the declaration
+24 shall contain a description of any porches, balconies, patios and
+25 entryways, if any, as provided in section 33-1219, subsection B, paragraph
+26 11.
+27 6. A description of any development rights and other special
+28 declarant rights, together with a legal description of the real estate to
+29 which each of those rights applies, any time limit within which each of
+30 those rights must be exercised and any other conditions or limitations
+31 under which the rights described in this paragraph may be exercised or
+32 will lapse.
+33 7. An allocation to each unit of the allocated interests in the
+34 manner described in section 33-1217.
+35 8. Any restrictions on use, occupancy and alienation of the units.
+36 9. All matters required by sections 33-1216, 33-1217, 33-1218,
+37 33-1219 and 33-1226 and section 33-1243, subsection E J.
+38 10. A statement that the assessment obligation of the unit owner
+39 under section 33-1255 is secured by a lien on the owner's unit in favor of
+40 the association pursuant to section 33-1256.
+41 11. If the condominium is a conversion from multifamily rental to
+42 condominiums, a statement containing all of the following:
+43 (a) A statement that the property is a conversion from multifamily
+44 rental to condominiums.
+45 (b) The date original construction was completed.
+-4-
+
+House Amendments to H.B. 2442
+1 (c) The name and address of the original owner, builder, developer
+2 and general contractor as shown on the applicable city, town or county
+3 building permit.
+4 (d) The name and address of each subsequent owner as determined by
+5 a search of the county recorder's records in the county in which the
+6 property is located.
+7 (e) The subdivider's agreement to provide the following information
+8 on request:
+9 (i) The name and address of any builder, developer, general
+10 contractor, subcontractor, architect and engineer who designed or made
+11 improvements to the property immediately before the first condominium was
+12 sold.
+13 (ii) A specific description of all improvements made.
+14 B. If a city, town or county is unable to produce a building permit
+15 as required in subsection A, paragraph 11, subdivision (c) of this
+16 section, the subdivider shall submit a letter from the applicable city,
+17 town or county stating that the information required by subsection A,
+18 paragraph 11, subdivision (c) of this section is not available.
+19 C. The declaration may contain any other matters the declarant
+20 deems appropriate.
+21 Sec. 3. Section 33-1243, Arizona Revised Statutes, is amended to
+22 read:
+23 33-1243. Board of directors and officers; conflict; powers;
+24 annual budget; limitations; removal; annual audit;
+25 applicability
+26 A. Except as provided in the declaration, the bylaws, subsection B
+27 of this section or other provisions of this chapter, the board of
+28 directors may act in all instances on behalf of the association.
+29 B. The board of directors shall not act on behalf of the
+30 association to amend the declaration, terminate the condominium, elect
+31 members of the board of directors or determine the qualifications, powers
+32 and duties or terms of office of board of directors members. Except as
+33 provided in subsection H M of this section, the board of directors may
+34 fill vacancies in its membership for the unexpired portion of any term.
+35 C. If any contract, decision or other action for compensation taken
+36 by or on behalf of the board of directors would benefit any member of the
+37 board of directors or any person who is a parent, grandparent, spouse,
+38 child or sibling of a member of the board of directors or a parent or
+39 spouse of any of those persons, that member of the board of directors
+40 shall declare a conflict of interest for that issue. The member shall
+41 declare the conflict in an open meeting of the board before the board
+42 discusses or takes action on that issue and that member may then vote on
+43 that issue. Any contract entered into in violation of this subsection is
+44 void and unenforceable.
+45 D. Except as provided in the declaration, [NOTWITHSTANDING ANY
+46 PROVISION IN THE CONDOMINIUM DOCUMENTS,] AFTER THE TERMINATION OF THE
+47 PERIOD OF DECLARANT CONTROL, THE BOARD OF DIRECTORS HAS A DUTY TO DEVELOP
+-5-
+
+House Amendments to H.B. 2442
+1 AN ANNUAL OPERATING BUDGET FOR THE FISCAL YEAR BASED ON A REASONABLY
+2 PRUDENT AND GOOD FAITH ESTIMATE OF THE COMMON EXPENSES NECESSARY TO
+3 SATISFY THE BOARD OF DIRECTORS' OBLIGATIONS TO THE UNIT OWNERS TO MANAGE
+4 COSTS AND TO PROVIDE FOR THE ANNUAL MAINTENANCE AND OPERATION OF THE
+5 COMMON ELEMENTS AND THE ADMINISTRATIVE AND OPERATING EXPENSES OF THE
+6 ASSOCIATION, ALONG WITH ANY ALLOCATIONS TO RESERVE ACCOUNTS. A COPY OF ANY
+7 PROPOSED BUDGET SHALL BE MADE REASONABLY AVAILABLE FOR UNIT OWNER REVIEW
+8 AT LEAST FORTY-EIGHT HOURS BEFORE THE BOARD MEETING AT WHICH THE BOARD OF
+9 DIRECTORS WILL CONSIDER THE APPROVAL OF THAT BUDGET.
+10 E. IF THE BOARD-APPROVED ANNUAL OPERATING BUDGET AND ANY
+11 SUPPLEMENTAL AMENDMENT TO THAT BUDGET, EXCLUDING CONSIDERATION OF LOAN
+12 INSTALLMENT PAYMENTS PREVIOUSLY APPROVED AS A SPECIAL ASSESSMENT OR
+13 FINANCING PURSUANT TO SUBSECTION H OF THIS SECTION, WOULD RESULT IN AN
+14 ANNUALIZED ASSESSMENT INCREASE FROM THE PREVIOUS YEAR'S INITIAL ANNUAL
+15 ASSESSMENT THAT IS GREATER THAN THE PERCENTAGE CHANGE IN THE CONSUMER
+16 PRICE INDEX FOR THE TWELVE MONTHS PRECEDING INITIAL BUDGET APPROVAL, THE
+17 BUDGET MUST BE RATIFIED BY THE UNIT OWNERS BEFORE IMPLEMENTATION AND
+18 ASSESSMENT AS FOLLOWS:
+19 [1. Within thirty days after adoption of any proposed budget for
+20 the condominium, the board of directors shall provide a summary AND
+21 JUSTIFICATION of the budget to all the unit owners. Unless the board of
+22 directors is expressly authorized in the declaration to adopt and amend
+23 budgets from time to time, any budget or amendment shall be ratified by
+24 the unit owners in accordance with the procedures set forth in this
+25 subsection. If ratification is required, The board of directors shall set
+26 a date AND PROVIDE NOTICE PURSUANT TO SECTION 33-1248 for a meeting of the
+27 unit owners to consider ratification of the budget. not fewer than
+28 fourteen or more than thirty days after mailing of the summary. Unless at
+29 that meeting a majority of all the unit owners or any larger vote
+30 specified in the declaration rejects the budget, the budget is ratified,
+31 THE PROPOSED BUDGET IS RATIFIED IF A MAJORITY OF UNIT OWNERS VOTING IN
+32 PERSON AND BY ABSENTEE BALLOT, OR AS OTHERWISE PROVIDED BY SECTION
+33 33-1250, VOTE TO APPROVE THE BUDGET AS PRESENTED whether or not a THE
+34 quorum REQUIREMENT is present MET.
+35 2. If the proposed budget is rejected, the periodic budget last
+36 ratified by the unit owners shall be continued THE BOARD OF DIRECTORS MAY
+37 EITHER RETAIN THE EXISTING BUDGET AND ASSESSMENT OR DEVELOP AND APPROVE A
+38 BUDGET THAT DOES NOT REQUIRE RATIFICATION, until such time as the unit
+39 owners ratify a subsequent budget proposed by the board of directors.]
+40 [E. PRIOR TO IMPLEMENTATION AND ASSESSMENT OF THE BOARD APPROVED
+41 BUDGET, THE BOARD OF DIRECTORS SHALL CALL AND NOTICE SEVENTY-TWO HOURS IN
+42 ADVANCE, AN INFORMAL SPECIAL MEETING OF THE UNIT OWNERS TO EXPLAIN THE
+43 APPROVED BUDGET TO THE UNIT OWNERS AND TO ANSWER AND ADDRESS ANY QUESTIONS
+44 OR CONCERNS RAISED BY THE UNIT OWNERS. THE BOARD OF DIRECTORS SHALL AMEND
+45 THE BUDGET AS APPROPRIATE PRIOR TO IMPLEMENTATION. IF THE BOARD OF
+46 DIRECTORS REFUSES TO CORRECT OR ADEQUATELY ADDRESS THE EXPRESSED CONCERNS
+47 OF THE CONSENSUS OF UNIT OWNERS PRESENT, ALL OR ANY OF THE BOARD OF
+-6-
+
+House Amendments to H.B. 2442
+1 DIRECTORS MAY BE SUBJECT TO A RECALL PETITION AND VOTE PURSUANT TO SECTION
+2 33-1243 IRRESPECTIVE OF ANY PRIOR FAILED RECALL EFFORT.]
+3 F. IF AUTHORIZED IN THE DECLARATION, THE ASSOCIATION MAY ESTABLISH
+4 AND FUND RESERVE ACCOUNTS HOWEVER DENOMINATED AS NECESSARY TO ADDRESS
+5 ANTICIPATED LONG-TERM OR MAJOR MAINTENANCE AND UPGRADE OF THE COMMON
+6 ELEMENTS OR FOR ANY OTHER PURPOSE AUTHORIZED IN THE DECLARATION. EXCEPT
+7 FOR TEMPORARY CASH FLOW CONSIDERATIONS FOR BUDGETED EXPENSES, THE BOARD OF
+8 DIRECTORS OR THE BOARD'S MANAGING AGENT SHALL NOT SPEND OR TRANSFER ANY
+9 MONIES FROM THE ASSOCIATION'S RESERVE ACCOUNTS FOR ANY PURPOSE THAT IS NOT
+10 INCLUDED IN THE DECLARATION'S AUTHORIZED USE OF THAT RESERVE ACCOUNT
+11 WITHOUT THE PRIOR AUTHORIZATION OF THE UNIT OWNERS.
+12 G. IF UNANTICIPATED AND UNBUDGETED OPERATING EXPENSES BECOME
+13 NECESSARY, THE ASSOCIATION SHALL DEVELOP[,] [AND] APPROVE [AND, IF
+14 NECESSARY, RATIFY] A SUPPLEMENTAL AMENDMENT TO THE ANNUAL BUDGET PURSUANT
+15 TO SUBSECTIONS D AND E OF THIS SECTION BEFORE INCURRING THE EXPENSES. THE
+16 ASSOCIATION'S BUDGET ALLOCATION TO RESERVE ACCOUNTS SHALL BE CONSIDERED
+17 COMMITTED EXPENSES AND SHALL NOT BE REDUCED TO ADDRESS UNBUDGETED EXPENSES
+18 WITHOUT THE PRIOR APPROVAL OF THE UNIT OWNERS.
+19 H. IF THE BOARD OF DIRECTORS VOTES TO APPROVE A SPECIAL ASSESSMENT
+20 OR TO SECURE FINANCING FOR ANY REASON, THAT SPECIAL ASSESSMENT OR
+21 FINANCING MUST BE RATIFIED BY THE AFFIRMATIVE VOTE OF A MAJORITY OF ALL
+22 ALLOCATED VOTES IN THE CONDOMINIUM OR ANY LARGER PERCENTAGE SPECIFIED IN
+23 THE DECLARATION FOR SPECIAL ASSESSMENTS BEFORE THE APPLICATION OF THAT
+24 ASSESSMENT OR FINANCING COMMITMENT.
+25 I. [IF THE ASSOCIATION DOES NOT COMPLY WITH SUBSECTIONS D THROUGH H
+26 OF THIS SECTION, ANY RESULTING ACTION OR ASSESSMENT IS INVALID AND
+27 UNENFORCEABLE.] [NOTWITHSTANDING ANY PROVISION OF THE CONDOMINIUM
+28 DOCUMENTS TO THE CONTRARY THE ASSOCIATION SHALL NOT INITIATE ANY
+29 LITIGATION AGAINST ANY PARTY, INCLUDING DWELLING ACTIONS PURSUANT TO TITLE
+30 33 CHAPTER 18, OTHER THAN FOR CONDOMINIUM DOCUMENT ENFORCEMENT OR
+31 COLLECTION PURPOSES, WITHOUT THE PRIOR APPROVAL OF A MAJORITY OF THE UNIT
+32 OWNERS VOTING ON THE ISSUE AT A MEETING OF THE UNIT OWNERS CALLED FOR THAT
+33 PURPOSE.]
+34 E. J. The declaration may provide for a period of declarant
+35 control of the association, during which period a declarant or persons
+36 designated by the declarant may appoint and remove the officers and
+37 members of the board of directors. Regardless of the period provided in
+38 the declaration, a period of declarant control terminates not later than
+39 the earlier of:
+40 1. Ninety days after conveyance of seventy-five percent of the
+41 units that may be created to unit owners other than a declarant.
+42 2. Four years after all declarants have ceased to offer units for
+43 sale in the ordinary course of business.
+44 F. K. A declarant may voluntarily surrender the right to appoint
+45 and remove officers and members of the board of directors before
+46 termination of the period prescribed in subsection E J of this section,
+47 but in that event the declarant may require, for the duration of the
+-7-
+
+House Amendments to H.B. 2442
+1 period of declarant control, that specified actions of the association or
+2 board of directors, as described in a recorded instrument executed by the
+3 declarant, be approved by the declarant before they become effective.
+4 G. L. Not later than the termination of any period of declarant
+5 control the unit owners shall elect a board of directors of at least three
+6 members, at least a majority of whom must be unit owners. The board of
+7 directors shall elect the officers. The board members and officers shall
+8 take office on election.
+9 H. M. Notwithstanding any provision of the declaration or bylaws
+10 to the contrary, all of the following apply to a meeting at which a member
+11 of the board of directors, other than a member appointed by the declarant,
+12 is proposed to be removed from the board of directors:
+13 1. The unit owners who are eligible to vote at the time of the
+14 meeting may remove any member of the board of directors, other than a
+15 member appointed by the declarant, by a majority vote of those voting on
+16 the matter at a meeting of the unit owners.
+17 2. The meeting of the unit owners shall be called pursuant to this
+18 section and action may be taken only if a quorum is present.
+19 3. The unit owners may remove any member of the board of directors
+20 with or without cause, other than a member appointed by the declarant.
+21 4. For purposes of calling for removal of a member of the board of
+22 directors, other than a member appointed by the declarant, the following
+23 apply:
+24 (a) In an association with one thousand or fewer members, on
+25 receipt of a petition that calls for removal of a member of the board of
+26 directors and that is signed by the number of persons who are eligible to
+27 vote in the association at the time the person signs the petition equal to
+28 at least twenty-five percent of the votes in the association or by the
+29 number of persons who are eligible to vote in the association at the time
+30 the person signs the petition equal to at least one hundred votes in the
+31 association, whichever is less, the board shall call and provide written
+32 notice of a special meeting of the association as prescribed by section
+33 33-1248, subsection B.
+34 (b) Notwithstanding section 33-1248, subsection B, in an
+35 association with more than one thousand members, on receipt of a petition
+36 that calls for removal of a member of the board of directors and that is
+37 signed by the number of persons who are eligible to vote in the
+38 association at the time the person signs the petition equal to at least
+39 ten percent of the votes in the association or by the number of persons
+40 who are eligible to vote in the association at the time the person signs
+41 the petition equal to at least one thousand votes in the association,
+42 whichever is less, the board shall call and provide written notice of a
+43 special meeting of the association. The board shall provide written
+44 notice of a special meeting as prescribed by section 33-1248,
+45 subsection B.
+46 (c) The special meeting shall be called, noticed and held within
+47 thirty days after receipt of the petition.
+-8-
+
+House Amendments to H.B. 2442
+1 (d) If all of the requirements of this subsection for calling a
+2 special meeting are met and the board of directors fails to call, notice
+3 and hold a special meeting within thirty days after receipt of the
+4 petition, the members of the board of directors are deemed removed from
+5 office effective at midnight of the thirty-first day.
+6 (e) For purposes of a special meeting called pursuant to this
+7 subsection, a quorum is present if the number of owners who are eligible
+8 to vote in the association at the time the person attends the meeting
+9 equal to at least twenty percent of the votes of the association or the
+10 number of persons who are eligible to vote in the association at the time
+11 the person attends the meeting equal to at least one thousand votes,
+12 whichever is less, is present at the meeting in person or as otherwise
+13 allowed by law.
+14 (f) If a civil action is filed regarding the removal of a board
+15 member, the prevailing party in the civil action shall be awarded its
+16 reasonable attorney fees and costs.
+17 (g) The board of directors shall retain all documents and other
+18 records relating to the proposed removal of the member of the board of
+19 directors and any election or other action taken for that director's
+20 replacement for at least one year after the date of the special meeting
+21 and shall allow members to inspect those documents and records pursuant to
+22 section 33-1258.
+23 (h) A petition that calls for the removal of the same member of the
+24 board of directors shall not be submitted more than once during each term
+25 of office for that member.
+26 5. On removal of at least one but fewer than a majority of the
+27 members of the board of directors at a special meeting of the membership
+28 called pursuant to this subsection, the vacancies shall be filled as
+29 provided in the condominium documents.
+30 6. On removal of a majority of the members of the board of
+31 directors at a special meeting of the membership called pursuant to this
+32 subsection, or if the condominium documents do not provide a method for
+33 filling board vacancies, the association shall hold an election for the
+34 replacement of the removed directors at a separate meeting of the members
+35 of the association that is held not later than thirty days after the
+36 meeting at which the members of the board of directors were removed.
+37 7. A member of the board of directors who is removed pursuant to
+38 this subsection is not eligible to serve on the board of directors again
+39 until after the expiration of the removed board member's term of office,
+40 unless the condominium documents specifically provide for a longer period
+41 of ineligibility.
+42 I. N. For an association in which board members are elected from
+43 separately designated voting districts, a member of the board of
+44 directors, other than a member appointed by the declarant, may be removed
+45 only by a vote of the members from that voting district, and only the
+46 members from that voting district are eligible to vote on the matter or be
+47 counted for purposes of determining a quorum.
+-9-
+
+House Amendments to H.B. 2442
+1 J. O. Unless any provision in the condominium documents requires
+2 an annual audit by a certified public accountant, the board of directors
+3 shall provide for an annual financial audit, review or compilation of the
+4 association. The audit, review or compilation shall be completed no later
+5 than one hundred eighty days after the end of the association's fiscal
+6 year and shall be made available on request to the unit owners within
+7 thirty days after its completion.
+8 K. P. This section does not apply to timeshare plans or
+9 associations, or the period of declarant control under timeshare
+10 instruments, that are subject to chapter 20 of this title.
+11 [Q. FOR THE PURPOSES OF THIS SECTION, "CONSUMER PRICE INDEX" MEANS
+12 THE UNITED STATES DEPARTMENT OF LABOR, BUREAU OF LABOR STATISTICS, INDEX
+13 FOR URBAN WAGE EARNERS AND CLERICAL WORKERS THAT IS DESIGNATED AS "CPI-
+14 W".]
+15 Sec. 4. Section 33-1245, Arizona Revised Statutes, is amended to
+16 read:
+17 33-1245. Termination of contracts and leases of declarant;
+18 applicability
+19 A. A contract for any of the following, if entered into before the
+20 board of directors elected by the unit owners pursuant to section 33-1243,
+21 subsection G L takes office, shall contain a provision in the contract
+22 that the contract may be terminated without penalty by the association at
+23 any time after the board of directors elected by the unit owners takes
+24 office:
+25 1. Any management contract or employment contract.
+26 2. Any other contract or lease between the association and a
+27 declarant or an affiliate of a declarant.
+28 3. Any contract or lease that is not bona fide or was
+29 unconscionable to the unit owners at the time entered into under the
+30 circumstances then prevailing.
+31 B. The board of directors shall notify the appropriate contractual
+32 party of the termination at least thirty days before termination.
+33 C. This section does not apply to any lease if the termination of
+34 the lease would terminate the condominium or reduce its size.
+35 D. If a contract covered by this section fails to contain the
+36 provisions required by subsection A of this section, the contract is
+37 voidable at the option of the association.
+38 E. This section does not apply to timeshare plans or associations
+39 that are subject to chapter 20 of this title.
+40 Sec. 5. Section 33-1802, Arizona Revised Statutes, is amended to
+41 read:
+42 33-1802. Definitions
+43 In this chapter and in the community documents, unless the context
+44 otherwise requires:
+45 1. "ASSESSMENT" MEANS THE ASSOCIATION'S CHARGES APPLIED TO EACH
+46 MEMBER TO FUND THE ANTICIPATED COMMON EXPENSES BASED ON THE APPROVED
+-10-
+
+House Amendments to H.B. 2442
+1 ANNUAL OR SUPPLEMENTAL BUDGET OR APPROVED SPECIAL EXPENDITURE, AND EACH
+2 MEMBER'S COMMON EXPENSE LIABILITY.
+3 1. 2. "Association":
+4 (a) Means a nonprofit corporation or unincorporated association of
+5 owners that is created pursuant to a declaration to own and operate
+6 portions of a planned community and that has the power under the
+7 declaration to assess association members to pay the costs and expenses
+8 incurred in the performance of the association's obligations under the
+9 declaration.
+10 (b) Does not include a nonprofit corporation or unincorporated
+11 association of owners that is created or incorporated before January 1,
+12 1974 and that does not have authority to enforce covenants, conditions or
+13 restrictions related to the use, occupancy or appearance of the separately
+14 owned lots, parcels or units in a real estate development, unless the
+15 nonprofit corporation or unincorporated association of owners elects to be
+16 subject to this chapter pursuant to section 33-1801, subsection D.
+17 3. "COMMON EXPENSE LIABILITY" MEANS THE SHARE OR ASSIGNMENT OF
+18 COMMON EXPENSES ALLOCATED TO EACH MEMBER BY THE DECLARATION.
+19 2. 4. "Common expense lien" means the lien for assessments,
+20 charges for late payment of assessments if authorized in the declaration,
+21 reasonable collection fees and costs incurred or applied by the
+22 association and reasonable attorney fees and costs that are incurred with
+23 respect to those assessments, if the attorney fees and costs are awarded
+24 by a court.
+25 5. "COMMON EXPENSES" MEANS EXPENDITURES MADE BY OR FINANCIAL
+26 LIABILITIES OF THE ASSOCIATION FOR THE MAINTENANCE, OPERATION, UPGRADE AND
+27 REPLACEMENT OF COMMON PROPERTY AND THE ASSOCIATION'S ADMINISTRATIVE AND
+28 OPERATING EXPENSES, TOGETHER WITH ANY ALLOCATIONS TO RESERVES.
+29 3. 6. "Community documents" means the declaration, bylaws,
+30 articles of incorporation, if any, and rules, if any.
+31 4. 7. "Declaration" means any instruments, however denominated,
+32 that establish a planned community and any amendment to those instruments.
+33 5. 8. "Member expenses":
+34 (a) Means fees, charges, late charges and monetary penalties or
+35 interest THAT ARE IMPOSED PURSUANT TO THE COMMUNITY DOCUMENTS.
+36 (b) Does not include any amount that is included in a common
+37 expense lien.
+38 6. 9. "Planned community":
+-11-
+
+House Amendments to H.B. 2442
+1 (a) Means a real estate development that includes real estate owned
+2 and operated by or real estate on which an easement to maintain roadways
+3 or a covenant to maintain roadways is held by a nonprofit corporation or
+4 unincorporated association of owners, that is created for the purpose of
+5 managing, maintaining or improving the property and in which the
+6 declaration expressly states both that the owners of separately owned
+7 lots, parcels or units are mandatory members and that the owners are
+8 required to pay assessments to the association for these purposes.
+9 (b) Does not include any of the following:
+10 (i) A timeshare plan or a timeshare association that is governed by
+11 chapter 20 of this title.
+12 (ii) A condominium that is governed by chapter 9 of this title.
+13 (iii) A real estate development that is not managed or maintained
+14 by an association.
+15 Sec. 6. Section 33-1803, Arizona Revised Statutes, is amended to
+16 read:
+17 33-1803. Annual budget; assessment limitation; penalties;
+18 notice to member of violation
+19 A. Unless limitations in the community documents would result in a
+20 lower limit for the assessment, the association shall not impose a regular
+21 assessment that is more than twenty percent greater than the immediately
+22 preceding fiscal year's assessment without the approval of the majority of
+23 the members of the association.
+24 A. [NOTWITHSTANDING ANY PROVISION IN THE COMMUNITY DOCUMENTS,]
+25 AFTER THE TERMINATION OF THE PERIOD OF DECLARANT CONTROL, THE
+26 ASSOCIATION'S BOARD OF DIRECTORS HAS A DUTY TO DEVELOP AN ANNUAL OPERATING
+27 BUDGET FOR THE FISCAL YEAR BASED ON A REASONABLY PRUDENT AND GOOD FAITH
+28 ESTIMATE OF THE COMMON EXPENSES NECESSARY TO SATISFY THE BOARD OF
+29 DIRECTORS' OBLIGATIONS TO THE MEMBERS TO MANAGE COSTS AND TO PROVIDE FOR
+30 THE ANNUAL MAINTENANCE AND OPERATION OF THE COMMON PROPERTY AND THE
+31 ADMINISTRATIVE AND OPERATING EXPENSES OF THE ASSOCIATION, ALONG WITH ANY
+32 ALLOCATIONS TO RESERVE ACCOUNTS. A COPY OF ANY PROPOSED BUDGET SHALL BE
+33 MADE REASONABLY AVAILABLE FOR MEMBER REVIEW AT LEAST FORTY-EIGHT HOURS
+34 BEFORE THE BOARD MEETING AT WHICH THE BOARD OF DIRECTORS WILL CONSIDER THE
+35 APPROVAL OF THAT BUDGET.
+36 [B. IF THE BOARD-APPROVED ANNUAL OPERATING BUDGET AND ANY
+37 SUPPLEMENTAL AMENDMENT TO THAT BUDGET, EXCLUDING CONSIDERATION OF LOAN
+38 INSTALLMENT PAYMENTS PREVIOUSLY APPROVED AS A SPECIAL ASSESSMENT OR
+39 FINANCING PURSUANT TO SUBSECTION F OF THIS SECTION, WOULD RESULT IN AN
+40 ANNUALIZED ASSESSMENT INCREASE FROM THE PREVIOUS YEAR'S INITIAL ANNUAL
+41 ASSESSMENT THAT IS GREATER THAN THE PERCENTAGE CHANGE IN THE CONSUMER
+42 PRICE INDEX FOR THE TWELVE MONTHS PRECEDING INITIAL BUDGET APPROVAL, THE
+43 BUDGET MUST BE RATIFIED BY THE MEMBERS BEFORE IMPLEMENTATION AND
+44 ASSESSMENT AS FOLLOWS:
+45 1. WITHIN THIRTY DAYS AFTER ADOPTION OF ANY PROPOSED BUDGET FOR THE
+46 PLANNED COMMUNITY, THE BOARD OF DIRECTORS SHALL PROVIDE A SUMMARY AND
+47 JUSTIFICATION OF THE BUDGET TO ALL THE MEMBERS.
+-12-
+
+House Amendments to H.B. 2442
+1 2. IF THE PROPOSED BUDGET IS REJECTED, THE BOARD OF DIRECTORS MAY
+2 EITHER RETAIN THE EXISTING BUDGET AND ASSESSMENT OR DEVELOP AND APPROVE A
+3 BUDGET THAT DOES NOT REQUIRE RATIFICATION, UNTIL SUCH TIME AS THE MEMBERS
+4 RATIFY A SUBSEQUENT BUDGET PROPOSED BY THE BOARD OF DIRECTORS.]
+5 [B. PRIOR TO IMPLEMENTATION AND ASSESSMENT OF THE BOARD APPROVED
+6 BUDGET, THE BOARD OF DIRECTORS SHALL CALL AND NOTICE SEVENTY-TWO HOURS IN
+7 ADVANCE AN INFORMAL SPECIAL MEETING OF THE MEMBERS TO EXPLAIN THE APPROVED
+8 BUDGET TO THE MEMBERS AND TO ANSWER AND ADDRESS ANY QUESTIONS OR CONCERNS
+9 RAISED BY THE MEMBERS. THE BOARD OF DIRECTORS SHALL AMEND THE BUDGET AS
+10 APPROPRIATE PRIOR TO IMPLEMENTATION. IF THE BOARD OF DIRECTORS REFUSES TO
+11 CORRECT OR ADEQUATELY ADDRESS THE EXPRESSED CONCERNS OF THE CONSENSUS OF
+12 MEMBERS PRESENT, ALL OR ANY OF THE BOARD OF DIRECTORS MAY BE SUBJECT TO A
+13 RECALL PETITION AND VOTE PURSUANT TO SECTION 33-1813 IRRESPECTIVE OF ANY
+14 PRIOR FAILED RECALL EFFORT.]
+15 C. PURSUANT TO THE DECLARATION, THE ASSOCIATION MAY ESTABLISH AND
+16 FUND RESERVE ACCOUNTS HOWEVER DENOMINATED AS NECESSARY TO ADDRESS
+17 ANTICIPATED LONG-TERM OR MAJOR MAINTENANCE AND UPGRADE OF THE COMMON
+18 PROPERTY OR FOR ANY OTHER PURPOSE AUTHORIZED IN THE DECLARATION. EXCEPT
+19 FOR TEMPORARY CASH FLOW CONSIDERATIONS FOR BUDGETED EXPENSES, THE
+20 ASSOCIATION'S BOARD OF DIRECTORS OR THE BOARD'S MANAGING AGENT SHALL NOT
+21 SPEND OR TRANSFER ANY MONIES FROM THE ASSOCIATION'S RESERVE ACCOUNTS FOR
+22 ANY PURPOSE THAT IS NOT INCLUDED IN THE DECLARATION'S AUTHORIZED USE OF
+23 THAT RESERVE ACCOUNT WITHOUT THE PRIOR AUTHORIZATION OF THE MEMBERS.
+24 D. IF UNANTICIPATED AND UNBUDGETED OPERATING EXPENSES BECOME
+25 NECESSARY, THE ASSOCIATION SHALL DEVELOP[,] [AND] APPROVE [AND, IF
+26 NECESSARY, RATIFY] A SUPPLEMENTAL AMENDMENT TO THE ANNUAL BUDGET PURSUANT
+27 TO SUBSECTIONS A AND B OF THIS SECTION BEFORE INCURRING THE EXPENSES. THE
+28 ASSOCIATION'S BUDGET ALLOCATION TO RESERVE ACCOUNTS SHALL BE CONSIDERED
+29 COMMITTED EXPENSES AND SHALL NOT BE REDUCED TO ADDRESS UNBUDGETED EXPENSES
+30 WITHOUT THE PRIOR APPROVAL OF THE MEMBERS.
+31 E. IF THE ASSOCIATION OWNS AND OPERATES A COMMERCIAL FACILITY THAT
+32 IS OPEN TO THE GENERAL PUBLIC, THAT FAILS OR HAS FAILED TO GENERATE A
+33 PROFIT FOR THREE SUCCESSIVE FISCAL YEARS AND THAT CREATES A BURDEN ON THE
+34 MEMBERS TO SUBSIDIZE THE EXPENSES OF THAT COMMERCIAL FACILITY, THE
+35 ASSOCIATION SHALL SEND THE QUESTION OF THE CONTINUED OPERATION OF THAT
+36 FACILITY TO A VOTE OF THE MEMBERS.
+37 F. IF THE BOARD OF DIRECTORS VOTES TO APPROVE A SPECIAL ASSESSMENT
+38 OR TO SECURE FINANCING FOR ANY REASON, THAT SPECIAL ASSESSMENT OR
+39 FINANCING MUST BE RATIFIED BY THE AFFIRMATIVE VOTE OF A MAJORITY OF ALL
+40 ALLOCATED VOTES IN THE PLANNED COMMUNITY OR ANY LARGER PERCENTAGE
+41 SPECIFIED IN THE DECLARATION FOR SPECIAL ASSESSMENTS BEFORE THE
+42 APPLICATION OF THAT ASSESSMENT OR FINANCING COMMITMENT.
+43 [G. IF THE ASSOCIATION DOES NOT COMPLY WITH SUBSECTIONS A THROUGH F
+44 OF THIS SECTION, ANY RESULTING ACTION OR ASSESSMENT IS INVALID AND
+45 UNENFORCEABLE.] [UNLESS LIMITATIONS IN THE COMMUNITY DOCUMENTS WOULD
+46 RESULT IN A LOWER LIMIT FOR ASSESSMENTS, THE ASSOCIATION SHALL NOT IMPOSE
+47 A REGULAR ASSESSMENT THAT IS MORE THAN TEN PERCENT GREATER THAN THE
+-13-
+
+House Amendments to H.B. 2442
+1 IMMEDIATELY PRECEDING FISCAL YEAR’S ASSESSMENT WITHOUT THE PRIOR APPROVAL
+2 OF THE MAJORITY OF THE MEMBERS VOTING ON THE ISSUE AT A MEETING OF THE
+3 MEMBERS CALLED FOR THAT PURPOSE.]
+4 [H. NOTWITHSTANDING ANY PROVISION OF THE COMMUNITY DOCUMENTS TO THE
+5 CONTRARY THE ASSOCIATION SHALL NOT INITIATE ANY LITIGATION AGAINST ANY
+6 PARTY, INCLUDING DWELLING ACTIONS PURSUANT TO TITLE 33 CHAPTER 18, OTHER
+7 THAN FOR COMMUNITY DOCUMENT ENFORCEMENT OR COLLECTION PURPOSES, WITHOUT
+8 THE PRIOR APPROVAL OF A MAJORITY OF THE MEMBERS VOTING ON THE ISSUE AT A
+9 MEETING OF THE MEMBERS CALLED FOR THAT PURPOSE.]
+10 [H.] [I.] Unless reserved to the members of the association, the
+11 board of directors may impose reasonable charges for the late payment of
+12 assessments. A payment by a member is deemed late if it is unpaid fifteen
+13 or more days after its due date, unless the community documents provide
+14 for a longer period. Charges for the late payment of assessments are
+15 limited to the greater of fifteen dollars $15 or ten percent of the amount
+16 of the unpaid assessment INSTALLMENT and may be imposed only after the
+17 association has provided notice that the assessment INSTALLMENT is overdue
+18 or provided notice that the assessment INSTALLMENT is considered overdue
+19 after a certain date. Any monies paid by the member for an unpaid
+20 assessment shall be applied first to the principal amount unpaid and then
+21 to the interest accrued AS PRESCRIBED BY SECTION 33-1807.
+22 B. [I.] [J.] After notice and an opportunity to be heard, the
+23 board of directors may impose reasonable monetary penalties on members for
+24 violations of the declaration, bylaws and rules of the association.
+25 Notwithstanding any provision in the community documents, the board of
+26 directors shall not impose a charge for a late payment of a penalty that
+27 exceeds the greater of fifteen dollars $15 or ten percent of the amount of
+28 the unpaid penalty. A payment is deemed late if it is unpaid fifteen or
+29 more days after its due date, unless the declaration, bylaws or rules of
+30 the association provide for a longer period. Any monies paid by a member
+31 for an unpaid penalty shall be applied first to the principal amount
+32 unpaid and then to the interest accrued AS PRESCRIBED BY SECTION 33-1807.
+33 Notice pursuant to this subsection shall include information pertaining to
+34 the manner in which the penalty shall be enforced.
+35 C. [J.] [K.] A member who receives a written notice that the
+36 condition of the property owned by the member is in violation of the
+37 community documents without regard to whether a monetary penalty is
+38 imposed by the notice may provide the association with a written response
+39 by sending the response by certified mail within twenty-one calendar days
+40 after the date of the notice. The response shall be sent to the address
+41 identified in the notice.
+42 D. [K.] [L.] Within ten business days after receipt of the
+43 certified mail containing the response from the member, the association
+44 shall respond to the member with a written explanation regarding the
+45 notice that shall provide at least the following information unless
+46 previously provided in the notice of violation:
+-14-
+
+House Amendments to H.B. 2442
+1 1. The provision of the community documents that has allegedly been
+2 violated.
+3 2. The date of the violation or the date the violation was
+4 observed.
+5 3. The first and last name of the person or persons who observed
+6 the violation.
+7 4. The process the member must follow to contest the notice.
+8 E. [L.] [M.] Unless the information required in subsection D K,
+9 paragraph 4 of this section is provided in the notice of violation, the
+10 association shall not proceed with any action to enforce the community
+11 documents, including the collection of attorney fees, before or during the
+12 time prescribed by subsection D K of this section regarding the exchange
+13 of information between the association and the member and shall give the
+14 member written notice of the member's option to petition for an
+15 administrative hearing on the matter in the state real estate department
+16 pursuant to section 32-2199.01. At any time before or after completion of
+17 the exchange of information pursuant to this section, the member may
+18 petition for a hearing pursuant to section 32-2199.01 if the dispute is
+19 within the jurisdiction of the state real estate department as prescribed
+20 in section 32-2199.01.
+21 [M. FOR THE PURPOSES OF THIS SECTION, "CONSUMER PRICE INDEX" MEANS
+22 THE UNITED STATES DEPARTMENT OF LABOR, BUREAU OF LABOR STATISTICS, INDEX
+23 FOR URBAN WAGE EARNERS AND CLERICAL WORKERS THAT IS DESIGNATED AS
+24 "CPI-W".]
+25 Enroll and engross to conform
+26 Amend title to conform
+RACHEL KESHEL
+2442FloorKESHEL1.docx
+02/25/2025
+05:48 PM
+H: JH/ls
+-15-

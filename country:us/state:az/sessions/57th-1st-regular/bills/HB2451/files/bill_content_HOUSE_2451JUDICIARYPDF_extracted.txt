@@ -1,0 +1,334 @@
+Title: 
+Official Title: 
+Source: versions - HOUSE - 2451JUDICIARY.PDF
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+Fifty-seventh Legislature
+First Regular Session
+COMMITTEE ON JUDICIARY
+HOUSE OF REPRESENTATIVES AMENDMENTS TO H.B. 2451
+(Reference to printed bill)
+Amendment instruction key:
+[GREEN UNDERLINING IN BRACKETS] indicates text added to statute or
+previously enacted session law.
+[Green underlining in brackets] indicates text added to new session law
+or text restoring existing law.
+[GREEN STRIKEOUT IN BRACKETS] indicates new text removed from statute
+or previously enacted session law.
+[Green strikeout in brackets] indicates text removed from existing statute,
+previously enacted session law or new session law.
+<<Green carets>> indicate a section added to the bill.
+<<Green strikeout in carets>> indicates a section removed from the bill.
+1 The bill as proposed to be amended is reprinted as follows:
+2 <<Section. 1. Section 41-1001, Arizona Revised Statutes, is amended
+3 to read:
+4 41-1001. Definitions
+5 In this chapter, unless the context otherwise requires:
+6 1. "Agency" means any board, commission, department, officer or
+7 other administrative unit of this state, including the agency head and one
+8 or more members of the agency head or agency employees or other persons
+9 directly or indirectly purporting to act on behalf or under the authority
+10 of the agency head, whether created under the Constitution of Arizona or
+11 by enactment of the legislature. Agency does not include the legislature,
+12 the courts or the governor. Agency does not include a political
+13 subdivision of this state or any of the administrative units of a
+14 political subdivision, but does include any board, commission, department,
+15 officer or other administrative unit created or appointed by joint or
+16 concerted action of an agency and one or more political subdivisions of
+17 this state or any of their units. To the extent an administrative unit
+18 purports to exercise authority subject to this chapter, an administrative
+19 unit otherwise qualifying as an agency must be treated as a separate
+20 agency even if the administrative unit is located within or subordinate to
+21 another agency.
+22 2. "Appealable agency action" has the same meaning prescribed in
+23 section 41-1092.
+24 3. "Audit" means an audit, investigation or inspection pursuant to
+25 title 23, chapter 2 or 4.
+26 4. "Code" means the Arizona administrative code, which is published
+27 pursuant to section 41-1011.
+28 5. "Committee" means the administrative rules oversight committee.
+
+House Amendments to H.B. 2451
+1 6. "Contested case" means any proceeding, including rate making,
+2 except rate making pursuant to article XV, Constitution of Arizona, price
+3 fixing and licensing, in which the legal rights, duties or privileges of a
+4 party are required or permitted by law, other than this chapter, to be
+5 determined by an agency after an opportunity for an administrative
+6 hearing.
+7 7. "Council" means the governor's regulatory review council.
+8 8. "Delegation agreement" means an agreement between an agency and
+9 a political subdivision that authorizes the political subdivision to
+10 exercise functions, powers or duties conferred on the delegating agency by
+11 a provision of law. Delegation agreement does not include
+12 intergovernmental agreements entered into pursuant to title 11, chapter 7,
+13 article 3.
+14 9. "Emergency rule" means a rule that is made pursuant to section
+15 41-1026.
+16 10. "Fee" means a charge prescribed by an agency for an inspection
+17 or for obtaining a license.
+18 11. "Final rule" means any rule filed with the secretary of state
+19 and made pursuant to an exemption from this chapter in section 41-1005,
+20 made pursuant to section 41-1026, approved by the council pursuant to
+21 section 41-1052 or 41-1053 or approved by the attorney general pursuant to
+22 section 41-1044. For purposes of judicial review, final rule includes
+23 expedited rules pursuant to section 41-1027.
+24 12. "General permit" means a regulatory permit, license or agency
+25 authorization that is for facilities, activities or practices in a class
+26 that are substantially similar in nature and that is issued or granted by
+27 an agency to a qualified applicant to conduct identified operations or
+28 activities if the applicant meets the applicable requirements of the
+29 general permit, that requires less information than an individual or
+30 traditional permit, license or authorization and that does not require a
+31 public hearing.
+32 13. "License" includes the whole or part of any agency permit,
+33 certificate, approval, registration, charter or similar form of permission
+34 required by law, but does not include a license required solely for
+35 revenue purposes.
+36 14. "Licensing" includes the agency process respecting the grant,
+37 denial, renewal, revocation, suspension, annulment, withdrawal, change,
+38 reduction, modification or amendment of a license, including an existing
+39 permit, certificate, approval, registration, charter or similar form of
+40 permission, approval or authorization obtained from an agency by the
+41 holder of a license.
+42 15. "Licensing decision" means[:
+43 (a)] Any action by an agency to grant or deny any request for
+44 permission, approval or authorization issued in response to any request
+45 from an applicant for a license or to the holder of a license to exercise
+46 authority within the scope of the license.
+-2-
+
+House Amendments to H.B. 2451
+1 [(b) ANY ACTION TAKEN BY AN AGENCY TO REGULATE A LICENSEE,
+2 INCLUDING A DECISION ABOUT WHETHER TO RENEW, REVOKE OR SUSPEND THE
+3 LICENSE, IMPOSE FINES OR CIVIL PENALTIES OR TAKE OTHER ADMINISTRATIVE
+4 ACTION AGAINST THE LICENSEE.]
+5 16. "Party" means each person or agency named or admitted as a
+6 party or properly seeking and entitled as of right to be admitted as a
+7 party.
+8 17. "Person" means an individual, partnership, corporation,
+9 association, governmental subdivision or unit of a governmental
+10 subdivision, a public or private organization of any character or another
+11 agency.
+12 18. "Preamble" means:
+13 (a) For any rulemaking subject to this chapter, a statement
+14 accompanying the rule that includes:
+15 (i) Reference to the specific statutory authority for the rule.
+16 (ii) The name and address of agency personnel with whom persons may
+17 communicate regarding the rule.
+18 (iii) An explanation of the rule, including the agency's reasons
+19 for initiating the rulemaking.
+20 (iv) A reference to any study relevant to the rule that the agency
+21 reviewed and either proposes to rely on in its evaluation of or
+22 justification for the rule or proposes not to rely on in its evaluation of
+23 or justification for the rule, where the public may obtain or review each
+24 study, all data underlying each study and any analysis of each study and
+25 other supporting material.
+26 (v) The economic, small business and consumer impact summary, or in
+27 the case of a proposed rule, a preliminary summary and a solicitation of
+28 input on the accuracy of the summary.
+29 (vi) A showing of good cause why the rule is necessary to promote a
+30 statewide interest if the rule will diminish a previous grant of authority
+31 of a political subdivision of this state.
+32 (vii) Such other matters as are prescribed by statute and that are
+33 applicable to the specific agency or to any specific rule or class of
+34 rules.
+35 (b) In addition to the information set forth in subdivision (a) of
+36 this paragraph, for a proposed rule, the preamble also shall include a
+37 list of all previous notices appearing in the register addressing the
+38 proposed rule, a statement of the time, place and nature of the
+39 proceedings for the making, amendment or repeal of the rule and where,
+40 when and how persons may request an oral proceeding on the proposed rule
+41 if the notice does not provide for one.
+42 (c) In addition to the information set forth in subdivision (a) of
+43 this paragraph, for an expedited rule, the preamble also shall include a
+44 statement of the time, place and nature of the proceedings for the making,
+45 amendment or repeal of the rule and an explanation of why expedited
+46 proceedings are justified.
+-3-
+
+House Amendments to H.B. 2451
+1 (d) For a final rule, except an emergency rule, the preamble also
+2 shall include, in addition to the information set forth in subdivision
+3 (a), the following information:
+4 (i) A list of all previous notices appearing in the register
+5 addressing the final rule.
+6 (ii) A description of the changes between the proposed rules,
+7 including supplemental notices and final rules.
+8 (iii) A summary of the comments made regarding the rule and the
+9 agency response to them.
+10 (iv) A summary of the council's action on the rule.
+11 (v) A statement of the rule's effective date.
+12 (e) In addition to the information set forth in subdivision (a) of
+13 this paragraph, for an emergency rule, the preamble also shall include an
+14 explanation of the situation justifying the rule being made as an
+15 emergency rule, the date of the attorney general's approval of the rule
+16 and a statement of the emergency rule's effective date.
+17 19. "Provision of law" means the whole or a part of the federal or
+18 state constitution, or of any federal or state statute, rule of court,
+19 executive order or rule of an administrative agency.
+20 20. "Register" means the Arizona administrative register, which is:
+21 (a) This state's official publication of rulemaking notices that
+22 are filed with the office of secretary of state.
+23 (b) Published pursuant to section 41-1011.
+24 21. "Rule" means an agency statement of general applicability that
+25 implements, interprets or prescribes law or policy, or describes the
+26 procedure or practice requirements of an agency. Rule includes
+27 prescribing fees or the amendment or repeal of a prior rule but does not
+28 include intraagency memoranda that are not delegation agreements.
+29 22. "Rulemaking" means the process to make a new rule or amend,
+30 repeal or renumber a rule.
+31 23. "Small business" means a concern, including its affiliates,
+32 which is independently owned and operated, which is not dominant in its
+33 field and which employs fewer than one hundred full-time employees or
+34 which had gross annual receipts of less than four million dollars in its
+35 last fiscal year. For purposes of a specific rule, an agency may define
+36 small business to include more persons if it finds that such a definition
+37 is necessary to adapt the rule to the needs and problems of small
+38 businesses and organizations.
+39 24. "Substantive policy statement" means a written expression which
+40 informs the general public of an agency's current approach to, or opinion
+41 of, the requirements of the federal or state constitution, federal or
+42 state statute, administrative rule or regulation, or final judgment of a
+43 court of competent jurisdiction, including, where appropriate, the
+44 agency's current practice, procedure or method of action based upon that
+45 approach or opinion. A substantive policy statement is advisory only. A
+46 substantive policy statement does not include internal procedural
+47 documents which only affect the internal procedures of the agency and does
+-4-
+
+House Amendments to H.B. 2451
+1 not impose additional requirements or penalties on regulated parties,
+2 confidential information or rules made in accordance with this chapter. >>
+3 Sec. 2. Section 41-1092.07, Arizona Revised Statutes, is amended to
+4 read:
+5 41-1092.07. Hearings
+6 A. A PARTY TO A CONTESTED CASE OR APPEALABLE AGENCY ACTION IS
+7 ENTITLED TO ONE [PEREMPTORY] CHANGE OF ADMINISTRATIVE LAW JUDGE[. AS A
+8 MATTER OF RIGHT. FOR ANY SUBSEQUENT CHANGE,] A party to a contested case
+9 or appealable agency action [may] [SHALL ALSO BE AUTHORIZED TO] file a
+10 [nonperemptory] [PEREMPTORY] motion with the director to disqualify an
+11 [office] administrative law judge from conducting a hearing for [ANY OF
+12 THE FOLLOWING REASONS:
+13 1. THE ADMINISTRATIVE LAW JUDGE SHOWS] bias, prejudice, personal
+14 interest[, CONFLICT OF INTEREST, BEING A MATERIAL WITNESS IN THE ACTION]
+15 or lack of technical expertise necessary for a hearing.
+16 [2. THE ADMINISTRATIVE LAW JUDGE HAS BEEN ENGAGED AS COUNSEL IN THE
+17 ACTION BEFORE APPOINTMENT, EMPLOYMENT OR BEING CONTRACTED AS A JUDGE.
+18 3. THE ADMINISTRATIVE LAW JUDGE IS OF KIN OR RELATED TO EITHER
+19 PARTY TO THE ACTION.
+20 4. THE ADMINISTRATIVE LAW JUDGE IS A MATERIAL WITNESS IN THE
+21 ACTION.
+22 B. IF A PARTY TO A CONTESTED CASE OR APPEALABLE AGENCY ACTION FILES
+23 A PEREMPTORY MOTION TO DISQUALIFY AN ADMINISTRATIVE LAW JUDGE FROM
+24 CONDUCTING A HEARING PURSUANT TO SUBSECTION A OF THIS SECTION, THE MOTION
+25 SHALL COUNT AS A PEREMPTORY STRIKE AGAINST THE ADMINISTRATIVE LAW JUDGE.]
+26 [B.] [C.] The parties to a contested case or appealable agency
+27 action have the right to be represented by counsel or to proceed without
+28 counsel, to submit evidence and to cross-examine witnesses.
+29 [C.] [D.] The administrative law judge may issue subpoenas to
+30 compel the attendance of witnesses and the production of documents. The
+31 subpoenas shall be served and, on application to the superior court,
+32 enforced in the manner provided by law for the service and enforcement of
+33 subpoenas in civil matters. The administrative law judge may administer
+34 oaths and affirmations to witnesses.
+35 [D.] [E.] All parties shall have the opportunity to respond and
+36 present evidence and argument on all relevant issues. All relevant
+37 evidence is admissible, but the administrative law judge may exclude
+38 evidence if its probative value is outweighed by the danger of unfair
+39 prejudice, by confusion of the issues or by considerations of undue delay,
+40 waste of time or needless presentation of cumulative evidence. The
+41 administrative law judge shall exercise reasonable control over the manner
+42 and order of cross-examining witnesses and presenting evidence to make the
+43 cross-examination and presentation effective for ascertaining the truth,
+44 avoiding needless consumption of time and protecting witnesses from
+45 harassment or undue embarrassment.
+46 [E.] [F.] All hearings shall be recorded. The administrative law
+47 judge shall secure either a court reporter or an electronic means of
+-5-
+
+House Amendments to H.B. 2451
+1 producing a clear and accurate record of the proceeding at the agency's
+2 expense. Any party that requests a transcript of the proceeding shall pay
+3 the costs of the transcript to the court reporter or other transcriber.
+4 [F.] [G.] Unless otherwise provided by law, the following apply:
+5 1. A hearing may be conducted in an informal manner and without
+6 adherence to the rules of evidence required in judicial proceedings.
+7 Neither the manner of conducting the hearing nor the failure to adhere to
+8 the rules of evidence required in judicial proceedings is grounds for
+9 reversing any administrative decision or order if the evidence supporting
+10 the decision or order is substantial, reliable and probative.
+11 2. Copies of documentary evidence may be received in the discretion
+12 of the administrative law judge. On request, the parties shall be given
+13 an opportunity to compare the copy with the original.
+14 3. Notice may be taken of judicially cognizable facts. In
+15 addition, notice may be taken of generally recognized technical or
+16 scientific facts within the agency's specialized knowledge. The parties
+17 shall be notified either before or during the hearing or by reference in
+18 preliminary reports or otherwise of the material noticed, including any
+19 staff memoranda or data and they shall be afforded an opportunity to
+20 contest the material so noticed. The agency's experience, technical
+21 competence and specialized knowledge may be used in the evaluation of the
+22 evidence. An agency-issued license that substantially complied with the
+23 applicable licensing requirements establishes a prima facie demonstration
+24 that the license meets all state and federal legal and technical
+25 requirements and the license would protect public health, welfare and the
+26 environment. An adversely affected party may rebut a prima facie
+27 demonstration by presenting clear and convincing evidence demonstrating
+28 that one or more provisions in the license violate a specifically
+29 applicable state or federal requirement. If an adversely affected party
+30 rebuts a prima facie demonstration, the applicant or licensee and the
+31 agency director may present additional evidence to support issuing the
+32 license.
+33 4. On application of a party or the agency and for use as evidence,
+34 the administrative law judge may permit ALLOW a deposition to be taken, in
+35 the manner and on the terms designated by the administrative law judge, of
+36 a witness who cannot be subpoenaed or who is unable to attend the hearing.
+37 The administrative law judge may order subpoenas for the production of
+38 documents if the party seeking the discovery demonstrates that the party
+39 has reasonable need of the materials being sought. All provisions of law
+40 compelling a person under subpoena to testify are applicable. Fees for
+41 attendance as a witness shall be the same as for a witness in court,
+42 unless otherwise provided by law or agency rule. Notwithstanding section
+43 12-2212, subpoenas, depositions or other discovery shall not be permitted
+44 ALLOWED except as provided by this paragraph or subsection [C] [D] of this
+45 section.
+46 5. Informal disposition may be made by stipulation, agreed
+47 settlement, consent order or default.
+-6-
+
+House Amendments to H.B. 2451
+1 6. Findings of fact shall be based exclusively on the evidence and
+2 on matters officially noticed.
+3 7. A final administrative decision shall include findings of fact
+4 and conclusions of law, separately stated. Findings of fact, if set forth
+5 in statutory language, shall be accompanied by a concise and explicit
+6 statement of the underlying facts supporting the findings. Conclusions of
+7 law shall specifically address the agency's authority to make the decision
+8 consistent with section 41-1030.
+9 [G.] [H.] Except as otherwise provided by law:
+10 1. At a hearing on an agency's denial of a license or permit or a
+11 denial of an application or request for modification of a license or
+12 permit, the applicant has the burden of persuasion.
+13 2. At a hearing on an agency action to suspend, revoke, terminate
+14 or modify on its own initiative material conditions of a license or
+15 permit, the agency has the burden of persuasion.
+16 3. At a hearing on an agency's imposition of fees or penalties or
+17 any agency compliance order, the agency has the burden of persuasion.
+18 4. At a hearing held pursuant to chapter 23 or 24 of this title,
+19 the appellant or claimant has the burden of persuasion.
+20 [H.] [I.] Subsection [G] [H] of this section does not affect the
+21 law governing burden of persuasion in an agency denial of, or refusal to
+22 issue, a license renewal.
+23 Enroll and engross to conform
+24 Amend title to conform
+And, as so amended, it do pass
+QUANG H. NGUYEN
+CHAIRMAN
+2451JUDICIARY.docx
+02/05/2025
+09:07 AM
+H: NM/ls
+-7-

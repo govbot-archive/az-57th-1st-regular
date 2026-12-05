@@ -1,0 +1,493 @@
+Title: 
+Official Title: 
+Source: versions - SENATE - Kavanagh flr amend (ref Bill) adopted
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+Bill Number: H.B. 2611
+Kavanagh Floor Amendment
+Reference to: House Engrossed bill
+Amendment drafted by: Leg Council
+FLOOR AMENDMENT EXPLANATION
+1. Specifies that assault directed at a single person and aided by two or more
+accomplices must result in physical injury in order for the assault to be classified
+as aggravated assault.
+2. Makes technical and conforming changes.
+Amendment explanation prepared by Zack Dean
+04/21/2025
+
+Fifty-seventh Legislature Kavanagh
+First Regular Session H.B. 2611
+KAVANAGH FLOOR AMENDMENT
+SENATE AMENDMENTS TO H.B. 2611
+(Reference to House engrossed bill)
+Amendment instruction key:
+[GREEN UNDERLINING IN BRACKETS] indicates text added to statute or
+previously enacted session law.
+[Green underlining in brackets] indicates text added to new session law
+or text restoring existing law.
+[GREEN STRIKEOUT IN BRACKETS] indicates new text removed from statute
+or previously enacted session law.
+[Green strikeout in brackets] indicates text removed from existing statute,
+previously enacted session law or new session law.
+<<Green carets>> indicate a section added to the bill.
+<<Green strikeout in carets>> indicates a section removed from the bill.
+1 The bill as proposed to be amended is reprinted as follows:
+2 Section 1. Section 13-1204, Arizona Revised Statutes, as amended by
+3 2024 proposition 311, section 3, is amended to read:
+4 13-1204. Aggravated assault; classification; definitions
+5 A. Until January 1, 2033, a person commits aggravated assault if
+6 the person commits assault as prescribed by section 13-1203 under any of
+7 the following circumstances:
+8 1. If the person causes serious physical injury to another.
+9 2. If the person uses a deadly weapon or dangerous instrument.
+10 3. If the person commits the assault by any means of force that
+11 causes temporary but substantial disfigurement, temporary but substantial
+12 loss or impairment of any body organ or part or a fracture of any body
+13 part.
+14 4. If the person commits the assault while the victim is bound or
+15 otherwise physically restrained or while the victim's capacity to resist
+16 is substantially impaired.
+17 5. If the person commits the assault after entering the private
+18 home of another with the intent to commit the assault.
+19 6. If the person is eighteen years of age or older and commits the
+20 assault on a minor under fifteen years of age.
+21 7. If the person commits assault as prescribed by section 13-1203,
+22 subsection A, paragraph 1 or 3 and the person is in violation of an order
+23 of protection issued against the person pursuant to section 13-3602 or
+24 13-3624.
+25 8. If the person commits the assault knowing or having reason to
+26 know that the victim is any of the following:
+27 (a) A first responder or a person summoned and directed by the
+28 first responder.
+29 (b) A constable or a person summoned and directed by the constable
+30 while engaged in the execution of any official duties or if the assault
+31 results from the execution of the constable's official duties.
+
+Senate Amendments to H.B. 2611
+1 (c) A teacher or other person employed by any school and the
+2 teacher or other employee is on the grounds of a school or grounds
+3 adjacent to the school or is in any part of a building or vehicle used for
+4 school purposes, any teacher or school nurse visiting a private home in
+5 the course of the teacher's or nurse's professional duties or any teacher
+6 engaged in any authorized and organized classroom activity held on other
+7 than school grounds.
+8 (d) A health care worker while engaged in the health care worker's
+9 work duties or a health care practitioner who is certified or licensed
+10 pursuant to title 32, chapter 13, 14, 15, 17 or 25, or a person summoned
+11 and directed by the licensed health care practitioner while engaged in the
+12 person's professional duties. This subdivision does not apply if the
+13 person who commits the assault does not have the ability to form the
+14 culpable mental state because of a mental disability, DEVELOPMENTAL
+15 DISABILITY OR COGNITIVE DISABILITY or because the person is seriously
+16 mentally ill, as defined in section 36-550 [OR 36-551].
+17 (e) A prosecutor while engaged in the execution of any official
+18 duties or if the assault results from the execution of the prosecutor's
+19 official duties.
+20 (f) A code enforcement officer as defined in section 39-123 while
+21 engaged in the execution of any official duties or if the assault results
+22 from the execution of the code enforcement officer's official duties.
+23 (g) A state or municipal park ranger while engaged in the execution
+24 of any official duties or if the assault results from the execution of the
+25 park ranger's official duties.
+26 (h) A public defender while engaged in the execution of any
+27 official duties or if the assault results from the execution of the public
+28 defender's official duties.
+29 (i) A judicial officer while engaged in the execution of any
+30 official duties or if the assault results from the execution of the
+31 judicial officer's official duties.
+32 (j) AN EMPLOYEE OF A LAW ENFORCEMENT AGENCY, OTHER THAN A PEACE
+33 OFFICER, WHILE ENGAGED IN THE EXECUTION OF ANY OFFICIAL DUTIES.
+34 (k) A PUBLIC TRANSIT EMPLOYEE WHO PERFORMS DUTIES ON AND OFF A
+35 VEHICLE WHILE ENGAGED IN TRANSFERRING MEMBERS OF THE COMMUNITY TO AND FROM
+36 DESTINATIONS IN A BUS, VAN OR SHUTTLE.
+37 (l) AN AIRPORT EMPLOYEE WHO INTERACTS WITH THE PUBLIC WHILE ENGAGED
+38 IN THE AIRPORT EMPLOYEE'S WORK DUTIES.
+39 (m) A RAILWAY WORKER WHILE ENGAGED IN OPERATING A TRAIN, LIGHT RAIL
+40 OR PASSENGER RAIL OR PERFORMING TRACK MAINTENANCE.
+41 9. If the person knowingly takes or attempts to exercise control
+42 over any of the following:
+43 (a) A first responder's or other officer's firearm and the person
+44 knows or has reason to know that the victim is a first responder or other
+45 officer employed by one of the agencies listed in paragraph 10,
+46 subdivision (a), item (i), (ii), (iii), (iv) or (v) of this subsection.
+- 2 -
+
+Senate Amendments to H.B. 2611
+1 (b) Any weapon other than a firearm that is being used by a first
+2 responder or other officer or that the first responder or other officer is
+3 attempting to use, and the person knows or has reason to know that the
+4 victim is a first responder or other officer employed by one of the
+5 agencies listed in paragraph 10, subdivision (a), item (i), (ii), (iii),
+6 (iv) or (v) of this subsection.
+7 (c) Any implement that is being used by a first responder or other
+8 officer or that the first responder or other officer is attempting to use,
+9 and the person knows or has reason to know that the victim is a first
+10 responder or other officer employed by one of the agencies listed in
+11 paragraph 10, subdivision (a), item (i), (ii), (iii), (iv) or (v) of this
+12 subsection. For the purposes of this subdivision, "implement" means an
+13 object that is designed for or that is capable of restraining or injuring
+14 an individual. Implement does not include handcuffs.
+15 10. If the person meets both of the following conditions:
+16 (a) Is imprisoned or otherwise subject to the custody of any of the
+17 following:
+18 (i) The state department of corrections.
+19 (ii) The department of juvenile corrections.
+20 (iii) A law enforcement agency.
+21 (iv) A county or city jail or an adult or juvenile detention
+22 facility of a city or county.
+23 (v) Any other entity that is contracting with the state department
+24 of corrections, the department of juvenile corrections, a law enforcement
+25 agency, another state, any private correctional facility, a county, a city
+26 or the federal bureau of prisons or other federal agency that has
+27 responsibility for sentenced or unsentenced prisoners.
+28 (b) Commits an assault knowing or having reason to know that the
+29 victim is acting in an official capacity as an employee of any of the
+30 entities listed in subdivision (a) of this paragraph.
+31 11. If the person uses a simulated deadly weapon.
+32 12. IF THE PERSON IS AIDED BY TWO OR MORE ACCOMPLICES WHO AID IN
+33 COMMITTING THE ASSAULT[,] [AND] THE ASSAULT IS DIRECTED AT A SINGLE PERSON
+34 [AND THE ASSAULT RESULTS IN PHYSICAL INJURY].
+35 B. Until January 1, 2033, a person commits aggravated assault if
+36 the person commits assault by either intentionally, knowingly or
+37 recklessly causing any physical injury to another person, intentionally
+38 placing another person in reasonable apprehension of imminent physical
+39 injury or knowingly touching another person with the intent to injure the
+40 person, and both of the following occur:
+41 1. The person intentionally or knowingly impedes the normal
+42 breathing or circulation of blood of another person by applying pressure
+43 to the throat or neck or by obstructing the nose and mouth either manually
+44 or through the use of an instrument.
+- 3 -
+
+Senate Amendments to H.B. 2611
+1 2. Any of the circumstances exists that are set forth in section
+2 13-3601, subsection A, paragraph 1, 2, 3, 4, 5 or 6.
+3 C. A person who is convicted of intentionally or knowingly
+4 committing aggravated assault on a first responder pursuant to subsection
+5 A, paragraph 1 or 2 of this section shall be sentenced to imprisonment for
+6 not less than the presumptive sentence authorized under chapter 7 of this
+7 title and is not eligible for suspension of sentence, commutation or
+8 release on any basis until the sentence imposed is served.
+9 D. IF A PERSON IS CONVICTED OF COMMITTING AGGRAVATED ASSAULT ON A
+10 PEACE OFFICER PURSUANT TO THIS SECTION AND THE TRIER OF FACT DETERMINES
+11 THAT SECTION 13-701, SUBSECTION D, PARAGRAPH 17 APPLIES, THE PERSON SHALL
+12 BE SENTENCED TO TWO YEARS MORE THAN WOULD OTHERWISE BE IMPOSED FOR THE
+13 OFFENSE. THE ADDITIONAL SENTENCE IMPOSED UNDER THIS SUBSECTION IS IN
+14 ADDITION TO ANY ENHANCED PUNISHMENT THAT MAY BE APPLICABLE UNDER THIS
+15 SECTION OR CHAPTER 7 OF THIS TITLE. THE PERSON IS NOT ELIGIBLE FOR
+16 SUSPENSION OF SENTENCE, COMMUTATION OR RELEASE FROM CONFINEMENT ON ANY
+17 BASIS, EXCEPT AS SPECIFICALLY AUTHORIZED BY SECTION 31-233, SUBSECTION A
+18 OR B, UNTIL THE SENTENCE IMPOSED IS SERVED THE PERSON IS ELIGIBLE FOR
+19 RELEASE PURSUANT TO SECTION 41-1604.07 OR THE SENTENCE IS COMMUTED.
+20 D. E. It is not a defense to a prosecution for assaulting a peace
+21 officer or a mitigating circumstance that the peace officer was not on
+22 duty or engaged in the execution of any official duties.
+23 E. F. Except pursuant to subsections F and G, H AND I of this
+24 section, aggravated assault pursuant to subsection A, paragraph 1 or 2,
+25 paragraph 9, subdivision (a) or paragraph 11 of this section is a class 3
+26 felony except if the aggravated assault is a violation of subsection A,
+27 paragraph 1 or 2 of this section and the victim is under fifteen years of
+28 age it is a class 2 felony punishable pursuant to section 13-705.
+29 Aggravated assault pursuant to subsection A, paragraph 3 OR 12 or
+30 subsection B of this section is a class 4 felony. Aggravated assault
+31 pursuant to subsection A, paragraph 9, subdivision (b) or paragraph 10 of
+32 this section is a class 5 felony. Aggravated assault pursuant to
+33 subsection A, paragraph 4, 5, 6, 7 or 8 or paragraph 9, subdivision (c) of
+34 this section is a class 6 felony.
+35 F. G. Aggravated assault pursuant to subsection A, paragraph 1 or
+36 2 of this section committed on a first responder is a class 2 felony.
+37 Aggravated assault pursuant to subsection A, paragraph 3 of this section
+38 committed on a first responder is a class 3 felony. Aggravated assault
+39 pursuant to subsection A, paragraph 8, subdivision (a) of this section
+40 committed on a first responder is a class 4 felony unless the assault
+41 results in any physical injury to the first responder, in which case it is
+42 a class 3 felony.
+43 H. AGGRAVATED ASSAULT PURSUANT TO SUBSECTION A, PARAGRAPH 1 OR 2 OF
+44 THIS SECTION COMMITTED ON AN EMPLOYEE OF A LAW ENFORCEMENT AGENCY IS A
+45 CLASS 2 FELONY. AGGRAVATED ASSAULT PURSUANT TO SUBSECTION A, PARAGRAPH 3
+46 OF THIS SECTION COMMITTED ON AN EMPLOYEE OF A LAW ENFORCEMENT AGENCY IS A
+- 4 -
+
+Senate Amendments to H.B. 2611
+1 CLASS 3 FELONY. AGGRAVATED ASSAULT PURSUANT TO SUBSECTION A, PARAGRAPH 8,
+2 SUBDIVISION (j) OF THIS SECTION COMMITTED ON AN EMPLOYEE OF A LAW
+3 ENFORCEMENT AGENCY IS A CLASS 5 FELONY UNLESS THE ASSAULT RESULTS IN ANY
+4 PHYSICAL INJURY TO THE EMPLOYEE, IN WHICH CASE IT IS A CLASS 4 FELONY.
+5 G. I. Aggravated assault pursuant to:
+6 1. Subsection A, paragraph 1 or 2 of this section is a class 2
+7 felony if committed on a prosecutor.
+8 2. Subsection A, paragraph 3 of this section is a class 3 felony if
+9 committed on a prosecutor.
+10 3. Subsection A, paragraph 8, subdivision (e) of this section is a
+11 class 5 felony if the assault results in physical injury to a prosecutor.
+12 H. J. For the purposes of this section:
+13 [1. "COGNITIVE DISABILITY" HAS THE SAME MEANING PRESCRIBED IN
+14 SECTION 36-551.
+15 2. "DEVELOPMENTAL DISABILITY" HAS THE SAME MEANING PRESCRIBED IN
+16 SECTION 36-551.]
+17 [1.] [3.] "First responder" means:
+18 (a) A peace officer.
+19 (b) A firefighter, a fire marshal, a fire inspector, an emergency
+20 medical care technician or a paramedic who is engaged in the execution of
+21 any official duties.
+22 (c) A tribal police officer.
+23 [2.] [4.] "Health care worker" means:
+24 (a) A person who is employed by or contracted to work at a health
+25 care institution that is licensed pursuant to title 36.
+26 (b) A person who is employed or contracted to provide health care
+27 or related services in a fieldwork setting, including:
+28 (i) Home health care, home-based hospice and home-based social
+29 work, unless the worker is employed or contracted by an individual who
+30 privately employs, in the individual's residence, the worker to perform
+31 covered services for the individual or a family member of the individual.
+32 (ii) Any emergency services and transport, including the services
+33 provided by firefighters and emergency responders.
+34 [3.] [5.] "Judicial officer" means a justice of the supreme court,
+35 judge, justice of the peace or magistrate or a commissioner or hearing
+36 officer of a state, county or municipal court.
+37 [4.] [6.] "Mental disability" means a disabling neurological
+38 condition, or brain injury, or involuntary impairment as a result of a
+39 medication that is administered by a health care provider or a medical
+40 procedure that is performed at a health care treatment site.
+41 [5.] [7.] "Prosecutor" means a county attorney, a municipal
+42 prosecutor or the attorney general and includes an assistant or deputy
+43 county attorney, municipal prosecutor or attorney general.
+- 5 -
+
+Senate Amendments to H.B. 2611
+1 Sec. 2. Section 13-1204, Arizona Revised Statutes, as amended by
+2 2024 proposition 311, section 4, is amended to read:
+3 13-1204. Aggravated assault; classification; definitions
+4 A. Beginning from and after December 31, 2032, a person commits
+5 aggravated assault if the person commits assault as prescribed by section
+6 13-1203 under any of the following circumstances:
+7 1. If the person causes serious physical injury to another.
+8 2. If the person uses a deadly weapon or dangerous instrument.
+9 3. If the person commits the assault by any means of force that
+10 causes temporary but substantial disfigurement, temporary but substantial
+11 loss or impairment of any body organ or part or a fracture of any body
+12 part.
+13 4. If the person commits the assault while the victim is bound or
+14 otherwise physically restrained or while the victim's capacity to resist
+15 is substantially impaired.
+16 5. If the person commits the assault after entering the private
+17 home of another with the intent to commit the assault.
+18 6. If the person is eighteen years of age or older and commits the
+19 assault on a minor under fifteen years of age.
+20 7. If the person commits assault as prescribed by section 13-1203,
+21 subsection A, paragraph 1 or 3 and the person is in violation of an order
+22 of protection issued against the person pursuant to section 13-3602 or
+23 13-3624.
+24 8. If the person commits the assault knowing or having reason to
+25 know that the victim is any of the following:
+26 (a) A peace officer or a person summoned and directed by the
+27 officer.
+28 (b) A constable or a person summoned and directed by the constable
+29 while engaged in the execution of any official duties or if the assault
+30 results from the execution of the constable's official duties.
+31 (c) A firefighter, fire investigator, fire inspector, emergency
+32 medical technician or paramedic engaged in the execution of any official
+33 duties or a person summoned and directed by such individual while engaged
+34 in the execution of any official duties or if the assault results from the
+35 execution of the official duties of the firefighter, fire investigator,
+36 fire inspector, emergency medical technician or paramedic.
+37 (d) A teacher or other person employed by any school and the
+38 teacher or other employee is on the grounds of a school or grounds
+39 adjacent to the school or is in any part of a building or vehicle used for
+40 school purposes, any teacher or school nurse visiting a private home in
+41 the course of the teacher's or nurse's professional duties or any teacher
+42 engaged in any authorized and organized classroom activity held on other
+43 than school grounds.
+44 (e) A health care worker while engaged in the health care worker's
+45 work duties or a health care practitioner who is certified or licensed
+46 pursuant to title 32, chapter 13, 14, 15, 17 or 25, or a person summoned
+- 6 -
+
+Senate Amendments to H.B. 2611
+1 and directed by the licensed health care practitioner while engaged in the
+2 person's professional duties. This subdivision does not apply if the
+3 person who commits the assault does not have the ability to form the
+4 culpable mental state because of a mental disability, DEVELOPMENTAL
+5 DISABILITY OR COGNITIVE DISABILITY or because the person is seriously
+6 mentally ill, as defined in section 36-550.
+7 (f) A prosecutor while engaged in the execution of any official
+8 duties or if the assault results from the execution of the prosecutor's
+9 official duties.
+10 (g) A code enforcement officer as defined in section 39-123 while
+11 engaged in the execution of any official duties or if the assault results
+12 from the execution of the code enforcement officer's official duties.
+13 (h) A state or municipal park ranger while engaged in the execution
+14 of any official duties or if the assault results from the execution of the
+15 park ranger's official duties.
+16 (i) A public defender while engaged in the execution of any
+17 official duties or if the assault results from the execution of the public
+18 defender's official duties.
+19 (j) A judicial officer while engaged in the execution of any
+20 official duties or if the assault results from the execution of the
+21 judicial officer's official duties.
+22 (k) AN EMPLOYEE OF A LAW ENFORCEMENT AGENCY, OTHER THAN A PEACE
+23 OFFICER, WHILE ENGAGED IN THE EXECUTION OF ANY OFFICIAL DUTIES.
+24 (l) A PUBLIC TRANSIT EMPLOYEE WHO PERFORMS DUTIES ON AND OFF A
+25 VEHICLE WHILE ENGAGED IN TRANSFERRING MEMBERS OF THE COMMUNITY TO AND FROM
+26 DESTINATIONS IN A BUS, VAN OR SHUTTLE.
+27 (m) AN AIRPORT EMPLOYEE WHO INTERACTS WITH THE PUBLIC WHILE ENGAGED
+28 IN THE AIRPORT EMPLOYEE'S WORK DUTIES.
+29 (n) A RAILWAY WORKER WHILE ENGAGED IN OPERATING A TRAIN, LIGHT RAIL
+30 OR PASSENGER RAIL OR PERFORMING TRACK MAINTENANCE.
+31 9. If the person knowingly takes or attempts to exercise control
+32 over any of the following:
+33 (a) A peace officer's or other officer's firearm and the person
+34 knows or has reason to know that the victim is a peace officer or other
+35 officer employed by one of the agencies listed in paragraph 10,
+36 subdivision (a), item (i), (ii), (iii), (iv) or (v) of this subsection.
+37 (b) Any weapon other than a firearm that is being used by a peace
+38 officer or other officer or that the officer is attempting to use, and the
+39 person knows or has reason to know that the victim is a peace officer or
+40 other officer employed by one of the agencies listed in paragraph 10,
+41 subdivision (a), item (i), (ii), (iii), (iv) or (v) of this subsection.
+42 (c) Any implement that is being used by a peace officer or other
+43 officer or that the officer is attempting to use, and the person knows or
+44 has reason to know that the victim is a peace officer or other officer
+45 employed by one of the agencies listed in paragraph 10, subdivision (a),
+46 item (i), (ii), (iii), (iv) or (v) of this subsection. For the purposes
+- 7 -
+
+Senate Amendments to H.B. 2611
+1 of this subdivision, "implement" means an object that is designed for or
+2 that is capable of restraining or injuring an individual. Implement does
+3 not include handcuffs.
+4 10. If the person meets both of the following conditions:
+5 (a) Is imprisoned or otherwise subject to the custody of any of the
+6 following:
+7 (i) The state department of corrections.
+8 (ii) The department of juvenile corrections.
+9 (iii) A law enforcement agency.
+10 (iv) A county or city jail or an adult or juvenile detention
+11 facility of a city or county.
+12 (v) Any other entity that is contracting with the state department
+13 of corrections, the department of juvenile corrections, a law enforcement
+14 agency, another state, any private correctional facility, a county, a city
+15 or the federal bureau of prisons or other federal agency that has
+16 responsibility for sentenced or unsentenced prisoners.
+17 (b) Commits an assault knowing or having reason to know that the
+18 victim is acting in an official capacity as an employee of any of the
+19 entities listed in subdivision (a) of this paragraph.
+20 11. If the person uses a simulated deadly weapon.
+21 12. IF THE PERSON IS AIDED BY TWO OR MORE ACCOMPLICES AID IN
+22 COMMITTING THE ASSAULT[,] [AND] THE ASSAULT IS DIRECTED AT A SINGLE PERSON
+23 [AND THE ASSAULT RESULTS IN PHYSICAL INJURY].
+24 B. Beginning from and after December 31, 2032, a person commits
+25 aggravated assault if the person commits assault by either intentionally,
+26 knowingly or recklessly causing any physical injury to another person,
+27 intentionally placing another person in reasonable apprehension of
+28 imminent physical injury or knowingly touching another person with the
+29 intent to injure the person, and both of the following occur:
+30 1. The person intentionally or knowingly impedes the normal
+31 breathing or circulation of blood of another person by applying pressure
+32 to the throat or neck or by obstructing the nose and mouth either manually
+33 or through the use of an instrument.
+34 2. Any of the circumstances exists that are set forth in section
+35 13-3601, subsection A, paragraph 1, 2, 3, 4, 5 or 6.
+36 C. A person who is convicted of intentionally or knowingly
+37 committing aggravated assault on a peace officer pursuant to subsection A,
+38 paragraph 1 or 2 of this section shall be sentenced to imprisonment for
+39 not less than the presumptive sentence authorized under chapter 7 of this
+40 title and is not eligible for suspension of sentence, commutation or
+41 release on any basis until the sentence imposed is served.
+42 D. IF A PERSON IS CONVICTED OF COMMITTING AGGRAVATED ASSAULT ON A
+43 PEACE OFFICER PURSUANT TO THIS SECTION AND THE TRIER OF FACT DETERMINES
+44 THAT SECTION 13-701, SUBSECTION D, PARAGRAPH 17 APPLIES, THE PERSON SHALL
+45 BE SENTENCED TO TWO YEARS MORE THAN WOULD OTHERWISE BE IMPOSED FOR THE
+46 OFFENSE. THE ADDITIONAL SENTENCE IMPOSED UNDER THIS SUBSECTION IS IN
+- 8 -
+
+Senate Amendments to H.B. 2611
+1 ADDITION TO ANY ENHANCED PUNISHMENT THAT MAY BE APPLICABLE UNDER THIS
+2 SECTION OR CHAPTER 7 OF THIS TITLE. THE PERSON IS NOT ELIGIBLE FOR
+3 SUSPENSION OF SENTENCE, COMMUTATION OR RELEASE FROM CONFINEMENT ON ANY
+4 BASIS, EXCEPT AS SPECIFICALLY AUTHORIZED BY SECTION 31-233, SUBSECTION A
+5 OR B, UNTIL THE SENTENCE IMPOSED IS SERVED THE PERSON IS ELIGIBLE FOR
+6 RELEASE PURSUANT TO SECTION 41-1604.07 OR THE SENTENCE IS COMMUTED.
+7 D. E. It is not a defense to a prosecution for assaulting a peace
+8 officer or a mitigating circumstance that the peace officer was not on
+9 duty or engaged in the execution of any official duties.
+10 E. F. Except pursuant to subsections F and G, H AND I of this
+11 section, aggravated assault pursuant to subsection A, paragraph 1 or 2,
+12 paragraph 9, subdivision (a) or paragraph 11 of this section is a class 3
+13 felony except if the aggravated assault is a violation of subsection A,
+14 paragraph 1 or 2 of this section and the victim is under fifteen years of
+15 age it is a class 2 felony punishable pursuant to section 13-705.
+16 Aggravated assault pursuant to subsection A, paragraph 3 OR 12 or
+17 subsection B of this section is a class 4 felony. Aggravated assault
+18 pursuant to subsection A, paragraph 9, subdivision (b) or paragraph 10 of
+19 this section is a class 5 felony. Aggravated assault pursuant to
+20 subsection A, paragraph 4, 5, 6, 7 or 8 or paragraph 9, subdivision (c) of
+21 this section is a class 6 felony.
+22 F. G. Aggravated assault pursuant to subsection A, paragraph 1 or
+23 2 of this section committed on a peace officer is a class 2 felony.
+24 Aggravated assault pursuant to subsection A, paragraph 3 of this section
+25 committed on a peace officer is a class 3 felony. Aggravated assault
+26 pursuant to subsection A, paragraph 8, subdivision (a) of this section
+27 committed on a peace officer is a class 5 felony unless the assault
+28 results in any physical injury to the peace officer, in which case it is a
+29 class 4 felony.
+30 H. AGGRAVATED ASSAULT PURSUANT TO SUBSECTION A, PARAGRAPH 1 OR 2 OF
+31 THIS SECTION COMMITTED ON AN EMPLOYEE OF A LAW ENFORCEMENT AGENCY IS A
+32 CLASS 2 FELONY. AGGRAVATED ASSAULT PURSUANT TO SUBSECTION A, PARAGRAPH 3
+33 OF THIS SECTION COMMITTED ON AN EMPLOYEE OF A LAW ENFORCEMENT AGENCY IS A
+34 CLASS 3 FELONY. AGGRAVATED ASSAULT PURSUANT TO SUBSECTION A, PARAGRAPH 8,
+35 SUBDIVISION (j) OF THIS SECTION COMMITTED ON AN EMPLOYEE OF A LAW
+36 ENFORCEMENT AGENCY IS A CLASS 5 FELONY UNLESS THE ASSAULT RESULTS IN ANY
+37 PHYSICAL INJURY TO THE EMPLOYEE, IN WHICH CASE IT IS A CLASS 4 FELONY.
+38 G. I. Aggravated assault pursuant to:
+39 1. Subsection A, paragraph 1 or 2 of this section is a class 2
+40 felony if committed on a prosecutor.
+41 2. Subsection A, paragraph 3 of this section is a class 3 felony if
+42 committed on a prosecutor.
+43 3. Subsection A, paragraph 8, subdivision (f) of this section is a
+44 class 5 felony if the assault results in physical injury to a prosecutor.
+- 9 -
+
+Senate Amendments to H.B. 2611
+1 H. J. For the purposes of this section:
+2 [1. "COGNITIVE DISABILITY" HAS THE SAME MEANING PRESCRIBED IN
+3 SECTION 36-551.
+4 2. "DEVELOPMENTAL DISABILITY" HAS THE SAME MEANING PRESCRIBED IN
+5 SECTION 36-551.]
+6 [1.] [3.] "Health care worker" means:
+7 (a) A person who is employed by or contracted to work at a health
+8 care institution that is licensed pursuant to title 36.
+9 (b) A person who is employed or contracted to provide health care
+10 or related services in a fieldwork setting, including:
+11 (i) Home health care, home-based hospice and home-based social
+12 work, unless the worker is employed or contracted by an individual who
+13 privately employs, in the individual's residence, the worker to perform
+14 covered services for the individual or a family member of the individual.
+15 (ii) Any emergency services and transport, including the services
+16 provided by firefighters and emergency responders.
+17 [2.] [4.] "Judicial officer" means a justice of the supreme court,
+18 judge, justice of the peace or magistrate or a commissioner or hearing
+19 officer of a state, county or municipal court.
+20 [3.] [5.] "Mental disability" means a disabling neurological
+21 condition, or brain injury, or involuntary impairment as a result of a
+22 medication that is administered by a health care provider or a medical
+23 procedure that is performed at a health care treatment site.
+24 [4.] [6.] "Prosecutor" means a county attorney, a municipal
+25 prosecutor or the attorney general and includes an assistant or deputy
+26 county attorney, municipal prosecutor or attorney general.
+27 Sec. 3. Repeal
+28 Section 13-1204, Arizona Revised Statutes, as amended by Laws 2024,
+29 chapter 113, section 1 and chapter 257, section 2, is repealed.
+30 Sec. 4. Short title
+31 This act may be cited as "Preston's Law".
+32 Enroll and engross to conform
+33 Amend title to conform
+JOHN KAVANAGH
+2611FloorKAVANAGH2.docx
+04/03/2025
+3:18 PM
+C: AS
+- 10 -

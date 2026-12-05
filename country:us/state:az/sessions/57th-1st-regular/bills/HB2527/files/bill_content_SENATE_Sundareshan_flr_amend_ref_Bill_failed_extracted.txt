@@ -1,0 +1,205 @@
+Title: 
+Official Title: 
+Source: versions - SENATE - Sundareshan flr amend (ref Bill) failed
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+Bill Number: H.B. 2527
+Sundareshan Floor Amendment
+Reference to: House engrossed bill
+Amendment drafted by: Sawyer Bessler
+FLOOR AMENDMENT EXPLANATION
+1. Requires the Arizona Corporation Commission (ACC) to consider the benefits of
+clean renewable energy, including the benefits to ratepayers, when authorizing or
+approving the retirement of an electric generation facility as presented in a rate
+case, integrated resource plan or other submission to the ACC.
+2. Removes the prohibition on the ACC from authorizing or approving the retirement
+of an electric generation facility unless there is a new electric generation facility
+with equal or greater power generation that is presently available on the grid.
+3. Requires the ACC, when considering imminent and planned firm power closures in
+Arizona and other member states of the Regional Transmission Organization, to
+also consider how integration of wind, solar, geothermal and storage can benefit
+ratepayers and the grid.
+4. Removes the requirement for the ACC, if other states are not replacing a retired
+electric generation facility, to add the shortages to the firm power replacement
+calculations before approving the closure.
+5. Requires the ACC to prioritize new electric generation facilities that are from
+renewable, rather than dispatchable, sources ahead of proposed new generation
+facilities that are from nonrenewable, rather than nondispatchable, sources.
+6. Requires the ACC to project to increase renewable-generated electricity by at least
+10 percent between 2025 and 2030.
+7. Removes the requirement that the ACC project to increase dispatchable electricity
+by at least five percent between 2025 and 2030.
+8. Removes the requirement for the State and the ACC, if federal government
+regulations require costly upgrades or other requirements that lead to the closure
+of an existing firm power plant, to seek a waiver until there is a replacement firm
+power plant available to the electric grid that would replace the retired firm power
+plant.
+Amendment explanation prepared by Sawyer Bessler
+03/31/2025
+
+9. Removes the requirement for the State and the ACC, if a waiver is not granted, to
+seek an injunction or other cause of action in a court of competent jurisdiction to
+cease the implementation of the regulations until a replacement firm power plant
+is available and services the customers.
+10. Removes the requirement for an electric generation facility to inform the ACC
+within 30 days after the electric generation facility receives notice of an external
+regulatory action that would make the continued operation economically infeasible
+or would cause involuntary retirement or decommissioning.
+11. Removes the requirement for the ACC, on receipt of the outlined information
+relating to an external regulatory action from the electric generation facility, to open
+an investigatory docket to determine how an involuntary retirement or the
+decommissioning of an electric generation facility would impact the reliability and
+affordability of energy resources and recommend any necessary action to defend
+the electric generation facility.
+12. Removes the ability of the ACC and the Arizona Attorney General to use legislative
+appropriations to effectuate the outlined requirements relating to electric
+generation facilities.
+13. Removes the statement of legislative findings and intent.
+14. Removes the definition of electric generation facility and firm power.
+15. Makes conforming changes.
+- 2 -
+
+Fifty-seventh Legislature Sundareshan
+First Regular Session H.B. 2527
+SUNDARESHAN FLOOR AMENDMENT
+SENATE AMENDMENTS TO H.B. 2527
+(Reference to House engrossed bill)
+Amendment instruction key:
+[GREEN UNDERLINING IN BRACKETS] indicates text added to statute or
+previously enacted session law.
+[Green underlining in brackets] indicates text added to new session law
+or text restoring existing law.
+[GREEN STRIKEOUT IN BRACKETS] indicates new text removed from statute
+or previously enacted session law.
+[Green strikeout in brackets] indicates text removed from existing statute,
+previously enacted session law or new session law.
+<<Green carets>> indicate a section added to the bill.
+<<Green strikeout in carets>> indicates a section removed from the bill.
+1 The bill as proposed to be amended is reprinted as follows:
+2 Section 1. Title 40, chapter 2, article 7, Arizona Revised
+3 Statutes, is amended by adding section 40-363, to read:
+4 40-363. Protecting electricity users reliability and
+5 availability; definitions
+6 A. THE COMMISSION [SHALL CONSIDER THE BENEFITS OF CLEAN RENEWABLE
+7 ENERGY, INCLUDING THE BENEFITS TO RATEPAYERS, WHEN] [MAY NOT AUTHORIZE]
+8 [AUTHORIZING] OR [APPROVE][APPROVING] THE RETIREMENT OF AN ELECTRIC
+9 GENERATION FACILITY AS PRESENTED IN A RATE CASE, INTEGRATED RESOURCE PLAN
+10 OR OTHER SUBMISSION TO THE COMMISSION [UNLESS THERE IS A NEW ELECTRIC
+11 GENERATION FACILITY WITH EQUAL OR GREATER POWER GENERATION THAT IS
+12 PRESENTLY AVAILABLE ON THE GRID]. WHEN ASSESSING THE AMOUNT OF
+13 REPLACEMENT POWER, THE COMMISSION SHALL CONSIDER IMMINENT AND PLANNED FIRM
+14 POWER CLOSURES IN THIS STATE AND OTHER MEMBER STATES OF THE REGIONAL
+15 TRANSMISSION ORGANIZATION [AND HOW INTEGRATION OF WIND, SOLAR, GEOTHERMAL
+16 AND STORAGE CAN BENEFIT RATEPAYERS AND THE GRID]. [IF OTHER STATES ARE
+17 NOT REPLACING A RETIRED ELECTRIC GENERATION FACILITY, THE COMMISSION SHALL
+18 ADD THESE SHORTAGES TO THE FIRM POWER REPLACEMENT CALCULATIONS BEFORE
+19 APPROVING THE CLOSURE.]
+20 B. THE COMMISSION SHALL PRIORITIZE NEW ELECTRIC GENERATION
+21 FACILITIES THAT ARE FROM [DISPATCHABLE][RENEWABLE] SOURCES AHEAD OF
+22 PROPOSED NEW GENERATION FACILITIES THAT ARE FROM
+23 [NONDISPATCHABLE][NONRENEWABLE] SOURCES.
+24 C. THE COMMISSION SHALL PROJECT TO INCREASE
+25 [DISPATCHABLE][RENEWABLE-GENERATED] ELECTRICITY BY AT LEAST [FIVE][TEN]
+26 PERCENT BETWEEN 2025 AND 2030.
+27 [D. IF FEDERAL GOVERNMENT REGULATIONS REQUIRE COSTLY UPGRADES OR
+28 OTHER REQUIREMENTS THAT LEAD TO THE CLOSURE OF AN EXISTING FIRM POWER
+29 PLANT, THIS STATE AND THE COMMISSION SHALL SEEK A WAIVER UNTIL THERE IS A
+
+Senate Amendments to H.B. 2527
+1 REPLACEMENT FIRM POWER PLANT AVAILABLE TO THE ELECTRIC GRID THAT WOULD
+2 REPLACE THE RETIRED FIRM POWER PLANT. IF A WAIVER IS NOT GRANTED, THIS
+3 STATE AND THE COMMISSION SHALL SEEK AN INJUNCTION OR OTHER CAUSE OF ACTION
+4 IN A COURT OF COMPETENT JURISDICTION TO CEASE THE IMPLEMENTATION OF THE
+5 REGULATIONS UNTIL A REPLACEMENT FIRM POWER PLANT IS AVAILABLE AND SERVICES
+6 CUSTOMERS.
+7 E. AN ELECTRIC GENERATION FACILITY SHALL INFORM THE COMMISSION
+8 WITHIN THIRTY DAYS AFTER THE ELECTRIC GENERATION FACILITY RECEIVES NOTICE
+9 OF AN EXTERNAL REGULATORY ACTION THAT WOULD MAKE THE CONTINUED OPERATION
+10 ECONOMICALLY INFEASIBLE OR WOULD CAUSE INVOLUNTARY RETIREMENT OR
+11 DECOMMISSIONING.
+12 F. ON RECEIPT OF THE INFORMATION PRESCRIBED IN SUBSECTION E OF THIS
+13 SECTION, THE COMMISSION SHALL OPEN AN INVESTIGATORY DOCKET TO DETERMINE
+14 HOW AN INVOLUNTARY RETIREMENT OR THE DECOMMISSIONING OF AN ELECTRIC
+15 GENERATION FACILITY WOULD IMPACT THE RELIABILITY AND AFFORDABILITY OF
+16 ENERGY RESOURCES AND RECOMMEND ANY NECESSARY ACTION TO DEFEND THE ELECTRIC
+17 GENERATION FACILITY. THE COMMISSION MAY REQUEST THAT THE ATTORNEY GENERAL
+18 FILE AN ACTION IN A COURT OF COMPETENT JURISDICTION OR PARTICIPATE IN ANY
+19 ADMINISTRATIVE PROCEEDINGS.
+20 G. THE COMMISSION AND THE ATTORNEY GENERAL MAY USE LEGISLATIVE
+21 APPROPRIATIONS TO EFFECTUATE THIS SECTION.
+22 H. FOR THE PURPOSES OF THIS SECTION:
+23 1. "DISPATCHABLE":
+24 (a) MEANS A SOURCE OF ELECTRICITY THAT IS READILY AVAILABLE FOR USE
+25 ON DEMAND OR THAT CAN ADJUST ACCORDING TO THE MARKET NEEDS ON REQUEST OF A
+26 GRID OPERATOR.
+27 (b) DOES NOT INCLUDE ROUTINE MAINTENANCE OR REPAIRS.
+28 2. "ELECTRIC GENERATION FACILITY" MEANS A FACILITY THAT USES WATER,
+29 COAL, NATURAL GAS OR NUCLEAR TO GENERATE RELIABLE OR DISPATCHABLE
+30 ELECTRICITY TO CUSTOMERS.
+31 3. "FIRM POWER":
+32 (a) INCLUDES DISPATCHABLE, RELIABLE POWER GENERATION AND BATTERY
+33 STORAGE IN EXCESS OF TWENTY-FOUR HOURS.
+34 (b) DOES NOT INCLUDE POWER THAT IS NOT DISPATCHABLE.
+35 4. "RELIABLE" MEANS A SOURCE OF ELECTRICITY THAT IS NOT SUBJECT TO
+36 INTERMITTENT AVAILABILITY AND THAT HAS A PERFORMANCE STANDARD OF EIGHTY
+37 PERCENT OR GREATER WHICH ONLY FALLS BELOW THAT LEVEL DURING ROUTINE
+38 MAINTENANCE OR REPAIRS.]
+39 <<Sec. 2. Legislative findings and intent
+40 The legislature finds that:
+41 1. Arizona families and industries depend on reliable and
+42 affordable electricity for everything Arizona families and industries do,
+43 such as the need for reliable electricity for lifesaving medical equipment
+44 and climate control in homes and workplaces.
+45 2. Electricity demand must be met with electricity supply instantly
+46 or interruptions of service may result.
+-2-
+
+Senate Amendments to H.B. 2527
+1 3. American electricity demand grew less than 0.5 percent per year
+2 between 2000 and 2023 and was stagnate between 2010 and 2020.
+3 4. Electric grid operators project a rapid increase in the American
+4 electricity demand of up to 4.7 percent between 2023 and 2028.
+5 5. Rapid growth of electricity demand without sufficient baseload
+6 generation in place to meet the demand:
+7 (a) Jeopardizes reliability and affordability.
+8 (b) Causes interruptions of service when needed the most during the
+9 hottest and coldest months.
+10 6. Two hundred thirty coal plants that produced twenty percent of
+11 American electricity in 2022 are being targeted for closure by activist
+12 groups, state and federal regulators and utilities, with dozens across the
+13 nation slated for closure in the next three years.
+14 7. Numerous entities, including the north American electric
+15 reliability corporation, the regional transmission organizations and PJM
+16 interconnection have warned that large swathes of the United States face
+17 elevated risks of electricity shortfalls now and in the future.
+18 8. Restricting the supply of electricity without immediate
+19 substitutes:
+20 (a) Jeopardizes reliability and affordability.
+21 (b) Causes interruptions of service during when needed the most
+22 during the hottest and coldest months.
+23 9. America's coal and natural gas plants should not be recklessly
+24 decommissioned or regulated out of existence and should be kept online and
+25 readily available to meet the projected rapid increase in the electricity
+26 demand caused by new data centers and electric vehicles.
+27 10. The corporation commission must prioritize retaining and adding
+28 dispatchable, on-demand baseload power to meet the anticipated increase in
+29 demand.
+30 11. Arizona has a duty to defend the production and supply of
+31 affordable, reliable and secure energy from external regulatory
+32 interference. This state's sovereign authority with respect to the
+33 involuntary retirement of an in-state electric generation facility for the
+34 protection of the health, safety and welfare of this state's citizens is
+35 primary and takes precedence over any attempt from an external regulatory
+36 body to mandate, restrict or influence the early involuntary retirement of
+37 an electric generation facility in this state.>>
+38 Enroll and engross to conform
+39 Amend title to conform
+PRIYA SUNDARESHAN
+2527SUNDARESHAN0845.docx
+04/02/2025
+10:42 AM
+S: SB/ci
+-3-

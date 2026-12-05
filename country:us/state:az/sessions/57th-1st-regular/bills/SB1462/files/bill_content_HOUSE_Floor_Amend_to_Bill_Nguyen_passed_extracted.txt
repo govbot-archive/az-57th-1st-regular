@@ -1,0 +1,117 @@
+Title: 
+Official Title: 
+Source: versions - HOUSE - Floor Amend to Bill - Nguyen - passed
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HOUSE FLOOR AMENDMENT EXPLANATION
+Bill Number: SB 1462
+Floor Amendment
+Nguyen
+• Replaces the term computer-generated pictorial representation with realistic
+pictorial representation and modifies the term to focus on its reasonably
+appearing to be an actual image of a person, rather than on its method of
+creation.
+• Adds that if the realistic pictorial representation was created by the person
+depicted in the image, that disclosure is only criminal when there has been a
+violation of a reasonable expectation of privacy.
+Amendment explanation prepared by Nathan M
+Phone Number x3646
+ls
+4/14/2025
+
+Fifty-seventh Legislature Nguyen
+First Regular Session S.B. 1462
+NGUYEN FLOOR AMENDMENT
+HOUSE OF REPRESENTATIVES AMENDMENTS TO S.B. 1462
+(Reference to Senate engrossed bill)
+Amendment instruction key:
+[GREEN UNDERLINING IN BRACKETS] indicates text added to statute or
+previously enacted session law.
+[Green underlining in brackets] indicates text added to new session law
+or text restoring existing law.
+[GREEN STRIKEOUT IN BRACKETS] indicates new text removed from statute
+or previously enacted session law.
+[Green strikeout in brackets] indicates text removed from existing statute,
+previously enacted session law or new session law.
+<<Green carets>> indicate a section added to the bill.
+<<Green strikeout in carets>> indicates a section removed from the bill.
+1 The bill as proposed to be amended is reprinted as follows:
+2 Section 1. Section 13-1425, Arizona Revised Statutes, is amended to
+3 read:
+4 13-1425. Unlawful disclosure of images depicting states of
+5 nudity or specific sexual activities;
+6 classification; definitions
+7 A. It is unlawful for a person to intentionally disclose an image
+8 of another person who is identifiable from the image itself or from
+9 information displayed in connection with the image if all of the following
+10 apply:
+11 1. The person in the image is depicted in a state of nudity or is
+12 engaged in specific sexual activities.
+13 2. The depicted person has a reasonable expectation of privacy.
+14 Evidence that a person has sent an image to another person using an
+15 electronic device does not, on its own, remove the person's reasonable
+16 expectation of privacy for that image. [UNLESS THE REALISTIC PICTORIAL
+17 REPRESENTATION IS CREATED OR MODIFIED BY THE DEPICTED PERSON,] THIS
+18 PARAGRAPH DOES NOT APPLY TO AN IMAGE THAT IS A [COMPUTER-GENERATED]
+19 [REALISTIC] PICTORIAL REPRESENTATION.
+20 3. The image is disclosed with the intent to harm, harass,
+21 intimidate, threaten or coerce the depicted person.
+22 B. This section does not apply to any of the following:
+23 1. The reporting of unlawful conduct.
+24 2. Lawful and common practices of law enforcement, criminal
+25 reporting, legal proceedings or medical treatment.
+26 3. Images involving voluntary exposure in a public or commercial
+27 setting.
+28 4. An interactive computer service, as defined in 47 United States
+29 Code section 230(f)(2), or an information service OR CABLE SERVICE, as
+30 defined in 47 United States Code section 153, with regard to content
+31 wholly provided by another party.
+32 5. Any disclosure that is made with the consent of the person who
+33 is depicted in the image.
+
+House Amendments to S.B. 1462
+1 C. A violation of this section is a class 5 felony, except that a
+2 violation of this section is a:
+3 1. Class 4 felony if the image is disclosed by electronic means.
+4 2. Class 1 misdemeanor if a person threatens to disclose but does
+5 not disclose an image that if disclosed would be a violation of this
+6 section [OR IF THE IMAGE IS A REALISTIC PICTORIAL REPRESENTATION].
+7 D. For the purposes of this section:
+8 [1.] [2.] "Disclose" means display, distribute, publish, advertise
+9 or offer.
+10 [2.] [3.] "Disclosed by electronic means" means delivery to an
+11 email address, mobile device, tablet or other electronic device and
+12 includes disclosure on a website.
+13 [3.] [4.] "Harm" means physical injury, financial injury or
+14 serious emotional distress.
+15 [4.] [5.] "Image" means a photograph, videotape, film, or digital
+16 recording OR [COMPUTER-GENERATED] [REALISTIC] PICTORIAL REPRESENTATION.
+17 [1.] [5.] "[COMPUTER-GENERATED] [REALISTIC] PICTORIAL
+18 REPRESENTATION" MEANS[:
+19 (a)] AN IMAGE THAT [REASONABLY APPEARS TO BE AN ACTUAL IMAGE OF AN
+20 IDENTIFIABLE PERSON BUT THAT] IS CREATED OR MODIFIED [BY MEANS OF COMPUTER
+21 SOFTWARE, ARTIFICIAL INTELLIGENCE OR OTHER DIGITAL EDITING TOOLS, EXCEPT
+22 FOR] [TO REASONABLY APPEAR TO BE AN ACTUAL IMAGE OF AN IDENTIFIABLE PERSON
+23 DEPICTED IN A STATE OF NUDITY OR ENGAGED IN SPECIFIC SEXUAL ACTIVITIES
+24 THAT DID NOT ACTUALLY OCCUR.
+25 (b) DOES NOT INCLUDE] AN IMAGE MADE IN THE PUBLIC INTEREST,
+26 INCLUDING SCIENTIFIC OR EDUCATIONAL ACTIVITIES, A NEWSWORTHY EVENT OR [ON]
+27 [AN] ISSUE OF PUBLIC CONCERN.
+28 5. 6. "Reasonable expectation of privacy" means the person
+29 exhibits an actual expectation of privacy and the expectation is
+30 reasonable.
+31 6. 7. "Specific sexual activities" has the same meaning prescribed
+32 in section 11-811, subsection E, paragraph 18, subdivisions (a) and (b).
+33 7. 8. "State of nudity" has the same meaning prescribed in section
+34 11-811, subsection E, paragraph 14, subdivision (a).
+35 Enroll and engross to conform
+36 Amend title to conform
+QUANG H. NGUYEN
+1462FloorNGUYEN.docx
+04/03/2025
+3:43 PM
+C: AS
+- 2 -

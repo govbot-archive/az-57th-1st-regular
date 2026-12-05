@@ -1,0 +1,92 @@
+Title: 
+Official Title: 
+Source: versions - SENATE - Judiciary and Elections
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+Fifty-seventh Legislature Judiciary and Elections
+First Regular Session S.B. 1462
+COMMITTEE ON JUDICIARY AND ELECTIONS
+SENATE AMENDMENTS TO S.B. 1462
+(Reference to printed bill)
+Amendment instruction key:
+[GREEN UNDERLINING IN BRACKETS] indicates text added to statute or
+previously enacted session law.
+[Green underlining in brackets] indicates text added to new session law
+or text restoring existing law.
+[GREEN STRIKEOUT IN BRACKETS] indicates new text removed from statute
+or previously enacted session law.
+[Green strikeout in brackets] indicates text removed from existing statute,
+previously enacted session law or new session law.
+<<Green carets>> indicate a section added to the bill.
+<<Green strikeout in carets>> indicates a section removed from the bill.
+1 The bill as proposed to be amended is reprinted as follows:
+2 Section 1. Section 13-1425, Arizona Revised Statutes, is amended to
+3 read:
+4 13-1425. Unlawful disclosure of images depicting states of
+5 nudity or specific sexual activities;
+6 classification; definitions
+7 A. It is unlawful for a person to intentionally disclose an image
+8 of another person who is identifiable from the image itself or from
+9 information displayed in connection with the image if all of the following
+10 apply:
+11 1. The person in the image is depicted in a state of nudity or is
+12 engaged in specific sexual activities.
+13 2. [EXCEPT FOR A COMPUTER-GENERATED PICTORIAL REPRESENTATION,] The
+14 depicted person has a reasonable expectation of privacy. Evidence that a
+15 person has sent an image to another person using an electronic device does
+16 not, on its own, remove the person's reasonable expectation of privacy for
+17 that image. [THIS PARAGRAPH DOES NOT APPLY TO AN IMAGE THAT IS A
+18 COMPUTER-GENERATED PICTORIAL REPRESENTATION.]
+19 3. The image is disclosed with the intent to harm, harass,
+20 intimidate, threaten or coerce the depicted person.
+21 B. This section does not apply to any of the following:
+22 1. The reporting of unlawful conduct.
+23 2. Lawful and common practices of law enforcement, criminal
+24 reporting, legal proceedings or medical treatment.
+25 3. Images involving voluntary exposure in a public or commercial
+26 setting.
+27 4. An interactive computer service, as defined in 47 United States
+28 Code section 230(f)(2), or an information service, as defined in 47 United
+
+Senate Amendments to S.B. 1462
+1 States Code section 153, with regard to content wholly provided by another
+2 party.
+3 5. Any disclosure that is made with the consent of the person who
+4 is depicted in the image.
+5 C. A violation of this section is a class 5 felony, except that a
+6 violation of this section is a:
+7 1. Class 4 felony if the image is disclosed by electronic means.
+8 2. Class 1 misdemeanor if a person threatens to disclose but does
+9 not disclose an image that if disclosed would be a violation of this
+10 section.
+11 D. For the purposes of this section:
+12 [1. "COMPUTER-GENERATED PICTORIAL REPRESENTATION" MEANS AN IMAGE
+13 THAT IS CREATED OR MODIFIED BY MEANS OF COMPUTER SOFTWARE, ARTIFICIAL
+14 INTELLIGENCE OR OTHER DIGITAL EDITING TOOLS.]
+15 [1.] [2.] "Disclose" means display, distribute, publish, advertise
+16 or offer.
+17 [2.] [3.] "Disclosed by electronic means" means delivery to an
+18 email address, mobile device, tablet or other electronic device and
+19 includes disclosure on a website.
+20 [3.] [4.] "Harm" means physical injury, financial injury or
+21 serious emotional distress.
+22 [4.] [5.] "Image" means a photograph, videotape, film, or digital
+23 recording OR COMPUTER-GENERATED PICTORIAL REPRESENTATION.
+24 [5.] [6.] "Reasonable expectation of privacy" means the person
+25 exhibits an actual expectation of privacy and the expectation is
+26 reasonable.
+27 [6.] [7.] "Specific sexual activities" has the same meaning
+28 prescribed in section 11-811, subsection E, paragraph 18, subdivisions (a)
+29 and (b).
+30 [7.] [8.] "State of nudity" has the same meaning prescribed in
+31 section 11-811, subsection E, paragraph 14, subdivision (a).
+32 Enroll and engross to conform
+33 Amend title to conform
+1462JUDE.docx
+02/11/2025
+3:33 PM
+C: AS
+-2-

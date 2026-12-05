@@ -1,0 +1,197 @@
+Title: 
+Official Title: 
+Source: versions - SENATE - Federalism (528061)
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+Fifty-seventh Legislature Federalism
+First Regular Session H.B. 2736
+PROPOSED
+SENATE AMENDMENTS TO H.B. 2736
+(Reference to House engrossed bill)
+Amendment instruction key:
+[GREEN UNDERLINING IN BRACKETS] indicates text added to statute or
+previously enacted session law.
+[Green underlining in brackets] indicates text added to new session law
+or text restoring existing law.
+[GREEN STRIKEOUT IN BRACKETS] indicates new text removed from statute
+or previously enacted session law.
+[Green strikeout in brackets] indicates text removed from existing statute,
+previously enacted session law or new session law.
+<<Green carets>> indicate a section added to the bill.
+<<Green strikeout in carets>> indicates a section removed from the bill.
+1 The bill as proposed to be amended is reprinted as follows:
+2 <<Section 1. Title 26, chapter 1, article 1, Arizona Revised
+3 Statutes, is amended by adding section 26-108, to read:
+4 26-108. Cybersecurity assessments; audits; requests;
+5 authorization; procedures
+6 A. ON REQUEST OF THE LEGISLATIVE BRANCH OF GOVERNMENT, THE
+7 DEPARTMENT OF EMERGENCY AND MILITARY AFFAIRS CYBERSECURITY TEAM SHALL
+8 CONDUCT AN ASSESSMENT OF ANY TECHNOLOGY PRODUCT THAT IS OR MAY BE
+9 PURCHASED BY A GOVERNMENT AGENCY.
+10 B. THE CYBERSECURITY TEAM MAY PERFORM THE FOLLOWING SECURITY
+11 EVALUATION DURING AN ASSESSMENT PURSUANT TO SUBSECTION A OF THIS SECTION:
+12 1. PENETRATION TESTING TO IDENTIFY VULNERABILITIES AND ASSESS THE
+13 ROBUSTNESS OF CYBERSECURITY DEFENSES.
+14 2. HARDWARE NONDESTRUCTIVE TESTING TO EVALUATE THE INTEGRITY AND
+15 SECURITY COMPLIANCE OF PHYSICAL TECHNOLOGY COMPONENTS.
+16 3. VENDOR-CAPABILITY VERIFICATION TO CONFIRM THAT A VENDOR THAT
+17 CONTRACTS WITH THE GOVERNMENT AGENCY IS ABLE TO MEET A CONTRACT'S
+18 TECHNICAL OBLIGATIONS AND CYBERSECURITY STANDARDS.
+19 C. BEFORE THE GOVERNMENT AGENCY MAKES A PROCUREMENT DETERMINATION
+20 TO PURCHASE A TECHNOLOGY PRODUCT, THE CYBERSECURITY TEAM MAY CONDUCT AN
+21 AUDIT, SECURITY REVIEW AND COMPLIANCE VERIFICATION FOR THE GOVERNMENT
+22 AGENCY. THE GOVERNMENT AGENCY MAY HAVE THE CYBERSECURITY TEAM CONDUCT AN
+23 AUDIT TO ASSESS THE COST FOR THE ENTITY TO PURCHASE AND USE A DATA
+24 ENCRYPTION SYSTEM ON ALL OF THE ENTITY'S INFORMATION TECHNOLOGY SYSTEMS.
+25 D. THE RESULTS OF THE AUDIT SHALL BE MADE AVAILABLE TO THE PUBLIC
+26 ON THE DEPARTMENT'S WEBSITE WITHIN FORTY-EIGHT HOURS AFTER THE AUDIT'S
+27 COMPLETION.>>
+
+Senate Amendments to H.B. 2736
+1 <<Section 1. Section 26-183, Arizona Revised Statutes, is amended
+2 to read:
+3 26-183. National guard cyberattack prevention, response and
+4 support activities; national guard cyber response
+5 revolving fund; purpose; exemption
+6 A. The national guard of this state may engage in [cyber-attack]
+7 [CYBERATTACK] prevention, response and support activities for this state
+8 and political subdivisions of this state.
+9 B. The national guard of this state may enter into mutual aid
+10 agreements pertaining to cyber response and protection activities with
+11 state agencies and political subdivisions of this state as authorized by
+12 section 26-309.
+13 C. The national guard cyber response revolving fund is established
+14 consisting of monies appropriated by the legislature and monies received
+15 as reimbursement for costs incurred by this state while rendering aid
+16 pursuant to subsection A of this section. The department of emergency and
+17 military affairs shall administer the fund. Monies in the fund are
+18 continuously appropriated and are exempt from the provisions of section
+19 35-190 relating to lapsing of appropriations.
+20 D. Monies in the fund shall be used for the costs incurred by this
+21 state while assisting agencies and political subdivisions of this state,
+22 or as directed by the governor, with cyber support activities pursuant to
+23 subsection A of this section.
+24 [E. SUBJECT TO AVAILABLE MONIES, CYBERATTACK PREVENTION, RESPONSE
+25 AND SUPPORT ACTIVITIES MAY INCLUDE CONDUCTING AN ASSESSMENT OF A
+26 TECHNOLOGICAL PRODUCT THAT IS OR MAY BE PURCHASED BY THIS STATE OR A
+27 POLITICAL SUBDIVISION OF THIS STATE. THE ASSESSMENT MAY INCLUDE ANY OF
+28 THE FOLLOWING:
+29 1. PENETRATION TESTING TO IDENTIFY VULNERABILITIES AND ASSESS THE
+30 ROBUSTNESS OF CYBERSECURITY DEFENSES.
+31 2. HARDWARE NONDESTRUCTIVE TESTING TO EVALUATE THE INTEGRITY AND
+32 SECURITY COMPLIANCE OF PHYSICAL SECURITY COMPONENTS.
+33 3. VENDOR-CAPABILITY VERIFICATION TO CONFIRM THAT A VENDOR THAT
+34 CONTRACTS WITH THIS STATE OR A POLITICAL SUBDIVISION OF THIS STATE IS ABLE
+35 TO MEET A CONTRACT'S TECHNICAL OBLIGATIONS AND CYBERSECURITY STANDARDS.
+36 F. THE ADJUTANT GENERAL'S ANNUAL REPORT THAT IS SUBMITTED TO THE
+37 GOVERNOR, THE PRESIDENT OF THE SENATE AND THE SPEAKER OF THE HOUSE OF
+38 REPRESENTATIVES PURSUANT TO SECTION 26-102 SHALL INCLUDE A GENERALIZED
+39 REPORT ON THE CYBERATTACK PREVENTION, RESPONSE AND SUPPORT ACTIVITIES
+40 PERFORMED BY THE NATIONAL GUARD OF THIS STATE.]>>
+41 Sec. 2. Data encryption and cybersecurity study;
+42 implementation and system requirements; audit and
+43 testing; reports; delayed repeal
+44 A. The Arizona department of homeland security shall implement a
+45 seven-year data encryption and cybersecurity study that is designed to
+46 protect information technology data against unauthorized access through
+47 the use of a software and hardware solution and to upgrade the
+- 2 -
+
+Senate Amendments to H.B. 2736
+1 cybersecurity infrastructure of information technology systems in this
+2 state.
+3 B. In fiscal year 2025-2026, if monies are appropriated for this
+4 study, the Arizona department of homeland security shall create a plan,
+5 choose a vendor and begin the seven-year study. The study shall be
+6 implemented by the following entities in the following fiscal years:
+7 1. In fiscal year 2026-2027, the assessing entity shall perform a
+8 study of the cybersecurity needs of the secretary of state's office and
+9 prepare a report with proposed solutions, cost estimates, and model
+10 implementing legislation, for review by the president of the senate, the
+11 speaker of the house of representatives and the house of representatives
+12 and senate committees with jurisdiction over elections.
+13 2. In fiscal year 2027-2028, the assessing entity shall perform a
+14 study of the cybersecurity needs of the department of revenue and prepare
+15 a report with proposed solutions, cost estimates, and model implementing
+16 legislation, for review by the president of the senate, the speaker of the
+17 house of representatives and the house of representatives and senate
+18 committees with jurisdiction over taxation.
+19 3. In fiscal year 2028-2029, the assessing entity shall perform a
+20 study of the cybersecurity needs of the department of administration and
+21 prepare a report with proposed solutions, cost estimates, and model
+22 implementing legislation, for review by the president of the senate, the
+23 speaker of the house of representatives and the house of representatives
+24 and senate committees with jurisdiction over state government.
+25 4. In fiscal year 2029-2030, the assessing entity shall perform a
+26 study of the cybersecurity needs of the legislature and prepare a report
+27 with proposed solutions, cost estimates, and model implementing
+28 legislation, for review by the president of the senate and the speaker of
+29 the house of representatives.
+30 C. Any proposed data encryption system must meet all of the
+31 following criteria:
+32 1. Have source code that is only accessible for review and audit by
+33 the auditor general.
+34 2. Be owned by this state.
+35 3. Be created and maintained by a company located in the United
+36 States that is only owned by United States citizens and has no foreign
+37 owners or investors.
+38 4. Have a shareable code for transparency and audit purposes that
+39 is accessible for review and audit by the auditor general.
+40 5. Have a key-connected password system that is quantum encryption
+41 proof or future proof to other encryption breaking methodologies.
+42 6. Be encryption agnostic. For the purposes of this paragraph,
+43 "encryption agnostic" means the system can use any encryption as long as
+44 the encryption can follow key-connected passwords.
+45 7. Be able to reset, including password resets, without having to
+46 go to a third party for key resetting.
+47 8. Have an audit trail for any key reset.
+- 3 -
+
+Senate Amendments to H.B. 2736
+1 9. Have a master key that can be exchanged or recreated on demand
+2 with a signed and encrypted audit trail for all changes.
+3 10. Allow each key package to contain a signed and encrypted audit
+4 trail.
+5 11. Use technology that is protected by a unique United States
+6 patent.
+7 12. Have United States department of defense-level security that is
+8 evidenced by penetration testing. For the purposes of this paragraph,
+9 "penetration testing" means a simulated [cyber attack] [cyberattack] that
+10 is authorized to evaluate the security of the system.
+11 13. Be purchased from a vendor that:
+12 (a) Collaborates with the state agency that is implementing the
+13 encryption system to ensure seamless integration and compliance with all
+14 state and federal cybersecurity standards.
+15 (b) Provides a United States-sourced encryption system.
+16 (c) Is located and managed in the United States by United States
+17 citizens and that does not have any foreign owners or investors.
+18 (d) Possesses a unique United States patent for the encryption
+19 system.
+20 D. The auditor general may audit the encryption system at each
+21 stage of the implementation and operation of the data encryption system.
+22 After the implementation of the data encryption system is complete, the
+23 auditor general shall conduct an annual audit for seven years beginning in
+24 fiscal year 2026-2027 to ensure ongoing compliance with security standards
+25 and to identify potential security vulnerabilities with the data
+26 encryption system.
+27 E. The Arizona department of homeland security shall submit to the
+28 legislature an annual report beginning in fiscal year 2026-2027 and
+29 continuing for five additional fiscal years. The report must include the
+30 status of the data encryption system implementation, the results of any
+31 security assessments that were completed and whether any implementation or
+32 operation issues were encountered in the previous year. In fiscal year
+33 2031-2032, the Arizona department of homeland security shall submit a
+34 final report to the legislature that summarizes the overall effectiveness
+35 and security of the data encryption system.
+36 F. This section is repealed from and after June 30, 2034.
+37 Enroll and engross to conform
+38 Amend title to conform
+KEVIN PAYNE
+2736PAYNE.docx
+03/21/2025
+12:01 PM
+C: SP
+- 4 -

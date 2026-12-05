@@ -1,0 +1,1006 @@
+Title: 
+Official Title: 
+Source: versions - SENATE - Natural Resources
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+Fifty-seventh Legislature Natural Resources
+First Regular Session H.B. 2104
+COMMITTEE ON NATURAL RESOURCES
+SENATE AMENDMENTS TO H.B. 2104
+(Reference to House engrossed bill)
+Amendment instruction key:
+[GREEN UNDERLINING IN BRACKETS] indicates text added to statute or
+previously enacted session law.
+[Green underlining in brackets] indicates text added to new session law
+or text restoring existing law.
+[GREEN STRIKEOUT IN BRACKETS] indicates new text removed from statute
+or previously enacted session law.
+[Green strikeout in brackets] indicates text removed from existing statute,
+previously enacted session law or new session law.
+<<Green carets>> indicate a section added to the bill.
+<<Green strikeout in carets>> indicates a section removed from the bill.
+1 The bill as proposed to be amended is reprinted as follows:
+2 Section 1. Section 49-542, Arizona Revised Statutes, as amended by
+3 Laws 2021, chapter 27, section 2, and chapter 116, section 1, is amended
+4 to read:
+5 49-542. Emissions inspection program; powers and duties of
+6 director; administration; periodic inspection;
+7 minimum standards and rules; exceptions; definition
+8 A. The director shall administer a comprehensive annual or biennial
+9 emissions inspection program that shall require the inspection of vehicles
+10 in this state pursuant to this article and applicable administrative
+11 rules. Such inspection is required for vehicles that are registered in
+12 area A and area B, for those vehicles owned by a person who is subject to
+13 section 15-1444 or 15-1627 and for those vehicles registered outside of
+14 area A or area B but used to commute to the driver's principal place of
+15 employment located within area A or area B. Inspection in other counties
+16 of the state shall commence on the director's approval of an application
+17 by a county board of supervisors for participation in such inspection
+18 program. In all counties with a population of three hundred fifty
+19 thousand or fewer persons, except for the portion of counties that contain
+20 any portion of area A, the director shall as conditions dictate provide
+21 for testing to determine the effect of vehicle-related pollution on
+22 ambient air quality in all communities with a metropolitan area population
+23 of twenty thousand persons or more. If such testing detects the violation
+24 of state ambient air quality standards by vehicle-related pollution, the
+25 director shall forward a full report of such violation to the president of
+26 the senate, the speaker of the house of representatives and the governor.
+27 B. The state's annual or biennial emissions inspection program
+28 shall provide for vehicle inspections at official emissions inspection
+29 stations or at fleet emissions inspection stations or may provide for
+30 remote vehicle inspection. Each official inspection station in area A
+31 shall employ at least one technical assistant who is available during the
+32 station's hours of operation to provide assistance for persons who fail
+
+Senate Amendments to H.B. 2104
+1 the emissions test. An official or fleet emissions inspection station
+2 permit shall not be sold, assigned, transferred, conveyed or removed to
+3 another location except on such terms and conditions as the director may
+4 prescribe. The director shall establish a pilot program to provide for
+5 remote vehicle inspections in area A and area B. The director shall
+6 operate the pilot program for at least three consecutive years and shall
+7 complete the pilot program before July 1, 2025. On completion of the
+8 pilot program, the director shall submit to the joint legislative budget
+9 committee and the office of the governor a report summarizing the results
+10 of the pilot program. The director shall submit the report before the
+11 department implements any full scale remote vehicle inspection program and
+12 shall include in the report a summary of the data collected during the
+13 pilot program and a certification by the director that, based on the data
+14 collected during the pilot program, a full scale implementation of a
+15 remote vehicle inspection program will increase the efficiency and reduce
+16 the costs of the vehicle emissions inspection program.
+17 C. Vehicles required to be inspected and registered in this state,
+18 except those provided for in section 49-546, shall be inspected, for the
+19 purpose of complying with the registration requirement pursuant to
+20 subsection D of this section, in accordance with the provisions of this
+21 article not more than ninety days before each registration expiration
+22 date. A vehicle may be submitted voluntarily for inspection more than
+23 ninety days before the registration expiration date on payment of the
+24 prescribed inspection fee. That voluntary inspection may be considered as
+25 compliance with the registration requirement pursuant to subsection D of
+26 this section only on conditions prescribed by the director.
+27 D. A vehicle shall not be registered until such vehicle has passed
+28 the emissions inspection and the tampering inspection prescribed in
+29 subsection G of this section or has been issued a certificate of waiver.
+30 A certificate of waiver shall only be issued one time to a vehicle after
+31 January 1, 1997. If any vehicle to be registered is being sold by a
+32 dealer licensed to sell motor vehicles pursuant to title 28, the cost of
+33 any inspection and any repairs necessary to pass the inspection shall be
+34 borne by the dealer. A dealer who is licensed to sell motor vehicles
+35 pursuant to title 28 and whose place of business is located in area A or
+36 area B shall not deliver any vehicle to the retail purchaser until the
+37 vehicle passes any inspection required by this article, except if the
+38 vehicle is a collectible vehicle and the retail purchaser obtains
+39 collectible vehicle or classic automobile insurance coverage as prescribed
+40 in subsection Z of this section before delivery or the vehicle is
+41 otherwise exempt under subsection J of this section.
+42 E. On the registration of a vehicle that has complied with the
+43 minimum emissions standards pursuant to this section or is otherwise
+44 exempt under this section, the registering officer shall issue an air
+45 quality compliance sticker to the registered owner that shall be placed on
+46 the vehicle as prescribed by rule adopted by the department of
+47 transportation or issue a modified year validating tab as prescribed by
+48 rule adopted by the department of transportation. Those persons who
+- 2 -
+
+Senate Amendments to H.B. 2104
+1 reside outside of area A or area B but who elect to test their vehicle or
+2 are required to test their vehicle pursuant to this section and who comply
+3 with the minimum emissions standards pursuant to this section or are
+4 otherwise exempt under this section shall remit a compliance form, as
+5 prescribed by the department of transportation, and proof of compliance
+6 issued at an official emissions inspection station to the department of
+7 transportation along with the appropriate fees. The department of
+8 transportation shall then issue the person an air quality compliance
+9 sticker that shall be placed on the vehicle as prescribed by rule adopted
+10 by the department of transportation. The registering officer or the
+11 department of transportation shall collect an air quality compliance fee
+12 of $.25. The registering officer or the department of transportation
+13 shall deposit, pursuant to sections 35-146 and 35-147, the air quality
+14 compliance fee in the state highway fund established by section 28-6991.
+15 The department of transportation shall deposit, pursuant to sections
+16 35-146 and 35-147, any emissions inspection fee in the emissions
+17 inspection fund. The provisions of this subsection do not apply to those
+18 vehicles registered pursuant to title 28, chapter 7, article 7 or 8, the
+19 sale of vehicles between motor vehicle dealers or vehicles leased to a
+20 person residing outside of area A or area B by a leasing company whose
+21 place of business is in area A or area B.
+22 F. The director shall adopt minimum emissions standards pursuant to
+23 section 49-447 with which the various classes of vehicles shall be
+24 required to comply as follows:
+25 1. For the purpose of determining compliance with minimum emissions
+26 standards in area B:
+27 (a) A motor vehicle manufactured in or before the 1980 model year,
+28 other than a diesel powered vehicle, shall be required to take and pass
+29 the curb idle test. A diesel powered vehicle is subject to only a loaded
+30 test. The conditioning mode, at the option of the vehicle owner or
+31 owner's agent, shall be administered only after the vehicle has failed the
+32 curb idle test. On completion of such conditioning mode, a vehicle that
+33 has failed the curb idle test may be retested in the curb idle test. If
+34 the vehicle passes such retest, it is deemed in compliance with minimum
+35 emissions standards unless the vehicle fails the tampering inspection
+36 pursuant to subsection G of this section.
+37 (b) A motor vehicle manufactured in or after the 1981 model year,
+38 other than a diesel powered vehicle, shall be required to take and pass
+39 the curb idle test and the loaded test or an onboard diagnostic check as
+40 may be required pursuant to title II of the clean air act.
+41 2. For the purposes of determining compliance with minimum
+42 emissions standards and functional tests in area A:
+43 (a) Motor vehicles manufactured in or after model year 1981 with a
+44 gross vehicle weight rating of eighty-five hundred pounds or less, other
+45 than diesel powered vehicles, shall be required to take and pass a
+46 transient loaded emissions test or an onboard diagnostic check as may be
+47 required pursuant to title II of the clean air act.
+- 3 -
+
+Senate Amendments to H.B. 2104
+1 (b) Motor vehicles other than those prescribed by subdivision (a)
+2 of this paragraph and other than diesel powered vehicles shall be required
+3 to take and pass a steady state loaded test and a curb idle emissions
+4 test.
+5 (c) A diesel powered motor vehicle applying for registration in
+6 area A shall be required to take and pass an annual emissions test
+7 conducted at an official emissions inspection station or a fleet emissions
+8 inspection station as follows:
+9 (i) A loaded, transient or any other form of test as provided for
+10 in rules adopted by the director for vehicles with a gross vehicle weight
+11 rating of eight thousand five hundred pounds or less.
+12 (ii) A test that conforms with the society for automotive engineers
+13 standard J1667 for vehicles with a gross vehicle weight rating of more
+14 than eight thousand five hundred pounds.
+15 (d) Motor vehicles by specific class or model year shall be
+16 required to take and pass any of the following tests:
+17 (i) An evaporative system purge test.
+18 (ii) An evaporative system integrity test.
+19 (e) An onboard diagnostic check may be required pursuant to title
+20 II of the clean air act.
+21 3. Any constant four-wheel drive vehicle shall be required to take
+22 and pass a curb idle emissions test or an onboard diagnostic check as
+23 required pursuant to title II of the clean air act.
+24 4. Fleet operators in area B must comply with this section, except
+25 that used vehicles sold by a motor vehicle dealer who is a fleet operator
+26 and who has been issued a permit under section 49-546 shall be tested as
+27 follows:
+28 (a) A motor vehicle manufactured in or before the 1980 model year
+29 shall take and pass only the curb idle test, except that a diesel powered
+30 vehicle is subject to only a loaded test.
+31 (b) A motor vehicle manufactured in or after the 1981 model year
+32 shall take and pass the curb idle test and a twenty-five hundred
+33 revolutions per minute unloaded test.
+34 5. Vehicles owned or operated by the United States, this state or a
+35 political subdivision of this state shall comply with this subsection
+36 without regard to whether those vehicles are required to be registered in
+37 this state, except that alternative fuel vehicles of a school district
+38 that is located in area A shall be required to take and pass the curb idle
+39 test and the loaded test.
+40 6. Fleet operators in area A shall comply with this section, except
+41 that used vehicles sold by a motor vehicle dealer who is a fleet operator
+42 and who has been issued a permit pursuant to section 49-546 for the
+43 purposes of determining compliance with minimum emission standards in area
+44 A shall be tested as follows:
+45 (a) A motor vehicle manufactured in or before the 1980 model year
+46 shall take and pass the curb idle test, except that a diesel powered
+47 vehicle is subject to only a loaded test.
+- 4 -
+
+Senate Amendments to H.B. 2104
+1 (b) A motor vehicle manufactured in or after the 1981 model year
+2 shall take and pass the curb idle test and a two thousand five hundred
+3 revolutions per minute unloaded test.
+4 7. Except for any registered owner or lessee of a fleet of less
+5 than twenty-five vehicles, a diesel powered motor vehicle with a gross
+6 vehicle weight of more than twenty-six thousand pounds and for which gross
+7 weight fees are paid pursuant to title 28, chapter 15, article 2 in area A
+8 shall not be allowed to operate in area A unless it was manufactured in or
+9 after the 1988 model year or is powered by an engine that is certified to
+10 meet or surpass emissions standards contained in 40 Code of Federal
+11 Regulations section 86.088-11 in effect on July 1, 1995. This paragraph
+12 does not apply to vehicles that are registered pursuant to title 28,
+13 chapter 7, article 7 or 8.
+14 8. For any registered owner or lessee of a fleet of less than
+15 twenty-five vehicles, a diesel powered motor vehicle with a gross vehicle
+16 weight of more than twenty-six thousand pounds and for which gross weight
+17 fees are paid pursuant to title 28, chapter 15, article 2 in area A shall
+18 not be allowed to operate in area A unless it was manufactured in or after
+19 the 1988 model year or is powered by an engine that is certified to meet
+20 or surpass emissions standards contained in 40 Code of Federal Regulations
+21 section 86.088-11 in effect on July 1, 1995. This paragraph does not
+22 apply to vehicles that are registered pursuant to title 28, chapter 7,
+23 article 7 or 8.
+24 G. In addition to an emissions inspection, a vehicle is subject to
+25 a tampering inspection as prescribed by rules adopted by the director if
+26 the vehicle was manufactured after the 1974 model year.
+27 H. Vehicles required to be inspected shall undergo a functional
+28 test of the gas cap to determine if the cap holds pressure within limits
+29 prescribed by the director, except for any vehicle that is subject to an
+30 evaporative system integrity test.
+31 I. Motor vehicles failing the initial or subsequent test are not
+32 subject to a penalty fee for late registration renewal if the original
+33 testing was accomplished before the expiration date and if the
+34 registration renewal is received by the motor vehicle division or the
+35 county assessor within thirty days after the original test.
+36 J. The director may adopt rules for purposes of implementation,
+37 administration, regulation and enforcement of the provisions of this
+38 article including:
+39 1. The submission of records relating to the emissions inspection
+40 of vehicles inspected by another jurisdiction in accordance with another
+41 inspection law and the acceptance of such inspection for compliance with
+42 the provisions of this article.
+43 2. The exemption from inspection of:
+44 (a) Except as otherwise provided in this subdivision, a motor
+45 vehicle manufactured in or before the 1966 model year. If the United
+46 States environmental protection agency issues a vehicle emissions testing
+47 exemption for motor vehicles manufactured in or before the 1974 model year
+48 for purposes of the state implementation or maintenance plan for air
+- 5 -
+
+Senate Amendments to H.B. 2104
+1 quality, a motor vehicle manufactured in or before the 1974 model year is
+2 exempt from inspection.
+3 (b) New vehicles originally registered at the time of initial
+4 retail sale and titling in this state pursuant to section 28-2153 or
+5 28-2154.
+6 (c) Vehicles registered pursuant to title 28, chapter 7, article 7
+7 or 8.
+8 (d) New vehicles before the sixth registration year after initial
+9 purchase or lease.
+10 (e) Vehicles that are outside of this state at the time of
+11 registration, except the director by rule may require testing of those
+12 vehicles within a reasonable period of time after those vehicles return to
+13 this state.
+14 (f) Golf carts.
+15 (g) Electrically-powered vehicles.
+16 (h) Vehicles with an engine displacement of less than ninety cubic
+17 centimeters.
+18 (i) The sale of vehicles between motor vehicle dealers.
+19 (j) Vehicles leased to a person residing outside of area A or area
+20 B by a leasing company whose place of business is in area A or area B.
+21 (k) Collectible vehicles.
+22 (l) Motorcycles.
+23 3. Compiling and maintaining records of emissions test results
+24 after servicing.
+25 4. A procedure that allows the vehicle service and repair industry
+26 to compare the calibration accuracy of its emissions testing equipment
+27 with the department's calibration standards.
+28 5. Training requirements for automotive repair personnel using
+29 emissions measuring equipment whose calibration accuracy has been compared
+30 with the department's calibration standards.
+31 6. Any other rule that may be required to accomplish the provisions
+32 of this article.
+33 K. The director, after consultation with automobile manufacturers
+34 and the vehicle service and repair industry, shall establish by rule a
+35 definition of "vehicle maintenance and repairs" for motor vehicles subject
+36 to inspection under this article. The definition shall specify repair
+37 procedures that, when implemented, will reduce vehicle emissions.
+38 L. The director shall adopt rules that specify that the estimated
+39 retail cost of all recommended maintenance and repairs shall not exceed
+40 the amounts prescribed in this subsection, except that if a vehicle fails
+41 a tampering inspection there is no limit on the cost of recommended
+42 maintenance and repairs. The director shall issue a certificate of waiver
+43 for a vehicle if the director has determined that all recommended
+44 maintenance and repairs have been performed and that the vehicle has
+45 failed any reinspection that may be required by rule. If the director has
+46 determined that the vehicle is in compliance with minimum emissions
+47 standards or that all recommended maintenance and repairs for compliance
+48 with minimum emissions standards have been performed, but that tampering
+- 6 -
+
+Senate Amendments to H.B. 2104
+1 discovered at a tampering inspection has not been repaired, the director
+2 may issue a certificate of waiver if the owner of the vehicle provides to
+3 the director a written statement from an automobile parts or repair
+4 business that an emissions control device that is necessary to repair the
+5 tampering is not available and cannot be obtained from any usual source of
+6 supply before the vehicle's current registration expires. Rules adopted by
+7 the director for the purpose of establishing the estimated retail cost of
+8 all recommended maintenance and repairs pursuant to this subsection shall
+9 specify that:
+10 1. In area A the cost shall not exceed:
+11 (a) $500 for a diesel powered vehicle with a gross weight in excess
+12 of twenty-six thousand pounds.
+13 (b) $500 for a diesel powered vehicle with tandem axles.
+14 (c) For a vehicle other than a diesel powered vehicle with a gross
+15 weight in excess of twenty-six thousand pounds and other than a diesel
+16 powered vehicle with tandem axles:
+17 (i) $200 for such a vehicle manufactured in or before the 1974
+18 model year.
+19 (ii) $300 for such a vehicle manufactured in the 1975 through 1979
+20 model years.
+21 (iii) $450 for such a vehicle manufactured in or after the 1980
+22 model year.
+23 2. In area B the cost shall not exceed:
+24 (a) $300 for a diesel powered vehicle with a gross weight in excess
+25 of twenty-six thousand pounds.
+26 (b) $300 for a diesel powered vehicle with tandem axles.
+27 3. For a vehicle other than a diesel powered vehicle with a gross
+28 weight in excess of twenty-six thousand pounds and other than a diesel
+29 powered vehicle with tandem axles:
+30 (a) $50 for such a vehicle manufactured in or before the 1974 model
+31 year.
+32 (b) $200 for such a vehicle manufactured in the 1975 through 1979
+33 model years.
+34 (c) $300 for such a vehicle manufactured in or after the 1980 model
+35 year.
+36 M. Each person whose vehicle has failed an emissions inspection
+37 shall be provided a list of those general recommended repair and
+38 maintenance procedures for vehicles that are designed to reduce vehicle
+39 emissions levels.
+40 N. Notwithstanding any other provisions of this article, the
+41 director may adopt rules allowing exemptions from the requirement that all
+42 vehicles must meet the minimum standards for registration.
+43 O. The director of environmental quality shall establish, in
+44 cooperation with the assistant director for the motor vehicle division of
+45 the department of transportation:
+46 1. An adequate method for identifying bona fide residents residing
+47 outside of area A or area B to ensure that such residents are exempt from
+- 7 -
+
+Senate Amendments to H.B. 2104
+1 compliance with the inspection program established by this article and
+2 rules adopted under this article.
+3 2. A written notice that shall accompany the vehicle registration
+4 application forms that are sent to vehicle owners pursuant to section
+5 28-2151 and that shall accompany or be included as part of the vehicle
+6 emissions test results that are provided to vehicle owners at the time of
+7 the vehicle emissions test. This written notice shall describe at least
+8 the following:
+9 (a) The restriction of the waiver program to one time per vehicle
+10 and a brief description of the implications of this limit.
+11 (b) The availability and a brief description of the VOLUNTARY
+12 vehicle repair and retrofit program established pursuant to section
+13 49-558.02.
+14 (c) Notice that many vehicles carry extended warranties for vehicle
+15 emissions systems, and those warranties are described in the vehicle's
+16 owner's manual or other literature.
+17 P. Notwithstanding any other law, if area A or area B is
+18 reclassified as an attainment area, emissions testing conducted pursuant
+19 to this article shall continue for vehicles registered inside that
+20 reclassified area, vehicles owned by a person who is subject to section
+21 15-1444 or 15-1627 and vehicles registered outside of that reclassified
+22 area but used to commute to the driver's principal place of employment
+23 located within that reclassified area.
+24 Q. A fleet operator who is issued a permit pursuant to section
+25 49-546 may electronically transmit emissions inspection data to the
+26 department of transportation pursuant to rules adopted by the director of
+27 the department of transportation in consultation with the director of
+28 environmental quality.
+29 R. The director shall prohibit a certificate of waiver pursuant to
+30 subsection L of this section for any vehicle that has failed inspection in
+31 area A or area B due to the catalytic converter system.
+32 S. The director shall establish provisions for rapid testing of
+33 certain vehicles and to allow fleet operators, singly or in combination,
+34 to contract directly for vehicle emissions testing.
+35 T. Each vehicle emissions inspection station in area A shall have a
+36 sign posted to be visible to persons who are having their vehicles tested.
+37 This sign shall state that enhanced testing procedures are a direct result
+38 of federal law.
+39 U. The initial adoption of rules pursuant to this section shall be
+40 deemed emergency rules pursuant to section 41-1026.
+41 V. The director of environmental quality and the director of the
+42 department of transportation shall implement a system to exchange
+43 information relating to the waiver program, including information relating
+44 to vehicle emissions test results and vehicle registration information.
+45 W. Any person who sells a vehicle that has been issued a
+46 certificate of waiver pursuant to this section after January 1, 1997 and
+47 who knows that a certificate of waiver has been issued after January 1,
+- 8 -
+
+Senate Amendments to H.B. 2104
+1 1997 for that vehicle shall disclose to the buyer before completion of the
+2 sale that a certificate of waiver has been issued for that vehicle.
+3 X. Vehicles that fail the emissions test at emission levels higher
+4 than twice the standard established for that vehicle class by the
+5 department pursuant to section 49-447 are not eligible for a certificate
+6 of waiver pursuant to this section unless the vehicle is repaired
+7 sufficiently to achieve an emissions level below twice the standard for
+8 that class of vehicle.
+9 Y. If an insurer notifies the department of transportation of the
+10 cancellation or nonrenewal of collectible vehicle or classic automobile
+11 insurance coverage for a collectible vehicle, the department of
+12 transportation shall cancel the registration of the vehicle and the
+13 vehicle's exemption from emissions testing pursuant to this section unless
+14 evidence of coverage is presented to the department of transportation
+15 within sixty days.
+16 Z. For the purposes of this section, "collectible vehicle" means a
+17 vehicle that complies with both of the following:
+18 1. Either:
+19 (a) Bears a model year date of original manufacture that is at
+20 least fifteen years old.
+21 (b) Is of unique or rare design, of limited production and an
+22 object of curiosity.
+23 2. Meets both of the following criteria:
+24 (a) Is maintained primarily for use in car club activities,
+25 exhibitions, parades or other functions of public interest or for a
+26 private collection and is used only infrequently for other purposes.
+27 (b) Has a collectible vehicle or classic automobile insurance
+28 coverage that restricts the collectible vehicle mileage or use, or both,
+29 and requires the owner to have another vehicle for personal use.
+30 Sec. 2. Section 49-542, Arizona Revised Statutes, as amended by
+31 Laws 2024, chapter 150, section 6, is amended to read:
+32 49-542. Emissions inspection program; powers and duties of
+33 director; administration; periodic inspection;
+34 minimum standards and rules; exceptions; definition
+35 A. The director shall administer a comprehensive annual or biennial
+36 emissions inspection program that shall require the inspection of vehicles
+37 in this state pursuant to this article and applicable administrative
+38 rules. Such inspection is required for vehicles that are registered in
+39 area A and area B, for those vehicles owned by a person who is subject to
+40 section 15-1444 or 15-1627 and for those vehicles registered outside of
+41 area A or area B but used to commute to the driver's principal place of
+42 employment located within area A or area B. Inspection in other counties
+43 of this state shall commence on the director's approval of an application
+44 by a county board of supervisors for participation in such inspection
+45 program. In all counties with a population of three hundred fifty
+46 thousand or fewer persons, except for the portion of counties that contain
+47 any portion of area A, the director shall as conditions dictate provide
+48 for testing to determine the effect of vehicle-related pollution on
+- 9 -
+
+Senate Amendments to H.B. 2104
+1 ambient air quality in all communities with a metropolitan area population
+2 of twenty thousand persons or more. If such testing detects the violation
+3 of state ambient air quality standards by vehicle-related pollution, the
+4 director shall forward a full report of such violation to the president of
+5 the senate, the speaker of the house of representatives and the governor.
+6 B. The state's annual or biennial emissions inspection program
+7 shall provide for vehicle inspections at official emissions inspection
+8 stations or at fleet emissions inspection stations or may provide for
+9 remote vehicle inspection. Each official inspection station in area A
+10 shall employ at least one technical assistant who is available during the
+11 station's hours of operation to provide assistance for persons who fail
+12 the emissions test. An official or fleet emissions inspection station
+13 permit shall not be sold, assigned, transferred, conveyed or removed to
+14 another location except on such terms and conditions as the director may
+15 prescribe. The director shall establish a pilot program to provide for
+16 remote vehicle inspections in area A and area B. The director shall
+17 operate the pilot program for at least three consecutive years and shall
+18 complete the pilot program before July 1, 2025. On completion of the
+19 pilot program, the director shall submit to the joint legislative budget
+20 committee and the office of the governor a report summarizing the results
+21 of the pilot program. The director shall submit the report before the
+22 department implements any full-scale remote vehicle inspection program and
+23 shall include in the report a summary of the data collected during the
+24 pilot program and a certification by the director that, based on the data
+25 collected during the pilot program, a full scale implementation of a
+26 remote vehicle inspection program will increase the efficiency and reduce
+27 the costs of the vehicle emissions inspection program.
+28 C. Vehicles required to be inspected and registered in this state,
+29 except those provided for in section 49-546, shall be inspected, for the
+30 purpose of complying with the registration requirement pursuant to
+31 subsection D of this section, in accordance with this article not more
+32 than ninety days before each registration expiration date. A vehicle may
+33 be submitted voluntarily for inspection more than ninety days before the
+34 registration expiration date on payment of the prescribed inspection fee.
+35 That voluntary inspection may be considered as compliance with the
+36 registration requirement pursuant to subsection D of this section only on
+37 conditions prescribed by the director.
+38 D. A vehicle shall not be registered until such vehicle has passed
+39 the emissions inspection and the tampering inspection prescribed in
+40 subsection G of this section or has been issued a certificate of waiver.
+41 A certificate of waiver shall only be issued one time to a vehicle after
+42 January 1, 1997. If any vehicle to be registered is being sold by a
+43 dealer licensed to sell motor vehicles pursuant to title 28, the cost of
+44 any inspection and any repairs necessary to pass the inspection shall be
+45 borne by the dealer. A dealer who is licensed to sell motor vehicles
+46 pursuant to title 28 and whose place of business is located in area A or
+47 area B shall not deliver any vehicle to the retail purchaser until the
+48 vehicle passes any inspection required by this article, except if the
+- 10 -
+
+Senate Amendments to H.B. 2104
+1 vehicle is a collectible vehicle and the retail purchaser obtains
+2 collectible vehicle or classic automobile insurance coverage as prescribed
+3 in subsection Z of this section before delivery or the vehicle is
+4 otherwise exempt under subsection J of this section.
+5 E. On the registration of a vehicle that has complied with the
+6 minimum emissions standards pursuant to this section or is otherwise
+7 exempt under this section, the registering officer shall issue an air
+8 quality compliance sticker to the registered owner that shall be placed on
+9 the vehicle as prescribed by rule adopted by the department of
+10 transportation or issue a modified year validating tab as prescribed by
+11 rule adopted by the department of transportation. Those persons who
+12 reside outside of area A or area B but who elect to test their vehicle or
+13 are required to test their vehicle pursuant to this section and who comply
+14 with the minimum emissions standards pursuant to this section or are
+15 otherwise exempt under this section shall remit a compliance form, as
+16 prescribed by the department of transportation, and proof of compliance
+17 issued at an official emissions inspection station to the department of
+18 transportation along with the appropriate fees. The department of
+19 transportation shall then issue the person an air quality compliance
+20 sticker that shall be placed on the vehicle as prescribed by rule adopted
+21 by the department of transportation. The registering officer or the
+22 department of transportation shall collect an air quality compliance fee
+23 of $.25. The registering officer or the department of transportation
+24 shall deposit, pursuant to sections 35-146 and 35-147, the air quality
+25 compliance fee in the state highway fund established by section 28-6991.
+26 The department of transportation shall deposit, pursuant to sections
+27 35-146 and 35-147, any emissions inspection fee in the emissions
+28 inspection fund. This subsection does not apply to those vehicles
+29 registered pursuant to title 28, chapter 7, article 7 or 8, the sale of
+30 vehicles between motor vehicle dealers or vehicles leased to a person
+31 residing outside of area A or area B by a leasing company whose place of
+32 business is in area A or area B.
+33 F. The director shall adopt minimum emissions standards pursuant to
+34 section 49-447 with which the various classes of vehicles shall be
+35 required to comply as follows:
+36 1. For the purpose of determining compliance with minimum emissions
+37 standards in area B for motor vehicles other than diesel powered vehicles
+38 or constant four-wheel drive vehicles:
+39 (a) A motor vehicle that is equipped with an onboard diagnostic
+40 system required by section 202(m) of the clean air act shall be required
+41 to take and pass an onboard diagnostic test or a steady state loaded test
+42 and curb idle test as approved by the director.
+43 (b) A motor vehicle with a model year of 1981 or later, other than
+44 a vehicle covered by subdivision (a) of this paragraph, shall be required
+45 to take and pass a steady state loaded test and curb idle test.
+46 (c) A motor vehicle, other than a vehicle covered by subdivision
+47 (a) or (b) of this paragraph, shall be required to take and pass a curb
+48 idle test.
+- 11 -
+
+Senate Amendments to H.B. 2104
+1 2. For the purposes of determining compliance with minimum
+2 emissions standards and functional tests in area A for motor vehicles
+3 other than diesel powered vehicles or constant four-wheel drive vehicles:
+4 (a) A motor vehicle that is equipped with an onboard diagnostic
+5 system required by section 202(m) of the clean air act shall be required
+6 to take and pass an onboard diagnostic test or a transient loaded test as
+7 approved by the director.
+8 (b) A motor vehicle with a model year of 1981 or later, with a
+9 gross vehicle weight rating of less than eight thousand five hundred one
+10 pounds, other than a vehicle covered by subdivision (a) of this paragraph,
+11 shall be required to take and pass a transient loaded test. A motor
+12 vehicle with a model year of 1981 or later, with a gross vehicle weight
+13 rating of more than eight thousand five hundred one pounds, other than a
+14 vehicle covered by subdivision (a) of this paragraph, shall be required to
+15 take and pass a steady state loaded test, a curb idle test or another test
+16 approved under the federal clean air act.
+17 (c) A motor vehicle, other than a vehicle covered by subdivision
+18 (a) or (b) of this paragraph, shall be required to take and pass a steady
+19 state loaded test and curb idle test.
+20 (d) Motor vehicles by specific class or model year shall be
+21 required to take and pass any of the following tests:
+22 (i) An evaporative system purge test.
+23 (ii) An evaporative system integrity test.
+24 3. For the purpose of determining compliance with minimum emissions
+25 standards in area A or area B for diesel powered motor vehicles:
+26 (a) A diesel powered motor vehicle that is equipped with an onboard
+27 diagnostic system required by section 202(m) of the clean air act shall be
+28 required to take and pass an onboard diagnostic test or an opacity test as
+29 approved by the director.
+30 (b) A diesel powered motor vehicle, other than a vehicle covered by
+31 subdivision (a) of this paragraph, shall be required to take and pass an
+32 emissions test as follows:
+33 (i) A loaded, transient or any other form of test as provided for
+34 in rules adopted by the director for vehicles with a gross vehicle weight
+35 rating of eight thousand five hundred pounds or less.
+36 (ii) A test that conforms with the society for automotive engineers
+37 standard J1667 for vehicles with a gross vehicle weight rating of more
+38 than eight thousand five hundred pounds.
+39 4. A constant four-wheel drive vehicle shall be required to take
+40 and pass a curb idle test or an onboard diagnostic test.
+41 5. Fleet operators must comply with this section, except that used
+42 vehicles, other than diesel powered vehicles, sold by a motor vehicle
+43 dealer who is a fleet operator and who has been issued a permit under
+44 section 49-546 shall be tested as follows:
+45 (a) A motor vehicle with a model year of 1980 or earlier shall take
+46 and pass a curb idle test.
+47 (b) A motor vehicle with a model year of 1981 or later, other than
+48 a vehicle that is equipped with an onboard diagnostic system that is
+- 12 -
+
+Senate Amendments to H.B. 2104
+1 required by section 202(m) of the clean air act, shall take and pass a
+2 curb idle test and a twenty-five hundred revolutions per minute unloaded
+3 test.
+4 6. Vehicles owned or operated by the United States, this state or a
+5 political subdivision of this state shall comply with this subsection
+6 without regard to whether those vehicles are required to be registered in
+7 this state, except that alternative fuel vehicles of a school district
+8 that is located in area A, other than vehicles equipped with an onboard
+9 diagnostic system required by section 202(m) of the clean air act, shall
+10 be required to take and pass the curb idle test and the loaded test.
+11 7. A diesel powered motor vehicle with a gross vehicle weight of
+12 more than twenty-six thousand pounds and for which gross weight fees are
+13 paid pursuant to title 28, chapter 15, article 2 in area A shall not be
+14 allowed to operate in area A unless it was manufactured in or after the
+15 1988 model year or is powered by an engine that is certified to meet or
+16 surpass emissions standards contained in 40 Code of Federal Regulations
+17 section 86.088-11 in effect on July 1, 1995. This paragraph does not
+18 apply to vehicles that are registered pursuant to title 28, chapter 7,
+19 article 7 or 8.
+20 G. In addition to an emissions inspection, a vehicle is subject to
+21 a tampering inspection as prescribed by rules adopted by the director if
+22 the vehicle was manufactured after the 1974 model year.
+23 H. Vehicles required to be inspected shall undergo a functional
+24 test of the gas cap to determine if the cap holds pressure within limits
+25 prescribed by the director. This subsection does not apply to any diesel
+26 powered vehicle.
+27 I. Motor vehicles failing the initial or subsequent test are not
+28 subject to a penalty fee for late registration renewal if the original
+29 testing was accomplished before the expiration date and if the
+30 registration renewal is received by the motor vehicle division or the
+31 county assessor within thirty days after the original test.
+32 J. The director may adopt rules for purposes of implementation,
+33 administration, regulation and enforcement of this article including:
+34 1. The submission of records relating to the emissions inspection
+35 of vehicles inspected by another jurisdiction in accordance with another
+36 inspection law and the acceptance of such inspection for compliance with
+37 the provisions of this article.
+38 2. The exemption from inspection of:
+39 (a) Except as otherwise provided in this subdivision, a motor
+40 vehicle manufactured in or before the 1966 model year. If the United
+41 States environmental protection agency issues a vehicle emissions testing
+42 exemption for motor vehicles manufactured in or before the 1974 model year
+43 for purposes of the state implementation or maintenance plan for air
+44 quality, a motor vehicle manufactured in or before the 1974 model year is
+45 exempt from inspection.
+46 (b) New vehicles originally registered at the time of initial
+47 retail sale and titling in this state pursuant to section 28-2153 or
+48 28-2154.
+- 13 -
+
+Senate Amendments to H.B. 2104
+1 (c) Vehicles registered pursuant to title 28, chapter 7, article 7
+2 or 8.
+3 (d) New vehicles before the sixth registration year after initial
+4 purchase or lease.
+5 (e) Vehicles that are outside of this state at the time of
+6 registration, except the director by rule may require testing of those
+7 vehicles within a reasonable period of time after those vehicles return to
+8 this state.
+9 (f) Golf carts.
+10 (g) Electrically powered vehicles.
+11 (h) Vehicles with an engine displacement of less than ninety cubic
+12 centimeters.
+13 (i) The sale of vehicles between motor vehicle dealers.
+14 (j) Vehicles leased to a person residing outside of area A or area
+15 B by a leasing company whose place of business is in area A or area B.
+16 (k) Collectible vehicles.
+17 (l) Motorcycles.
+18 (m) Cranes and oversize vehicles that require permits pursuant to
+19 section 28-1103 or 28-1144.
+20 (n) Vehicles that are not in use and that are owned by residents of
+21 this state while on active military duty outside of this state.
+22 3. Compiling and maintaining records of emissions test results
+23 after servicing.
+24 4. A procedure that allows the vehicle service and repair industry
+25 to compare the calibration accuracy of its emissions testing equipment
+26 with the department's calibration standards.
+27 5. Training requirements for automotive repair personnel using
+28 emissions measuring equipment whose calibration accuracy has been compared
+29 with the department's calibration standards.
+30 6. Any other rule that may be required to accomplish this article.
+31 K. The director, after consultation with automobile manufacturers
+32 and the vehicle service and repair industry, shall establish by rule a
+33 definition of "vehicle maintenance and repairs" for motor vehicles subject
+34 to inspection under this article. The definition shall specify repair
+35 procedures that, when implemented, will reduce vehicle emissions.
+36 L. The director shall adopt rules that specify that the estimated
+37 retail cost of all recommended maintenance and repairs shall not exceed
+38 the amounts prescribed in this subsection, except that if a vehicle fails
+39 a tampering inspection there is no limit on the cost of recommended
+40 maintenance and repairs. The director shall issue a certificate of waiver
+41 for a vehicle if the director has determined that all recommended
+42 maintenance and repairs have been performed and that the vehicle has
+43 failed any reinspection that may be required by rule. If the director has
+44 determined that the vehicle is in compliance with minimum emissions
+45 standards or that all recommended maintenance and repairs for compliance
+46 with minimum emissions standards have been performed, but that tampering
+47 discovered at a tampering inspection has not been repaired, the director
+48 may issue a certificate of waiver if the owner of the vehicle provides to
+- 14 -
+
+Senate Amendments to H.B. 2104
+1 the director a written statement from an automobile parts or repair
+2 business that an emissions control device that is necessary to repair the
+3 tampering is not available and cannot be obtained from any usual source of
+4 supply before the vehicle's current registration expires. Rules adopted
+5 by the director for the purpose of establishing the estimated retail cost
+6 of all recommended maintenance and repairs pursuant to this subsection
+7 shall specify that:
+8 1. In area A the cost shall not exceed:
+9 (a) $500 for a diesel powered vehicle with a gross weight in excess
+10 of twenty-six thousand pounds.
+11 (b) $500 for a diesel powered vehicle with tandem axles.
+12 (c) For a vehicle other than a diesel powered vehicle with a gross
+13 weight in excess of twenty-six thousand pounds and other than a diesel
+14 powered vehicle with tandem axles:
+15 (i) $200 for such a vehicle manufactured in or before the 1974
+16 model year.
+17 (ii) $300 for such a vehicle manufactured in the 1975 through 1979
+18 model years.
+19 (iii) $450 for such a vehicle manufactured in or after the 1980
+20 model year.
+21 2. In area B the cost shall not exceed:
+22 (a) $300 for a diesel powered vehicle with a gross weight in excess
+23 of twenty-six thousand pounds.
+24 (b) $300 for a diesel powered vehicle with tandem axles.
+25 3. For a vehicle other than a diesel powered vehicle with a gross
+26 weight in excess of twenty-six thousand pounds and other than a diesel
+27 powered vehicle with tandem axles:
+28 (a) $50 for such a vehicle manufactured in or before the 1974 model
+29 year.
+30 (b) $200 for such a vehicle manufactured in the 1975 through 1979
+31 model years.
+32 (c) $300 for such a vehicle manufactured in or after the 1980 model
+33 year.
+34 M. Each person whose vehicle has failed an emissions inspection
+35 shall be provided a list of those general recommended repair and
+36 maintenance procedures for vehicles that are designed to reduce vehicle
+37 emissions levels.
+38 N. Notwithstanding any other provisions of this article, the
+39 director may adopt rules allowing exemptions from the requirement that all
+40 vehicles must meet the minimum standards for registration.
+41 O. The director of environmental quality shall establish, in
+42 cooperation with the assistant director for the motor vehicle division of
+43 the department of transportation:
+44 1. An adequate method for identifying bona fide residents residing
+45 outside of area A or area B to ensure that such residents are exempt from
+46 compliance with the inspection program established by this article and
+47 rules adopted under this article.
+- 15 -
+
+Senate Amendments to H.B. 2104
+1 2. A written notice that shall accompany the vehicle registration
+2 application forms that are sent to vehicle owners pursuant to section
+3 28-2151 and that shall accompany or be included as part of the vehicle
+4 emissions test results that are provided to vehicle owners at the time of
+5 the vehicle emissions test. This written notice shall describe at least
+6 the following:
+7 (a) The restriction of the waiver program to one time per vehicle
+8 and a brief description of the implications of this limit.
+9 (b) The availability and a brief description of the VOLUNTARY
+10 vehicle repair and retrofit program established pursuant to section
+11 49-558.02.
+12 (c) Notice that many vehicles carry extended warranties for vehicle
+13 emissions systems, and those warranties are described in the vehicle's
+14 owner's manual or other literature.
+15 P. Notwithstanding any other law, if area A or area B is
+16 reclassified as an attainment area, emissions testing conducted pursuant
+17 to this article shall continue for vehicles registered inside that
+18 reclassified area, vehicles owned by a person who is subject to section
+19 15-1444 or 15-1627 and vehicles registered outside of that reclassified
+20 area but used to commute to the driver's principal place of employment
+21 located within that reclassified area.
+22 Q. A fleet operator who is issued a permit pursuant to section
+23 49-546 may electronically transmit emissions inspection data to the
+24 department of transportation pursuant to rules adopted by the director of
+25 the department of transportation in consultation with the director of
+26 environmental quality.
+27 R. The director shall prohibit a certificate of waiver pursuant to
+28 subsection L of this section for any vehicle that has failed inspection in
+29 area A or area B due to the catalytic converter system.
+30 S. The director shall establish provisions for rapid testing of
+31 certain vehicles and to allow fleet operators, singly or in combination,
+32 to contract directly for vehicle emissions testing.
+33 T. Each vehicle emissions inspection station in area A shall have a
+34 sign posted to be visible to persons who are having their vehicles tested.
+35 This sign shall state that enhanced testing procedures are a direct result
+36 of federal law.
+37 U. The initial adoption of rules pursuant to this section shall be
+38 deemed emergency rules pursuant to section 41-1026.
+39 V. The director of environmental quality and the director of the
+40 department of transportation shall implement a system to exchange
+41 information relating to the waiver program, including information relating
+42 to vehicle emissions test results and vehicle registration information.
+43 W. Any person who sells a vehicle that has been issued a
+44 certificate of waiver pursuant to this section after January 1, 1997 and
+45 who knows that a certificate of waiver has been issued after January 1,
+46 1997 for that vehicle shall disclose to the buyer before completion of the
+47 sale that a certificate of waiver has been issued for that vehicle.
+- 16 -
+
+Senate Amendments to H.B. 2104
+1 X. Vehicles that fail the emissions test at emission levels higher
+2 than twice the standard established for that vehicle class by the
+3 department pursuant to section 49-447 are not eligible for a certificate
+4 of waiver pursuant to this section unless the vehicle is repaired
+5 sufficiently to achieve an emissions level below twice the standard for
+6 that class of vehicle.
+7 Y. If an insurer notifies the department of transportation of the
+8 cancellation or nonrenewal of collectible vehicle or classic automobile
+9 insurance coverage for a collectible vehicle, the department of
+10 transportation shall cancel the registration of the vehicle and the
+11 vehicle's exemption from emissions testing pursuant to this section unless
+12 evidence of coverage is presented to the department of transportation
+13 within sixty days.
+14 Z. For the purposes of this section, "collectible vehicle" means a
+15 vehicle that complies with both of the following:
+16 1. Either:
+17 (a) Bears a model year date of original manufacture that is at
+18 least fifteen years old.
+19 (b) Is of unique or rare design, of limited production and an
+20 object of curiosity.
+21 2. Meets both of the following criteria:
+22 (a) Is maintained primarily for use in car club activities,
+23 exhibitions, parades or other functions of public interest or for a
+24 private collection and is used only infrequently for other purposes.
+25 (b) Has a collectible vehicle or classic automobile insurance
+26 coverage that restricts the collectible vehicle mileage or use, or both,
+27 and requires the owner to have another vehicle for personal use.
+28 Sec. 3. Section 49-551, Arizona Revised Statutes, is amended to
+29 read:
+30 49-551. Air quality fee; air quality fund; purpose
+31 A. Every person who is required to register a motor vehicle in this
+32 state pursuant to section 28-2153 shall pay, in addition to the
+33 registration fee, an annual air quality fee at the time of vehicle
+34 registration of $1.50. Unless and until the United States environmental
+35 protection agency grants a waiver for diesel fuel pursuant to section
+36 211(c)(4) of the clean air act, every person who is required to register a
+37 diesel powered motor vehicle in this state with a declared gross weight as
+38 defined in section 28-5431 of more than eight thousand five hundred pounds
+39 and every person who is subject to an apportioned fee for diesel powered
+40 motor vehicles collected pursuant to title 28, chapter 7, articles 7 and 8
+41 shall pay an additional apportioned diesel fee of $10.
+42 B. The registering officer shall collect the fees and immediately
+43 deposit, pursuant to sections 35-146 and 35-147, the air quality fees in
+44 the air quality fund established pursuant to BY subsection C of this
+45 section and shall deposit the diesel fees in the voluntary vehicle repair
+46 and retrofit program fund established pursuant to section 49-558.02.
+47 C. An THE air quality fund is established consisting of monies
+48 received pursuant to this section, gifts, grants and donations, and monies
+- 17 -
+
+Senate Amendments to H.B. 2104
+1 appropriated by the legislature. The department of environmental quality
+2 shall administer the fund. Monies in the fund are exempt from the
+3 provisions of section 35-190 relating to the lapsing of appropriations.
+4 Interest earned on monies in the fund shall be credited to the fund.
+5 Monies in the air quality fund shall be used, subject to legislative
+6 appropriation, for:
+7 1. Air quality research, experiments and programs conducted by or
+8 for the department for the purpose of bringing area A or area B into or
+9 maintaining area A or area B in attainment status, improving air quality
+10 in areas of this state outside area A or area B and reducing emissions of
+11 particulate matter, carbon monoxide, oxides of nitrogen, volatile organic
+12 compounds and hazardous air pollutants throughout the state.
+13 2. Monitoring visible air pollution and developing and implementing
+14 programs to reduce emissions of pollutants that contribute to visible air
+15 pollution in counties with a population of four hundred thousand persons
+16 or more.
+17 3. Developing and adopting rules in compliance with sections
+18 49-426.03, 49-426.04, 49-426.05 and 49-426.06.
+19 D. The department OF ENVIRONMENTAL QUALITY shall transfer $400,000
+20 from the air quality fund to the department of administration for the
+21 purposes prescribed by section 49-588 in eight installments in each of the
+22 first eight months of a fiscal year.
+23 E. This section does not apply to an electrically powered golf cart
+24 or an electrically powered vehicle.
+25 Sec. 4. Section 49-558.02, Arizona Revised Statutes, is amended to
+26 read:
+27 49-558.02. Voluntary vehicle repair program; criteria; fund;
+28 report; definition
+29 A. The department shall operate and administer a voluntary vehicle
+30 repair and retrofit program in areas that are subject to the vehicle
+31 emissions inspection program established by this article. A vehicle
+32 owner's participation is voluntary. The department may contract with an
+33 independent contractor to develop and implement all or any portion of the
+34 program. The program shall provide for quantifiable emissions reductions.
+35 B. A vehicle owner may participate in the program if all of the
+36 following criteria are met:
+37 1. The owner is willing to participate in the program.
+38 2. The vehicle being repaired or retrofitted is functionally
+39 operational.
+40 3. The vehicle being repaired or retrofitted is titled in this
+41 state, has taken the emissions inspection test pursuant to section 49-542,
+42 subsection A, has been registered during the immediately preceding twelve
+43 months and has not been unregistered for more than sixty days.
+44 4. The vehicle is required to take the emissions inspection test
+45 and the vehicle fails the emissions test in the emissions inspection
+46 results portion of the test. The vehicle owner shall apply to the program
+47 not more than sixty days after failing the test UNDERGO AN EMISSIONS
+48 INSPECTION AND FAILS AN EMISSIONS TEST.
+- 18 -
+
+Senate Amendments to H.B. 2104
+1 5. The emissions control system has not been tampered with.
+2 6. The emissions control system has not been removed or disabled,
+3 in whole or in part.
+4 7. The vehicle is taken to a participating repair facility. Any
+5 repairs performed at an unauthorized repair facility are not eligible for
+6 payment.
+7 8. Participation in the program is limited to one vehicle per
+8 owner.
+9 9. Motor homes, motorcycles and salvage and fleet vehicles are not
+10 eligible to participate in the program.
+11 10. THE VEHICLE OWNER APPLIES TO PARTICIPATE IN THE PROGRAM NOT
+12 MORE THAN SIXTY DAYS AFTER FAILING THE MOST RECENT EMISSIONS TEST.
+13 11. THE VEHICLE OWNER REPAIRS THE VEHICLE NOT MORE THAN SIXTY DAYS
+14 AFTER ACCEPTANCE INTO THE PROGRAM.
+15 C. Notwithstanding subsection B or D of this section, diesel
+16 powered motor vehicles with a gross vehicle rating of more than eight
+17 thousand five hundred pounds, that are subject to the vehicle emissions
+18 inspection program and that fail any random roadside vehicle test
+19 conducted by the state or that fail the emissions test conducted pursuant
+20 to section 49-542 are eligible for up to $1,000 in repair or retrofit
+21 costs from the program. Qualified vehicle owners pursuant to this
+22 subsection shall be responsible for one-half of the costs of the qualified
+23 repairs and the other half of the costs shall be funded from the program
+24 up to $1,000. An owner of vehicles that are registered as a fleet shall
+25 not receive more than $10,000 in total monies. Not more than twenty-five
+26 percent of the program funds in any year may be used for the purposes of
+27 this subsection.
+28 D. The department shall operate and administer an emissions control
+29 repair and retrofit program in cooperation with the county that provides
+30 that:
+31 1. Vehicle owners who qualify for the repair and retrofit program
+32 shall pay the first $100 as a copayment.
+33 2. Vehicles that require more than $1,000 in repair or retrofit
+34 costs are not eligible unless the vehicle owner chooses to pay additional
+35 costs.
+36 E. The voluntary vehicle repair and retrofit program fund is
+37 established. The director shall administer the fund. Not more than five
+38 percent of the monies in the fund may be used for the purpose of educating
+39 the general public about the program and eligibility for the program. The
+40 fund consists of monies from the following sources:
+41 1. Monies appropriated by the legislature.
+42 2. Monies appropriated by political subdivisions.
+43 3. Monies deposited pursuant to section 49-551, subsection B.
+44 4. Gifts, grants and donations.
+45 F. On or before December 1 of each year, the department OF
+46 ENVIRONMENTAL QUALITY shall prepare and submit a progress report to the
+47 department of transportation, the speaker of the house of representatives,
+48 the president of the senate, the governor and the secretary of state on
+- 19 -
+
+Senate Amendments to H.B. 2104
+1 the voluntary vehicle repair and retrofit program that contains at least
+2 the following information:
+3 1. The number of vehicles repaired or retrofitted by model year.
+4 2. The cost-effectiveness of the program in terms of dollars spent
+5 per ton of vehicle emissions reductions.
+6 3. Any recommendations for improving the effectiveness of the
+7 program.
+8 4. The administrative costs of the program.
+9 G. FOR THE PURPOSES OF THIS SECTION, "OWNER" HAS THE SAME MEANING
+10 PRESCRIBED IN SECTION 28-101.
+11 <<Sec. 5. Laws 1997, chapter 99, section 7, as amended by Laws
+12 2002, chapter 35, section 1, Laws 2007, chapter 31, section 1 and Laws
+13 2017, chapter 192, section 1, is amended to read:
+14 Sec. 7. Delayed repeal
+15 The following sections are repealed from and after December 31,
+16 [2025] [2028]:
+17 1. Section 44-1302, Arizona Revised Statutes.
+18 2. Section 44-1305, Arizona Revised Statutes.>>
+19 Sec. 6. Conditional enactment
+20 Section 49-542, Arizona Revised Statutes, as amended by Laws 2024,
+21 chapter 150, section 6 and this act, becomes effective on the date
+22 prescribed by Laws 2021, chapter 27, section 9, as amended by Laws 2023,
+23 chapter 78, section 1, but only on the occurrence of the condition
+24 prescribed by Laws 2021, chapter 27, section 9, as amended by Laws 2023,
+25 chapter 78, section 1.
+26 Enroll and engross to conform
+27 Amend title to conform
+2104BLANK.docx
+03/20/2025
+11:44 AM
+C: CT
+2104NR.docx
+03/24/2025
+4:40 PM
+S: SB/slp
+- 20 -

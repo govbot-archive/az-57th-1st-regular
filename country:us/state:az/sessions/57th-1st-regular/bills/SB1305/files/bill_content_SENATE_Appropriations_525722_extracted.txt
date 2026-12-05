@@ -1,0 +1,444 @@
+Title: 
+Official Title: 
+Source: versions - SENATE - Appropriations (525722)
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+Fifty-seventh Legislature Appropriations
+First Regular Session S.B. 1305
+PROPOSED
+SENATE AMENDMENTS TO S.B. 1305
+(Reference to printed bill)
+Amendment instruction key:
+[GREEN UNDERLINING IN BRACKETS] indicates text added to statute or
+previously enacted session law.
+[Green underlining in brackets] indicates text added to new session law
+or text restoring existing law.
+[GREEN STRIKEOUT IN BRACKETS] indicates new text removed from statute
+or previously enacted session law.
+[Green strikeout in brackets] indicates text removed from existing statute,
+previously enacted session law or new session law.
+<<Green carets>> indicate a section added to the bill.
+<<Green strikeout in carets>> indicates a section removed from the bill.
+1 The bill as proposed to be amended is reprinted as follows:
+2 Section 1. Section 46-101, Arizona Revised Statutes, is amended to
+3 read:
+4 46-101. Definitions
+5 In this title, unless the context otherwise requires:
+6 1. "Aid to families with dependent children" means assistance
+7 granted under section 403 of title IV of the social security act as it
+8 existed before August 22, 1996.
+9 2. "Applicant" means a person who has applied for assistance or
+10 services under this title, or a person who has applied for assistance or
+11 services under this title and who has custody of a dependent child.
+12 3. "Assistance" means payments in cash or kind to or on behalf of a
+13 person or persons in need as provided for in this title.
+14 4. "Assistance unit" means those members of a needy family, as
+15 prescribed by the department in rule, or a child only case, that meets the
+16 nonfinancial eligibility criteria for cash assistance and whose needs and
+17 other circumstances are considered as a whole to determine a cash
+18 assistance benefit amount.
+19 5. "Cash assistance" means temporary assistance for needy families
+20 paid to a recipient for the purpose of meeting basic living expenses as
+21 defined by the department.
+22 6. "Child care personnel" means any person who supervises children
+23 in a day care home or center that receives child care food program monies
+24 under this article.
+25 7. "Child only case" means a case in which the eligible dependent
+26 child is EITHER OF THE FOLLOWING:
+27 (a) In the legal custody of the department of child safety, a
+28 tribal court or a tribal child welfare agency located in this state and
+
+Senate Amendments to S.B. 1305
+1 placed in foster care with an unrelated adult or with a nonparent relative
+2 who is not receiving cash assistance.
+3 (b) LIVING WITH A NONPARENT RELATIVE WHO IS RESPONSIBLE FOR MEETING
+4 THE BASIC NEEDS OF THE CHILD AND WHO IS NOT RECEIVING CASH ASSISTANCE.
+5 8. "Dependent child" means a needy child who has been deprived of
+6 parental support or care by reason of the death, unemployment of the
+7 supporting parent as defined and prescribed by the rules of the
+8 department, continued absence from the home, or physical or mental
+9 incapacity of a parent, and whose relatives who are responsible under the
+10 law for the child's support are not able to provide adequate care and
+11 support of the child without public assistance, and who is living with his
+12 father, mother, grandfather, grandmother, brother, sister, stepfather,
+13 stepmother, stepbrother, stepsister, uncle, aunt, niece, nephew or cousin
+14 in a place of residence maintained by one or more of such relatives as his
+15 or their own home or who is in the legal custody of the department of
+16 child safety and placed in a foster home or with an unrelated adult as a
+17 recipient of temporary assistance for needy families. Such dependent
+18 child must be under eighteen years of age or, if eighteen, must be a
+19 full-time student in a high school, or in the equivalent level of
+20 vocational or technical training, and shall be reasonably expected to
+21 complete the program before reaching age nineteen.
+22 9. "Director" means the director of the department of economic
+23 security.
+24 10. "Domestic violence" means battered or subject to extreme
+25 cruelty as defined in section 408(a)(7)(C)(iii) of the social security
+26 act.
+27 11. "Employment plan" means an agreement between the department and
+28 the cash assistance recipient regarding the participant's work activities
+29 and services provided by the department.
+30 12. "Federal poverty level" means the poverty guidelines that are
+31 issued by the United States department of health and human services
+32 pursuant to section 673(2) of the omnibus budget reconciliation act of
+33 1981 and that are reported annually in the federal register.
+34 13. "Head of household" means a dependent child's parent or the
+35 spouse of the parent, or the dependent child's nonparent relative or
+36 spouse of the nonparent relative, who receives cash assistance for himself
+37 and on behalf of the dependent child or only on behalf of the dependent
+38 child.
+39 14. "Homestead property" means a home owned and occupied by the
+40 applicant or recipient, or his spouse.
+41 15. "Jobs program" means services established by the department to
+42 ensure that participants comply with work requirements as prescribed in
+43 Public Law 104-193.
+44 16. "Needy family":
+45 (a) Means a family that resides in the same home and includes a
+46 dependent child, one or more of the dependent child's parents and
+47 nonparent relatives of the dependent child and their spouses who meet
+-2-
+
+Senate Amendments to S.B. 1305
+1 financial cash assistance eligibility criteria established by this title
+2 and by department rule.
+3 (b) Does not include a child only case.
+4 17. "Nonparent relative" means a dependent child's grandfather,
+5 grandmother, brother, sister, stepfather, stepmother, stepbrother,
+6 stepsister, uncle, aunt, niece, nephew or cousin and includes a permanent
+7 guardian who is appointed pursuant to section 8-872.
+8 18. "Participant" means a recipient of cash assistance engaged in
+9 work activities through the JOBS program.
+10 19. "Personal responsibility declaration" means a document that is
+11 prescribed by the department and in which the applicant acknowledges
+12 understanding of the applicant's personal responsibility.
+13 20. "Recipient" means a person who receives assistance or services
+14 under the provisions of this title.
+15 21. "Services" includes social casework, rehabilitation counseling
+16 and similar services rendered to a person or persons in need as provided
+17 for in this title.
+18 22. "Sponsor" means any political subdivision of this state, any
+19 federally recognized Indian tribe, any military base or any other person,
+20 partnership, corporation or association contracting with this state to
+21 provide assistance in the distribution of child care food program monies
+22 pursuant to this article.
+23 23. "State department" or "department" means the department of
+24 economic security.
+25 24. "Temporarily deferred" means the postponement of work
+26 activities.
+27 25. "Temporary assistance for needy families" means assistance
+28 granted under section 403 of title IV of the social security act as it
+29 exists after August 21, 1996.
+30 26. "Vendor payment" means any payment to a person other than the
+31 recipient on his behalf.
+32 27. "Work activities" means the following activities that are
+33 countable toward the federal work participation rate as prescribed in
+34 Public Law 104-193, section 407 (1996):
+35 (a) Unsubsidized employment.
+36 (b) Subsidized private or public employment.
+37 (c) Work experience.
+38 (d) On-the-job training.
+39 (e) Job search and job readiness assistance.
+40 (f) Community service programs.
+41 (g) Vocational educational training.
+42 (h) Job skills training directly related to employment.
+43 (i) Education directly related to employment in the case of a
+44 recipient who has not received a high school diploma or a certificate of
+45 high school equivalency.
+46 (j) Satisfactory attendance at secondary school or in a course of
+47 study leading to a certificate of general equivalency, in the case of a
+-3-
+
+Senate Amendments to S.B. 1305
+1 recipient who has not completed secondary school or received such a
+2 certificate.
+3 Sec. 2. Section 46-292, Arizona Revised Statutes, is amended to
+4 read:
+5 46-292. Eligibility for assistance
+6 A. A family without a dependent child in the household may not
+7 receive cash assistance.
+8 B. Cash assistance may be given under this title to any dependent
+9 child and member of a needy family:
+10 1. Who has established residence in Arizona at the time of
+11 application and who is either:
+12 (a) A citizen by birth or naturalization.
+13 (b) A qualified alien who entered the United States on or before
+14 August 21, 1996.
+15 (c) A qualified alien who entered the United States as a member of
+16 one of the exception groups under Public Law 104-193, section 412, in
+17 which case the person shall be determined eligible in accordance with
+18 Public Law 104-193.
+19 (d) Defined as a qualified alien by the attorney general of the
+20 United States under the authority of Public Law 104-208, section 501.
+21 For the purposes of subdivisions (b) and (c) of this paragraph, "qualified
+22 alien" means a person who is defined as a qualified alien under Public Law
+23 104-193, section 431.
+24 2. If the parent or parents of the dependent child or the nonparent
+25 relative head of household receiving assistance, if employable, does not
+26 refuse to accept available employment. The department shall assess the
+27 applicant's employability at the time of initial application for
+28 assistance to establish a self-sufficiency diversion option, if
+29 appropriate, before benefit issuance. The determination of employability
+30 and the conditions under which employment shall be required shall be
+31 determined by the state department, except that claimed unemployability
+32 because of physical or mental incapacity shall be determined by the state
+33 department in accordance with this title.
+34 3. If the parent or parents of the dependent child or the nonparent
+35 head of household in a needy family has not, within one year before
+36 application, or while a recipient, transferred or assigned real or
+37 personal property with the intent to evade federal or state eligibility
+38 requirements. Transfer of property with retention of a life estate for
+39 the purpose of qualifying for assistance is prohibited. Where fair
+40 consideration for the property was received, no inquiry into motive is
+41 necessary. A person found ineligible under this section shall be
+42 ineligible for such time as the state department determines.
+43 4. Who meets the requirements of this section and department rule
+44 to qualify as part of the assistance unit.
+45 C. Qualified aliens entering the United States after August 21,
+46 1996 are ineligible for benefits for a period of five years beginning on
+47 their date of entry, except for Cuban and Haitian entrants as defined in
+-4-
+
+Senate Amendments to S.B. 1305
+1 section 501(e)(2) of the refugee education assistance act of 1980 and
+2 exceptions provided under Public Law 104-193 (personal responsibility and
+3 work opportunity reconciliation act of 1996) and Public Law 105-32
+4 (balanced budget act of 1997).
+5 D. A parent or any other relative who applies for or who receives
+6 cash assistance under this title on behalf of a child shall cooperate with
+7 the department by taking the following actions:
+8 1. Providing information regarding the identity of the child's
+9 father and mother and other pertinent information including their names,
+10 social security numbers and current addresses or a sworn statement that
+11 attests to the lack of this information and that is accompanied by facts
+12 supporting the asserted lack of information.
+13 2. Appearing at interviews, hearings and legal proceedings.
+14 3. Submitting and having the child submit to genetic testing.
+15 4. Signing authorizations for third parties to release information
+16 concerning the applicant or the child, or both.
+17 5. In cases in which parentage has not been established, providing
+18 a sworn statement alleging paternity and setting forth facts establishing
+19 a reasonable possibility of the requisite sexual contact between the
+20 parties.
+21 6. Supplying additional information the department requires.
+22 E. The department shall sanction a recipient who, without good
+23 cause as prescribed in subsection F of this section, fails to cooperate
+24 with child support enforcement efforts according to the sanction
+25 provisions of section 46-300.
+26 F. One or more of the following circumstances constitute good cause
+27 for failure to cooperate with child support enforcement efforts:
+28 1. Cooperation may result in physical or emotional harm to the
+29 parent, child for whom support is sought or caretaker relative with whom
+30 the child is living.
+31 2. Legal proceedings for adoption of the child for whom support is
+32 sought are pending before a court.
+33 3. The participant has been working, for less than ninety days,
+34 with a public or licensed private social agency on the issue of whether to
+35 allow the child for whom support is sought to be adopted.
+36 4. The child for whom support is sought was conceived as a result
+37 of sexual assault pursuant to section 13-1406 or incest.
+38 G. A person claiming good cause has twenty days from the date the
+39 good cause claim is provided to the agency to supply evidence supporting
+40 the claim. When determining whether the parent or relative is cooperating
+41 with the agency as provided in subsection D of this section, the agency
+42 shall require:
+43 1. If the good cause exception in subsection F, paragraph 1 of this
+44 section is claimed, law enforcement, court, medical, criminal,
+45 psychological, social service or governmental records or sworn statements
+46 from persons with personal knowledge of the circumstances that indicate
+-5-
+
+Senate Amendments to S.B. 1305
+1 that the alleged parent or obligor might inflict physical harm on the
+2 parent, child or caretaker relative.
+3 2. If the good cause exception in subsection F, paragraph 2 of this
+4 section is claimed, court documents that indicate that legal proceedings
+5 for adoption are pending before a court of competent jurisdiction.
+6 3. If the good cause exception in subsection F, paragraph 3 of this
+7 section is claimed, records from a public or licensed private social
+8 services agency showing that placing the child for whom support is sought
+9 is under consideration.
+10 4. If the good cause exception in subsection F, paragraph 4 of this
+11 section is claimed, law enforcement, court, medical, criminal,
+12 psychological, social service or governmental records or sworn statements
+13 from persons with personal knowledge of the circumstances surrounding the
+14 conception of the child that indicate the child was conceived as a result
+15 of sexual assault pursuant to section 13-1406 or incest.
+16 H. Notwithstanding subsection B of this section and except as
+17 provided in subsection I of this section, a dependent child or children
+18 who are born during one of the following time periods are not eligible for
+19 assistance under this title:
+20 1. The period in which the parent or other relative is receiving
+21 assistance benefits.
+22 2. The temporary period in which the parent or other relative is
+23 ineligible pursuant to a penalty imposed by the department for failure to
+24 comply with benefit eligibility requirements, after which the parent or
+25 other relative is eligible for a continuation of benefits.
+26 3. Any period after November 1, 1995 that is less than sixty months
+27 between a voluntary withdrawal from program benefits or a period of
+28 ineligibility for program benefits which immediately followed a period
+29 during which program benefits were received and a subsequent reapplication
+30 and eligibility approval for benefits.
+31 I. The following exceptions apply to subsection H of this section:
+32 1. The department shall allow an increase in cash assistance under
+33 the program for a dependent child or children born as a result of an act
+34 of sexual assault pursuant to section 13-1406 or incest. The department
+35 shall ensure that the proper law enforcement authorities are notified of
+36 allegations of sexual assault or incest made pursuant to this paragraph.
+37 For the purposes of this paragraph, "an act of sexual assault" includes
+38 sexual assault of a spouse if the offense was committed before August 12,
+39 2005.
+40 2. For those parents or other relatives who are currently
+41 authorized for cash assistance the department shall allow an increase in
+42 cash assistance under the program as a result of the birth of a child or
+43 children to the parent or other relative only if the birth occurred within
+44 ten months of the initial eligible month. The department may use only the
+45 additional child or children who are born from the pregnancies covered in
+46 this subsection in computing the additional benefit.
+-6-
+
+Senate Amendments to S.B. 1305
+1 3. The department shall allow an increase in cash assistance for
+2 any dependent child born to a parent who has not received cash assistance
+3 under this title for at least twelve consecutive months if the child is
+4 born within the period beginning ten months after the twelve consecutive
+5 month period and ending ten months after the parent resumes receiving cash
+6 assistance.
+7 4. A dependent child or children who were born during a period in
+8 which the custodial parent received cash assistance through the Arizona
+9 works program shall be eligible to receive assistance under this title.
+10 5. A dependent child or children who were born within ten months
+11 after the custodial parent received cash assistance through the Arizona
+12 works program shall be eligible to receive assistance under this title.
+13 6. The department of economic security shall allow cash assistance
+14 for an otherwise eligible dependent child during the period in which the
+15 dependent child is in the legal custody of the department of child safety,
+16 a tribal court or a tribal child welfare agency located in this state and
+17 is placed in unlicensed kinship foster care with a nonparent relative or
+18 unrelated adult.
+19 7. The department shall allow cash assistance for an otherwise
+20 eligible child who meets one of the following:
+21 (a) The court has placed the child with a nonparent relative.
+22 (b) The child's parents are deceased and the child is living with a
+23 nonparent relative.
+24 (c) A nonparent relative has custody of the child because the child
+25 is abandoned as defined in section 8-201.
+26 J. The department shall calculate the sixty-month time period
+27 referenced in subsection H, paragraph 3 of this section in the following
+28 manner:
+29 1. For persons who are receiving cash assistance on November 1,
+30 1995, the sixty-month time period begins on November 1, 1995. A
+31 subsequent sixty-month time period begins immediately after the previous
+32 period ends if the person is receiving cash assistance through two
+33 sixty-month periods. If the individual is not receiving cash assistance
+34 at the end of the previous sixty-month period, any subsequent sixty-month
+35 time period begins on the date when cash assistance became effective
+36 again, regardless of when the person received an actual payment.
+37 2. For persons who begin receiving cash assistance after November
+38 1, 1995, the sixty-month time period begins on the date cash assistance
+39 becomes effective, regardless of when the person received an actual
+40 payment. A subsequent sixty-month period begins as provided in paragraph
+41 1 of this subsection.
+42 K. In calculating a parent's or any other relative's benefit
+43 increase that arises from any general increase that has been approved for
+44 all program recipients, the department shall not consider a child or
+45 children born under the time periods listed in subsection H of this
+46 section.
+-7-
+
+Senate Amendments to S.B. 1305
+1 L. For the parents or other relatives who have additional children
+2 for whom they receive no cash assistance payment under subsection H of
+3 this section, the department shall make any necessary program amendments
+4 or request any necessary federal waivers to allow the parents or other
+5 relatives to earn income in an amount equal to the disallowed cash
+6 assistance payment without affecting their eligibility for assistance.
+7 M. The director shall adopt rules:
+8 1. To implement this section, including rules to define the
+9 investigatory steps that must be taken to confirm that an act of sexual
+10 assault pursuant to section 13-1406 or incest led to the birth of a
+11 dependent child or children.
+12 2. That require the department to inform both verbally and in
+13 writing the parents and other relatives who are receiving assistance under
+14 this article of the specific family planning services that are available
+15 to them while they are enrolled as eligible persons in the Arizona health
+16 care cost containment system.
+17 N. This section does not prevent an otherwise eligible child who is
+18 not included in the family's calculation of benefits under this article
+19 from being eligible for coverage under title 36, chapter 29 or for any
+20 services that are directly linked to eligibility for the temporary
+21 assistance for needy families program.
+22 O. Assistance shall not be denied or terminated under this article
+23 because the principal wage earner works one hundred or more hours per
+24 month.
+25 P. Except as provided in paragraph 2 of this subsection, all
+26 members of a needy family, including stepparents, must meet the same
+27 financial eligibility criteria established in this title, by department
+28 rule and as follows:
+29 1. The department shall include all income from every source
+30 available to a needy family requesting cash assistance, except income that
+31 is required to be disregarded by this subsection and as determined by the
+32 department in rules. For the amount of income that is received from
+33 employment, each month every employed person is entitled to receive an
+34 earned income disregard of ninety dollars plus an additional thirty
+35 percent of the remaining earned income. A needy family that includes an
+36 employed person is entitled to an earned income disregard equal to the
+37 actual amount billed to the household for the care of an adult or child
+38 dependent household member, up to two hundred dollars a month for a child
+39 under two years of age and up to one hundred seventy-five dollars a month
+40 for each other dependent. This dependent care disregard is allowed only
+41 if the expense is necessary to allow the household member to become or
+42 remain employed or to attend postsecondary training or education that is
+43 preparatory to employment.
+44 2. The total gross countable income of a needy family [that
+45 includes a nonparent relative head of household who is not applying for or
+46 receiving cash assistance and who is requesting cash assistance only for a
+-8-
+
+Senate Amendments to S.B. 1305
+1 dependent child] shall not exceed one hundred thirty percent of the
+2 federal poverty guidelines.
+3 Q. If the total gross countable income in subsection P, paragraph 2
+4 of this section does not exceed one hundred thirty percent of the federal
+5 poverty guidelines, in determining benefit amount, the department shall
+6 exclude the income of all members of the needy family except for the
+7 income of the eligible dependent child for whom cash assistance is
+8 requested.
+9 R. For the purposes of eligibility and benefit amount, FOR A CHILD
+10 ONLY CASE, BOTH OF THE FOLLOWING APPLY:
+11 1. Only the income of the dependent child is considered for a child
+12 only case.
+13 2. THE BENEFIT AMOUNT IS BASED ON AVAILABLE MONIES AS DETERMINED BY
+14 THE DEPARTMENT.
+15 S. Any parent or other relative who applies for or receives cash
+16 assistance under this article on behalf of a dependent child who is
+17 between six and sixteen years of age shall ensure that the child is
+18 enrolled in and attending school. An initial applicant is ineligible for
+19 benefits until the applicant's dependent children are verified to be
+20 enrolled in and attending an educational program. The department of
+21 education shall assist the department of economic security in obtaining
+22 verification of school enrollment and attendance. The director of the
+23 department of economic security may adopt rules for granting good cause
+24 exceptions from this subsection. The department of economic security
+25 shall sanction a recipient who fails, without good cause, to ensure school
+26 enrollment and attendance according to section 46-300.
+27 T. Any parent or other relative who applies for or receives cash
+28 assistance under this section on behalf of a dependent child shall ensure
+29 that the child is immunized in accordance with the schedule of
+30 immunizations pursuant to section 36-672. The director of the department
+31 of economic security may adopt rules for granting good cause exceptions
+32 from this subsection. The department of economic security shall sanction
+33 a recipient, in accordance with section 46-300, who fails, without good
+34 cause, to obtain the required immunizations for a dependent child unless
+35 the recipient submits to the department of economic security the
+36 documentation described in section 15-873.
+37 Enroll and engross to conform
+38 Amend title to conform
+JOHN KAVANAGH
+1305KAVANAGH.docx
+02/24/2025
+12:24 PM
+C: SK
+-9-

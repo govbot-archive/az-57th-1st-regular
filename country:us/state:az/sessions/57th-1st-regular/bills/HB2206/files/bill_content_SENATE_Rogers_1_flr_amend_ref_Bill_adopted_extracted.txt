@@ -1,0 +1,275 @@
+Title: 
+Official Title: 
+Source: versions - SENATE - Rogers #1 flr amend (ref Bill) adopted
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+Bill Number: H.B. 2206
+Rogers #1 Floor Amendment
+Reference to: House engrossed bill
+Amendment drafted by: Leg. Council
+FLOOR AMENDMENT EXPLANATION
+• Requires county recorders to send voter registration roll correction notices by
+non-forwardable mail, rather than forwardable mail.
+Amendment explanation prepared by Zack Dean
+04/16/2025
+
+Fifty-seventh Legislature Rogers
+First Regular Session H.B. 2206
+ROGERS #1 FLOOR AMENDMENT
+SENATE AMENDMENTS TO H.B. 2206
+(Reference to House engrossed bill)
+Amendment instruction key:
+[GREEN UNDERLINING IN BRACKETS] indicates text added to statute or
+previously enacted session law.
+[Green underlining in brackets] indicates text added to new session law
+or text restoring existing law.
+[GREEN STRIKEOUT IN BRACKETS] indicates new text removed from statute
+or previously enacted session law.
+[Green strikeout in brackets] indicates text removed from existing statute,
+previously enacted session law or new session law.
+<<Green carets>> indicate a section added to the bill.
+<<Green strikeout in carets>> indicates a section removed from the bill.
+1 The bill as proposed to be amended is reprinted as follows:
+2 Section 1. Section 16-166, Arizona Revised Statutes, is amended to
+3 read:
+4 16-166. Verification of registration
+5 A. Except for the mailing of sample ballots, a county recorder who
+6 mails an item to any elector shall send the mailing by nonforwardable
+7 first class mail marked with the statement required by the postmaster to
+8 receive an address correction notification. If the item is returned
+9 undelivered, the county recorder shall send a follow-up notice to that
+10 elector within three weeks of receipt of the returned notice. The county
+11 recorder shall send the follow-up notice to the address that appears in
+12 the general county register or to the forwarding address provided by the
+13 United States postal service. The follow-up notice shall include an
+14 appropriate internet address for revising voter registration information
+15 or a registration form and the information prescribed by section 16-131,
+16 subsection C and shall state that if the elector does not complete and
+17 return a new registration form with current information to the county
+18 recorder or make changes to the elector's voter registration information
+19 that is maintained online within thirty-five days, the elector's
+20 registration status shall be changed from active to inactive.
+21 B. If the elector provides the county recorder with a new
+22 registration form or otherwise revises the elector's information, the
+23 county recorder shall change the general register to reflect the changes
+24 indicated on the new registration. If the elector indicates a new
+25 residence address outside that county, the county recorder shall forward
+26 the voter registration form or revised information to the county recorder
+27 of the county in which the elector's address is located. If the elector
+28 provides a new residence address that is located outside this state, the
+29 county recorder shall cancel the elector's registration.
+
+Senate Amendments to H.B. 2206
+1 C. The county recorder shall maintain on the inactive voter list
+2 the names of electors who have been removed from the general register
+3 pursuant to subsection A or E of this section for a period of four years
+4 or through the date of the second general election for federal office
+5 following the date of the notice from the county recorder that is sent
+6 pursuant to subsection E of this section.
+7 D. On notice that a government agency has changed the name of any
+8 street, route number, post office box number or other address designation,
+9 the county recorder shall revise the registration records and shall send a
+10 new verification of registration notice to the electors whose records were
+11 changed.
+12 E. The county recorder on or before May 1 of each year preceding a
+13 state primary and general election or more frequently as the recorder
+14 deems necessary may use the change of address information supplied by the
+15 postal service through its licensees and the information provided by an
+16 electronic voter registration information center to identify registrants
+17 whose addresses may have changed. If it appears from information provided
+18 by the postal service or an electronic voter registration information
+19 center that a registrant has moved to a different residence address, the
+20 county recorder shall send the registrant a notice of the change by
+21 forwardable mail and a postage prepaid preaddressed return form or an
+22 appropriate internet address for revising voter registration information
+23 by which the registrant may verify or correct the registration
+24 information. If the registrant fails to revise the information or return
+25 the form postmarked not later than thirty-five days after the mailing of
+26 the notice, the elector's registration status shall be changed from active
+27 to inactive. If the notice sent by the recorder is not returned, the
+28 registrant may be required to provide affirmation or confirmation of the
+29 registrant's address in order to vote. If the registrant does not vote in
+30 an election during the period after the date of the notice from the
+31 recorder through the date of the second general election for federal
+32 office following the date of that notice, the registrant's name shall be
+33 removed from the list of inactive voters. If the registrant has changed
+34 residence to a new county, the county recorder shall provide information
+35 on how the registrant can continue to be eligible to vote.
+36 F. The county recorder shall reject any application for
+37 registration that is not accompanied by satisfactory evidence of United
+38 States citizenship. Satisfactory evidence of citizenship shall include
+39 any of the following:
+40 1. The number of the applicant's driver license or nonoperating
+41 identification license issued after October 1, 1996 by the department of
+42 transportation or the equivalent governmental agency of another state
+43 within the United States if the agency indicates on the applicant's driver
+44 license or nonoperating identification license that the person has
+45 provided satisfactory proof of United States citizenship.
+- 2 -
+
+Senate Amendments to H.B. 2206
+1 2. A legible photocopy of the applicant's birth certificate that
+2 verifies citizenship to the satisfaction of the county recorder.
+3 3. A legible photocopy of pertinent pages of the applicant's United
+4 States passport identifying the applicant and the applicant's passport
+5 number or presentation to the county recorder of the applicant's United
+6 States passport.
+7 4. A presentation to the county recorder of the applicant's United
+8 States naturalization documents or the number of the certificate of
+9 naturalization. If only the number of the certificate of naturalization
+10 is provided, the applicant shall not be included in the registration rolls
+11 until the number of the certificate of naturalization is verified with the
+12 United States immigration and naturalization service by the county
+13 recorder.
+14 5. Other documents or methods of proof that are established
+15 pursuant to the immigration reform and control act of 1986.
+16 6. The applicant's bureau of Indian affairs card number, tribal
+17 treaty card number or tribal enrollment number.
+18 G. Notwithstanding subsection F of this section, any person who is
+19 registered in this state on the effective date of this amendment to this
+20 section is deemed to have provided satisfactory evidence of citizenship
+21 and shall not be required to resubmit evidence of citizenship unless the
+22 person is changing voter registration from one county to another.
+23 H. For the purposes of this section, proof of voter registration
+24 from another state or county is not satisfactory evidence of citizenship.
+25 I. A person who modifies voter registration records with a new
+26 residence ballot shall not be required to submit evidence of citizenship.
+27 After citizenship has been demonstrated to the county recorder, the person
+28 is not required to resubmit satisfactory evidence of citizenship in that
+29 county.
+30 J. After a person has submitted satisfactory evidence of
+31 citizenship, the county recorder shall indicate this information in the
+32 person's permanent voter file. After two years the county recorder may
+33 destroy all documents that were submitted as evidence of citizenship.
+34 K. EXCEPT AS PRESCRIBED BY SECTION 16-174, THIS STATE MAY NOT BE A
+35 MEMBER OF ANY MULTISTATE VOTER REGISTRATION OR VOTER REGISTRATION LIST
+36 MAINTENANCE ORGANIZATION THAT REQUIRES THAT THIS STATE PROVIDE THE
+37 ORGANIZATION WITH INFORMATION DERIVED FROM VOTER REGISTRATION RECORDS.
+38 L. IF THE SECRETARY OF STATE OR THE COUNTY RECORDER RECEIVES
+39 INFORMATION FROM ANY GOVERNMENTAL ENTITY THAT A REGISTERED VOTER IS
+40 INELIGIBLE BECAUSE THE VOTER IS DECEASED, ADJUDICATED A CONVICTED FELON
+41 WITHOUT HAVING HAD THE PERSON'S VOTING RIGHTS RESTORED, ADJUDICATED AN
+42 INCAPACITATED PERSON, IS NOT AT LEAST EIGHTEEN YEARS OF AGE, IS NOT A
+43 UNITED STATES CITIZEN, IS A FICTITIOUS PERSON OR HAS LISTED AN ADDRESS
+44 THAT IS NOT THE VOTER'S ADDRESS OF LEGAL RESIDENCE, THE COUNTY RECORDER
+45 SHALL SUSPEND THE PERSON'S REGISTRATION STATUS, NOTIFY THE PERSON OF THE
+- 3 -
+
+Senate Amendments to H.B. 2206
+1 SUSPENSION AND THE REASON FOR THE SUSPENSION AND ALLOW THE PERSON TO
+2 REVISE, CLARIFY, CONFIRM OR CANCEL THE PERSON'S VOTER REGISTRATION.
+3 M. ANY VOTER WHOSE VOTER REGISTRATION IS CANCELED ON THE BASIS OF A
+4 DETERMINATION OF INELIGIBILITY AND WHO SUBSEQUENTLY BECOMES ELIGIBLE TO
+5 VOTE MUST REREGISTER IN ORDER TO VOTE.
+6 Sec. 2. Title 16, chapter 1, article 5, Arizona Revised Statutes,
+7 is amended by adding sections 16-174, 16-175 and 16-176, to read:
+8 16-174. Nongovernmental list maintenance organization; annual
+9 report
+10 A. THE SECRETARY OF STATE MAY BECOME A MEMBER OF A NONGOVERNMENTAL
+11 ENTITY WHOSE SOLE PURPOSE IS TO SHARE AND EXCHANGE INFORMATION IN ORDER TO
+12 VERIFY VOTER REGISTRATION INFORMATION. THE MEMBERSHIP OF THE
+13 NONGOVERNMENTAL ENTITY SHALL BE COMPOSED SOLELY OF ELECTION OFFICIALS OF
+14 STATE GOVERNMENTS. IF THE SECRETARY OF STATE INTENDS TO BECOME A MEMBER
+15 OF A NONGOVERNMENTAL ENTITY PRESCRIBED BY THIS SECTION, THE AGREEMENT TO
+16 JOIN THE NONGOVERNMENTAL ENTITY MUST REQUIRE THAT THE SECRETARY OF STATE
+17 OR THE SECRETARY OF STATE'S DESIGNEE, SERVE AS A FULL MEMBER WITH VOTING
+18 RIGHTS ON THE NONGOVERNMENTAL ENTITY'S BOARD OF DIRECTORS WITHIN TWELVE
+19 MONTHS AFTER JOINING THE NONGOVERNMENTAL ENTITY.
+20 B. THE SECRETARY OF STATE MAY SHARE CONFIDENTIAL AND EXEMPT
+21 INFORMATION AFTER BECOMING A MEMBER OF A NONGOVERNMENTAL ENTITY IF:
+22 1. EACH MEMBER OF THE NONGOVERNMENTAL ENTITY AGREES TO MAINTAIN THE
+23 CONFIDENTIALITY OF SHARED INFORMATION AS REQUIRED BY THE LAWS OF THE STATE
+24 PROVIDING THE INFORMATION.
+25 2. THE BYLAWS OF THE NONGOVERNMENTAL ENTITY REQUIRE MEMBER STATES
+26 AND THE NONGOVERNMENTAL ENTITY TO MAINTAIN THE CONFIDENTIALITY OF
+27 INFORMATION AS REQUIRED BY THE LAWS OF THE STATE PROVIDING THE
+28 INFORMATION.
+29 C. THE SECRETARY OF STATE MAY BECOME A MEMBER OF A NONGOVERNMENTAL
+30 ENTITY ONLY IF THE NONGOVERNMENTAL ENTITY IS CONTROLLED AND OPERATED BY
+31 THE PARTICIPATING STATES. THE NONGOVERNMENTAL ENTITY MAY NOT BE OPERATED
+32 OR CONTROLLED BY THE FEDERAL GOVERNMENT OR ANY OTHER ENTITY ACTING ON
+33 BEHALF OF THE FEDERAL GOVERNMENT. THE SECRETARY OF STATE SHALL BE ABLE TO
+34 WITHDRAW AT ANY TIME FROM ANY MEMBERSHIP.
+35 D. IF THE SECRETARY OF STATE BECOMES A MEMBER OF A NONGOVERNMENTAL
+36 ENTITY:
+37 1. THE DEPARTMENT OF TRANSPORTATION SHALL PROVIDE DRIVER LICENSE OR
+38 NONOPERATING IDENTIFICATION LICENSE INFORMATION TO THE SECRETARY OF STATE
+39 FOR THE PURPOSE OF SHARING AND EXCHANGING VOTER REGISTRATION INFORMATION
+40 WITH THE NONGOVERNMENTAL ENTITY.
+41 2. THE SECRETARY OF STATE SHALL SUBMIT A REPORT TO THE GOVERNOR,
+42 THE PRESIDENT OF THE SENATE AND THE SPEAKER OF THE HOUSE OF
+43 REPRESENTATIVES ON OR BEFORE DECEMBER 1 OF EACH YEAR. THE REPORT SHALL
+44 DESCRIBE THE TERMS OF THE NONGOVERNMENTAL ENTITY MEMBERSHIP AND PROVIDE
+45 INFORMATION ON THE TOTAL NUMBER OF VOTERS REMOVED FROM THE VOTER
+- 4 -
+
+Senate Amendments to H.B. 2206
+1 REGISTRATION SYSTEM AS A RESULT OF THE MEMBERSHIP AND THE REASONS FOR
+2 THEIR REMOVAL.
+3 E. IF THE SECRETARY OF STATE RECEIVES INFORMATION FROM ANOTHER
+4 STATE THAT IS CONFIDENTIAL OR EXEMPT PURSUANT TO THE LAWS OF THAT STATE,
+5 THE SECRETARY OF STATE SHALL PROVIDE THE INFORMATION TO THE COUNTY
+6 RECORDER TO CONDUCT VOTER REGISTRATION LIST MAINTENANCE ACTIVITIES.
+7 16-175. Voter registration list maintenance program
+8 A. THE COUNTY RECORDER SHALL ESTABLISH A GENERAL VOTER REGISTRATION
+9 LIST MAINTENANCE PROGRAM. THE PROGRAM MUST BE UNIFORM, NONDISCRIMINATORY
+10 AND IN COMPLIANCE WITH THE VOTING RIGHTS ACT OF 1965 (P.L. 89-110), THE
+11 NATIONAL VOTER REGISTRATION ACT OF 1993 (P.L. 103-31) AND THE HELP AMERICA
+12 VOTE ACT OF 2002 (P.L. 107-252).
+13 B. FOR ANY COUNTY THAT DOES NOT USE THE CHANGE OF ADDRESS
+14 INFORMATION SUPPLIED BY THE POSTAL SERVICE THROUGH ITS LICENSEES AS A
+15 METHOD TO UPDATE ITS VOTER REGISTRATION ROLLS AS PRESCRIBED BY SECTION
+16 16-166, SUBSECTION E, THE COUNTY RECORDER SHALL MAIL TO VOTERS WHO DID NOT
+17 VOTE DURING AN ELECTION CYCLE OR WHO DID NOT UPDATE THEIR VOTER
+18 REGISTRATION INFORMATION A NOTICE BY [FORWARDABLE] [NONFORWARDABLE] MAIL
+19 AND A POSTAGE PREPAID PREADDRESSED RETURN FORM OR AN APPROPRIATE INTERNET
+20 ADDRESS FOR REVISING VOTER REGISTRATION INFORMATION BY WHICH THE
+21 REGISTRANT MAY VERIFY OR CORRECT THE REGISTRATION INFORMATION. IF THE
+22 NOTICE SENT BY THE RECORDER IS NOT RETURNED, THE REGISTRANT MAY BE
+23 REQUIRED TO PROVIDE AFFIRMATION OR CONFIRMATION OF THE REGISTRANT'S
+24 ADDRESS IN ORDER TO VOTE. ALL LIST MAINTENANCE ACTIONS ASSOCIATED WITH
+25 EACH VOTER MUST BE ENTERED, TRACKED, RECORDED AND MAINTAINED IN THE
+26 STATEWIDE VOTER REGISTRATION SYSTEM.
+27 C. A VOTER'S REGISTRATION MAY NOT BE CANCELED LATER THAN NINETY
+28 DAYS BEFORE THE DATE OF A PRIMARY OR GENERAL ELECTION THAT INCLUDES A
+29 FEDERAL OFFICE. THIS SECTION DOES NOT PRECLUDE THE CORRECTION OF
+30 REGISTRATION RECORDS BASED ON INFORMATION SUBMITTED BY THE VOTER OR
+31 CANCELLATION OF A VOTER'S REGISTRATION AT ANY TIME ON THE VOTER'S WRITTEN
+32 REQUEST, BY REASON OF THE VOTER'S DEATH OR ON A DETERMINATION THAT THE
+33 VOTER WAS ADJUDICATED AN INCAPACITATED PERSON AS DEFINED IN SECTION
+34 14-5101.
+35 D. NOT LATER THAN JULY 31 AND JANUARY 31 OF EACH YEAR, THE COUNTY
+36 RECORDER SHALL CERTIFY TO THE SECRETARY OF STATE THE ADDRESS LIST
+37 MAINTENANCE ACTIVITIES CONDUCTED DURING THE FIRST SIX MONTHS AND THE
+38 SECOND SIX MONTHS OF THE YEAR, RESPECTIVELY, INCLUDING THE NUMBER OF
+39 ADDRESS CONFIRMATION REQUESTS SENT, THE NUMBER OF VOTERS DESIGNATED AS
+40 INACTIVE AND THE NUMBER OF REGISTRATIONS CANCELED.
+41 E. IF THE SECRETARY OF STATE DETERMINES THAT A COUNTY RECORDER HAS
+42 NOT CONDUCTED THE VOTER REGISTRATION LIST MAINTENANCE ACTIVITIES REQUIRED
+43 BY THIS SECTION, THE SECRETARY OF STATE SHALL CONDUCT THE APPROPRIATE
+44 VOTER REGISTRATION LIST MAINTENANCE ACTIVITIES FOR THAT COUNTY. A PERSON
+45 WHO FAILS TO PERFORM VOTER REGISTRATION LIST MAINTENANCE ACTIVITIES AS
+- 5 -
+
+Senate Amendments to H.B. 2206
+1 PRESCRIBED BY THIS SECTION COMMITS AN ACT INVOLVING NONFEASANCE IN PUBLIC
+2 OFFICE PURSUANT TO SECTION 38-443.
+3 16-176. Model list maintenance forms
+4 THE SECRETARY OF STATE MAY PROVIDE MODEL VOTER REGISTRATION LIST
+5 MAINTENANCE FORMS THAT MAY BE USED BY THE COUNTY RECORDERS. THESE FORMS
+6 SHALL INCLUDE AN ADDRESS CONFIRMATION REQUEST THAT MUST CONTAIN:
+7 1. THE VOTER'S NAME AND THE ADDRESS OF THE VOTER'S LEGAL RESIDENCE
+8 AS SHOWN ON THE VOTER'S REGISTRATION RECORD.
+9 2. A REQUEST THAT THE VOTER NOTIFY THE COUNTY RECORDER IF EITHER
+10 THE VOTER'S NAME OR ADDRESS OF LEGAL RESIDENCE IS INCORRECT.
+11 Enroll and engross to conform
+12 Amend title to conform
+WENDY ROGERS
+2206FloorROGERS
+03/27/2025
+10:08 PM
+C: MR
+- 6 -
