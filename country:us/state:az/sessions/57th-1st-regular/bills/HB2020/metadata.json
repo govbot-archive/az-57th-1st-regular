@@ -1,0 +1,415 @@
+{
+  "legislative_session": "57th-1st-regular",
+  "identifier": "HB2020",
+  "title": "teacher retention; study; report",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-az-57th_1st_regular-hb2020"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Prefiled.",
+      "date": "2025-01-06",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "filing"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T23:01:28Z"
+      }
+    },
+    {
+      "description": "House First Reading.",
+      "date": "2025-01-13",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T23:01:28Z"
+      }
+    },
+    {
+      "description": "House Second Reading",
+      "date": "2025-01-15",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "reading-2"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T23:01:28Z"
+      }
+    },
+    {
+      "description": "DPA",
+      "date": "2025-01-21",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "amendment-passage"
+      ],
+      "related_entities": [
+        {
+          "name": "Education",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"Education\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-12-05T23:01:28Z"
+      }
+    },
+    {
+      "description": "DPA",
+      "date": "2025-01-22",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "amendment-passage"
+      ],
+      "related_entities": [
+        {
+          "name": "Appropriations",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"Appropriations\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-12-05T23:01:28Z"
+      }
+    },
+    {
+      "description": "DPA",
+      "date": "2025-02-03",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "amendment-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T23:01:28Z"
+      }
+    },
+    {
+      "description": "PASSED",
+      "date": "2025-02-20",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T23:01:28Z"
+      }
+    },
+    {
+      "description": "DPA",
+      "date": "2025-02-20",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "amendment-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T23:01:28Z"
+      }
+    },
+    {
+      "description": "PASSED",
+      "date": "2025-02-25",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "passage",
+        "reading-3"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T23:01:28Z"
+      }
+    },
+    {
+      "description": "Transmit to Senate",
+      "date": "2025-02-25",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T23:01:28Z"
+      }
+    },
+    {
+      "description": "Senate First Reading",
+      "date": "2025-03-03",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T23:01:28Z"
+      }
+    },
+    {
+      "description": "Senate Second Reading",
+      "date": "2025-03-04",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-2"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T23:01:28Z"
+      }
+    },
+    {
+      "description": "DP",
+      "date": "2025-03-19",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "committee-passage"
+      ],
+      "related_entities": [
+        {
+          "name": "Education",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"Education\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-12-05T23:01:28Z"
+      }
+    },
+    {
+      "description": "DP",
+      "date": "2025-03-25",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "committee-passage"
+      ],
+      "related_entities": [
+        {
+          "name": "Appropriations",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"Appropriations\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-12-05T23:01:28Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Matt Gress",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Matt Gress\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Introduced Version",
+      "links": [
+        {
+          "url": "https://www.azleg.gov/legtext/57leg/1r/bills/hb2020p.pdf",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://www.azleg.gov/legtext/57leg/1R/bills/HB2020P.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "House Engrossed Version (02/25/2025)",
+      "links": [
+        {
+          "url": "https://www.azleg.gov/legtext/57leg/1r/bills/hb2020h.pdf",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://www.azleg.gov/legtext/57leg/1R/bills/HB2020H.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "HOUSE - 2020EDUCATION.PDF",
+      "links": [
+        {
+          "url": "https://apps.azleg.gov/BillStatus/GetDocumentPdf/521679",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "amendment"
+    },
+    {
+      "note": "HOUSE - Appropriations",
+      "links": [
+        {
+          "url": "https://apps.azleg.gov/BillStatus/GetDocumentPdf/521751",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "amendment"
+    },
+    {
+      "note": "HOUSE - Floor amend to engrossed Bill - Gress - passed",
+      "links": [
+        {
+          "url": "https://apps.azleg.gov/BillStatus/GetDocumentPdf/525551",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "amendment"
+    },
+    {
+      "note": "HOUSE - Appropriations (521597)",
+      "links": [
+        {
+          "url": "https://apps.azleg.gov/BillStatus/GetDocumentPdf/521597",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "amendment"
+    },
+    {
+      "note": "HOUSE - Education",
+      "links": [
+        {
+          "url": "https://apps.azleg.gov/BillStatus/GetDocumentPdf/521528",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "amendment"
+    }
+  ],
+  "documents": [
+    {
+      "note": "HOUSE SUMMARY: 01/17/2025 Education",
+      "links": [
+        {
+          "url": "https://www.azleg.gov/legtext/57leg/1R/summary/H.HB2020_011625_ED.DOCX.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "HOUSE SUMMARY: 01/20/2025 Appropriations",
+      "links": [
+        {
+          "url": "https://www.azleg.gov/legtext/57leg/1R/summary/H.HB2020_011725_APPROP.DOCX.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "HOUSE SUMMARY: 01/23/2025 Caucus & COW",
+      "links": [
+        {
+          "url": "https://www.azleg.gov/legtext/57leg/1R/summary/H.HB2020_012225_CAUCUSCOW.DOCX.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "HOUSE SUMMARY: 02/05/2025 House Engrossed",
+      "links": [
+        {
+          "url": "https://www.azleg.gov/legtext/57leg/1R/summary/H.HB2020_020525_HOUSEENGROSSED.DOCX.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "SENATE FACT SHEET: 03/10/2025 ED-APPROP",
+      "links": [
+        {
+          "url": "https://www.azleg.gov/legtext/57leg/1R/summary/S.2020ED-APPROP.DOCX.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "House COW 02/03 - Amended by ED - Gress",
+      "links": [
+        {
+          "url": "https://apps.azleg.gov/BillStatus/GetCalendarBillAmendmentPdf/?calendarBillId=764323&itemId=0",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "House COW 02/03 - Amended by APPROP - Livingston",
+      "links": [
+        {
+          "url": "https://apps.azleg.gov/BillStatus/GetCalendarBillAmendmentPdf/?calendarBillId=764323&itemId=1",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Floor amend to engrossed Bill - Gress",
+      "links": [
+        {
+          "url": "https://apps.azleg.gov/BillStatus/GetCalendarBillAmendmentPdf/?calendarBillId=766957&itemId=2",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/81671?SessionId=129",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:az/government",
+    "name": "Arizona",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:az"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-12-05T23:01:28Z"
+  }
+}

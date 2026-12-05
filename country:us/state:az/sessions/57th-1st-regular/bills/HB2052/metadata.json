@@ -1,0 +1,384 @@
+{
+  "legislative_session": "57th-1st-regular",
+  "identifier": "HB2052",
+  "title": "license exemption; basic first aid",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-az-57th_1st_regular-hb2052"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Prefiled.",
+      "date": "2025-01-08",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "filing"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T23:01:28Z"
+      }
+    },
+    {
+      "description": "House First Reading.",
+      "date": "2025-01-15",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T23:01:28Z"
+      }
+    },
+    {
+      "description": "House Second Reading",
+      "date": "2025-01-16",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "reading-2"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T23:01:28Z"
+      }
+    },
+    {
+      "description": "DP",
+      "date": "2025-02-11",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "committee-passage"
+      ],
+      "related_entities": [
+        {
+          "name": "Regulatory Oversight",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"Regulatory Oversight\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-12-05T23:01:28Z"
+      }
+    },
+    {
+      "description": "House Placed on Consent Calendar",
+      "date": "2025-02-17",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T23:01:28Z"
+      }
+    },
+    {
+      "description": "PASSED",
+      "date": "2025-02-24",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "passage",
+        "reading-3"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T23:01:28Z"
+      }
+    },
+    {
+      "description": "Transmit to Senate",
+      "date": "2025-02-24",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T23:01:28Z"
+      }
+    },
+    {
+      "description": "Senate First Reading",
+      "date": "2025-03-11",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T23:01:28Z"
+      }
+    },
+    {
+      "description": "Senate Second Reading",
+      "date": "2025-03-12",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-2"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T23:01:28Z"
+      }
+    },
+    {
+      "description": "DP",
+      "date": "2025-03-26",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "committee-passage"
+      ],
+      "related_entities": [
+        {
+          "name": "Health and Human Services",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"Health and Human Services\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-12-05T23:01:28Z"
+      }
+    },
+    {
+      "description": "DP",
+      "date": "2025-04-17",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "informal-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T23:01:28Z"
+      }
+    },
+    {
+      "description": "FAILED",
+      "date": "2025-04-29",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "failure",
+        "reading-3"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T23:01:28Z"
+      }
+    },
+    {
+      "description": "PASSED",
+      "date": "2025-05-07",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T23:01:28Z"
+      }
+    },
+    {
+      "description": "PASSED",
+      "date": "2025-05-07",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T23:01:28Z"
+      }
+    },
+    {
+      "description": "DPA",
+      "date": "2025-05-07",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "amendment-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T23:01:28Z"
+      }
+    },
+    {
+      "description": "FAILED",
+      "date": "2025-05-07",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "failure",
+        "reading-3"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T23:01:28Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Alexander Kolodin",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Alexander Kolodin\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Ralph Heap",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Ralph Heap\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Introduced Version",
+      "links": [
+        {
+          "url": "https://www.azleg.gov/legtext/57leg/1r/bills/hb2052p.pdf",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://www.azleg.gov/legtext/57leg/1R/bills/HB2052P.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "House Engrossed Version (02/24/2025)",
+      "links": [
+        {
+          "url": "https://www.azleg.gov/legtext/57leg/1r/bills/hb2052h.pdf",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://www.azleg.gov/legtext/57leg/1R/bills/HB2052H.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Senate Engrossed Version (05/07/2025)",
+      "links": [
+        {
+          "url": "https://www.azleg.gov/legtext/57leg/1r/bills/hb2052s.pdf",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://www.azleg.gov/legtext/57leg/1R/bills/HB2052S.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "SENATE - Payne flr amend (ref House Engrossed Bill) adopted",
+      "links": [
+        {
+          "url": "https://apps.azleg.gov/BillStatus/GetDocumentPdf/530130",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "amendment"
+    }
+  ],
+  "documents": [
+    {
+      "note": "HOUSE SUMMARY: 02/07/2025 Regulatory Oversight",
+      "links": [
+        {
+          "url": "https://www.azleg.gov/legtext/57leg/1R/summary/H.HB2052_011025_RO.DOCX.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "HOUSE SUMMARY: 02/14/2025 Caucus & COW",
+      "links": [
+        {
+          "url": "https://www.azleg.gov/legtext/57leg/1R/summary/H.HB2052_021125_CAUCUSCOW.DOCX.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "HOUSE SUMMARY: 02/24/2025 House Engrossed",
+      "links": [
+        {
+          "url": "https://www.azleg.gov/legtext/57leg/1R/summary/H.HB2052_022425_HOUSEENGROSSED.DOCX.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "SENATE FACT SHEET: 03/24/2025 HHS",
+      "links": [
+        {
+          "url": "https://www.azleg.gov/legtext/57leg/1R/summary/S.2052HHS.DOCX.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "SENATE FACT SHEET: 05/07/2025 HHS As Passed ADD COW",
+      "links": [
+        {
+          "url": "https://www.azleg.gov/legtext/57leg/1R/summary/S.2052HHS_ASPASSEDADDCOW.DOCX.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Payne flr amend (ref House Engrossed Bill)",
+      "links": [
+        {
+          "url": "https://apps.azleg.gov/BillStatus/GetCalendarBillAmendmentPdf/?calendarBillId=807696&itemId=0",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/81710?SessionId=129",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:az/government",
+    "name": "Arizona",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:az"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-12-05T23:01:28Z"
+  }
+}

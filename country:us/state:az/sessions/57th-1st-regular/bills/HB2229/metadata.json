@@ -1,0 +1,152 @@
+{
+  "legislative_session": "57th-1st-regular",
+  "identifier": "HB2229",
+  "title": "executive clemency; medical confinement release",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-az-57th_1st_regular-hb2229"
+    }
+  ],
+  "actions": [
+    {
+      "description": "House First Reading.",
+      "date": "2025-01-21",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T23:01:28Z"
+      }
+    },
+    {
+      "description": "House Second Reading",
+      "date": "2025-01-22",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "reading-2"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T23:01:28Z"
+      }
+    },
+    {
+      "description": "W/D",
+      "date": "2025-02-10",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "withdrawal"
+      ],
+      "related_entities": [
+        {
+          "name": "Judiciary",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"Judiciary\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-12-05T23:01:28Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Laurin Hendrix",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Laurin Hendrix\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Introduced Version",
+      "links": [
+        {
+          "url": "https://www.azleg.gov/legtext/57leg/1r/bills/hb2229p.pdf",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://www.azleg.gov/legtext/57leg/1R/bills/HB2229P.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "HOUSE - Judiciary",
+      "links": [
+        {
+          "url": "https://apps.azleg.gov/BillStatus/GetDocumentPdf/523047",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "amendment"
+    },
+    {
+      "note": "HOUSE - Regulatory Oversight - Strike Everything",
+      "links": [
+        {
+          "url": "https://apps.azleg.gov/BillStatus/GetDocumentPdf/524403",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "amendment"
+    }
+  ],
+  "documents": [
+    {
+      "note": "FISCAL NOTE: As Introduced",
+      "links": [
+        {
+          "url": "https://www.azleg.gov/legtext/57leg/1R/fiscal/HB2229.DOCX.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "HOUSE SUMMARY: 02/17/2025 Regulatory Oversight",
+      "links": [
+        {
+          "url": "https://www.azleg.gov/legtext/57leg/1R/summary/H.HB2229_021725_RO SE_REVISED.DOCX.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/81973?SessionId=129",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:az/government",
+    "name": "Arizona",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:az"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-12-05T23:01:28Z"
+  }
+}

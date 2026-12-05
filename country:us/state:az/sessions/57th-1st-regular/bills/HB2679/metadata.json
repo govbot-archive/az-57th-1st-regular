@@ -1,0 +1,981 @@
+{
+  "legislative_session": "57th-1st-regular",
+  "identifier": "HB2679",
+  "title": "power; public utilities; UCC; securities",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-az-57th_1st_regular-hb2679"
+    }
+  ],
+  "actions": [
+    {
+      "description": "House First Reading.",
+      "date": "2025-01-29",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T23:01:29Z"
+      }
+    },
+    {
+      "description": "House Second Reading",
+      "date": "2025-01-30",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "reading-2"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T23:01:29Z"
+      }
+    },
+    {
+      "description": "DP",
+      "date": "2025-02-04",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "committee-passage"
+      ],
+      "related_entities": [
+        {
+          "name": "Natural Resources, Energy & Water",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"Natural Resources, Energy & Water\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-12-05T23:01:29Z"
+      }
+    },
+    {
+      "description": "House Placed on Consent Calendar",
+      "date": "2025-02-10",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T23:01:29Z"
+      }
+    },
+    {
+      "description": "DPA",
+      "date": "2025-03-11",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "amendment-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T23:01:29Z"
+      }
+    },
+    {
+      "description": "PASSED",
+      "date": "2025-03-12",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "passage",
+        "reading-3"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T23:01:29Z"
+      }
+    },
+    {
+      "description": "Transmit to Senate",
+      "date": "2025-03-12",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T23:01:29Z"
+      }
+    },
+    {
+      "description": "Senate First Reading",
+      "date": "2025-03-17",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T23:01:29Z"
+      }
+    },
+    {
+      "description": "Senate Second Reading",
+      "date": "2025-03-18",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-2"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T23:01:29Z"
+      }
+    },
+    {
+      "description": "DP",
+      "date": "2025-03-25",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "committee-passage"
+      ],
+      "related_entities": [
+        {
+          "name": "Natural Resources",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"Natural Resources\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-12-05T23:01:29Z"
+      }
+    },
+    {
+      "description": "DPA",
+      "date": "2025-05-06",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "amendment-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T23:01:29Z"
+      }
+    },
+    {
+      "description": "PASSED",
+      "date": "2025-05-06",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "passage",
+        "reading-3"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T23:01:29Z"
+      }
+    },
+    {
+      "description": "Transmit to House",
+      "date": "2025-05-06",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T23:01:29Z"
+      }
+    },
+    {
+      "description": "PASSED",
+      "date": "2025-05-07",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T23:01:29Z"
+      }
+    },
+    {
+      "description": "PASSED",
+      "date": "2025-05-07",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T23:01:29Z"
+      }
+    },
+    {
+      "description": "Transmit to Governor",
+      "date": "2025-05-07",
+      "organization_id": "~{\"classification\": \"executive\"}",
+      "classification": [
+        "executive-receipt"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T23:01:29Z"
+      }
+    },
+    {
+      "description": "Signed by Governor",
+      "date": "2025-05-13",
+      "organization_id": "~{\"classification\": \"executive\"}",
+      "classification": [
+        "executive-signature"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T23:01:29Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Gail Griffin",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Gail Griffin\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Leo Biasiucci",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Leo Biasiucci\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Walt Blackman",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Walt Blackman\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Seth Blattman",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Seth Blattman\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Selina Bliss",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Selina Bliss\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Michael Carbone",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Michael Carbone\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Neal Carter",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Neal Carter\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Pamela Carter",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Pamela Carter\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Joseph Chaplik",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Joseph Chaplik\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Janeen Connolly",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Janeen Connolly\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Lupe Diaz",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Lupe Diaz\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Lisa Fink",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Lisa Fink\"}",
+      "organization_id": null
+    },
+    {
+      "name": "John Gillette",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"John Gillette\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Matt Gress",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Matt Gress\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Ralph Heap",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Ralph Heap\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Laurin Hendrix",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Laurin Hendrix\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Alma Hernandez",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Alma Hernandez\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Consuelo Hernandez",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Consuelo Hernandez\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Lydia Hernandez",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Lydia Hernandez\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Rachel Keshel",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Rachel Keshel\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Alexander Kolodin",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Alexander Kolodin\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Nick Kupper",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Nick Kupper\"}",
+      "organization_id": null
+    },
+    {
+      "name": "David Livingston",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"David Livingston\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Chris Lopez",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Chris Lopez\"}",
+      "organization_id": null
+    },
+    {
+      "name": "David Marshall, Sr.",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"David Marshall, Sr.\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Teresa Martinez",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Teresa Martinez\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Steve Montenegro",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Steve Montenegro\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Quang H Nguyen",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Quang H Nguyen\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Michele Pe\u00f1a",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Michele Pe\\u00f1a\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Beverly Pingerelli",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Beverly Pingerelli\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Khyl Powell",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Khyl Powell\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Tony Rivero",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Tony Rivero\"}",
+      "organization_id": null
+    },
+    {
+      "name": "James Taylor",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"James Taylor\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Myron Tsosie",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Myron Tsosie\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Kevin Volk",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Kevin Volk\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Michael Way",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Michael Way\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Jeff Weninger",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Jeff Weninger\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Julie Willoughby",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Julie Willoughby\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Justin Wilmeth",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Justin Wilmeth\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Hildy Angius",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Hildy Angius\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Shawnna Bolick",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Shawnna Bolick\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Flavio Bravo",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Flavio Bravo\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Frank Carroll",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Frank Carroll\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Timothy \"Tim\" Dunn",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Timothy \\\"Tim\\\" Dunn\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Brian Fernandez",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Brian Fernandez\"}",
+      "organization_id": null
+    },
+    {
+      "name": "David Gowan",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"David Gowan\"}",
+      "organization_id": null
+    },
+    {
+      "name": "John Kavanagh",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"John Kavanagh\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Venden \"Vince\" Leach",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Venden \\\"Vince\\\" Leach\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Catherine Miranda",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Catherine Miranda\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Kevin Payne",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Kevin Payne\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Janae Shamp",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Janae Shamp\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Thomas \"T.J.\" Shope",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Thomas \\\"T.J.\\\" Shope\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Carine Werner",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Carine Werner\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Introduced Version",
+      "links": [
+        {
+          "url": "https://www.azleg.gov/legtext/57leg/1r/bills/hb2679p.pdf",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://www.azleg.gov/legtext/57leg/1R/bills/HB2679P.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "House Engrossed Version (03/12/2025)",
+      "links": [
+        {
+          "url": "https://www.azleg.gov/legtext/57leg/1r/bills/hb2679h.pdf",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://www.azleg.gov/legtext/57leg/1R/bills/HB2679H.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Senate Engrossed Version (05/06/2025)",
+      "links": [
+        {
+          "url": "https://www.azleg.gov/legtext/57leg/1r/bills/hb2679s.pdf",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://www.azleg.gov/legtext/57leg/1R/bills/HB2679S.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Chaptered Version",
+      "links": [
+        {
+          "url": "https://www.azleg.gov/legtext/57leg/1r/laws/0207.pdf",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://www.azleg.gov/legtext/57leg/1R/laws/0207.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "HOUSE - Floor Amend to Bill - Gress - passed",
+      "links": [
+        {
+          "url": "https://apps.azleg.gov/BillStatus/GetDocumentPdf/527344",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "amendment"
+    },
+    {
+      "note": "HOUSE - Floor Amend to Bill - Mathis #2 - passed by s/v 37-23",
+      "links": [
+        {
+          "url": "https://apps.azleg.gov/BillStatus/GetDocumentPdf/524862",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "amendment"
+    },
+    {
+      "note": "SENATE - Shope flr amend (ref Bill) adopted",
+      "links": [
+        {
+          "url": "https://apps.azleg.gov/BillStatus/GetDocumentPdf/530023",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "amendment"
+    },
+    {
+      "note": "HOUSE - Natural Resources, Energy & Water",
+      "links": [
+        {
+          "url": "https://apps.azleg.gov/BillStatus/GetDocumentPdf/522680",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "amendment"
+    },
+    {
+      "note": "SENATE - Gabaldon flr amend (ref Bill) failed",
+      "links": [
+        {
+          "url": "https://apps.azleg.gov/BillStatus/GetDocumentPdf/530024",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "amendment"
+    },
+    {
+      "note": "SENATE - Sundareshan #1 flr amend (ref Bill) failed",
+      "links": [
+        {
+          "url": "https://apps.azleg.gov/BillStatus/GetDocumentPdf/530021",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "amendment"
+    },
+    {
+      "note": "SENATE - Sundareshan #2 flr amend (ref Bill) failed",
+      "links": [
+        {
+          "url": "https://apps.azleg.gov/BillStatus/GetDocumentPdf/530022",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "amendment"
+    }
+  ],
+  "documents": [
+    {
+      "note": "HOUSE SUMMARY: 01/31/2025 Natural Resources, Energy & Water",
+      "links": [
+        {
+          "url": "https://www.azleg.gov/legtext/57leg/1R/summary/H.HB2679_013025_NREW.DOCX.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "HOUSE SUMMARY: 02/07/2025 Caucus & COW",
+      "links": [
+        {
+          "url": "https://www.azleg.gov/legtext/57leg/1R/summary/H.HB2679_013025_CAUCUSCOW.DOCX.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "HOUSE SUMMARY: 05/06/2025 House Engrossed",
+      "links": [
+        {
+          "url": "https://www.azleg.gov/legtext/57leg/1R/summary/H.HB2679_031325_HOUSEENGROSSED.DOCX.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "HOUSE SUMMARY: 05/06/2025 Senate Engrossed",
+      "links": [
+        {
+          "url": "https://www.azleg.gov/legtext/57leg/1R/summary/H.HB2679_050625_SENATEENGROSSED.DOCX.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "SENATE FACT SHEET: 03/24/2025 NR",
+      "links": [
+        {
+          "url": "https://www.azleg.gov/legtext/57leg/1R/summary/S.2679NR.DOCX.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "SENATE FACT SHEET: 05/06/2025 NR As Passed COW",
+      "links": [
+        {
+          "url": "https://www.azleg.gov/legtext/57leg/1R/summary/S.2679NR_ASPASSEDCOW.DOCX.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "House COW 03/11 - Floor Amend to Bill - Mathis #1",
+      "links": [
+        {
+          "url": "https://apps.azleg.gov/BillStatus/GetCalendarBillAmendmentPdf/?calendarBillId=803697&itemId=0",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "House COW 03/11 - SUB Floor Amend to Mathis #1 Floor Amend - Olson #2",
+      "links": [
+        {
+          "url": "https://apps.azleg.gov/BillStatus/GetCalendarBillAmendmentPdf/?calendarBillId=803697&itemId=4",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "House COW 03/11 - Floor Amend to Bill - Mathis #2",
+      "links": [
+        {
+          "url": "https://apps.azleg.gov/BillStatus/GetCalendarBillAmendmentPdf/?calendarBillId=803697&itemId=1",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "House COW 03/11 - Floor Amend to Bill - Olson #1",
+      "links": [
+        {
+          "url": "https://apps.azleg.gov/BillStatus/GetCalendarBillAmendmentPdf/?calendarBillId=803697&itemId=2",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "House COW 03/11 - Floor Amend to Bill - Gress",
+      "links": [
+        {
+          "url": "https://apps.azleg.gov/BillStatus/GetCalendarBillAmendmentPdf/?calendarBillId=803697&itemId=3",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Senate COW 05/06 - Gabaldon flr amend (ref Bill)",
+      "links": [
+        {
+          "url": "https://apps.azleg.gov/BillStatus/GetCalendarBillAmendmentPdf/?calendarBillId=807482&itemId=3",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Senate COW 05/06 - Sundareshan #1 flr amend (ref Bill)",
+      "links": [
+        {
+          "url": "https://apps.azleg.gov/BillStatus/GetCalendarBillAmendmentPdf/?calendarBillId=807482&itemId=0",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Senate COW 05/06 - Sundareshan #2 flr amend (ref Bill)",
+      "links": [
+        {
+          "url": "https://apps.azleg.gov/BillStatus/GetCalendarBillAmendmentPdf/?calendarBillId=807482&itemId=2",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Senate COW 05/06 - Shope flr amend (ref Bill)",
+      "links": [
+        {
+          "url": "https://apps.azleg.gov/BillStatus/GetCalendarBillAmendmentPdf/?calendarBillId=807482&itemId=1",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/82594?SessionId=129",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:az/government",
+    "name": "Arizona",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:az"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-12-05T23:01:29Z"
+  }
+}

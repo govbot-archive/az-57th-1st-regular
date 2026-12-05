@@ -1,0 +1,523 @@
+{
+  "legislative_session": "57th-1st-regular",
+  "identifier": "HB2256",
+  "title": "parental alienation; testimony; prohibition",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-az-57th_1st_regular-hb2256"
+    }
+  ],
+  "actions": [
+    {
+      "description": "House First Reading.",
+      "date": "2025-01-23",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T23:01:28Z"
+      }
+    },
+    {
+      "description": "House Second Reading",
+      "date": "2025-01-27",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "reading-2"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T23:01:28Z"
+      }
+    },
+    {
+      "description": "DPA",
+      "date": "2025-02-05",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "amendment-passage"
+      ],
+      "related_entities": [
+        {
+          "name": "Government",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"Government\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-12-05T23:01:28Z"
+      }
+    },
+    {
+      "description": "DPA",
+      "date": "2025-02-19",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "amendment-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T23:01:28Z"
+      }
+    },
+    {
+      "description": "PASSED",
+      "date": "2025-03-04",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "passage",
+        "reading-3"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T23:01:28Z"
+      }
+    },
+    {
+      "description": "Transmit to Senate",
+      "date": "2025-03-04",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T23:01:28Z"
+      }
+    },
+    {
+      "description": "Senate First Reading",
+      "date": "2025-03-10",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T23:01:28Z"
+      }
+    },
+    {
+      "description": "Senate Second Reading",
+      "date": "2025-03-11",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-2"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T23:01:28Z"
+      }
+    },
+    {
+      "description": "DPA/SE",
+      "date": "2025-03-26",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "amendment-passage"
+      ],
+      "related_entities": [
+        {
+          "name": "Judiciary and Elections",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"Judiciary and Elections\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-12-05T23:01:28Z"
+      }
+    },
+    {
+      "description": "DPA",
+      "date": "2025-04-17",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "amendment-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T23:01:28Z"
+      }
+    },
+    {
+      "description": "PASSED",
+      "date": "2025-04-29",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "passage",
+        "reading-3"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T23:01:28Z"
+      }
+    },
+    {
+      "description": "Transmit to House",
+      "date": "2025-04-29",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T23:01:28Z"
+      }
+    },
+    {
+      "description": "PASSED",
+      "date": "2025-05-06",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T23:01:28Z"
+      }
+    },
+    {
+      "description": "PASSED",
+      "date": "2025-05-06",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T23:01:28Z"
+      }
+    },
+    {
+      "description": "Transmit to Governor",
+      "date": "2025-05-06",
+      "organization_id": "~{\"classification\": \"executive\"}",
+      "classification": [
+        "executive-receipt"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T23:01:28Z"
+      }
+    },
+    {
+      "description": "Vetoed by Governor",
+      "date": "2025-05-12",
+      "organization_id": "~{\"classification\": \"executive\"}",
+      "classification": [
+        "executive-veto"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T23:01:28Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Rachel Keshel",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Rachel Keshel\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Lisa Fink",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Lisa Fink\"}",
+      "organization_id": null
+    },
+    {
+      "name": "John Gillette",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"John Gillette\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Introduced Version",
+      "links": [
+        {
+          "url": "https://www.azleg.gov/legtext/57leg/1r/bills/hb2256p.pdf",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://www.azleg.gov/legtext/57leg/1R/bills/HB2256P.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "House Engrossed Version (03/04/2025)",
+      "links": [
+        {
+          "url": "https://www.azleg.gov/legtext/57leg/1r/bills/hb2256h.pdf",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://www.azleg.gov/legtext/57leg/1R/bills/HB2256H.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Senate Engrossed Version (04/29/2025)",
+      "links": [
+        {
+          "url": "https://www.azleg.gov/legtext/57leg/1r/bills/hb2256s.pdf",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://www.azleg.gov/legtext/57leg/1R/bills/HB2256S.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "HOUSE - Government",
+      "links": [
+        {
+          "url": "https://apps.azleg.gov/BillStatus/GetDocumentPdf/523192",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "amendment"
+    },
+    {
+      "note": "HOUSE - SUB Floor Amend to GOV - Keshel - passed",
+      "links": [
+        {
+          "url": "https://apps.azleg.gov/BillStatus/GetDocumentPdf/525044",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "amendment"
+    },
+    {
+      "note": "SENATE - Finchem flr amend (ref JUDE) adopted",
+      "links": [
+        {
+          "url": "https://apps.azleg.gov/BillStatus/GetDocumentPdf/529421",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "amendment"
+    },
+    {
+      "note": "SENATE - Judiciary and Elections - Strike Everything",
+      "links": [
+        {
+          "url": "https://apps.azleg.gov/BillStatus/GetDocumentPdf/528604",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "amendment"
+    },
+    {
+      "note": "HOUSE - Government (522708)",
+      "links": [
+        {
+          "url": "https://apps.azleg.gov/BillStatus/GetDocumentPdf/522708",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "amendment"
+    },
+    {
+      "note": "HOUSE - Government (523044)",
+      "links": [
+        {
+          "url": "https://apps.azleg.gov/BillStatus/GetDocumentPdf/523044",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "amendment"
+    },
+    {
+      "note": "SENATE - Judiciary and Elections - Strike Everything (528253)",
+      "links": [
+        {
+          "url": "https://apps.azleg.gov/BillStatus/GetDocumentPdf/528253",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "amendment"
+    }
+  ],
+  "documents": [
+    {
+      "note": "HOUSE SUMMARY: 02/03/2025 Government",
+      "links": [
+        {
+          "url": "https://www.azleg.gov/legtext/57leg/1R/summary/H.HB2256_013025_GOV.DOCX.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "HOUSE SUMMARY: 02/06/2025 Caucus & COW",
+      "links": [
+        {
+          "url": "https://www.azleg.gov/legtext/57leg/1R/summary/H.HB2256_020525_CAUCUSCOW.DOCX.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "HOUSE SUMMARY: 02/24/2025 House Engrossed",
+      "links": [
+        {
+          "url": "https://www.azleg.gov/legtext/57leg/1R/summary/H.HB2256_021825_HOUSEENGROSSED.DOCX.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "HOUSE SUMMARY: 04/29/2025 Senate Engrossed",
+      "links": [
+        {
+          "url": "https://www.azleg.gov/legtext/57leg/1R/summary/H.HB2256_042925_SENATEENGROSSED.DOCX.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "HOUSE SUMMARY: 05/20/2025 Vetoed",
+      "links": [
+        {
+          "url": "https://www.azleg.gov/legtext/57leg/1R/summary/H.HB2256_051525_VETOED.DOCX.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "SENATE FACT SHEET: 03/24/2025 JUDE Striker Memo",
+      "links": [
+        {
+          "url": "https://www.azleg.gov/legtext/57leg/1R/summary/S.2256JUDE_STRIKERMEMO.DOCX.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "SENATE FACT SHEET: 04/21/2025 JUDE As Passed COW",
+      "links": [
+        {
+          "url": "https://www.azleg.gov/legtext/57leg/1R/summary/S.2256JUDE_ASPASSEDCOW.DOCX.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "SENATE FACT SHEET: 05/15/2025 JUDE As Vetoed",
+      "links": [
+        {
+          "url": "https://www.azleg.gov/legtext/57leg/1R/summary/S.2256JUDE_ASVETOED.DOCX.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Governor's Letter",
+      "links": [
+        {
+          "url": "https://apps.azleg.gov/BillStatus/GetDocumentPdf/530268",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "House COW 02/19 - Amended by GOV - Blackman",
+      "links": [
+        {
+          "url": "https://apps.azleg.gov/BillStatus/GetCalendarBillAmendmentPdf/?calendarBillId=766884&itemId=0",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "House COW 02/19 - SUB Floor Amend to GOV - Keshel",
+      "links": [
+        {
+          "url": "https://apps.azleg.gov/BillStatus/GetCalendarBillAmendmentPdf/?calendarBillId=766884&itemId=1",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Senate COW 04/17 - Finchem flr amend (ref JUDE)",
+      "links": [
+        {
+          "url": "https://apps.azleg.gov/BillStatus/GetCalendarBillAmendmentPdf/?calendarBillId=806695&itemId=1",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/82007?SessionId=129",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:az/government",
+    "name": "Arizona",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:az"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-12-05T23:01:28Z"
+  }
+}

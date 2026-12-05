@@ -1,0 +1,193 @@
+{
+  "legislative_session": "57th-1st-regular",
+  "identifier": "HB2764",
+  "title": "state greeting; howdy",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-az-57th_1st_regular-hb2764"
+    }
+  ],
+  "actions": [
+    {
+      "description": "House First Reading.",
+      "date": "2025-02-24",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T23:01:29Z"
+      }
+    },
+    {
+      "description": "House Second Reading",
+      "date": "2025-02-25",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "reading-2"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T23:01:29Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Kevin Volk",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Kevin Volk\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Cesar Aguilar",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Cesar Aguilar\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Seth Blattman",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Seth Blattman\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Alma Hernandez",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Alma Hernandez\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Consuelo Hernandez",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Consuelo Hernandez\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Nick Kupper",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Nick Kupper\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Chris Lopez",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Chris Lopez\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Aaron M\u00e1rquez",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Aaron M\\u00e1rquez\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Teresa Martinez",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Teresa Martinez\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Michele Pe\u00f1a",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Michele Pe\\u00f1a\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Khyl Powell",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Khyl Powell\"}",
+      "organization_id": null
+    },
+    {
+      "name": "James Taylor",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"James Taylor\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Myron Tsosie",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Myron Tsosie\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Justin Wilmeth",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Justin Wilmeth\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Introduced Version",
+      "links": [
+        {
+          "url": "https://www.azleg.gov/legtext/57leg/1r/bills/hb2764p.pdf",
+          "media_type": "application/pdf"
+        },
+        {
+          "url": "https://www.azleg.gov/legtext/57leg/1R/bills/HB2764P.htm",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/83227?SessionId=129",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:az/government",
+    "name": "Arizona",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:az"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-12-05T23:01:29Z"
+  }
+}
