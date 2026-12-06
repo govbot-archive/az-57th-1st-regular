@@ -1,0 +1,32 @@
+Title: 
+Official Title: 
+Source: versions - HOUSE - Health & Human Services - Strike Everything
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+Fifty-seventh Legislature Health & Human Services
+First Regular Session S.B. 1347
+PROPOSED
+HOUSE OF REPRESENTATIVES AMENDMENTS TO S.B. 1347
+(Reference to Senate engrossed bill)
+1 Strike everything after the enacting clause and insert:
+2 "Section 1. Title 36, chapter 29, article 1, Arizona Revised
+3 Statutes, is amended by adding section 36-2905.05, to read:
+4 36-2905.05. Contractors; reimbursement; noncontracting
+5 providers; prohibitions
+6 A. A CONTRACTOR SHALL REIMBURSE A NONCONTRACTING PROVIDER FOR
+7 LABORATORY SERVICES RENDERED TO A MEMBER WHO IS ENROLLED WITH THE
+8 CONTRACTOR IF THE MEMBER WAS REFERRED BY A CONTRACTED PROVIDER.
+9 B. A CONTRACTOR MAY NOT REQUIRE PRIOR AUTHORIZATION FOR DIAGNOSTIC
+10 SERVICES.
+11 C. A CONTRACTOR MAY NOT TAKE OR THREATEN TO TAKE RETALIATORY ACTION
+12 AGAINST A CONTRACTED PROVIDER FOR REFERRING A MEMBER TO A NONCONTRACTED
+13 PROVIDER."
+14 Amend title to conform
+ALMA HERNANDEZ
+1347HERNANDEZ A SE.docx
+03/19/2025
+11:48 AM
+C: MH

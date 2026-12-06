@@ -1,0 +1,1068 @@
+Title: 
+Official Title: 
+Source: versions - SENATE - Werner flr amend (ref ED) adopted
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+Bill Number: H.B. 2610
+Werner Floor Amendment
+Reference to: Education Committee amendment
+Amendment drafted by: Leg. Council
+FLOOR AMENDMENT EXPLANATION
+1. Specifies that each seat of a school district governing board (governing board) is
+deemed vacant 31 days after the State Board of Education (SBE) places the school
+district in receivership.
+2. Modifies the waiver requirements for a governing board member to be exempt from
+the requirement to vacate the governing board seat for being placed in receivership
+by:
+a) removing the requirement for the SBE to investigate a governing board
+member's performance as prescribed and the authority for the SBE to waive the
+requirement to vacate if the SBE finds the individual did not engage in
+misconduct;
+b) requiring the SBE to waive the requirement to vacate if an application and
+supporting evidence clearly demonstrates that the governing board member
+attempted to address the fiscal mismanagement or received false financial
+information; and
+c) specifying that a governing board member must apply to the SBE for a waiver
+in a form and manner prescribed by the SBE.
+3. Deems, if the SBE does not waive the requirement for a governing board member
+to vacate the governing board seat, the governing board seat as vacant by
+operation of law on the date that the SBE formally declines the waiver.
+4. Defines supporting evidence as records that a governing board member submits
+with the waiver application to corroborate facts alleged in the application.
+5. Specifies that supporting evidence includes minutes or recordings of governing
+board meetings, the governing board member's voting record and records of
+communication between the governing board member and relevant parties.
+6. Makes technical and conforming changes.
+Amendment explanation prepared by Mason Holler
+05/27/2025
+
+Fifty-seventh Legislature Werner
+First Regular Session H.B. 2610
+WERNER FLOOR AMENDMENT
+SENATE AMENDMENTS TO H.B. 2610
+(Reference to EDUCATION Committee amendment)
+Amendment instruction key:
+[GREEN UPPERCASE UNDERLINING IN BRACKETS] indicates that the amendment is adding text to
+statute
+or previously enacted session law.
+[Green lowercase underlining in brackets] indicates that the amendment is adding text to new
+session law or is restoring previously stricken text to existing statute.
+[GREEN UPPERCASE STRIKEOUT IN BRACKETS] indicates that the amendment is removing new text from
+statute or previously enacted session law.
+[Green lowercase strikeout in brackets] indicates that the amendment is removing text from
+existing statute, previously enacted session law or new session law.
+<<Double green carets enclosing an entire section>> indicates that the amendment is adding the
+section to the bill.
+<<Green strikeout with double green carets enclosing an entire section>> indicates that the
+amendment is removing the section to the bill.
+{{ORANGE UPPERCASE UNDERLINING IN DOUBLE CURLY BRACKETS}} indicates that the amendment to an
+amendment is adding text to statute or previously enacted session law.
+{{Orange lowercase underlining in double curly brackets}} indicates that the amendment to an
+amendment is adding text to new session law or is restoring previously stricken text to
+existing statute.
+{{ORANGE UPPERCASE STRIKEOUT IN DOUBLE CURLY BRACKETS}} indicates that the amendment to an
+amendment is removing new text from statute or previously enacted session law.
+{{Orange lowercase strikeout in double curly brackets}} indicates that the amendment to an
+amendment is removing text from existing statute, previously enacted session law or new
+session law.
+≤≤Double orange underlined carets enclosing an entire section≥≥ indicate that the amendment to
+an amendment is adding the section to the bill.
+≤≤Orange strikeout with double orange underlined carets enclosing an entire section≥≥
+indicates that the amendment to an amendment is removing the section from the bill.
+1 The bill as proposed to be amended is reprinted as follows:
+2 Section 1. Section 15-103, Arizona Revised Statutes, is amended to
+3 read:
+4 15-103. School districts; financial mismanagement;
+5 intervention; receivership; definitions
+6 A. The state board of education shall review allegations of school
+7 district insolvency and gross mismanagement. The state board shall give
+8 the school district an opportunity to respond to these allegations at a
+9 public meeting. If the state board determines that the school district is
+10 insolvent or has grossly mismanaged its finances, the state board shall
+11 appoint a receiver or fiscal crisis team for that school district.
+12 B. The state board shall find a school district insolvent if it
+13 finds one or more of the following:
+14 1. The school district is unable to pay debts as they fall due or
+15 in the usual course of business.
+16 2. The salaries of any teachers or other employees have remained
+17 unpaid for forty-five days.
+
+Senate Amendments to H.B. 2610
+1 3. The tuition due another school district or other state
+2 institution remains unpaid on or after January 1 of the year following the
+3 school year it was due and there is no dispute regarding the validity or
+4 amount of the claim.
+5 4. The school district has defaulted in payment of its bonds or
+6 interest on bonds or in payment of rentals due any state or federal
+7 authority or private business for a period of sixty calendar days and no
+8 action has been initiated within that period of time to make payment.
+9 5. The school district has contracted for any loan not authorized
+10 by law.
+11 6. The school district has accumulated and has operated with a
+12 deficit equal to five per cent PERCENT or more of the school district's
+13 revenue control limit for any fiscal year within the past two fiscal years
+14 or the conditions prescribed in section 15-107 have occurred.
+15 7. The school district's warrants have not been honored for payment
+16 by the school district's servicing bank or by the county treasurer and the
+17 warrants have remained unpaid for a period of more than sixty calendar
+18 days.
+19 C. A school district shall not be deemed to be insolvent pursuant
+20 to subsection B of this section if the circumstances are the result of the
+21 failure of the state to make any payments of monies due the school
+22 district at the time payment is due.
+23 D. The state board of education shall have HAS jurisdiction over
+24 all petitions requesting that a school district be placed in receivership
+25 and a receiver be appointed or that a fiscal crisis team be appointed
+26 because of the school district's alleged insolvency or gross
+27 mismanagement. The state board shall have HAS the burden of demonstrating
+28 by a preponderance of the evidence that the school district is insolvent
+29 or is engaged in gross mismanagement.
+30 E. If the state board of education finds that the school district
+31 is insolvent or has engaged in gross mismanagement, the state board may
+32 place the school district in receivership and appoint a receiver
+33 recommended by the state board. The state board shall develop and adopt a
+34 list of qualified receivers to be appointed by the board.
+35 F. On appointment, the receiver SHALL PERFORM THE ACTIONS
+36 PRESCRIBED IN PARAGRAPH 1 OF THIS SUBSECTION AND may perform any of the
+37 actions prescribed in paragraphs 1 through 11 PARAGRAPH 2 of this
+38 subsection and shall begin a full review and investigation of the school
+39 district's financial affairs and submit to the state board of education a
+40 detailed report listing the findings of that investigation that shall
+41 include INCLUDES a financial improvement plan and budget that details how
+42 the school district will eliminate any continued gross financial
+43 mismanagement and achieve financial solvency. The plan {{shall}} {{MUST}}
+44 include a proposed timeline for achieving financial solvency. The
+45 receiver shall submit the report within one hundred twenty days after the
+46 receiver's appointment. The financial improvement plan approved by the
+47 state board of education:
+- 2 -
+
+Senate Amendments to H.B. 2610
+1 1. {{SHALL}} {{MUST}} REQUIRE THE RECEIVER TO TERMINATE FOR CAUSE
+2 THE SCHOOL DISTRICT SUPERINTENDENT. THE RECEIVER MAY NOT PROVIDE A
+3 SEVERANCE OR BUYOUT PACKAGE TO THE SCHOOL DISTRICT SUPERINTENDENT IF THE
+4 STATE BOARD OF EDUCATION PLACES THE SCHOOL DISTRICT IN RECEIVERSHIP. A
+5 SUPERINTENDENT WHO IS TERMINATED PURSUANT TO THIS PARAGRAPH MAY APPEAL THE
+6 TERMINATION TO THE STATE BOARD OF EDUCATION IF THE SUPERINTENDENT FILES AN
+7 APPEAL WITH THE STATE BOARD {{WITHIN}} {{NOT LATER THAN}} THIRTY DAYS
+8 AFTER RECEIVING NOTICE OF THE TERMINATION. IF THE SUPERINTENDENT DOES NOT
+9 PREVAIL IN AN APPEAL PURSUANT TO THIS PARAGRAPH, THE SUPERINTENDENT SHALL
+10 SURRENDER ANY CERTIFICATES ISSUED BY THE DEPARTMENT OF EDUCATION.
+11 2. May authorize the receiver to do any of the following:
+12 1. (a) Override any decisions of the school district's governing
+13 board or the school district superintendent, or both, concerning the
+14 management and operation of the school district, and initiate and make
+15 decisions concerning the management and operation of the school district.
+16 2. (b) Attend any and all meetings of the school district's
+17 governing board and administrative staff.
+18 3. (c) Supervise the day-to-day activities of the school
+19 district's staff, including reassigning the duties and responsibilities of
+20 personnel in a manner that, in the determination of the receiver, best
+21 suits the needs of the school district.
+22 4. (d) Place on extended leave, suspend or terminate for cause the
+23 school district's superintendent or chief financial officer, or both. The
+24 receiver is not authorized to provide a severance or buyout package to the
+25 school district's superintendent or chief financial officer if the school
+26 district is placed into IN receivership by the state board of education.
+27 A person CHIEF FINANCIAL OFFICER WHO IS terminated pursuant to this
+28 paragraph SUBDIVISION may appeal the receiver's decision TERMINATION to
+29 the state board of education if an appeal is filed with the state board
+30 {{within}} {{NOT LATER THAN}} thirty days of AFTER receiving notice of the
+31 termination.
+32 5. (e) Authorize pupils to transfer from schools operated by the
+33 school district to schools operated by another school district that is not
+34 currently in receivership.
+35 6. (f) Appoint a chief educational officer who shall possess the
+36 powers and duties of a school district superintendent. A chief
+37 educational officer who is appointed pursuant to this paragraph
+38 SUBDIVISION shall hold a valid administrative certificate.
+39 7. (g) Appoint a chief fiscal officer who shall possess the powers
+40 and duties of the school district's chief school business official and any
+41 other duties regarding budgeting, accounting and other financial matters
+42 that are assigned to the school district by law.
+43 8. (h) Appoint a competent independent public accountant to audit
+44 the accounts of the school district.
+45 9. (i) Reorganize the school district's financial accounts,
+46 management and budgetary systems to improve financial responsibility and
+47 reduce financial inefficiency within the district.
+- 3 -
+
+Senate Amendments to H.B. 2610
+1 10. (j) Establish school district fiscal guidelines and a system of
+2 internal controls, including internal administrative controls and internal
+3 accounting controls, with provisions for internal audits.
+4 11. (k) Cancel or renegotiate any contract, other than contracts of
+5 certificated teachers who have been employed by the school district in the
+6 capacity of a certificated teacher for more than one year immediately
+7 before the date the receiver was appointed, to which the governing board
+8 or the school district is a party if the cancellation or renegotiation of
+9 the contract will produce needed economies in the operation of the
+10 district's schools. The receiver may refuse to reemploy any certificated
+11 teacher who has not been employed by the school district for more than the
+12 major portion of three consecutive school years as provided in section
+13 15-536.
+14 G. The receiver's power, authority and duties shall be ARE
+15 effective on the date of the receiver's appointment by the state board of
+16 education. The receiver shall perform the receiver's duties according to
+17 the instructions of the state board of education order and according to
+18 law. The receiver shall promptly report any violations of law, including
+19 a violation of the uniform system of financial records, to the state board
+20 of education.
+21 H. On review and approval of the state board of education, the
+22 receiver shall take all necessary steps to implement the financial
+23 improvement plan and budget utilizing USING those powers identified in the
+24 plan as prescribed in subsection F of this section.
+25 I. The salary and benefits of the receiver and any officers or
+26 employees appointed by the receiver shall be paid by the school district.
+27 The state board of education shall determine the salary for the receiver
+28 and any officers or employees appointed by the receiver based on amounts
+29 recommended by the state board.
+30 J. The state board of education shall remove the school district
+31 from receivership and dismiss the receiver and dismiss any officer or
+32 employee appointed by the receiver thirty days after all of the following
+33 have occurred:
+34 1. The auditor general certifies that the school district has been
+35 financially solvent for one fiscal year.
+36 2. The auditor general certifies that the school district's
+37 financial records are in compliance with the uniform system of financial
+38 records and generally accepted accounting principles.
+39 3. The receiver certifies that the school district is no longer
+40 engaged in gross mismanagement.
+41 4. The state board of education has determined that the school
+42 district is able to pay its debts as those debts become due.
+43 K. Beginning ninety days after the submission of the first report
+44 prescribed in subsection F of this section, the receiver shall submit a
+45 quarterly progress report to the state board of education. The state
+46 board of education shall review the expenses and costs of the receiver at
+47 least once each calendar quarter.
+- 4 -
+
+Senate Amendments to H.B. 2610
+1 L. The state board of education shall formally review the
+2 receiver's progress every six months. If, based on the quarterly progress
+3 reports, the state board determines that the receiver's progress is
+4 insufficient, the state board may remove the current receiver and appoint
+5 another receiver for the school district.
+6 M. The state board of education may dismiss the receiver for cause
+7 or on a majority vote of no confidence in the receiver of the state board.
+8 N. The school district shall indemnify the receiver and any officer
+9 or employee appointed by the receiver who is made or threatened to be made
+10 a party to any litigation by reason of their status under this section if
+11 the receiver, officer or employee acted in good faith and in a manner that
+12 the receiver, officer or employee reasonably believed to be consistent
+13 with the best interest of the school district and if the receiver, officer
+14 or employee had no reasonable cause to believe that the conduct was
+15 unlawful.
+16 O. During the period of time that the school district is in
+17 receivership, no A member, officer, employee or agent of the school
+18 district may NOT enter into any contract or incur any liability on behalf
+19 of the school district for any purpose if the amount of the contract or
+20 liability exceeds the receiver's authorized financial plan and budget for
+21 the school district. The receiver may discipline, including, if warranted,
+22 imposing a suspension from duty without pay, removal from office or
+23 termination of, any school district employee or officer who violates this
+24 subsection.
+25 P. This section does not create a private cause of action against
+26 the school district or {{its}} officers, directors, board members or
+27 employees {{OF THE SCHOOL DISTRICT}}.
+28 Q. The assumption of control of the school district by the receiver
+29 shall in no way NOT interfere with the election or reelection of school
+30 district governing board members, EXCEPT AS REQUIRED BY SECTION 15-302.01.
+31 R. This section shall not interfere with a school district's
+32 ability to declare bankruptcy under federal law.
+33 S. The state board of education shall continue to monitor and offer
+34 technical assistance to a school district for two years after {{its}}
+35 {{THE SCHOOL DISTRICT'S}} removal from receivership.
+36 T. All information received and records or reports kept by the
+37 state board of education during an investigation resulting from a
+38 complaint against a receiver appointed pursuant to this section or section
+39 15-107 are confidential and not a public record.
+40 U. The state board of education or the department of education
+41 shall immediately notify the auditor general if the board or department
+42 has knowledge that a superintendent or chief financial officer who was
+43 employed at the school district at the time the school district was placed
+44 in receivership is currently employed {{in}} {{AT}} another school
+45 district or charter school in this state.
+- 5 -
+
+Senate Amendments to H.B. 2610
+1 V. Notwithstanding any other law, a fiscal crisis team appointed
+2 pursuant to this section shall be IS subject to section 15-107,
+3 subsections E through H and a school district that is assigned a level two
+4 fiscal crisis team pursuant to this section shall be IS subject to section
+5 15-107, subsections J, K and L.
+6 W. For the purposes of this section:
+7 1. "Fiscal crisis team" means either:
+8 (a) A level one fiscal crisis team with the duties and authority
+9 prescribed in section 15-107, subsection D, paragraph 2.
+10 (b) A level two fiscal crisis team with the duties and authority
+11 prescribed in section 15-107, subsection D, paragraph 3.
+12 2. "Gross mismanagement" means that the school district's officers
+13 or employees committed or engaged in gross incompetence or systemic and
+14 egregious mismanagement of the school district's finances or financial
+15 records.
+16 3. "Notice" means written notice personally served or delivered by
+17 certified mail, return receipt requested.
+18 4. "Receiver" means an individual WHO IS appointed by the state
+19 board of education from the persons recommended by the state board for the
+20 purpose of managing a school district {{THAT IS}} placed in receivership
+21 by the state board of education.
+22 5. "Receivership" means the state or condition of being under the
+23 control of the receiver {{WHO IS}} appointed by the state board of
+24 education.
+25 6. "Superintendent" means the chief executive officer of the school
+26 district.
+27 Sec. 2. Title 15, chapter 3, article 1, Arizona Revised Statutes,
+28 is amended by adding section 15-302.01, to read:
+29 15-302.01. School district governing board members; vacancy;
+30 appointment; election; exceptions; waiver
+31 application
+32 A. NOTWITHSTANDING ANY OTHER LAW, {{IF}} {{ON THE THIRTY-FIRST DAY
+33 AFTER}} THE STATE BOARD OF EDUCATION PLACES A SCHOOL DISTRICT IN
+34 RECEIVERSHIP PURSUANT TO SECTION 15-103, EACH [MEMBER] [SEAT] OF THE
+35 SCHOOL DISTRICT GOVERNING BOARD [SHALL IMMEDIATELY RESIGN] [IS DEEMED
+36 VACANT BY OPERATION OF LAW] AND THE COUNTY SCHOOL SUPERINTENDENT OF THE
+37 COUNTY IN WHICH THE SCHOOL DISTRICT IS LOCATED SHALL APPOINT GOVERNING
+38 BOARD MEMBERS TO [TEMPORARILY] FILL THE VACANCIES PURSUANT TO SECTION
+39 15-302, EXCEPT THAT:
+40 1. THE COUNTY SCHOOL SUPERINTENDENT MAY NOT ACCEPT NAMES FROM THE
+41 SCHOOL DISTRICT GOVERNING BOARD FOR CONSIDERATION.
+42 2. THE TERM OF AN APPOINTMENT PURSUANT TO THIS SUBSECTION {{SHALL
+43 BE}} {{IS}} UNTIL [A SPECIAL ELECTION IS HELD TO ELECT NEW GOVERNING BOARD
+44 MEMBERS PURSUANT TO PARAGRAPH 3 OF THIS SUBSECTION] [THE NEXT GENERAL
+45 ELECTION].
+46 3. [AS SOON AS PRACTICABLE, THE COUNTY SCHOOL SUPERINTENDENT SHALL
+47 CALL A SPECIAL ELECTION TO REPLACE ALL GOVERNING BOARD MEMBERS WHO ARE
+48 TEMPORARILY APPOINTED PURSUANT TO PARAGRAPH 2 OF THIS SUBSECTION.] THE
+- 6 -
+
+Senate Amendments to H.B. 2610
+1 COUNTY SCHOOL SUPERINTENDENT SHALL ASSIGN BY LOT THE NEW GOVERNING BOARD
+2 MEMBERS WHO ARE ELECTED [PURSUANT TO THIS PARAGRAPH] [IN THE NEXT GENERAL
+3 ELECTION] TO INITIAL TERMS OF TWO AND FOUR YEARS IN OFFICE. THEREAFTER,
+4 THE TERM OF OFFICE FOR EACH MEMBER IS FOUR YEARS FROM JANUARY 1 NEXT
+5 FOLLOWING THE MEMBER'S ELECTION.
+6 4. IF THE SCHOOL DISTRICT IS LOCATED IN TWO OR MORE COUNTIES, EACH
+7 VACANCY SHALL BE FILLED BY THE COUNTY SCHOOL SUPERINTENDENT OF THE COUNTY
+8 IN WHICH THE FORMER GOVERNING BOARD MEMBER RESIDED {{AT THE TIME OF
+9 REMOVAL}} {{ON THE DATE THAT THE SEAT WAS DEEMED VACANT}}.
+10 B. A SCHOOL DISTRICT GOVERNING BOARD [MEMBER] [MEMBER'S SEAT] IS
+11 NOT [SUBJECT TO THE RESIGNATION REQUIREMENT PRESCRIBED BY] [DEEMED VACANT
+12 PURSUANT TO] SUBSECTION A OF THIS SECTION IF [EITHER] [ANY OF THE
+13 FOLLOWING APPLIES]:
+14 1. THE GOVERNING BOARD MEMBER SUBMITTED A WRITTEN COMPLAINT
+15 RELATING TO THE SCHOOL DISTRICT'S FINANCIAL PRACTICES TO THE STATE BOARD
+16 OF EDUCATION OR THE DEPARTMENT OF EDUCATION BEFORE THE DATE ON WHICH THE
+17 DEPARTMENT OF EDUCATION RECOMMENDS THAT THE STATE BOARD OF EDUCATION PLACE
+18 THE SCHOOL DISTRICT IN RECEIVERSHIP.
+19 2. THE INDIVIDUAL WAS ELECTED OR APPOINTED TO THE OFFICE OF SCHOOL
+20 DISTRICT GOVERNING BOARD MEMBER NOT MORE THAN SIX MONTHS BEFORE THE DATE
+21 ON WHICH THE DEPARTMENT OF EDUCATION RECOMMENDS THAT THE STATE BOARD OF
+22 EDUCATION PLACE THE SCHOOL DISTRICT IN RECEIVERSHIP.
+23 [3. THE {{INDIVIDUAL}} {{GOVERNING BOARD MEMBER}} APPLIES TO THE
+24 STATE BOARD OF EDUCATION FOR A WAIVER {{PURSUANT TO SUBSECTION C OF THIS
+25 SECTION.
+26 C. A GOVERNING BOARD MEMBER OF A SCHOOL DISTRICT IN RECEIVERSHIP
+27 MAY APPLY TO THE STATE BOARD OF EDUCATION, IN A FORM AND MANNER PRESCRIBED
+28 BY THE STATE BOARD, FOR A WAIVER}} NOT LATER THAN THIRTY DAYS AFTER THE
+29 SCHOOL DISTRICT IS PLACED IN RECEIVERSHIP. ON RECEIPT OF AN APPLICATION
+30 PURSUANT TO THIS {{PARAGRAPH}} {{SUBSECTION}}, THE STATE BOARD SHALL
+31 {{INVESTIGATE THE INDIVIDUAL'S PERFORMANCE AS A MEMBER OF THE SCHOOL
+32 DISTRICT GOVERNING BOARD AND DETERMINE WHETHER THE INDIVIDUAL KNOWINGLY
+33 ENGAGED IN MISCONDUCT. THE STATE BOARD MAY}} WAIVE THE REQUIREMENT
+34 PRESCRIBED BY SUBSECTION A OF THIS SECTION IF THE {{STATE BOARD DOES NOT
+35 FIND THAT THE INDIVIDUAL KNOWINGLY ENGAGED IN MISCONDUCT}} {{APPLICATION
+36 AND SUPPORTING EVIDENCE CLEARLY DEMONSTRATES THAT THE GOVERNING BOARD
+37 MEMBER EITHER ATTEMPTED TO ADDRESS THE SCHOOL DISTRICT'S FISCAL
+38 MISMANAGEMENT OR RECEIVED FALSE INFORMATION RELATED TO THE SCHOOL
+39 DISTRICT'S FINANCES. IF THE STATE BOARD DOES NOT WAIVE THE REQUIREMENT
+40 PRESCRIBED BY SUBSECTION A OF THIS SECTION, THE GOVERNING BOARD MEMBER'S
+41 SEAT IS DEEMED VACANT BY OPERATION OF LAW ON THE DATE THAT THE STATE BOARD
+42 FORMALLY DECLINES THE WAIVER}}. FOR THE PURPOSES OF THIS {{PARAGRAPH}}
+43 {{SUBSECTION}}, {{AN INDIVIDUAL KNOWINGLY ENGAGES IN MISCONDUCT IF THE
+44 INDIVIDUAL HAS ACTUAL KNOWLEDGE OF OR ACTS WITH DELIBERATE IGNORANCE OR
+45 RECKLESS DISREGARD OF ONE OR MORE ETHICAL STANDARDS PRESCRIBED BY THE
+46 SCHOOL DISTRICT GOVERNING BOARD OR A LEGAL REQUIREMENT FOR SCHOOL DISTRICT
+47 GOVERNING BOARD MEMBERS}} {{"SUPPORTING EVIDENCE" MEANS RECORDS THAT A
+48 GOVERNING BOARD MEMBER SUBMITS WITH AN APPLICATION PURSUANT TO THIS
+- 7 -
+
+Senate Amendments to H.B. 2610
+1 SUBSECTION FOR THE PURPOSE OF CORROBORATING FACTS ALLEGED IN THE
+2 APPLICATION AND INCLUDES MINUTES OR RECORDINGS OF THE SCHOOL DISTRICT
+3 GOVERNING BOARD MEETINGS, THE GOVERNING BOARD MEMBER'S VOTING RECORD AND
+4 RECORDS OF COMMUNICATIONS BETWEEN THE GOVERNING BOARD MEMBER AND RELEVANT
+5 PARTIES}}.]
+6 Sec. 3. Section 15-341, Arizona Revised Statutes, is amended to
+7 read:
+8 15-341. General powers and duties; immunity; delegation
+9 A. The EACH SCHOOL DISTRICT governing board shall:
+10 1. Prescribe and enforce policies and procedures to govern the
+11 schools that are not inconsistent with the laws or rules prescribed by the
+12 state board of education.
+13 2. Exclude from schools all books, publications, papers or
+14 audiovisual materials of a sectarian, partisan or denominational
+15 character. This paragraph does not prohibit the elective course allowed
+16 by section 15-717.01.
+17 3. Manage and control the school property within its district,
+18 except that a district may enter into a partnership with an entity,
+19 including a charter school, another school district or a military base, to
+20 operate a school or offer educational services in a district building,
+21 including at a vacant or partially used building, or in any building on
+22 the entity's property pursuant to a written agreement between the parties.
+23 4. Acquire school furniture, apparatus, equipment, library books
+24 and supplies for the schools to use.
+25 5. Prescribe the curricula and criteria for the promotion and
+26 graduation of pupils as provided in sections 15-701 and 15-701.01.
+27 6. Furnish, repair and insure, at full insurable value, the school
+28 property of the district.
+29 7. Construct school buildings on approval by a vote of the district
+30 electors.
+31 8. In the name of the district, convey property belonging to the
+32 district and sold by the board.
+33 9. Purchase school sites when authorized by a vote of the district
+34 at an election conducted as nearly as practicable in the same manner as
+35 the election provided in section 15-481 and held on a date prescribed in
+36 section 15-491, subsection E, but such authorization shall not necessarily
+37 specify the site to be purchased and such authorization shall not be
+38 necessary to exchange unimproved property as provided in section 15-342,
+39 paragraph 23.
+40 10. Construct, improve and furnish buildings used for school
+41 purposes when such buildings or premises are leased from the national park
+42 service.
+43 11. Purchase school sites or construct, improve and furnish school
+44 buildings from the proceeds of the sale of school property only on
+45 approval by a vote of the district electors.
+46 12. Hold pupils to strict account for disorderly conduct on school
+47 property.
+- 8 -
+
+Senate Amendments to H.B. 2610
+1 13. Discipline students for disorderly conduct on the way to and
+2 from school.
+3 14. Except as provided in section 15-1224, deposit all monies
+4 received by the district as gifts, grants and devises with the county
+5 treasurer who shall credit the deposits as designated in the uniform
+6 system of financial records. If not inconsistent with the terms of the
+7 gifts, grants and devises given, any balance remaining after expenditures
+8 for the intended purpose of the monies have been made shall be used to
+9 reduce school district taxes for the budget year, except that in the case
+10 of accommodation schools the county treasurer shall carry the balance
+11 forward for use by the county school superintendent for accommodation
+12 schools for the budget year.
+13 15. Provide that, if a parent or legal guardian chooses not to
+14 accept a decision of the teacher as provided in paragraph 42 of this
+15 subsection, the parent or legal guardian may request in writing that the
+16 governing board review the teacher's decision. This paragraph does not
+17 release school districts from any liability relating to a child's
+18 promotion or retention.
+19 16. Provide for adequate supervision over pupils in instructional
+20 and noninstructional activities by certificated or noncertificated
+21 personnel.
+22 17. Use school monies received from the state and county school
+23 apportionment exclusively to pay salaries of teachers and other employees
+24 and contingent expenses of the district.
+25 18. Annually report to the county school superintendent on or
+26 before October 1 in the manner and form and on the blanks prescribed by
+27 the superintendent of public instruction or county school superintendent.
+28 The board shall also report directly to the county school superintendent
+29 or the superintendent of public instruction whenever required.
+30 19. Deposit all monies received by school districts other than
+31 student activities monies or monies from auxiliary operations as provided
+32 in sections 15-1125 and 15-1126 with the county treasurer to the credit of
+33 the school district except as provided in paragraph 20 of this subsection
+34 and sections 15-1223 and 15-1224, and the board shall spend the monies as
+35 provided by law for other school funds.
+36 20. Establish bank accounts in which the board during a month may
+37 deposit miscellaneous monies received directly by the district. The board
+38 shall remit monies deposited in the bank accounts at least monthly to the
+39 county treasurer for deposit as provided in paragraph 19 of this
+40 subsection and in accordance with the uniform system of financial records.
+41 21. Prescribe and enforce policies and procedures for disciplinary
+42 action against a teacher who engages in conduct that is a violation of the
+43 policies of the governing board but that is not cause for dismissal of the
+44 teacher or for revocation of the certificate of the teacher. Disciplinary
+45 action may include suspension without pay for a period of time not to
+46 exceed ten school days. Disciplinary action shall not include suspension
+47 with pay or suspension without pay for a period of time longer than ten
+48 school days. The procedures shall include notice, hearing and appeal
+- 9 -
+
+Senate Amendments to H.B. 2610
+1 provisions for violations that are cause for disciplinary action. The
+2 governing board may designate a person or persons to act on behalf of the
+3 board on these matters.
+4 22. Prescribe and enforce policies and procedures for disciplinary
+5 action against an administrator who engages in conduct that is a violation
+6 of the policies of the governing board regarding duties of administrators
+7 but that is not cause for dismissal of the administrator or for revocation
+8 of the certificate of the administrator. Disciplinary action may include
+9 suspension without pay for a period of time not to exceed ten school days.
+10 Disciplinary action shall not include suspension with pay or suspension
+11 without pay for a period of time longer than ten school days. The
+12 procedures shall include notice, hearing and appeal provisions for
+13 violations that are cause for disciplinary action. The governing board
+14 may designate a person or persons to act on behalf of the board on these
+15 matters. For violations that are cause for dismissal, the provisions of
+16 notice, hearing and appeal in chapter 5, article 3 of this title apply.
+17 The filing of a timely request for a hearing suspends the imposition of a
+18 suspension without pay or a dismissal pending completion of the hearing.
+19 23. Notwithstanding sections 13-3108 and 13-3120, prescribe and
+20 enforce policies and procedures that prohibit a person from carrying or
+21 possessing a weapon on school grounds unless the person is a peace officer
+22 or has obtained specific authorization from the school administrator.
+23 24. Prescribe and enforce policies and procedures relating to the
+24 health and safety of all pupils participating in district-sponsored
+25 practice sessions or games or other interscholastic athletic activities,
+26 including:
+27 (a) The provision of water.
+28 (b) Guidelines, information and forms, developed in consultation
+29 with a statewide private entity that supervises interscholastic
+30 activities, to inform and educate coaches, pupils and parents of the
+31 dangers of concussions and head injuries and the risks of continued
+32 participation in athletic activity after a concussion. The policies and
+33 procedures shall require that, before a pupil participates in an athletic
+34 activity, the pupil and the pupil's parent sign an information form at
+35 least once each school year that states that the parent is aware of the
+36 nature and risk of concussion. The policies and procedures shall require
+37 that a pupil who is suspected of sustaining a concussion in a practice
+38 session, game or other interscholastic athletic activity be immediately
+39 removed from the athletic activity and that the pupil's parent or guardian
+40 be notified. A coach from the pupil's team or an official or a licensed
+41 health care provider may remove a pupil from play. A team parent may also
+42 remove the parent's own child from play. A pupil may return to play on
+43 the same day if a health care provider rules out a suspected concussion at
+44 the time the pupil is removed from play. On a subsequent day, the pupil
+45 may return to play if the pupil has been evaluated by and received written
+46 clearance to resume participation in athletic activity from a health care
+47 provider who has been trained in evaluating and managing concussions and
+48 head injuries. A health care provider who is a volunteer and who provides
+- 10 -
+
+Senate Amendments to H.B. 2610
+1 clearance to participate in athletic activity on the day of the suspected
+2 injury or on a subsequent day is immune from civil liability with respect
+3 to all decisions made and actions taken that are based on good faith
+4 implementation of the requirements of this subdivision, except in cases of
+5 gross negligence or wanton or wilful neglect. A school district, school
+6 district employee, team coach, official or team volunteer or a parent or
+7 guardian of a team member is not subject to civil liability for any act,
+8 omission or policy undertaken in good faith to comply with the
+9 requirements of this subdivision or for a decision made or an action taken
+10 by a health care provider. A group or organization that uses property or
+11 facilities owned or operated by a school district for athletic activities
+12 shall comply with the requirements of this subdivision. A school district
+13 and its employees and volunteers are not subject to civil liability for
+14 any other person or organization's failure or alleged failure to comply
+15 with the requirements of this subdivision. This subdivision does not
+16 apply to teams that are based in another state and that participate in an
+17 athletic activity in this state. For the purposes of this subdivision,
+18 athletic activity does not include dance, rhythmic gymnastics,
+19 competitions or exhibitions of academic skills or knowledge or other
+20 similar forms of physical noncontact activities, civic activities or
+21 academic activities, whether engaged in for the purposes of competition or
+22 recreation. For the purposes of this subdivision, "health care provider"
+23 means a physician who is licensed pursuant to title 32, chapter 13, 14 or
+24 17, an athletic trainer who is licensed pursuant to title 32, chapter 41,
+25 a nurse practitioner who is licensed pursuant to title 32, chapter 15, and
+26 a physician assistant who is licensed pursuant to title 32, chapter 25.
+27 (c) Guidelines, information and forms that are developed in
+28 consultation with a statewide private entity that supervises
+29 interscholastic activities to inform and educate coaches, pupils and
+30 parents of the dangers of heat-related illnesses, sudden cardiac death and
+31 prescription opioid use. Before a pupil participates in any
+32 district-sponsored practice session or game or other interscholastic
+33 athletic activity, the pupil and the pupil's parent must be provided with
+34 information at least once each school year on the risks of heat-related
+35 illnesses, sudden cardiac death and prescription opioid addiction.
+36 25. Establish an assessment, data gathering and reporting system as
+37 prescribed in chapter 7, article 3 of this title.
+38 26. Provide special education programs and related services
+39 pursuant to section 15-764, subsection A to all children with disabilities
+40 as defined in section 15-761.
+41 27. Administer competency tests prescribed by the state board of
+42 education for the graduation of pupils from high school.
+43 28. Ensure that insurance coverage is secured for all construction
+44 projects for purposes of general liability, property damage and workers'
+45 compensation and secure performance and payment bonds for all construction
+46 projects.
+47 29. Collect and maintain information about each current and former
+48 teacher's educational and teaching background and experience in a
+- 11 -
+
+Senate Amendments to H.B. 2610
+1 particular academic content subject area. A school district shall either
+2 post the information on the school district's website or make the
+3 information available for inspection on request of parents and guardians
+4 of pupils enrolled at a school. This paragraph does not require any
+5 school to release personally identifiable information in relation to any
+6 teacher, including the teacher's address, salary, social security number
+7 or telephone number.
+8 30. Report to local law enforcement agencies any suspected crime
+9 against a person or property that is a serious offense as defined in
+10 section 13-706 or that involves a deadly weapon or dangerous instrument or
+11 serious physical injury and any conduct that poses a threat of death or
+12 serious physical injury to employees, students or anyone on the property
+13 of the school. This paragraph does not limit or preclude the reporting by
+14 a school district or an employee of a school district of suspected crimes
+15 other than those required to be reported by this paragraph. For the
+16 purposes of this paragraph, "dangerous instrument", "deadly weapon" and
+17 "serious physical injury" have the same meanings prescribed in section
+18 13-105.
+19 31. In conjunction with local law enforcement agencies and
+20 emergency response agencies, develop an emergency response plan for each
+21 school in the school district in accordance with minimum standards
+22 developed jointly by the department of education and the division of
+23 emergency management within the department of emergency and military
+24 affairs. Any emergency response plan developed pursuant to this paragraph
+25 must address how the school and emergency responders will communicate with
+26 and provide assistance to students with disabilities.
+27 32. Provide written notice to the parents or guardians of all
+28 students enrolled in the school district at least ten days before a public
+29 meeting to discuss closing a school within the school district. The
+30 notice shall include the reasons for the proposed closure and the time and
+31 place of the meeting. The governing board shall fix a time for a public
+32 meeting on the proposed closure not less than ten days before voting in a
+33 public meeting to close the school. The school district governing board
+34 shall give notice of the time and place of the meeting. At the time and
+35 place designated in the notice, the school district governing board shall
+36 hear reasons for or against closing the school. The school district
+37 governing board is exempt from this paragraph if the governing board
+38 determines that the school shall be closed because it poses a danger to
+39 the health or safety of the pupils or employees of the school. A
+40 governing board may consult with the division of school facilities within
+41 the department of administration for technical assistance and for
+42 information on the impact of closing a school. The information provided
+43 from the division of school facilities within the department of
+44 administration shall not require the governing board to take or not take
+45 any action.
+46 33. Incorporate instruction on Native American history into
+47 appropriate existing curricula.
+- 12 -
+
+Senate Amendments to H.B. 2610
+1 34. Prescribe and enforce policies and procedures:
+2 (a) Allowing pupils who have been diagnosed with anaphylaxis by a
+3 health care provider licensed pursuant to title 32, chapter 13, 14, 17 or
+4 25 or by a registered nurse practitioner licensed and certified pursuant
+5 to title 32, chapter 15 to carry and self-administer emergency
+6 medications, including epinephrine auto-injectors, while at school and at
+7 school-sponsored activities. The pupil's name on the prescription label
+8 on the medication container or on the medication device and annual written
+9 documentation from the pupil's parent or guardian to the school that
+10 authorizes possession and self-administration is sufficient proof that the
+11 pupil is entitled to possess and self-administer the medication. The
+12 policies shall require a pupil who uses an epinephrine auto-injector while
+13 at school and at school-sponsored activities to notify the nurse or the
+14 designated school staff person of the use of the medication as soon as
+15 practicable. A school district and its employees are immune from civil
+16 liability with respect to all decisions made and actions taken that are
+17 based on good faith implementation of the requirements of this
+18 subdivision, except in cases of wanton or wilful neglect.
+19 (b) For the emergency administration of epinephrine auto-injectors
+20 by a trained employee of a school district pursuant to section 15-157.
+21 35. Allow the possession and self-administration of prescription
+22 medication for breathing disorders in handheld inhaler devices by pupils
+23 who have been prescribed that medication by a health care professional
+24 licensed pursuant to title 32. The pupil's name on the prescription label
+25 on the medication container or on the handheld inhaler device and annual
+26 written documentation from the pupil's parent or guardian to the school
+27 that authorizes possession and self-administration is sufficient proof
+28 that the pupil is entitled to possess and self-administer the medication.
+29 A school district and its employees are immune from civil liability with
+30 respect to all decisions made and actions taken that are based on a good
+31 faith implementation of the requirements of this paragraph.
+32 36. Prescribe and enforce policies and procedures to prohibit
+33 pupils from harassing, intimidating and bullying other pupils on school
+34 grounds, on school property, on school buses, at school bus stops, at
+35 school-sponsored events and activities and through the use of electronic
+36 technology or electronic communication on school computers, networks,
+37 forums and mailing lists that include the following components:
+38 (a) A procedure for pupils, parents and school district employees
+39 to confidentially report to school officials incidents of harassment,
+40 intimidation or bullying. The school shall make available written forms
+41 designed to provide a full and detailed description of the incident and
+42 any other relevant information about the incident.
+43 (b) A requirement that school district employees report in writing
+44 suspected incidents of harassment, intimidation or bullying to the
+45 appropriate school official and a description of appropriate disciplinary
+46 procedures for employees who fail to report suspected incidents that are
+47 known to the employee.
+- 13 -
+
+Senate Amendments to H.B. 2610
+1 (c) A requirement that, at the beginning of each school year,
+2 school officials provide all pupils with a written copy of the rights,
+3 protections and support services available to a pupil who is an alleged
+4 victim of an incident reported pursuant to this paragraph.
+5 (d) If an incident is reported pursuant to this paragraph, a
+6 requirement that school officials provide a pupil who is an alleged victim
+7 of the incident with a written copy of the rights, protections and support
+8 services available to that pupil.
+9 (e) A formal process for documenting reported incidents of
+10 harassment, intimidation or bullying and providing for the
+11 confidentiality, maintenance and disposition of this documentation.
+12 School districts shall maintain documentation of all incidents reported
+13 pursuant to this paragraph for at least six years. The school shall not
+14 use that documentation to impose disciplinary action unless the
+15 appropriate school official has investigated and determined that the
+16 reported incidents of harassment, intimidation or bullying occurred. If a
+17 school provides documentation of reported incidents to persons other than
+18 school officials or law enforcement, all individually identifiable
+19 information shall be redacted.
+20 (f) A formal process for the appropriate school officials to
+21 investigate suspected incidents of harassment, intimidation or bullying,
+22 including procedures for notifying the alleged victim and the alleged
+23 victim's parent or guardian when a school official or employee becomes
+24 aware of the suspected incident of harassment, intimidation or bullying.
+25 (g) Disciplinary procedures for pupils who have admitted or been
+26 found to have committed incidents of harassment, intimidation or bullying.
+27 (h) A procedure that sets forth consequences for submitting false
+28 reports of incidents of harassment, intimidation or bullying.
+29 (i) Procedures designed to protect the health and safety of pupils
+30 who are physically harmed as the result of incidents of harassment,
+31 intimidation and bullying, including, if appropriate, procedures to
+32 contact emergency medical services or law enforcement agencies, or both.
+33 (j) Definitions of harassment, intimidation and bullying.
+34 37. Prescribe and enforce policies and procedures regarding
+35 changing or adopting attendance boundaries that include the following
+36 components:
+37 (a) A procedure for holding public meetings to discuss attendance
+38 boundary changes or adoptions that allows public comments.
+39 (b) A procedure to notify the parents or guardians of the students
+40 affected, including assurance that, if that school remains open as part of
+41 the boundary change and capacity is available, students assigned to a new
+42 attendance area may stay enrolled in their current school.
+43 (c) A procedure to notify the residents of the households affected
+44 by the attendance boundary changes.
+45 (d) A process for placing public meeting notices and proposed maps
+46 on the school district's website for public review, if the school district
+47 maintains a website.
+- 14 -
+
+Senate Amendments to H.B. 2610
+1 (e) A formal process for presenting the attendance boundaries of
+2 the affected area in public meetings that allows public comments.
+3 (f) A formal process for notifying the residents and parents or
+4 guardians of the affected area as to the decision of the governing board
+5 on the school district's website, if the school district maintains a
+6 website.
+7 (g) A formal process for updating attendance boundaries on the
+8 school district's website within ninety days after an adopted boundary
+9 change. The school district shall send a direct link to the school
+10 district's attendance boundaries website to the department of real estate.
+11 38. If the state board of education determines that the school
+12 district has committed an overexpenditure as defined in section 15-107,
+13 provide a copy of the fiscal management report submitted pursuant to
+14 section 15-107, subsection H on its website and make copies available to
+15 the public on request. The school district shall comply with a request
+16 within five business days after receipt.
+17 39. Ensure that the contract for the superintendent is structured
+18 in a manner in which up to twenty percent of the total annual salary
+19 included for the superintendent in the contract is classified as
+20 performance pay. This paragraph does not require school districts to
+21 increase total compensation for superintendents. Unless the school
+22 district governing board votes to implement an alternative procedure at a
+23 public meeting called for this purpose, the performance pay portion of the
+24 superintendent's total annual compensation shall be determined as follows:
+25 (a) Twenty-five percent of the performance pay shall be determined
+26 based on the percentage of academic gain determined by the department of
+27 education of pupils who are enrolled in the school district compared to
+28 the academic gain achieved by the highest ranking of the fifty largest
+29 school districts in this state. For the purposes of this subdivision, the
+30 department of education shall determine academic gain by the academic
+31 growth achieved by each pupil who has been enrolled at the same school in
+32 a school district for at least five consecutive months measured against
+33 that pupil's academic results in the 2008-2009 school year. For the
+34 purposes of this subdivision, of the fifty largest school districts in
+35 this state, the school district with pupils who demonstrate the highest
+36 statewide percentage of overall academic gain measured against academic
+37 results for the 2008-2009 school year shall be assigned a score of 100 and
+38 the school district with pupils who demonstrate the lowest statewide
+39 percentage of overall academic gain measured against academic results for
+40 the 2008-2009 school year shall be assigned a score of 0.
+41 (b) Twenty-five percent of the performance pay shall be determined
+42 by the percentage of parents of pupils who are enrolled at the school
+43 district who assign a letter grade of "A" to the school on a survey of
+44 parental satisfaction with the school district. The parental satisfaction
+45 survey shall be administered and scored by an independent entity that is
+46 selected by the governing board and that demonstrates sufficient expertise
+47 and experience to accurately measure the results of the survey. The
+48 parental satisfaction survey shall use standard random sampling procedures
+- 15 -
+
+Senate Amendments to H.B. 2610
+1 and provide anonymity and confidentiality to each parent who participates
+2 in the survey. The letter grade scale used on the parental satisfaction
+3 survey shall direct parents to assign one of the following letter grades:
+4 (i) A letter grade of "A" if the school district is excellent.
+5 (ii) A letter grade of "B" if the school district is above average.
+6 (iii) A letter grade of "C" if the school district is average.
+7 (iv) A letter grade of "D" if the school district is below average.
+8 (v) A letter grade of "F" if the school district is a failure.
+9 (c) Twenty-five percent of the performance pay shall be determined
+10 by the percentage of teachers who are employed at the school district and
+11 who assign a letter grade of "A" to the school on a survey of teacher
+12 satisfaction with the school. The teacher satisfaction survey shall be
+13 administered and scored by an independent entity that is selected by the
+14 governing board and that demonstrates sufficient expertise and experience
+15 to accurately measure the results of the survey. The teacher satisfaction
+16 survey shall use standard random sampling procedures and provide anonymity
+17 and confidentiality to each teacher who participates in the survey. The
+18 letter grade scale used on the teacher satisfaction survey shall direct
+19 teachers to assign one of the following letter grades:
+20 (i) A letter grade of "A" if the school district is excellent.
+21 (ii) A letter grade of "B" if the school district is above average.
+22 (iii) A letter grade of "C" if the school district is average.
+23 (iv) A letter grade of "D" if the school district is below average.
+24 (v) A letter grade of "F" if the school district is a failure.
+25 (d) Twenty-five percent of the performance pay shall be determined
+26 by other criteria selected by the governing board.
+27 40. Maintain and store permanent public records of the school
+28 district as required by law. Notwithstanding section 39-101, the
+29 standards adopted by the Arizona state library, archives and public
+30 records for the maintenance and storage of school district public records
+31 shall allow school districts to elect to satisfy the requirements of this
+32 paragraph by maintaining and storing these records either on paper or in
+33 an electronic format, or a combination of a paper and electronic format.
+34 41. Adopt in a public meeting and implement policies for principal
+35 evaluations. Before adopting principal evaluation policies, the school
+36 district governing board shall provide opportunities for public discussion
+37 on the proposed policies. The governing board shall adopt policies that:
+38 (a) Are designed to improve principal performance and improve
+39 student achievement.
+40 (b) Include the use of quantitative data on the academic progress
+41 for all students, which shall account for between twenty percent and
+42 thirty-three percent of the evaluation outcomes.
+43 (c) Include four performance classifications, designated as highly
+44 effective, effective, developing and ineffective.
+- 16 -
+
+Senate Amendments to H.B. 2610
+1 (d) Describe both of the following:
+2 (i) The methods used to evaluate the performance of principals,
+3 including the data used to measure student performance and job
+4 effectiveness.
+5 (ii) The formula used to determine evaluation outcomes.
+6 42. Prescribe and enforce policies and procedures that define the
+7 duties of principals and teachers. These policies and procedures shall
+8 authorize teachers to take and maintain daily classroom attendance, make
+9 the decision to promote or retain a pupil in a grade in common school or
+10 to pass or fail a pupil in a course in high school, subject to review by
+11 the governing board in the manner provided in section 15-342,
+12 paragraph 11.
+13 43. Prescribe and enforce policies and procedures for the emergency
+14 administration by an employee of a school district pursuant to section
+15 36-2267 of naloxone hydrochloride or any other opioid antagonist approved
+16 by the United States food and drug administration.
+17 44. In addition to the notification requirements prescribed in
+18 paragraph 36 of this subsection, prescribe and enforce reasonable and
+19 appropriate policies to notify a pupil's parent or guardian if any person
+20 engages in harassing, threatening or intimidating conduct against that
+21 pupil. A school district and its officials and employees are immune from
+22 civil liability with respect to all decisions made and actions taken that
+23 are based on good faith implementation of the requirements of this
+24 paragraph, except in cases of gross negligence or wanton or wilful
+25 neglect. A person engages in threatening or intimidating if the person
+26 threatens or intimidates by word or conduct to cause physical injury to
+27 another person or serious damage to the property of another on school
+28 grounds. A person engages in harassment if, with intent to harass or with
+29 knowledge that the person is harassing another person, the person
+30 anonymously or otherwise contacts, communicates or causes a communication
+31 with another person by verbal, electronic, mechanical, telephonic or
+32 written means in a manner that harasses on school grounds or substantially
+33 disrupts the school environment.
+34 45. Each fiscal year, provide to each school district employee a
+35 total compensation statement that is broken down by category of benefit or
+36 payment and that includes, for that employee, at least all of the
+37 following:
+38 (a) Base salary and any additional pay.
+39 (b) Medical benefits and the value of any employer-paid portions of
+40 insurance plan premiums.
+41 (c) Retirement benefit plans, including social security.
+42 (d) Legally required benefits.
+43 (e) Any paid leave.
+44 (f) Any other payment made to or on behalf of the employee.
+45 (g) Any other benefit provided to the employee.
+46 46. Develop and adopt in a public meeting policies to allow for
+47 visits, tours and observations of all classrooms by parents of enrolled
+48 pupils and parents who wish to enroll their children in the school
+- 17 -
+
+Senate Amendments to H.B. 2610
+1 district unless a visit, tour or observation threatens the health and
+2 safety of pupils and staff. These policies and procedures must be easily
+3 accessible from the home page on each school's website.
+4 [47. BEFORE APPROVING AN EXPENDITURE OR ADOPTING A BUDGET PURSUANT
+5 TO SECTION 15-905, REQUIRE THE SCHOOL DISTRICT'S ADMINISTRATORS TO PROVIDE
+6 ALL INFORMATION AND RECORDS RELATING TO THE EXPENDITURE OR BUDGET IN A
+7 MEETING FOR DISCUSSION AT LEAST ONE WEEK BEFORE THE MEETING IN WHICH THE
+8 GOVERNING BOARD WILL VOTE ON THE EXPENDITURE OR BUDGET.
+9 48. BEFORE PUBLISHING A PROPOSED BUDGET PURSUANT TO SECTION 15-905,
+10 REQUIRE THE SCHOOL DISTRICT'S ADMINISTRATORS TO PROVIDE ALL INFORMATION
+11 AND RECORDS RELATING TO THE SCHOOL DISTRICT'S BUDGET IN A MEETING FOR
+12 DISCUSSION AT LEAST ONE WEEK BEFORE THE PROPOSED BUDGET IS PUBLISHED.]
+13 B. Notwithstanding subsection A, paragraphs 7, 9 and 11 of this
+14 section, the county school superintendent may construct, improve and
+15 furnish school buildings or purchase or sell school sites in the conduct
+16 of an accommodation school.
+17 C. If any school district acquires real or personal property,
+18 whether by purchase, exchange, condemnation, gift or otherwise, the
+19 governing board shall pay to the county treasurer any taxes on the
+20 property that were unpaid as of the date of acquisition, including
+21 penalties and interest. The lien for unpaid delinquent taxes, penalties
+22 and interest on property acquired by a school district:
+23 1. Is not abated, extinguished, discharged or merged in the title
+24 to the property.
+25 2. Is enforceable in the same manner as other delinquent tax liens.
+26 D. The governing board may not locate a school on property that is
+27 less than one-fourth mile from agricultural land regulated pursuant to
+28 section 3-365, except that the owner of the agricultural land may agree to
+29 comply with the buffer zone requirements of section 3-365. If the owner
+30 agrees in writing to comply with the buffer zone requirements and records
+31 the agreement in the office of the county recorder as a restrictive
+32 covenant running with the title to the land, the school district may
+33 locate a school within the affected buffer zone. The agreement may
+34 include any stipulations regarding the school, including conditions for
+35 future expansion of the school and changes in the operational status of
+36 the school that will result in a breach of the agreement.
+37 E. A school district, its governing board members, its school
+38 council members and its employees are immune from civil liability for the
+39 consequences of adopting and implementing policies and procedures pursuant
+40 to subsection A of this section and section 15-342. This waiver does not
+41 apply if the school district, its governing board members, its school
+42 council members or its employees are guilty of gross negligence or
+43 intentional misconduct.
+44 F. A governing board may delegate in writing to a superintendent,
+45 principal or head teacher the authority to prescribe procedures that are
+46 consistent with the governing board's policies.
+47 G. Notwithstanding any other provision of this title, a school
+48 district governing board shall not DO EITHER OF THE FOLLOWING:
+- 18 -
+
+Senate Amendments to H.B. 2610
+1 1. Take any action that would result in a reduction of pupil square
+2 footage unless the governing board notifies the school facilities
+3 oversight board established by section 41-5701.02 of the proposed action
+4 and receives written approval from the school facilities oversight board
+5 to take the action. A reduction includes an increase in administrative
+6 space that results in a reduction of pupil square footage or sale of
+7 school sites or buildings, or both. A reduction includes a
+8 reconfiguration of grades that results in a reduction of pupil square
+9 footage of any grade level. This subsection PARAGRAPH does not apply to
+10 temporary reconfiguration of grades to accommodate new school construction
+11 if the temporary reconfiguration does not exceed one year. The sale of
+12 equipment that results in a reduction that falls below the equipment
+13 requirements prescribed in section 41-5711, subsection B is subject to
+14 commensurate withholding of school district district additional assistance
+15 monies pursuant to the direction of the school facilities oversight
+16 board. Except as provided in section 15-342, paragraph 10, proceeds from
+17 the sale of school sites, buildings or other equipment shall be deposited
+18 in the school plant fund as provided in section 15-1102.
+19 2. ENTER INTO TWO OR MORE REAL ESTATE TRANSACTIONS IN A
+20 TWELVE-MONTH PERIOD IF THE TRANSACTIONS INVOLVE BOTH THE SAME PARTIES AND
+21 THE SAME PROPERTY. FOR THE PURPOSES OF THIS PARAGRAPH:
+22 (a) "PROPERTY" MEANS A SCHOOL SITE, A SCHOOL BUILDING, A SCHOOL
+23 FACILITY, A PORTION OF A SCHOOL SITE, SCHOOL BUILDING OR SCHOOL FACILITY
+24 OR A TRACT OF LAND.
+25 (b) "TRANSACTION" INCLUDES THE SALE, EXCHANGE, PURCHASE OR LEASE,
+26 IN WHOLE OR IN PART, OF PROPERTY.
+27 H. Subsections C through G of this section apply to a county board
+28 of supervisors and a county school superintendent when operating and
+29 administering an accommodation school.
+30 I. A school district governing board may delegate authority in
+31 writing to the superintendent of the school district to submit plans for
+32 new school facilities to the school facilities oversight board for the
+33 purpose of certifying that the plans meet the minimum school facility
+34 adequacy guidelines prescribed in section 41-5711.
+35 J. For the purposes of subsection A, paragraph 37 of this section,
+36 attendance boundaries may not be used to require students to attend
+37 certain schools based on the student's place of residence.
+38 Sec. 4. Section 38-201, Arizona Revised Statutes, is amended to
+39 read:
+40 38-201. General qualifications
+41 A. Every EACH officer shall be not less than AT LEAST eighteen
+42 years of age, a citizen of the United States and a resident of this state.
+43 B. No A person is NOT eligible to any office, employment or service
+44 in any public institution in the THIS state, or in any of the several
+45 counties thereof, OF THIS STATE of any kind or character, whether by
+46 election, appointment or contract, unless he THE PERSON is a citizen of
+47 the United States, but the provisions of this subsection shall DOES not
+48 apply to the employment of any teacher, instructor or professor authorized
+- 19 -
+
+Senate Amendments to H.B. 2610
+1 to teach in the United States under the teacher exchange program as
+2 provided by federal statutes or the employment of university or college
+3 faculty members.
+4 C. A person who is unable to speak, write and read the English
+5 language is not eligible to hold a state, county, city, town or precinct
+6 office in the THIS state, whether elective or appointive, and no A
+7 certificate of election or commission shall NOT issue to a person so
+8 disqualified.
+9 D. Except as provided in subsection E OF THIS SECTION, a person is
+10 not eligible for employment by or service for the THIS state or a
+11 political subdivision of the THIS state, including all boards and
+12 commissions of the THIS state or political [subdivision] [SUBDIVISIONS] OF
+13 THIS STATE, [AND] all multimember governing bodies of departments,
+14 agencies, institutions and instrumentalities of the THIS state or
+15 political subdivisions OF THIS STATE[,] unless the person has registered
+16 with the selective service system if required by the federal military
+17 selective service act (62 Stat. 604; 50 United States Code App. section
+18 453).
+19 E. A person may not be denied a right, privilege or benefit by
+20 reason of subsection D OF THIS SECTION if either of the following applies:
+21 1. The requirement for the person to so register has terminated or
+22 become inapplicable to the person.
+23 2. The person shows by a preponderance of the evidence that the
+24 failure of the person to register with the selective service system was
+25 not a knowing and willful WILFUL failure to register.
+26 F. A PERSON IS NOT ELIGIBLE TO HOLD AN APPOINTED STATE, COUNTY,
+27 CITY, TOWN OR PRECINCT OFFICE THAT IS ESTABLISHED BY LEGISLATIVE ENACTMENT
+28 IF THE PERSON EITHER:
+29 1. [IS REQUIRED TO RESIGN FROM THE OFFICE OF] [HELD A] SCHOOL
+30 DISTRICT GOVERNING BOARD MEMBER [SEAT THAT WAS DEEMED VACANT] PURSUANT TO
+31 SECTION 15-302.01.
+32 2. RESIGNED FROM THE OFFICE OF SCHOOL DISTRICT GOVERNING BOARD
+33 MEMBER UP TO ONE MONTH BEFORE THE SCHOOL DISTRICT WAS PLACED IN
+34 RECEIVERSHIP PURSUANT TO SECTION 15-103.
+35 Sec. 5. School districts in receivership; governing board;
+36 vacancies; delayed repeal
+37 A. If the state board of education placed a school district in
+38 receivership pursuant to section 15-103, Arizona Revised Statutes, as
+39 amended by this act, in January 2025, each [member] [seat] of the school
+40 district governing board [shall immediately resign] [is deemed vacant by
+41 operation of law] and [the vacancies] shall be filled pursuant to section
+42 15-302.01, Arizona Revised Statutes, as added by this act.
+43 B. This section is repealed from and after December 31, 2026.
+44 Sec. 6. Retroactivity
+45 [A.] [Section 15-341] [Sections 15-103 and 38-201], Arizona Revised
+46 Statutes, as amended by this act, [applies] [apply] retroactively to from
+47 and after [January 1, 2025] [December 31, 2024].
+- 20 -
+
+Senate Amendments to H.B. 2610
+1 [B. Section 15-302.01, Arizona Revised Statutes, as added by this
+2 act, applies retroactively to from and after December 31, 2024.]
+3 Sec. 7. Severability
+4 If any provision of this act or its application to any person or
+5 circumstance is held invalid, the invalidity does not affect other
+6 provisions or applications of the act that can be given effect without the
+7 invalid provision or application, and to this end the provisions of this
+8 act are severable.
+9 [(ENACTED WITHOUT THE EMERGENCY)]
+10 <<Sec. 8. Emergency
+11 This act is an emergency measure that is necessary to preserve the
+12 public peace, health or safety and is operative immediately as provided by
+13 law.>>
+14 Enroll and engross to conform
+15 Amend title to conform
+CARINE WERNER
+2610FloorWERNER.docx
+05/27/2025
+04:14 PM
+C: VS
+- 21 -
