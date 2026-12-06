@@ -1,0 +1,344 @@
+Title: 
+Official Title: 
+Source: versions - SENATE - Dunn flr amend (ref Bill) adopted
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+Bill Number: H.B. 2313
+Dunn Floor Amendment
+Reference to: House Engrossed bill
+Amendment drafted by: Leg Council
+FLOOR AMENDMENT EXPLANATION
+1. Continues the Governor's Regulatory Review Council (GRRC) for four years until
+July 1, 2029.
+2. Requires GRRC staff to review the Arizona Constitution and any relevant statutes
+and advise GRRC on the constitutionality of a rule independent of an agency's
+statutory justification for the rule.
+3. Allows GRRC staff to employ legal counsel only for purposes of implementing,
+advising or defending the requirement that GRRC staff advise GRRC on the
+constitutionality of a rule.
+4. Modifies GRRC membership including membership criteria and appointments.
+5. Requires GRRC staff to electronically distribute all nonprivileged GRRC meeting
+materials to the Governor, Senate President and Speaker of the House of
+Representatives at the same time the materials are distributed to GRRC members.
+6. Limits GRRC's ability to vote to only during council meetings.
+7. Requires GRRC, for all meetings that are open to the public for comment, to allot
+an equal amount of time to the individuals who support or oppose a rule.
+8. Continues the Department of Insurance and Financial Institutions for eight years
+until July 1, 2033.
+9. Continues each of the following health profession regulatory boards for six years
+until July 1, 2031:
+a) Arizona Board of Dental Examiners;
+b) Arizona Board of Osteopathic Examiners in Medicine and Surgery; and
+c) Arizona Board of Respiratory Care Examiners.
+Amendment explanation prepared by Michael Madden
+06/18/2025
+
+Fifty-seventh Legislature Dunn
+First Regular Session H.B. 2313
+DUNN FLOOR AMENDMENT
+SENATE AMENDMENTS TO H.B. 2313
+(Reference to House engrossed bill)
+Amendment instruction key:
+[GREEN UNDERLINING IN BRACKETS] indicates text added to statute or
+previously enacted session law.
+[Green underlining in brackets] indicates text added to new session law
+or text restoring existing law.
+[GREEN STRIKEOUT IN BRACKETS] indicates new text removed from statute
+or previously enacted session law.
+[Green strikeout in brackets] indicates text removed from existing statute,
+previously enacted session law or new session law.
+<<Green carets>> indicate a section added to the bill.
+<<Green strikeout in carets>> indicates a section removed from the bill.
+1 The bill as proposed to be amended is reprinted as follows:
+2 <<Section 1. Section 41-1051, Arizona Revised Statutes, is amended
+3 to read:
+4 41-1051. Governor's regulatory review council; membership;
+5 terms; compensation; powers; council staff
+6 A. The governor's regulatory review council is established
+7 consisting of [six] [FOUR] members who are appointed by the governor
+8 [pursuant to section 38-211 and who are subject to sections 38-291 and
+9 38-295][, ONE MEMBER WHO IS NOT A LEGISLATOR AND WHO IS APPOINTED BY THE
+10 PRESIDENT OF THE SENATE, ONE MEMBER WHO IS NOT A LEGISLATOR AND WHO IS
+11 APPOINTED BY THE SPEAKER OF THE HOUSE OF REPRESENTATIVES] and the director
+12 of the department of administration or the assistant director of the
+13 department of administration who is responsible for administering the
+14 council. The director or assistant director is an ex officio member and
+15 chairperson of the council. The council shall elect a [vice-chairperson]
+16 [VICE CHAIRPERSON] to serve as chairperson in the chairperson's absence.
+17 [The governor shall appoint at least one member who represents the public
+18 interest, at least one member who represents the business community, at
+19 least one member who is a small business owner, one member from a list of
+20 three persons who are not legislators submitted by the president of the
+21 senate and one member from a list of three persons who are not legislators
+22 submitted by the speaker of the house of representatives. At least one
+23 member of the council shall be an attorney licensed to practice law in
+24 this state. The governor shall appoint the]
+25 [B.] Members of the council [SHALL BE APPOINTED] for staggered
+26 terms of three years [AND MAY BE REAPPOINTED]. A vacancy occurring during
+27 the term of office of any member shall be filled [by appointment by the
+28 governor] for the unexpired portion of the term in the same manner as
+29 provided in this section.
+
+Senate Amendments to H.B. 2313
+1 [B.] [C.] The council shall meet at least once a month at a time
+2 and place set by the chairperson and at other times and places as the
+3 chairperson deems necessary.
+4 [C.] [D.] Members of the council are eligible to receive
+5 compensation in an amount of [two hundred dollars] [$200] for each day on
+6 which the council meets and reimbursement of expenses pursuant to title
+7 38, chapter 4, article 2.
+8 [D.] [E.] The chairperson, subject to chapter 4, article 4 and, as
+9 applicable, articles 5 and 6 of this title, shall employ, determine the
+10 conditions of employment of and specify the duties of administrative,
+11 secretarial and clerical employees as the chairperson deems necessary.
+12 [E.] [F.] The council may make rules pursuant to this chapter to
+13 carry out the purposes of this chapter.
+14 [F.] [G.] The council shall make a list of agency rules approved
+15 or returned pursuant to sections 41-1027 and 41-1052 and section 41-1056,
+16 subsection C for the previous twelve-month period available to the public
+17 on request and on the council's website.
+18 [H. COUNCIL STAFF SHALL DO BOTH OF THE FOLLOWING:
+19 1. AT THE REQUEST OF A COUNCIL MEMBER, REVIEW THE CONSTITUTION OF
+20 THIS STATE AND ANY RELEVANT STATUTES AND ADVISE THE COUNCIL ON THE
+21 CONSTITUTIONALITY OF A RULE INDEPENDENT OF AN AGENCY'S STATUTORY
+22 JUSTIFICATION FOR THE RULE. NOTWITHSTANDING ANY OTHER LAW, FOR THE
+23 PURPOSES OF THIS PARAGRAPH, COUNCIL STAFF IS EXEMPT FROM SECTION 41-192
+24 AND THE COUNCIL MAY EMPLOY LEGAL COUNSEL AND MAKE AN EXPENDITURE OR INCUR
+25 AN INDEBTEDNESS FOR LEGAL SERVICES TO IMPLEMENT, ADVISE OR DEFEND THIS
+26 PARAGRAPH.
+27 2. ELECTRONICALLY DISTRIBUTE ALL NONPRIVILEGED COUNCIL MEETING
+28 MATERIALS TO THE GOVERNOR, THE PRESIDENT OF THE SENATE AND THE SPEAKER OF
+29 THE HOUSE OF REPRESENTATIVES AT THE SAME TIME THE MATERIALS ARE
+30 DISTRIBUTED TO THE MEMBERS OF THE COUNCIL.]>>
+31 <<Sec. 2. Section 41-1052, Arizona Revised Statutes, is amended to
+32 read:
+33 41-1052. Council review and approval; rule expiration
+34 A. Before filing a final rule subject to this section with the
+35 secretary of state, an agency shall prepare, transmit to the council and
+36 the committee and obtain the council's approval of the rule and its
+37 preamble and economic, small business and consumer impact statement that
+38 meets the requirements of section 41-1055. The office of economic
+39 opportunity shall prepare the economic, small business and consumer impact
+40 statement.
+41 B. The council shall accept an early review petition of a proposed
+42 rule, in whole or in part, if the proposed rule is alleged to violate any
+43 of the criteria prescribed in subsection D of this section and if the
+44 early petition is filed by a person who would be adversely impacted by the
+45 proposed rule. The council may determine whether the proposed rule, in
+46 whole or in part, violates any of the criteria prescribed in subsection D
+47 of this section.
+-2-
+
+Senate Amendments to H.B. 2313
+1 C. Within one hundred twenty days after receipt of the rule,
+2 preamble and economic, small business and consumer impact statement, the
+3 council shall review and approve or return, in whole or in part, the rule,
+4 preamble or economic, small business and consumer impact statement. An
+5 agency may resubmit a rule, preamble or economic, small business and
+6 consumer impact statement if the council returns the rule, [PREAMBLE OR]
+7 economic, small business and consumer impact statement [or preamble], in
+8 whole or in part, to the agency.
+9 D. The council shall not approve the rule unless:
+10 1. The economic, small business and consumer impact statement
+11 contains information from the state, data and analysis prescribed by this
+12 article.
+13 2. The economic, small business and consumer impact statement is
+14 generally accurate.
+15 3. The probable benefits of the rule outweigh within this state the
+16 probable costs of the rule and the agency has demonstrated that it has
+17 selected the alternative that imposes the least burden and costs to
+18 persons regulated by the rule, including paperwork and other compliance
+19 costs, necessary to achieve the underlying regulatory objective.
+20 4. The rule is written in a manner that is clear, concise and
+21 understandable to the general public.
+22 5. The rule is not illegal, inconsistent with legislative intent or
+23 beyond the agency's statutory authority and meets the requirements
+24 prescribed in section 41-1030.
+25 6. The agency adequately addressed, in writing, the comments on the
+26 proposed rule and any supplemental proposals.
+27 7. The rule is not a substantial change, considered as a whole,
+28 from the proposed rule and any supplemental notices.
+29 8. The preamble discloses a reference to any study relevant to the
+30 rule that the agency reviewed and either did or did not rely on in the
+31 agency's evaluation of or justification for the rule.
+32 9. The rule is not more stringent than a corresponding federal law
+33 unless there is statutory authority to exceed the requirements of that
+34 federal law.
+35 10. If a rule requires a permit, the permitting requirement
+36 complies with section 41-1037.
+37 E. The council shall verify that a rule with new fees does not
+38 violate section 41-1008. The council shall not approve a rule that
+39 contains a fee increase unless two-thirds of the voting quorum present
+40 votes to approve the rule.
+41 F. The council shall verify that a rule with an immediate effective
+42 date complies with section 41-1032. The council shall not approve a rule
+43 with an immediate effective date unless two-thirds of the voting quorum
+44 present votes to approve the rule. [THE COUNCIL MAY ONLY VOTE AT A
+45 COUNCIL MEETING.]
+46 G. If the rule relies on scientific principles or methods,
+47 including a study disclosed pursuant to subsection D, paragraph 8 of this
+-3-
+
+Senate Amendments to H.B. 2313
+1 section, and a person submits an analysis to the council questioning
+2 whether the rule is based on valid scientific or reliable principles or
+3 methods, the council shall not approve the rule unless the council
+4 determines that the rule is based on valid scientific or reliable
+5 principles or methods that are specific and not of a general nature. In
+6 making a determination of reliability or validity, the council shall
+7 consider the following factors as applicable to the rule:
+8 1. The authors of the study, principle or method have subject
+9 matter knowledge, skill, experience, training and expertise.
+10 2. The study, principle or method is based on sufficient facts or
+11 data.
+12 3. The study is the product of reliable principles and methods.
+13 4. The study and its conclusions, principles or methods have been
+14 tested or subjected to peer reviewed publications.
+15 5. The known or potential error rate of the study, principle or
+16 method has been identified along with its basis.
+17 6. The methodology and approach of the study, principle or method
+18 are generally accepted in the scientific community.
+19 H. The council may require a representative of an agency whose rule
+20 is under examination to attend a council meeting and answer
+21 questions. The council may also communicate to the agency its comments on
+22 any rule, preamble or economic, small business and consumer impact
+23 statement and require the agency to respond to its comments in writing.
+24 [I. FOR ALL COUNCIL MEETINGS THAT ARE OPEN TO THE PUBLIC FOR
+25 COMMENT, THE COUNCIL SHALL ALLOT AN EQUAL AMOUNT OF TIME TO THE
+26 INDIVIDUALS WHO SUPPORT OR OPPOSE A RULE.]
+27 [I.] [J.] At any time during the thirty days immediately following
+28 receipt of the rule, a person may submit written comments to the council
+29 that are within the scope of subsection D, E, F or G of this section. The
+30 council may allow testimony at a council meeting within the scope of
+31 subsection D, E, F or G of this section.
+32 [J.] [K.] If the agency makes a good faith effort to comply with
+33 the requirements prescribed in this article and has explained in writing
+34 the methodology used to produce the economic, small business and consumer
+35 impact statement, the rule may not be invalidated after it is finalized on
+36 the ground that the contents of the economic, small business and consumer
+37 impact statement are insufficient or inaccurate or on the ground that the
+38 council erroneously approved the rule, except as provided by section
+39 41-1056.01.
+40 [K.] [L.] The absence of comments pursuant to subsection D, E, F
+41 or G of this section or article 4.1 of this chapter does not prevent the
+42 council from acting pursuant to this section.
+43 [L.] [M.] The council shall review and approve or reject a notice
+44 of proposed expedited rulemaking pursuant to section 41-1027.
+45 [M.] [N.] An agency that seeks to expire a rule or rules may file
+46 a notice of intent to expire with the council. The notice shall describe
+47 the rule or rules to be expired and the reasons for expiration. The
+-4-
+
+Senate Amendments to H.B. 2313
+1 council shall place the notice on the agenda for the next scheduled
+2 council meeting for consideration. If a quorum of the council approves
+3 the notice, the council shall cause a notice of rule expiration to be
+4 prepared and provide the notice of rule expiration to the agency for
+5 filing with the secretary of state.>>
+6 Sec. 3. Repeal
+7 [Section] [Sections 41-3025.02, 41-3025.04, 41-3025.05, 41-3025.09,
+8 41-3025.11 and] 41-3025.14, Arizona Revised Statutes, [is] [are] repealed.
+9 Sec. 4. Title 41, chapter 27, article 2, Arizona Revised Statutes,
+10 is amended by adding sections [41-3029.15, 41-3031.03, 41-3031.05,]
+11 41-3031.07, [41-3031.09 and 41-3033.01,] to read:
+12 41-3029.15. Governor's regulatory review council; termination
+13 July 1, 2029
+14 [A. THE GOVERNOR'S REGULATORY REVIEW COUNCIL TERMINATES ON JULY 1,
+15 2029.
+16 B. TITLE 41, CHAPTER 6, ARTICLE 5 AND THIS SECTION ARE REPEALED ON
+17 JANUARY 1, 2030.]
+18 41-3031.03. Board of respiratory care examiners; termination
+19 July 1, 2031
+20 [A. THE BOARD OF RESPIRATORY CARE EXAMINERS TERMINATES JULY 1,
+21 2031.
+22 B. TITLE 32, CHAPTER 35 AND THIS SECTION ARE REPEALED ON JANUARY 1,
+23 2032.]
+24 41-3031.05. Arizona board of osteopathic examiners in
+25 medicine and surgery; termination July 1, 2031
+26 [A. THE ARIZONA BOARD OF OSTEOPATHIC EXAMINERS IN MEDICINE AND
+27 SURGERY TERMINATES ON JULY 1, 2031.
+28 B. TITLE 32, CHAPTER 17 AND THIS SECTION ARE REPEALED ON JANUARY 1,
+29 2032.]
+30 41-3031.07. Board of behavioral health examiners; termination
+31 July 1, 2031
+32 A. THE BOARD OF BEHAVIORAL HEALTH EXAMINERS TERMINATES JULY 1,
+33 2031.
+34 B. TITLE 32, CHAPTER 33 AND THIS SECTION ARE REPEALED ON JANUARY 1,
+35 2032.
+36 41-3031.09. State board of dental examiners; termination July
+37 1, 2031
+38 [A. THE STATE BOARD OF DENTAL EXAMINERS TERMINATES ON JULY 1, 2031.
+39 B. TITLE 32, CHAPTER 11 AND THIS SECTION ARE REPEALED ON JANUARY 1,
+40 2032.]
+41 41-3033.01. Department of insurance and financial
+42 institutions; termination July 1, 2033
+43 [IF THE VOTERS APPROVE A CONSTITUTIONAL AMENDMENT REPEALING THE
+44 AUTHORITY FOR THE DEPARTMENT OF INSURANCE PURSUANT TO ARTICLE XV, SECTION
+45 5, CONSTITUTION OF ARIZONA:
+46 1. THE DEPARTMENT OF INSURANCE AND FINANCIAL INSTITUTIONS
+47 TERMINATES ON JULY 1, 2033.
+-5-
+
+Senate Amendments to H.B. 2313
+1 2. TITLE 6, TITLE 20, TITLE 32, CHAPTERS 9 AND 36, TITLE 41,
+2 CHAPTER 31, TITLE 44, CHAPTER 2.1 AND THIS SECTION ARE REPEALED ON JANUARY
+3 1, 2034.]
+4 <<Sec. 5. Purpose
+5 [Pursuant to section 41-2955, subsection B, Arizona Revised
+6 Statutes, the legislature continues the governor's regulatory review
+7 council to review and approve or reject rules, preambles, economic, small
+8 business and consumer impact statements and summary rule packages that are
+9 submitted by agencies.]>>
+10 <<Sec. 6. Purpose
+11 [Pursuant to section 41-2955, subsection B, Arizona Revised
+12 Statutes, the legislature continues the board of respiratory care
+13 examiners to regulate the practice of respiratory care for the public
+14 health, safety and welfare.]>>
+15 <<Sec. 7. Purpose
+16 [Pursuant to section 41-2955, subsection B, Arizona Revised
+17 Statutes, the legislature continues the Arizona board of osteopathic
+18 examiners in medicine and surgery to regulate the practice of osteopathic
+19 medicine for the public health, safety and welfare.]>>
+20 Sec. 8. Purpose
+21 Pursuant to section 41-2955, subsection B, Arizona Revised Statutes,
+22 the legislature continues the board of behavioral health examiners to
+23 promote the safe and professional practice of behavioral health services.
+24 <<Sec. 9. Purpose
+25 [Pursuant to section 41-2955, subsection B, Arizona Revised
+26 Statutes, the legislature continues the state board of dental examiners to
+27 promote the safe and professional practice of dentistry in this state.]>>
+28 <<Sec. 10. Purpose
+29 [Pursuant to section 41-2955, subsection B, Arizona Revised
+30 Statutes, the legislature continues the department of insurance and
+31 financial institutions to administer this state's insurance and financial
+32 institution laws, protect the citizens of this state who purchase
+33 insurance or transact business with state financial institutions, provide
+34 a better response to the needs of persons who purchase insurance or
+35 transact business with state financial institutions, stimulate the
+36 insurance and state financial institutions market by encouraging
+37 competition, protect the public from unregulated insurers and financial
+38 institutions and represent insurance consumers' and state financial
+39 institutions consumers' interests.]>>
+40 <<Sec. 11. Retention of members
+41 [Notwithstanding section 41-1051, Arizona Revised Statutes, as
+42 amended by this act, all persons serving as members of the governor's
+43 regulatory review council on the effective date of this act may continue
+44 to serve until the expiration of their normal terms. All subsequent
+45 appointments shall be as prescribed by statute.]>>
+-6-
+
+Senate Amendments to H.B. 2313
+1 Sec. 12. Retroactivity
+2 Sections [1 and 2] [3 and 4] of this act are effective retroactively
+3 to from and after July 1, 2025.
+4 Enroll and engross to conform
+5 Amend title to conform
+TIMOTHY "TIM" DUNN
+2313FloorDUNN.docx
+06/18/2025
+4:08 PM
+C: AH
+-7-

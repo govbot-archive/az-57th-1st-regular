@@ -1,0 +1,8 @@
+Title: SB1349 - 571R - I Ver
+Official Title: 
+Source: versions - Introduced Version
+Media Type: text/html
+
+================================================================================
+
+SB1349 - 571R - I Ver REFERENCE TITLE: software licensing contracts; requirements State of Arizona Senate Fifty-seventh Legislature First Regular Session 2025 SB 1349 Introduced by Senator Gowan AN ACT amending title 18, chapter 1, article 1, Arizona Revised Statutes, by adding section 18-105; relating to software licensure. (TEXT OF BILL BEGINS ON NEXT PAGE) Be it enacted by the Legislature of the State of Arizona: Section 1. Title 18, chapter 1, article 1, Arizona Revised Statutes, is amended by adding section 18-105, to read: START_STATUTE18-105. Public agencies; software licensure; contracts; prohibition; definition A. A contract entered into by a public agency for the licensure of software applications designed to run on generally available desktop or server hardware may not limit the public agency's ability to install or run the software on the hardware of the public agency's choosing. B. For the purposes of this section, "Public Agency" Means this state, the Arizona board of regents or a city, charter city, county, district, public authority or other political subdivision of this state. END_STATUTE Sec. 2. Applicability This act applies to any contract or addendum entered into from and after the effective date of this act.

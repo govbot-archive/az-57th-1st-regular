@@ -1,0 +1,156 @@
+Title: 
+Official Title: 
+Source: versions - SENATE - Shope flr amend (ref HHS) adopted
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+Bill Number: S.B. 1124
+Shope Floor Amendment
+Reference to: HEALTH AND HUMAN SERVICES
+Committee amendment
+Amendment drafted by: Leg Council
+FLOOR AMENDMENT EXPLANATION
+1. Requires the oral preventive assistant (OPA) training course approved by the
+Arizona Board of Dental Examiners (BODEX) to be provided by a qualifying higher
+education institution and contain 120 hours of didactic and clinical instruction with
+patients.
+2. Requires a dental assistant, prior to taking an OPA training course, to:
+a) hold a current certification in cardiopulmonary resuscitation;
+b) hold a BODEX-approved certification for both coronal polishing and radiography;
+and
+c) either hold a current national board certification in dental assisting or have
+successfully completed a dental assisting program accredited by Arizona or a
+national program.
+3. Removes the requirement that an OPA's first five years of practice in Arizona be
+limited to federally designated healthcare provider shortage areas or counties with
+fewer than 250,000 people.
+4. Limits the scope of practice of an OPA to removing plaque, calculus and stains
+with scalers, sonic or ultrasonic scaling devices for periodontally healthy patients
+or patients with localized mild gingivitis.
+5. Establishes requirements and restrictions relating to OPA air polishing and coronal
+calculus removal services.
+6. Describes the terms of OPA supervision and related acts that constitute
+unprofessional conduct of a supervisor.
+Amendment explanation prepared by Michael Madden
+02/24/2025
+
+Fifty-seventh Legislature Shope
+First Regular Session S.B. 1124
+SHOPE FLOOR AMENDMENT
+SENATE AMENDMENTS TO S.B. 1124
+(Reference to HEALTH AND HUMAN SERVICES Committee amendment)
+Amendment instruction key:
+[GREEN UPPERCASE UNDERLINING IN BRACKETS] indicates that the amendment is adding text to
+statute
+or previously enacted session law.
+[Green lowercase underlining in brackets] indicates that the amendment is adding text to new
+session law or is restoring previously stricken text to existing statute.
+[GREEN UPPERCASE STRIKEOUT IN BRACKETS] indicates that the amendment is removing new text from
+statute or previously enacted session law.
+[Green lowercase strikeout in brackets] indicates that the amendment is removing text from
+existing statute, previously enacted session law or new session law.
+<<Double green carets enclosing an entire section>> indicates that the amendment is adding the
+section to the bill.
+<<Green strikeout with double green carets enclosing an entire section>> indicates that the
+amendment is removing the section to the bill.
+{{ORANGE UPPERCASE UNDERLINING IN DOUBLE CURLY BRACKETS}} indicates that the amendment to an
+amendment is adding text to statute or previously enacted session law.
+{{Orange lowercase underlining in double curly brackets}} indicates that the amendment to an
+amendment is adding text to new session law or is restoring previously stricken text to
+existing statute.
+{{ORANGE UPPERCASE STRIKEOUT IN DOUBLE CURLY BRACKETS}} indicates that the amendment to an
+amendment is removing new text from statute or previously enacted session law.
+{{Orange lowercase strikeout in double curly brackets}} indicates that the amendment to an
+amendment is removing text from existing statute, previously enacted session law or new
+session law.
+≤≤Double orange underlined carets enclosing an entire section≥≥ indicate that the amendment to
+an amendment is adding the section to the bill.
+≤≤Orange strikeout with double orange underlined carets enclosing an entire section≥≥
+indicates that the amendment to an amendment is removing the section from the bill.
+1 The bill as proposed to be amended is reprinted as follows:
+2 Section 1. Title 32, chapter 11, article 4, Arizona Revised
+3 Statutes, is amended by adding section 32-1291.02, to read:
+4 32-1291.02. Oral preventive assistants; qualifications; scope
+5 of practice; supervision; definition
+6 A. IN ORDER TO PRACTICE AS AN ORAL PREVENTIVE ASSISTANT, A DENTAL
+7 ASSISTANT SHALL COMPLETE A BOARD-APPROVED ORAL PREVENTIVE ASSISTANT
+8 {{EXPANDED FUNCTIONS}} TRAINING COURSE {{THAT INCLUDES AT LEAST ONE
+9 HUNDRED TWENTY HOURS OF DIDACTIC AND CLINICAL INSTRUCTION WITH PATIENTS
+10 AND THAT IS PROVIDED BY A QUALIFYING INSTITUTION}}. BEFORE TAKING AN ORAL
+11 PREVENTIVE ASSISTANT {{EXPANDED FUNCTIONS}} TRAINING COURSE, A DENTAL
+12 ASSISTANT {{SHALL SUCCESSFULLY COMPLETE A BOARD-APPROVED COURSE CONTAINING
+13 THE APPROPRIATE LEVEL OF DIDACTIC AND HAND SKILLS ASSESSMENT AND HOLD A
+14 CURRENT CERTIFICATION AS A CERTIFIED DENTAL ASSISTANT FROM A}} {{MUST MEET
+15 ALL OF THE FOLLOWING:
+16 1. HOLD A CURRENT CERTIFICATION IN CARDIOPULMONARY RESUSCITATION.
+
+Senate Amendments to S.B. 1124
+1 2. HOLD A}} BOARD-APPROVED CERTIFICATION {{PROGRAM}} {{FOR BOTH
+2 CORONAL POLISHING AND RADIOGRAPHY}}.
+3 {{3. EITHER:
+4 (a) HOLD A CURRENT NATIONAL BOARD CERTIFICATION IN DENTAL
+5 ASSISTING.
+6 (b) HAVE SUCCESSFULLY COMPLETED A DENTAL ASSISTING EDUCATIONAL
+7 PROGRAM ACCREDITED BY A STATE OR NATIONAL ORGANIZATION THAT ACCREDITS
+8 DENTAL PROGRAMS.}}
+9 B. {{DURING AN ORAL PREVENTIVE ASSISTANT'S INITIAL FIVE YEARS OF
+10 PRACTICE IN THIS STATE, THE ORAL PREVENTIVE ASSISTANT MAY PRACTICE ONLY IN
+11 A FEDERALLY DESIGNATED HEALTH PROVIDER SHORTAGE AREA OR IN A COUNTY WITH A
+12 POPULATION OF LESS THAN TWO HUNDRED FIFTY THOUSAND PERSONS.}} THE SCOPE
+13 OF PRACTICE FOR AN ORAL PREVENTIVE ASSISTANT IS LIMITED TO [TAKING AND
+14 RECORDING PERIODONTAL PROBE READINGS, DOCUMENTING AREAS OF PERIODONTAL
+15 CONCERN AND] {{PERFORMING SUPRAGINGIVAL SCALING AND POLISHING}} {{REMOVING
+16 PLAQUE, CALCULUS AND STAINS, WITH SCALERS OR SONIC OR ULTRASONIC SCALING
+17 DEVICES,}} [ON PATIENTS WHO HAVE FIRST RECEIVED A PERIODONTAL EVALUATION
+18 BY A DENTIST OR DENTAL HYGIENIST]. AN ORAL PREVENTIVE ASSISTANT MAY
+19 PRACTICE ONLY ON PERIODONTALLY HEALTHY PATIENTS OR PATIENTS WITH
+20 {{REVERSIBLE}} {{LOCALIZED MILD}} GINGIVITIS. {{AN ORAL PREVENTIVE
+21 ASSISTANT MAY NOT USE ANY AIR POLISHING TECHNOLOGY OR DEVICE OR PRACTICE
+22 ON PATIENTS WHO HAVE BEEN TREATED FOR PERIODONTAL DISEASE, HAVE
+23 GENERALIZED RECESSION, ARE MEDICALLY COMPROMISED OR ARE UNDER SEDATION.
+24 C. AN ORAL PREVENTIVE ASSISTANT WHO PROVIDES CORONAL CALCULUS
+25 REMOVAL SERVICES PURSUANT TO THIS SECTION SHALL BOTH:
+26 1. INFORM EACH PATIENT AND DOCUMENT IN THE PATIENT'S CLINICAL
+27 RECORD THAT THE PATIENT'S CARE WAS NOT PROVIDED BY A LICENSED DENTAL
+28 PROVIDER.
+29 2. PROMINENTLY POST THE ORAL PREVENTIVE ASSISTANT'S CERTIFICATE OF
+30 COMPLETION OF AN APPROVED COURSE OF INSTRUCTION AT THE LOCATION WHERE THE
+31 CORONAL CALCULUS REMOVAL SERVICES ARE PERFORMED.}}
+32 [{{C.}} {{D.}} AN ORAL PREVENTIVE ASSISTANT MAY PRACTICE IN THIS
+33 STATE ONLY UNDER THE DIRECT SUPERVISION OF A DENTIST {{OR DENTAL
+34 HYGIENIST}}. A DENTIST MAY SUPERVISE {{ONLY}} {{NOT MORE THAN}} THREE
+35 {{OR FEWER}} ORAL PREVENTIVE ASSISTANTS AT {{ANY}} {{THE SAME}} TIME.]
+36 {{A DENTAL HYGIENIST MAY SUPERVISE NOT MORE THAN ONE ORAL PREVENTIVE
+37 ASSISTANT AT ANY TIME. A DENTIST OR DENTAL HYGIENIST WHO ALLOWS AN ORAL
+38 PREVENTIVE ASSISTANT TO PERFORM CORONAL CALCULUS REMOVAL SERVICES IN
+39 VIOLATION OF THIS SECTION COMMITS AN ACT OF UNPROFESSIONAL CONDUCT.
+40 E. FOR THE PURPOSES OF THIS SECTION, "QUALIFYING INSTITUTION" MEANS
+41 AN INSTITUTION OF HIGHER EDUCATION, INCLUDING A COMMUNITY COLLEGE, THAT
+42 PROVIDES A DENTAL OR DENTAL HYGIENE PROGRAM THAT IS ACCREDITED BY THE
+43 COMMISSION ON DENTAL ACCREDITATION, OR ITS SUCCESSOR.}}
+-2-
+
+Senate Amendments to S.B. 1124
+1 <<Sec. 2. Oral preventive assistants; complaints; report;
+2 delayed repeal
+3 [A. The state board of dental examiners in coordination with a
+4 statewide association representing dentists in this state shall collect
+5 data regarding the number of oral preventive assistants who are practicing
+6 in this state, the location of their practice and the number of complaints
+7 that are filed against dentists pertaining to oral preventive assistants.
+8 On or before January 1, {{2028}} {{2029}}, the state board of dental
+9 examiners shall report this information to the governor, the president of
+10 the senate and the speaker of the house of representatives and shall
+11 provide a copy of the report to the secretary of state.
+12 B. This section is repealed from and after June 30, {{2028}}
+13 {{2029}}.]>>
+14 Enroll and engross to conform
+15 Amend title to conform
+THOMAS "T.J." SHOPE
+1124FloorSHOPE2.docx
+02/18/2025
+4:52 PM
+C: MH
+-3-

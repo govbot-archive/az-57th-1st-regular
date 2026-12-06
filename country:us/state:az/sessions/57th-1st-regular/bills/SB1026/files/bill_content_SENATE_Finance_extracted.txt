@@ -1,0 +1,44 @@
+Title: 
+Official Title: 
+Source: versions - SENATE - Finance
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+Fifty-seventh Legislature Finance
+First Regular Session S.B. 1026
+COMMITTEE ON FINANCE
+SENATE AMENDMENTS TO S.B. 1026
+(Reference to printed bill)
+Amendment instruction key:
+[GREEN UNDERLINING IN BRACKETS] indicates text added to statute or
+previously enacted session law.
+[Green underlining in brackets] indicates text added to new session law
+or text restoring existing law.
+[GREEN STRIKEOUT IN BRACKETS] indicates new text removed from statute
+or previously enacted session law.
+[Green strikeout in brackets] indicates text removed from existing statute,
+previously enacted session law or new session law.
+<<Green carets>> indicate a section added to the bill.
+<<Green strikeout in carets>> indicates a section removed from the bill.
+1 The bill as proposed to be amended is reprinted as follows:
+2 Section 1. Title 42, chapter 11, article 3, Arizona Revised
+3 Statutes, is amended by adding section 42-11134, to read:
+4 42-11134. Exemption for virtual currency; definition
+5 A. VIRTUAL CURRENCY IS EXEMPT FROM TAXATION.
+6 B. FOR THE PURPOSES OF THIS SECTION, "VIRTUAL CURRENCY" MEANS A
+7 DIGITAL REPRESENTATION OF VALUE THAT FUNCTIONS AS A MEDIUM OF EXCHANGE, A
+8 UNIT OF ACCOUNT AND A STORE OF VALUE OTHER THAN A REPRESENTATION OF THE
+9 UNITED STATES DOLLAR OR A FOREIGN CURRENCY.
+10 Sec. 2. Conditional enactment
+11 This act does not become effective unless the Constitution of
+12 Arizona is amended by a vote of the people at the next general election by
+13 passage of Senate Concurrent Resolution [____] [1001], fifty-seventh
+14 legislature, first regular session, relating to property tax exemptions.
+15 Enroll and engross to conform
+16 Amend title to conform
+1026FIN.pdf
+01/24/2025
+11:45 AM
+S: MG/slp

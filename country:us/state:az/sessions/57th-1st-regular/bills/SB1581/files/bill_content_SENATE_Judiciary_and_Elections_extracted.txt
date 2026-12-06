@@ -1,0 +1,201 @@
+Title: 
+Official Title: 
+Source: versions - SENATE - Judiciary and Elections
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+Fifty-seventh Legislature Judiciary and Elections
+First Regular Session S.B. 1581
+PROPOSED
+SENATE AMENDMENTS TO S.B. 1581
+(Reference to printed bill)
+Amendment instruction key:
+[GREEN UNDERLINING IN BRACKETS] indicates text added to statute or
+previously enacted session law.
+[Green underlining in brackets] indicates text added to new session law
+or text restoring existing law.
+[GREEN STRIKEOUT IN BRACKETS] indicates new text removed from statute
+or previously enacted session law.
+[Green strikeout in brackets] indicates text removed from existing statute,
+previously enacted session law or new session law.
+<<Green carets>> indicate a section added to the bill.
+<<Green strikeout in carets>> indicates a section removed from the bill.
+1 The bill as proposed to be amended is reprinted as follows:
+2 <<Section 1. Section 16-351, Arizona Revised Statutes, is amended
+3 to read:
+4 16-351. Limitations on appeals of validity of nomination
+5 petitions; disqualification of candidate
+6 A. Any elector filing any court action challenging the nomination
+7 of a candidate as provided for in this chapter shall do so not later than
+8 5:00 p.m. of the tenth day, excluding Saturday, Sunday and other legal
+9 holidays, after the last day for filing nomination papers and petitions.
+10 The elector shall specify in the action the petition number, line number
+11 and basis for the challenge for each signature being challenged. Failure
+12 to specify this information shall result in the dismissal of the court
+13 action. Within ten days after the filing of the action, the superior
+14 court shall hear and render a decision on the matter. The decision is
+15 appealable only to the supreme court, and notice of appeal shall be filed
+16 within five days after the decision of the superior court in the action.
+17 The supreme court shall hear and render a decision on the appeal promptly.
+18 B. Any elector may challenge a candidate for any reason relating to
+19 qualifications for the office sought as prescribed by law, including age,
+20 residency, professional requirements or failure to fully pay fines,
+21 penalties or judgments as prescribed in sections 16-311, 16-312 and 16-341
+22 [OR A FAILURE TO COMPLY WITH SECTION 16-937.01], if applicable.
+23 C. In any action challenging a nomination petition, the following
+24 persons are indispensable parties to the action and shall be named and
+25 served as defendants:
+26 1. The candidate whose petition is the subject of the challenge.
+27 2. The officer with whom the petitions are required to be filed.
+
+Senate Amendments to S.B. 1581
+1 3. The board of supervisors and the recorder of each county or the
+2 clerk of each city or town who is responsible for preparing the ballots
+3 that contain the challenged candidate's name.
+4 D. For the purposes of an action challenging nomination petitions,
+5 the board of supervisors and the recorder of each county or the clerk of
+6 each city or town responsible for preparing the ballots that contain the
+7 challenged candidate's name and each person filing a nomination petition
+8 under this chapter appoints the officer with whom the candidate files the
+9 nomination paper and petitions as the person's agent to receive service of
+10 process. In an action challenging a nomination petition process shall be
+11 served immediately after the action is filed and in no event more than
+12 twenty-four hours after filing the action, excluding Saturdays, Sundays
+13 and other legal holidays. Immediately on receipt of process served on the
+14 officer as agent for a person filing a nomination petition, the officer
+15 shall mail the process to the person and shall notify the person by
+16 telephone of the filing of the action.
+17 E. The county recorder or other officer in charge of elections
+18 shall perform petition signature verifications for nomination petition
+19 challenges for signatures of qualified electors who are residents of that
+20 county and shall provide testimony and other evidence on request of any of
+21 the parties to the challenge.
+22 F. Notwithstanding the system used pursuant to section 16-163,
+23 subsection D, the most current version of the general county register at
+24 the time of filing of a court action challenging a nomination petition
+25 constitutes the official record to be used to determine on a prima facie
+26 basis by the challenger that the signer of a petition was not registered
+27 to vote at the residence address given, or at the address on the general
+28 county register if a mailing address was given, on the date of signing of
+29 the petition. This subsection does not preclude the challenged candidate
+30 from introducing into evidence a certified copy of the registration form
+31 of any signer of a petition dated on or before the date of the signing of
+32 the petition if the registration form is in the possession of the county
+33 recorder but has not yet been filed in the general county register.
+34 G. In addition to the procedures set forth in this section, all
+35 petitions that have been submitted by a candidate who is found guilty of
+36 petition forgery shall be disqualified and that candidate shall not be
+37 eligible to seek election to a public office for a period of not less than
+38 five years.>>
+39 Sec. 2. Section 16-927, Arizona Revised Statutes, is amended to
+40 read:
+41 16-927. Campaign finance reporting period
+42 A. A political action committee and political party shall file a
+43 campaign finance report covering each reporting period as follows:
+44 1. For a calendar quarter without an election, the political action
+45 committee or political party shall file a quarterly report. The quarterly
+46 report shall be:
+47 (a) Filed not later than the third Monday in FIFTEENTH DAY OF the
+48 month after the calendar quarter.
+49 (b) Complete through the last day of the calendar quarter.
+-2-
+
+Senate Amendments to S.B. 1581
+1 2. For a calendar quarter with an election, the political action
+2 committee or political party shall file a preelection and postelection
+3 report as follows:
+4 (a) A preelection report shall be:
+5 (i) Filed not later than ten FIFTEEN days before the election.
+6 (ii) Complete from the first day of the applicable calendar quarter
+7 through the seventeenth day before the election.
+8 (b) A postelection report shall be:
+9 (i) Filed not later than the fifteenth day after the applicable
+10 calendar quarter.
+11 (ii) Complete from the sixteenth day before the election through
+12 the last day of the applicable calendar quarter.
+13 B. A candidate committee, other than a statewide candidate
+14 committee, shall file a campaign finance report only during the four
+15 calendar quarters comprising the twelve-month period preceding the general
+16 election for the office for which the candidate is seeking election, or
+17 for cities and towns, the city's or town's second, runoff or general
+18 election, however designated by the city or town. A candidate committee
+19 for a statewide candidate shall file a campaign finance report during each
+20 calendar quarter comprising the forty-eight-month period preceding the
+21 general election for the office for which the candidate is seeking
+22 election.
+23 B. A CANDIDATE COMMITTEE FOR A STATEWIDE CANDIDATE SHALL FILE
+24 CAMPAIGN FINANCE REPORTS COVERING EACH REPORTING PERIOD AS FOLLOWS:
+25 1. A QUARTERLY REPORT THAT IS FILED FOR EACH CALENDAR QUARTER EVERY
+26 YEAR. A QUARTERLY REPORT SHALL BE FILED NOT LATER THAN THE FIFTEENTH DAY
+27 OF THE MONTH AFTER THE CALENDAR QUARTER.
+28 2. IN ADDITION TO THE REPORTS PRESCRIBED BY PARAGRAPH 1 OF THIS
+29 SUBSECTION, A POSTPRIMARY REPORT THAT IS COMPLETE THROUGH THE PRIMARY
+30 ELECTION AND THAT IS FILED NOT LATER THAN FIFTEEN DAYS AFTER THE PRIMARY
+31 ELECTION.
+32 C. A CANDIDATE COMMITTEE FOR A LEGISLATIVE, COUNTY, CITY OR TOWN
+33 CANDIDATE SHALL FILE CAMPAIGN FINANCE REPORTS COVERING EACH REPORTING
+34 PERIOD AS FOLLOWS:
+35 1. AN ANNUAL REPORT THAT IS FILED FOR EACH YEAR OTHER THAN THE YEAR
+36 OF THE GENERAL ELECTION FOR THE OFFICE THAT CANDIDATE IS SEEKING. FOR A
+37 CITY OR TOWN CANDIDATE, THE YEAR OF THE CITY'S OR TOWN'S SECOND, RUNOFF OR
+38 GENERAL ELECTION FOR THE OFFICE THAT CANDIDATE IS SEEKING, HOWEVER
+39 DESIGNATED BY THE CITY OR TOWN, IS DEEMED THE YEAR OF THE GENERAL ELECTION
+40 FOR THAT CANDIDATE. AN ANNUAL REPORT SHALL BE COMPLETE THROUGH THE END OF
+41 THE CALENDAR YEAR AND SHALL BE FILED NOT LATER THAN JANUARY 15.
+42 2. A QUARTERLY REPORT THAT IS FILED FOR EACH CALENDAR QUARTER IN
+43 THE YEAR OF THE GENERAL ELECTION FOR THE OFFICE THAT CANDIDATE IS SEEKING.
+44 A QUARTERLY REPORT SHALL BE FILED NOT LATER THAN THE FIFTEENTH DAY OF THE
+45 MONTH AFTER THE CALENDAR QUARTER.
+46 3. IN ADDITION TO THE QUARTERLY REPORTS FOR THE YEAR OF THE GENERAL
+47 ELECTION FOR THE OFFICE THAT CANDIDATE IS SEEKING AS PRESCRIBED BY
+48 PARAGRAPH 2 OF THIS SUBSECTION, A POSTPRIMARY REPORT THAT IS COMPLETE
+49 THROUGH THE PRIMARY ELECTION AND THAT IS FILED NOT LATER THAN FIFTEEN DAYS
+-3-
+
+Senate Amendments to S.B. 1581
+1 AFTER THE PRIMARY ELECTION. FOR A CITY OR TOWN CANDIDATE, THE FIRST OR
+2 PRIMARY ELECTION FOR THE OFFICE THAT CANDIDATE IS SEEKING, HOWEVER
+3 DESIGNATED BY THE CITY OR TOWN, IS DEEMED THE PRIMARY ELECTION FOR THAT
+4 OFFICE. A POSTPRIMARY REPORT SHALL BE COMPLETE THROUGH THE PRIMARY
+5 ELECTION AND SHALL BE FILED NOT LATER THAN FIFTEEN DAYS AFTER THE PRIMARY
+6 ELECTION.
+7 C. D. The reporting period for a candidate committee's first
+8 campaign finance report of the election cycle shall include the entire
+9 election cycle to date.
+10 D. E. A committee shall file campaign finance reports until
+11 terminated.
+12 <<Sec. 3. Title 16, chapter 6, article 1.7, Arizona Revised
+13 Statutes, is amended by adding section 16-937.01, to read:
+14 16-937.01. Outstanding campaign finance reports; notice;
+15 failure to cure
+16 [A. AN OTHERWISE QUALIFIED CANDIDATE SHALL NOT FILE THEIR
+17 NOMINATION PAPER TO RUN FOR THE OFFICE FOR WHICH THE CANDIDATE COMMITTEE
+18 IS ESTABLISHED UNLESS, AT THE TIME OF FILING, THE CANDIDATE COMMITTEE HAS
+19 BOTH:
+20 1. FILED ALL OUTSTANDING CAMPAIGN FINANCE REPORTS DUE AT THE TIME OF
+21 FILING.
+22 2. PAID ALL OUTSTANDING FEES AT THE TIME OF FILING.
+23 B. IF A CANDIDATE FILES A NOMINATION PAPER IN VIOLATION OF
+24 SUBSECTION A OF THIS SECTION, THE SECRETARY OF STATE SHALL PROVIDE THE
+25 PERSON FILING THE NOMINATION PAPER WITH COMPLETE WRITTEN NOTICE OF THE
+26 REPORTS OR FEES OUTSTANDING AT THE TIME THE NOMINATION PAPER IS FILED. THE
+27 SECRETARY OF STATE SHALL ALSO INCLUDE THE TEXT OF THIS SECTION IN THE
+28 COMPLETE WRITTEN NOTICE. THE SECRETARY OF STATE’S DUTIES PURSUANT TO THIS
+29 SUBSECTION ARE PURELY MINISTERIAL AND DO NOT EXTEND TO EVALUATING THE
+30 COMPLETENESS OF ANY CAMPAIGN FINANCE REPORT.
+31 C. THE FAILURE TO CURE THE DEFICIENCIES PROPERLY SET FORTH IN THE
+32 COMPLETE WRITTEN NOTICE WITHIN TWO BUSINESS DAYS AFTER RECEIPT OF THE
+33 NOTICE BY THE PERSON FILING THE NOMINATION PAPER IS GROUNDS FOR A
+34 CHALLENGE PURSUANT TO SECTION 16-351. THE SECRETARY OF STATE SHALL MAKE
+35 ALL RELEVANT DOCUMENTATION AVAILABLE TO THE PARTIES TO SUCH A CHALLENGE,
+36 INCLUDING A COPY OF THE COMPLETE WRITTEN NOTICE. >>
+37 Enroll and engross to conform
+38 Amend title to conform
+ANALISE ORTIZ
+15811144.docx
+02/18/2025
+11:44 AM
+S: MH/ci
+-4-

@@ -1,0 +1,65 @@
+Title: 
+Official Title: 
+Source: versions - HOUSE - 2342COMMERCE.PDF
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+Fifty-seventh Legislature
+First Regular Session
+COMMITTEE ON COMMERCE
+HOUSE OF REPRESENTATIVES AMENDMENTS TO H.B. 2342
+(Reference to printed bill)
+1 Strike everything after the enacting clause and insert:
+2 "Section 1. Section 9-500.42, Arizona Revised Statutes, is amended
+3 to read:
+4 9-500.42. Prohibition on regulation of using computational
+5 power or running node on blockchain technology;
+6 state preemption; definitions
+7 A. A city or town may not prohibit or otherwise restrict an
+8 individual from LAWFULLY ACCESSING OR USING COMPUTATIONAL POWER OR running
+9 a node on blockchain technology in a residence.
+10 B. The regulation of the act of LAWFULLY ACCESSING OR USING
+11 COMPUTATIONAL POWER OR running a node on blockchain technology in a
+12 residence is of statewide concern and not subject to further regulation by
+13 a city or town.
+14 C. For the purposes of this section: ,
+15 1. "COMPUTATIONAL POWER" MEANS THE USE OF COMPUTER HARDWARE AND
+16 SOFTWARE TO PROCESS DATA, RUN ALGORITHMS OR PERFORM TASKS REQUIRING
+17 SIGNIFICANT COMPUTING RESOURCES, INCLUDING ARTIFICIAL INTELLIGENCE,
+18 BLOCKCHAIN, SCIENTIFIC RESEARCH AND CLOUD COMPUTING.
+19 2. "Running a node on blockchain technology" means providing
+20 computing power to validate or encrypt transactions in blockchain
+21 technology as defined in section 44-7061.
+
+House Amendments to H.B. 2342
+1 Sec. 2. Section 11-269.22, Arizona Revised Statutes, is amended to
+2 read:
+3 11-269.22. Prohibition on regulation of using computational
+4 power or running node on blockchain technology;
+5 state preemption; definitions
+6 A. A county may not prohibit or otherwise restrict an individual
+7 from LAWFULLY ACCESSING OR USING COMPUTATIONAL POWER OR running a node on
+8 blockchain technology in a residence.
+9 B. The regulation of the act of LAWFULLY ACCESSING OR USING
+10 COMPUTATIONAL POWER OR running a node on blockchain technology in a
+11 residence is of statewide concern and not subject to further regulation by
+12 a county.
+13 C. For the purposes of this section: ,
+14 1. "COMPUTATIONAL POWER" MEANS THE USE OF COMPUTER HARDWARE AND
+15 SOFTWARE TO PROCESS DATA, RUN ALGORITHMS OR PERFORM TASKS REQUIRING
+16 SIGNIFICANT COMPUTING RESOURCES, INCLUDING ARTIFICIAL INTELLIGENCE,
+17 BLOCKCHAIN, SCIENTIFIC RESEARCH AND CLOUD COMPUTING.
+18 2. "Running a node on blockchain technology" means providing
+19 computing power to validate or encrypt transactions in blockchain
+20 technology as defined in section 44-7061."
+21 Amend title to conform
+And, as so amended, it do pass
+JEFF WENINGER
+CHAIRMAN
+2342COMMERCE.docx
+02/18/2025
+09:15 PM
+C: LAT
+-2-

@@ -1,0 +1,381 @@
+Title: 
+Official Title: 
+Source: versions - SENATE - Dunn flr amend (ref Bill) adopted
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+Bill Number: S.B. 1212
+Dunn Floor Amendment
+Reference to: printed bill
+Amendment drafted by: Leg Council
+FLOOR AMENDMENT EXPLANATION
+1. Adds to the rules that the Director of the Arizona Department of Environmental
+Quality (ADEQ) must adopt relating to the application of biosolids to agricultural
+lands and requires the rules to be consistent with the regulations promulgated by
+the U.S. Environmental Protection Agency (EPA) regarding standards for the use
+or disposal of sewage sludge.
+2. Requires ADEQ by December 31, 2025, to provide a report on current staff
+resources available to implement the requirements related to the application of
+biosolids to agricultural land and whether additional staff are needed to the
+President of the Senate, the Speaker of the House of Representatives and the
+Governor and provide a copy of the report to the Arizona Secretary of State.
+3. Allows the Arizona State Land Commissioner to terminate or deny the renewal of
+any lease if the lessee violates any statutorily outlined rules or regulations relating
+to the Sewage Sludge Program or the application of biosolids to agricultural lands.
+4. Stipulates that this state and any counties of this state, if the Arizona State Land
+Commissioner is in compliance with outlined requirements, are immune from all
+liabilities or damages arising from any action relating to the use of fertilizers,
+biosolids or soil amendments on state land.
+5. Removes the requirement that the outlined adopted rules relating to agricultural
+general permits must include requirements for the application of biosolids to
+agricultural land.
+6. Allows Agricultural Best Management Practices Committee (Committee) to provide
+recommendations to ADEQ to adopt rules that include requirements for the
+application of biosolids to agricultural land and that are consistent with outlined
+regulations promulgated by the EPA regarding standards for the use or disposal of
+sewage sludge.
+7. Removes the requirement that the Committee update the prescribed adopted rules
+within one year of the general effective date.
+8. Extends the repeal of the rules related to the Committee from January 1, 2027, to
+January 1, 2028.
+9. Defines biosolids as sewage sludge that is applied to land for use as a soil
+amendment, conditioner or fertilizer.
+10. Makes technical and conforming changes.
+Amendment explanation prepared by Sawyer Bessler
+03/10/2025
+
+Fifty-seventh Legislature Dunn
+First Regular Session S.B. 1212
+DUNN FLOOR AMENDMENT
+SENATE AMENDMENTS TO S.B. 1212
+(Reference to printed bill)
+Amendment instruction key:
+[GREEN UNDERLINING IN BRACKETS] indicates text added to statute or
+previously enacted session law.
+[Green underlining in brackets] indicates text added to new session law
+or text restoring existing law.
+[GREEN STRIKEOUT IN BRACKETS] indicates new text removed from statute
+or previously enacted session law.
+[Green strikeout in brackets] indicates text removed from existing statute,
+previously enacted session law or new session law.
+<<Green carets>> indicate a section added to the bill.
+<<Green strikeout in carets>> indicates a section removed from the bill.
+1 The bill as proposed to be amended is reprinted as follows:
+2 Section 1. Title 37, chapter 2, article 4, Arizona Revised
+3 Statutes, is amended by adding section 37-292, to read:
+4 37-292. Agricultural lessees; state lands; accepted
+5 practices; lease renewal; immunity; definition
+6 A. THE COMMISSIONER SHALL REQUIRE AN AGRICULTURAL LESSEE OF STATE
+7 LANDS TO COMPLY WITH ALL APPLICABLE LOCAL ORDINANCES[, ] [AND] STATE AND
+8 FEDERAL AND GENERALLY ACCEPTED FARMING PRACTICES ON STATE LANDS, INCLUDING
+9 RULES AND LAWS [REGARDING] USING FERTILIZERS, BIOSOLIDS AND SOIL
+10 AMENDMENTS AS PRESCRIBED BY SECTIONS 49-255.03 AND 49-468 AND [BY] RULES
+11 ADOPTED PURSUANT TO THOSE SECTIONS.
+12 B. A PERSON'S USE OF FERTILIZERS, BIOSOLIDS AND SOIL AMENDMENTS ON
+13 STATE LANDS THAT ARE SUBJECT TO AN AGRICULTURAL LEASE IS PRESUMED
+14 REASONABLE PURSUANT TO SECTION 3-112 IF THE USE COMPLIES WITH SECTIONS
+15 49-255.03 AND 49-468 AND [BY] RULES ADOPTED PURSUANT TO THOSE SECTIONS.
+16 C. THE COMMISSIONER MAY NOT PROHIBIT THE USE OF FERTILIZERS,
+17 BIOSOLIDS OR SOIL AMENDMENTS AS A CONDITION OF RENEWING THE LEASE OF STATE
+18 LANDS IF THE DEPARTMENT OF ENVIRONMENTAL QUALITY HAS NOT MADE A FINDING
+19 THAT THE LESSEE'S USE OF STATE LAND IS IN VIOLATION OF SECTIONS 49-255.03
+20 AND 49-468 AND [BY] RULES ADOPTED PURSUANT TO THOSE SECTIONS. [THE
+21 COMMISSIONER MAY TERMINATE OR DENY THE RENEWAL OF ANY LEASE IF THE LESSEE
+22 VIOLATES SECTION 49-255.03 OR 49-468 OR ANY RULES ADOPTED PURSUANT TO
+23 THOSE SECTIONS.]
+24 D. ON WRITTEN REQUEST, AN AGRICULTURAL LESSEE OF STATE LANDS SHALL
+25 PROVIDE THE COMMISSIONER A COPY OF ALL APPLICABLE PERMITS AND REGISTRATION
+26 FROM THE DEPARTMENT OF ENVIRONMENTAL QUALITY.
+27 E. IF THE COMMISSIONER IS IN COMPLIANCE WITH THIS SECTION, THE
+28 COMMISSIONER, THE DEPARTMENT, THE STATE LAND TRUST[, THIS STATE] AND [ANY
+29 COUNTIES OF] THIS STATE ARE IMMUNE FROM ALL LIABILITIES OR DAMAGES ARISING
+
+Senate Amendments to S.B. 1212
+1 FROM ANY ACTION RELATING TO THE USE OF FERTILIZERS, BIOSOLIDS OR SOIL
+2 AMENDMENTS ON STATE LAND.
+3 [F. FOR THE PURPOSES OF THIS SECTION, "BIOSOLIDS" MEANS SEWAGE
+4 SLUDGE THAT IS APPLIED TO LAND FOR USE AS A SOIL AMENDMENT, CONDITIONER OR
+5 FERTILIZER.]
+6 Sec. 2. Section 49-255.03, Arizona Revised Statutes, is amended to
+7 read:
+8 49-255.03. Sewage sludge program; rules and requirements
+9 A. The director shall adopt rules to establish a sewage sludge
+10 program that is consistent with the requirements of sections 402 and 405
+11 of the clean water act. Except as otherwise required by this article, the
+12 director shall not adopt any requirement that is more stringent than any
+13 requirements of the clean water act. The director shall not adopt any
+14 requirement that conflicts with any requirement of the clean water act.
+15 B. The rules adopted by the director shall provide for the
+16 regulation of all sewage sludge use or disposal practices used in this
+17 state.
+18 C. Notwithstanding any other law or rule, the director shall
+19 require any land application of a substance that contains sewage or
+20 septage to comply with the rules established pursuant to subsection A of
+21 this section, including pathogen reduction requirements that is ARE
+22 consistent with the clean water act. RULES ADOPTED PURSUANT TO THIS
+23 SECTION RELATING TO LAND APPLICATION OF SEWAGE SLUDGE MAY NOT CONFLICT
+24 WITH SECTION 49-468 RELATING TO THE APPLICATION OF BIOSOLIDS TO
+25 AGRICULTURAL LANDS.
+26 D. Notwithstanding any other law or rule, a biosolid combined with
+27 a solid waste shall be regulated as a solid waste pursuant to chapter 4 of
+28 this title.
+29 Sec. 3. Section 49-457, Arizona Revised Statutes, is amended to
+30 read:
+31 49-457. Agricultural best management practices committee;
+32 members; powers; permits; enforcement; preemption;
+33 definitions
+34 A. A THE AGRICULTURAL best management practices committee for
+35 regulated agricultural activities is established.
+36 B. The committee shall consist of:
+37 1. The director of environmental quality or the director's
+38 designee.
+39 2. The director of the Arizona department of agriculture or the
+40 director's designee.
+41 3. The dean of the college of agriculture of the university of
+42 Arizona or the dean's designee.
+43 4. The state director of the United States natural resources
+44 conservation service or the director's designee.
+45 5. One person actively engaged in the production of citrus.
+46 6. One person actively engaged in the production of vegetables.
+47 7. One person actively engaged in the production of cotton.
+-2-
+
+Senate Amendments to S.B. 1212
+1 8. One person actively engaged in the production of alfalfa.
+2 9. One person actively engaged in the production of grain.
+3 10. One soil taxonomist from the university of Arizona college of
+4 agriculture.
+5 11. One person actively engaged in the operation of a beef cattle
+6 feed lot.
+7 12. One person actively engaged in the operation of a dairy.
+8 13. One person actively engaged in the operation of a poultry
+9 facility.
+10 14. One person actively engaged in the operation of a swine
+11 facility.
+12 15. One person who is employed by a county air quality department or
+13 agency.
+14 C. The governor shall appoint the members designated pursuant to
+15 subsection B, paragraphs 5 through 15 of this section for a term of six
+16 years. Members may be reappointed. Members are not entitled to
+17 compensation for their services but are entitled to receive reimbursement
+18 of expenses pursuant to title 38, chapter 4, article 2.
+19 D. The committee shall elect a chairperson from the appointed
+20 members to serve a two-year term.
+21 E. The committee shall meet at the call of the chairperson or at
+22 the request of a majority of the appointed members.
+23 F. The department of environmental quality, the Arizona department
+24 of agriculture and the college of agriculture of the university of Arizona
+25 shall cooperate with and provide technical assistance and any necessary
+26 information to the committee. The department of environmental quality
+27 shall provide the necessary staff support and meeting facilities for the
+28 committee.
+29 G. A person who commences a regulated agricultural activity that is
+30 subject to an agricultural general permit adopted pursuant to this section
+31 shall immediately comply with the general permit.
+32 H. The committee shall adopt and, as necessary and appropriate,
+33 amend by rule an agricultural general permit specifying best management
+34 practices, including recordkeeping and reporting requirements, for
+35 regulated agricultural activities to reduce fugitive PM-10 emissions. The
+36 committee shall adopt by rule a list of best management practices, at
+37 least one of which shall be used in areas designated as moderate
+38 nonattainment for PM-10 and at least two of which shall be used in areas
+39 designated as serious nonattainment for PM-10, to demonstrate compliance
+40 with applicable provisions of the general permit. Best management
+41 practices may vary within the regulated area, according to regional or
+42 geographical conditions or cropping patterns. [THE COMMITTEE MAY PROVIDE
+43 RECOMMENDATIONS TO THE DEPARTMENT TO ADOPT] RULES [ADOPTED PURSUANT TO
+44 THIS SUBSECTION MUST] [THAT] INCLUDE [THE] REQUIREMENTS FOR THE
+45 APPLICATION OF BIOSOLIDS TO AGRICULTURAL LAND [AND THAT ARE CONSISTENT
+46 WITH SECTION 49-468 AND REGULATIONS PROMULGATED BY THE UNITED STATES
+-3-
+
+Senate Amendments to S.B. 1212
+1 ENVIRONMENTAL PROTECTION AGENCY REGARDING STANDARDS FOR THE USE OR
+2 DISPOSAL OF SEWAGE SLUDGE].
+3 I. Fugitive PM-10 emissions from regulated agricultural activities
+4 that are subject to an agricultural general permit pursuant to this
+5 section are not subject to a permit issued pursuant to section 49-426
+6 except as follows:
+7 1. If the fugitive PM-10 emissions are from regulated agricultural
+8 activities at a stationary source that is otherwise required to obtain a
+9 permit pursuant to section 49-426, the permit issued pursuant to section
+10 49-426 shall be subject to conditions as necessary to ensure compliance
+11 with federal, state and county regulations approved as a part of the state
+12 implementation plan, including regulations adopted under section
+13 110(a)(2)(c) of the clean air act.
+14 2. A person for whom an agricultural general permit has been
+15 revoked under subsection L of this section must obtain a permit pursuant
+16 to section 49-426 that includes enforceable conditions that impose best
+17 management practices on fugitive PM-10 emissions from regulated
+18 agricultural activities.
+19 J. If a person who is engaged in a regulated activity is not in
+20 compliance with the general permit and that person has not previously been
+21 subject to a compliance order issued pursuant to this section, the
+22 director may serve on the person by certified mail an order requiring
+23 compliance with the general permit and notifying the person of the
+24 opportunity for a hearing pursuant to title 41, chapter 6,
+25 article 10. The order shall state with reasonable particularity the
+26 nature of the noncompliance and shall specify that the person has a period
+27 that the director determines is reasonable, but is not less than sixty
+28 days, to submit a plan to the supervisors of the natural resource
+29 conservation district in which the person engages in the regulated
+30 activity that specifies the best management practices from among those
+31 adopted in rule pursuant to subsection H of this section that the person
+32 will use to comply with the general permit.
+33 K. If a person who is engaged in a regulated activity is not in
+34 compliance with the general permit, and that person has previously
+35 submitted a plan pursuant to subsection J of this section, the director
+36 may serve on the person by certified mail an order requiring compliance
+37 with the general permit and notifying the person of the opportunity for a
+38 hearing pursuant to title 41, chapter 6, article 10. The order shall
+39 state with reasonable particularity the nature of the noncompliance and
+40 shall specify that the person has a period that the director determines is
+41 reasonable, but is not less than sixty days, to submit a plan to the
+42 department that specifies the best management practices from among those
+43 adopted in rule pursuant to subsection H of this section that the person
+44 will use to comply with the general permit.
+45 L. If a person fails to comply with the plan submitted pursuant to
+46 subsection K of this section, the director may revoke the agricultural
+47 general permit for that person and require that the person obtain an
+-4-
+
+Senate Amendments to S.B. 1212
+1 individual permit pursuant to section 49-426. A revocation becomes
+2 effective after the director has provided the person with notice and an
+3 opportunity for a hearing pursuant to title 41, chapter 6, article 10.
+4 M. The committee shall develop and commence an education
+5 program. The education program shall be conducted by the director or the
+6 director's designee or designees.
+7 N. The regulation of fugitive PM-10 emissions produced by regulated
+8 agricultural activities is a matter of statewide concern. Accordingly,
+9 except for rules incorporated into the applicable implementation plan,
+10 this section preempts further regulation of fugitive PM-10 emissions from
+11 regulated agricultural activities by a county, city, town or other
+12 political subdivision of this state.
+13 O. For the purposes of this section, unless the context otherwise
+14 requires:
+15 1. "Agricultural general permit" means best management practices
+16 that:
+17 (a) Reduce fugitive PM-10 emissions from tillage practices and from
+18 harvesting on a commercial farm.
+19 (b) Reduce fugitive PM-10 emissions from those areas of a
+20 commercial farm that are not normally in crop production.
+21 (c) Reduce fugitive PM-10 emissions from those areas of a
+22 commercial farm that are normally in crop production including prior to
+23 plant emergence and when the land is not in crop production.
+24 (d) Reduce fugitive PM-10 emissions from those areas of a
+25 commercial farm undergoing significant agricultural earthmoving
+26 activities.
+27 (e) Reduce fugitive PM-10 emissions from the activities of a dairy,
+28 a beef cattle feed lot, a poultry facility or a swine facility, including
+29 practices relating to the following:
+30 (i) Unpaved access connections.
+31 (ii) Unpaved roads and feed lanes.
+32 (iii) Animal waste and feed handling and transporting.
+33 (iv) Arenas, corrals and pens.
+34 (f) Only in those regulated areas that are established after June
+35 1, 2009, as prescribed in paragraph [6 ] [7], subdivision (c) of this
+36 subsection, reduce fugitive PM-10 emissions from the activities of an
+37 irrigation district governed by title 48, chapter 19 and affecting those
+38 lands and facilities that are under the jurisdiction and control of the
+39 district, including practices relating to the following:
+40 (i) Unpaved operation and maintenance roads.
+41 (ii) Canals.
+42 (iii) Unpaved utility access roads.
+43 2. "Applicable implementation plan" means that term as defined in
+44 42 United States Code section 7601(q).
+45 3. "Best management practices" means techniques that are verified
+46 by scientific research and that on a case-by-case basis are practical,
+-5-
+
+Senate Amendments to S.B. 1212
+1 economically feasible and effective in reducing fugitive PM-10 emissions
+2 from a regulated agricultural activity.
+3 [4. "BIOSOLIDS" MEANS SEWAGE SLUDGE THAT IS APPLIED TO LAND FOR USE
+4 AS A SOIL AMENDMENT, CONDITIONER OR FERTILIZER.]
+5 [4.] [5.] "Maricopa PM-10 nonattainment area" means the Phoenix
+6 planning area as set forth in 40 Code of Federal Regulations section
+7 81.303.
+8 [5.] [6.] "Regulated agricultural activities" means:
+9 (a) Commercial farming practices that may produce fugitive PM-10
+10 emissions within the regulated area, including activities of a dairy, a
+11 beef cattle feed lot, a poultry facility and a swine facility.
+12 (b) Only in those regulated areas that are established after June
+13 1, 2009, as prescribed in paragraph [6 ] [7], subdivision (c) of this
+14 subsection, activities of an irrigation district that is governed by title
+15 48, chapter 19.
+16 [6.] [7.] "Regulated area" means any of the following:
+17 (a) The Maricopa PM-10 nonattainment area.
+18 (b) Any portion of area A that is located in a county with a
+19 population of two million or more persons.
+20 (c) Any other PM-10 nonattainment area established in this state on
+21 or after June 1, 2009.
+22 Sec. 4. Title 49, chapter 3, article 2, Arizona Revised Statutes,
+23 is amended by adding section 49-468, to read:
+24 49-468. Application of biosolids to agricultural lands;
+25 rules; definition
+26 A. THE DIRECTOR SHALL ADOPT RULES FOR THE APPLICATION OF BIOSOLIDS
+27 TO AGRICULTURAL LANDS THAT [ARE CONSISTENT WITH REGULATIONS PROMULGATED BY
+28 THE UNITED STATES ENVIRONMENTAL PROTECTION AGENCY REGARDING STANDARDS FOR
+29 THE USE OR DISPOSAL OF SEWAGE SLUDGE AND THAT] CONSIDER THE FOLLOWING:
+30 1. THE AIR QUALITY IMPACT TO THE SURROUNDING AREA.
+31 2. APPLICATION CONDITIONS [AND RATE].
+32 3. MOISTURE CONTENT [AND IRRIGATION NEEDS.
+33 4. SETBACKS FROM DWELLINGS AND NAVIGABLE WATERS.
+34 5. NITROGEN CONCENTRATION LEVELS.
+35 6. THE TESTING AND TREATMENT OF BIOSOLIDS FOR HARMFUL CONTAMINANTS
+36 BEFORE APPLICATION.
+37 7. THE ODOR, PEST AND OTHER IMPACTS TO THE SURROUNDING COMMUNITY.
+38 8. THE COORDINATION OF OVERSIGHT OF BIOSOLIDS APPLICATION ON STATE
+39 LANDS PURSUANT TO SECTION 37-292.
+40 9. RECOMMENDATIONS FROM THE AGRICULTURAL BEST MANAGEMENT PRACTICES
+41 COMMITTEE PROVIDED PURSUANT TO SECTION 49-457.
+42 10. VECTOR ATTRACTION REDUCTION PROCEDURES.
+43 11. SITE-SPECIFIC LIMITS, INCLUDING DEPTH TO GROUNDWATER AND SOIL
+44 CONTENT.
+45 12. LIMITS ON SEPTAGE AND BIOSOLIDS].
+-6-
+
+Senate Amendments to S.B. 1212
+1 B. RULES ADOPTED PURSUANT TO SUBSECTION A OF THIS SECTION MUST
+2 ENSURE THAT THE APPLICATION OF BIOSOLIDS TO AGRICULTURAL LANDS DOES NOT
+3 CONFLICT WITH THE WATER QUALITY REQUIREMENTS OF SECTION 49-255.03.
+4 [C. FOR THE PURPOSES OF THIS SECTION, "BIOSOLIDS" MEANS SEWAGE
+5 SLUDGE THAT IS APPLIED TO LAND FOR USE AS A SOIL AMENDMENT, CONDITIONER OR
+6 FERTILIZER.]
+7 Sec. 5. Department of environmental quality; rules; in-person
+8 visits; delayed repeal
+9 [A. The agricultural best management practices committee
+10 established by section 49-457, Arizona Revised Statutes, as amended by
+11 this act, shall update the rules adopted pursuant to section 45-457,
+12 Arizona Revised Statutes, within one year after the effective date of this
+13 act.
+14 B.] [A.] Before the department of environmental quality adopts any
+15 [updated] rules pursuant to section [49-457] [49-468], Arizona Revised
+16 Statutes, as [amended] [added] by this act, the director of environmental
+17 quality or the director's designee who serves on the agricultural best
+18 management practices committee established by section 49-457, Arizona
+19 Revised Statutes, as amended by this act, shall visit in person an
+20 agricultural operation that will be affected by the updated rules not less
+21 than two times during the time period in which the agricultural operation
+22 is actively applying biosolids to the agricultural operation's lands.
+23 [C.] [B.] This section is repealed from and after December 31,
+24 [2026] [2027].
+25 <<Sec. 6. Department of environmental quality; exemption;
+26 intent
+27 [On or before December 31, 2025, the department of environmental
+28 quality shall provide a report on current staff resources available to
+29 implement this act and whether additional staff are needed to implement
+30 this act to the president of the senate, the speaker of the house of
+31 representatives and the governor and provide a copy of the report to the
+32 secretary of state.]>>
+33 Enroll and engross to conform
+34 Amend title to conform
+TIMOTHY "TIM" DUNN
+1212FloorDUNN.docx
+03/07/2025
+11:49 AM
+C: CT
+-7-

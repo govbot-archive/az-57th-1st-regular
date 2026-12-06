@@ -1,0 +1,247 @@
+Title: 
+Official Title: 
+Source: versions - SENATE - Angius flr amend (ref HHS) adopted
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+Bill Number: S.B. 1604
+Angius Floor Amendment
+Reference to: HEALTH AND HUMAN SERVICES
+Committee amendment
+Amendment drafted by: Leg Council
+FLOOR AMENDMENT EXPLANATION
+• Clarifies that a licensed secure facility for commitment of persons found
+dangerous and incompetent to stand trial must be a licensed secure health facility.
+Amendment explanation prepared by Michael Madden
+03/04/2025
+
+Fifty-seventh Legislature Angius
+First Regular Session S.B. 1604
+ANGIUS FLOOR AMENDMENT
+SENATE AMENDMENTS TO S.B. 1604
+(Reference to HEALTH AND HUMAN SERVICES Committee amendment)
+Amendment instruction key:
+[GREEN UPPERCASE UNDERLINING IN BRACKETS] indicates that the amendment is adding text to
+statute
+or previously enacted session law.
+[Green lowercase underlining in brackets] indicates that the amendment is adding text to new
+session law or is restoring previously stricken text to existing statute.
+[GREEN UPPERCASE STRIKEOUT IN BRACKETS] indicates that the amendment is removing new text from
+statute or previously enacted session law.
+[Green lowercase strikeout in brackets] indicates that the amendment is removing text from
+existing statute, previously enacted session law or new session law.
+<<Double green carets enclosing an entire section>> indicates that the amendment is adding the
+section to the bill.
+<<Green strikeout with double green carets enclosing an entire section>> indicates that the
+amendment is removing the section to the bill.
+{{ORANGE UPPERCASE UNDERLINING IN DOUBLE CURLY BRACKETS}} indicates that the amendment to an
+amendment is adding text to statute or previously enacted session law.
+{{Orange lowercase underlining in double curly brackets}} indicates that the amendment to an
+amendment is adding text to new session law or is restoring previously stricken text to
+existing statute.
+{{ORANGE UPPERCASE STRIKEOUT IN DOUBLE CURLY BRACKETS}} indicates that the amendment to an
+amendment is removing new text from statute or previously enacted session law.
+{{Orange lowercase strikeout in double curly brackets}} indicates that the amendment to an
+amendment is removing text from existing statute, previously enacted session law or new
+session law.
+≤≤Double orange underlined carets enclosing an entire section≥≥ indicate that the amendment to
+an amendment is adding the section to the bill.
+≤≤Orange strikeout with double orange underlined carets enclosing an entire section≥≥
+indicates that the amendment to an amendment is removing the section from the bill.
+1 The bill as proposed to be amended is reprinted as follows:
+2 Section 1. Section 13-712, Arizona Revised Statutes, is amended to
+3 read:
+4 13-712. Calculation of terms of imprisonment
+5 A. A sentence of imprisonment commences when sentence is imposed if
+6 the defendant is in custody or surrenders into custody at that time.
+7 Otherwise it commences when the defendant becomes actually in custody.
+8 B. All time actually spent in custody pursuant to an offense until
+9 the prisoner is sentenced to imprisonment for such offense shall be
+10 credited against the term of imprisonment otherwise provided for by this
+11 chapter. A person who is found competent to stand trial after an
+12 involuntary commitment pursuant to section 13-4521 shall receive credit
+13 for all time that the person spent under the jurisdiction of the [secure
+14 state mental health facility] [OR A] LICENSED SECURE {{HEALTH}} FACILITY
+15 [THAT IS UNDER THE SUPERVISION OF THE SUPERINTENDENT OF THE ARIZONA STATE
+16 HOSPITAL] against a term of imprisonment for any of the charges that were
+17 the basis for the involuntary commitment.
+
+Senate Amendments to S.B. 1604
+1 C. If a sentence of imprisonment is vacated and a new sentence is
+2 imposed on the defendant for the same offense, the new sentence is
+3 calculated as if it had commenced at the time the vacated sentence was
+4 imposed, and all time served under the vacated sentence shall be credited
+5 against the new sentence.
+6 D. If a person serving a sentence of imprisonment escapes from
+7 custody, the escape interrupts the sentence. The interruption continues
+8 until the person is apprehended and confined for the escape or is confined
+9 and subject to a detainer for the escape. Time spent in actual custody
+10 before return under this subsection shall be credited against the term
+11 authorized by law if custody rested on an arrest or surrender for the
+12 escape itself, or if the custody arose from an arrest on another charge
+13 which culminated in a dismissal or an acquittal, and the person was denied
+14 admission to bail pending disposition of that charge because of a warrant
+15 lodged against such person arising from the escape.
+16 E. The sentencing court shall include the time of commencement of
+17 sentence under subsection A of this section and the computation of time
+18 credited against sentence under subsection B, C or D of this section in
+19 the original or an amended commitment order, under procedures established
+20 by rule of court.
+21 Sec. 2. Section 13-4521, Arizona Revised Statutes, is amended to
+22 read:
+23 13-4521. Dangerous and incompetent defendants; proof evident
+24 hearing; commitment trial; disposition; findings;
+25 annual report
+26 A. If a court enters an order pursuant to section 13-4517,
+27 subsection A, paragraph 4, the court shall hold a hearing within ten days
+28 after the order is issued to determine if the proof is evident or the
+29 presumption great that the defendant committed the act that constitutes a
+30 serious offense as defined in section 13-706. If the court does not find
+31 the proof is evident or the presumption great that the defendant committed
+32 the act, the court shall proceed pursuant to section 13-4517, subsection
+33 A, paragraph 1, 2 or 3.
+34 B. If the court does find the proof is evident or the presumption
+35 great pursuant to subsection A of this section, the court shall hold a
+36 trial within one hundred twenty days after the court issued the order
+37 pursuant to section 13-4517, subsection A, paragraph 4 to determine if the
+38 defendant is dangerous and should be involuntarily committed. Unless the
+39 state or defendant requests a jury trial, a trial held pursuant to this
+40 subsection shall be before the court.
+41 C. The Arizona rules of evidence and the Arizona rules of civil
+42 procedure apply to proceedings held pursuant to this section, except that
+43 the court may consider evidence that is not admissible under the Arizona
+44 rules of evidence when making a determination pursuant to subsection A of
+45 this section.
+46 D. If there has not been a previous evaluation to determine whether
+47 the defendant is dangerous, the defendant shall be examined by mental
+48 health experts in accordance with the requirements of section 13-4509,
+49 subsection D to determine if the defendant should be considered dangerous.
+-2-
+
+Senate Amendments to S.B. 1604
+1 The state and the defendant may each retain a mental health expert to
+2 examine the defendant and present the defendant's mental health evaluation
+3 at the trial.
+4 E. At a trial to determine if the defendant is dangerous, the state
+5 shall establish beyond a reasonable doubt that the defendant is dangerous
+6 and should be involuntarily committed. If the factfinder does not find
+7 that the defendant is dangerous or does not find that the defendant should
+8 be involuntarily committed, the court shall proceed pursuant to section
+9 13-4517, subsection A, paragraph 1, 2 or 3.
+10 F. If the factfinder finds that the defendant is dangerous and
+11 should be involuntarily committed, the court shall dismiss the charges
+12 against the defendant without prejudice and order the defendant to be
+13 committed to [a secure state mental health facility] [OR, IF THE COURT
+14 DETERMINES THAT COMMITMENT TO A SECURE STATE MENTAL HEALTH FACILITY IS NOT
+15 FEASIBLE, TO] THE CUSTODY OF THE DEPARTMENT OF HEALTH SERVICES FOR
+16 PLACEMENT IN A LICENSED SECURE {{HEALTH}} FACILITY [THAT IS UNDER THE
+17 SUPERVISION OF THE SUPERINTENDENT OF THE ARIZONA STATE HOSPITAL]. The
+18 defendant shall receive education, care, supervision and treatment to
+19 render the defendant either competent or nondangerous.
+20 G. If the court issues a commitment order pursuant to this section:
+21 1. All further proceedings for the defendant's continued treatment
+22 and the circumstances under which the defendant may be released shall be
+23 conducted pursuant to title 36, chapter 40.
+24 2. The order shall require that the defendant remain committed to
+25 [a secure state mental health facility] [THE CUSTODY OF THE DEPARTMENT OF
+26 HEALTH SERVICES FOR PLACEMENT IN] [OR, IF ORDERED BY THE COURT PURSUANT TO
+27 SUBSECTION F OF THIS SECTION, TO] A LICENSED SECURE {{HEALTH}} FACILITY
+28 [THAT IS UNDER THE SUPERVISION OF THE SUPERINTENDENT OF THE ARIZONA STATE
+29 HOSPITAL] until any of the following occurs:
+30 (a) The court finds that the defendant is competent to stand trial.
+31 (b) The court finds that the defendant is no longer dangerous.
+32 H. A commitment order issued pursuant to this section may not be in
+33 effect for more than the presumptive sentence the defendant could have
+34 received for the highest charged offense pursuant to section 13-702 or
+35 13-703, section 13-704, subsection A, B, C, D or E, section 13-705,
+36 section 13-706, subsection A, section 13-708, subsection D or section
+37 13-751 or any section for which a specific sentence is authorized. In
+38 making this determination, the court may not consider the sentence
+39 enhancements under section 13-703 or 13-704 for prior convictions. The
+40 court shall consider all time a defendant has been in custody, including
+41 pretrial detention and custody under title 36.
+42 I. The court shall retain jurisdiction over a defendant who is
+43 committed pursuant to this section until the court discharges the
+44 defendant from treatment. If a defendant is discharged or released on the
+45 expiration of a commitment order issued pursuant to this section, the
+46 medical director of the [secure state mental health facility] [OR THE]
+47 LICENSED SECURE {{HEALTH}} FACILITY [THAT IS UNDER THE SUPERVISION OF THE
+48 SUPERINTENDENT OF THE ARIZONA STATE HOSPITAL] from which the defendant is
+49 discharged or released or the state may file a petition stating that the
+-3-
+
+Senate Amendments to S.B. 1604
+1 defendant requires further treatment pursuant to title 36, chapter 5 or
+2 the appointment of a guardian pursuant to title 14.
+3 J. Findings by the court made pursuant to this section and, except
+4 as provided in section 13-4508, any statements made by the defendant
+5 during an examination by a mental health expert pursuant to section
+6 13-4509 are inadmissible in any proceeding other than a proceeding under
+7 title 36, chapters 5 and 40.
+8 K. A person who is involuntarily committed to [a secure state
+9 mental health facility] [THE CUSTODY OF THE DEPARTMENT OF HEALTH SERVICES
+10 FOR PLACEMENT IN] [OR] A LICENSED SECURE {{HEALTH}} FACILITY [THAT IS
+11 UNDER THE SUPERVISION OF THE SUPERINTENDENT OF THE ARIZONA STATE HOSPITAL]
+12 pursuant to this section shall receive credit for all time spent under the
+13 jurisdiction of the [secure state mental health facility] [OR THE]
+14 LICENSED SECURE {{HEALTH}} FACILITY [THAT IS UNDER THE SUPERVISION OF THE
+15 SUPERINTENDENT OF THE ARIZONA STATE HOSPITAL] if the person is found
+16 competent to stand trial and is subsequently sentenced to the state
+17 department of corrections for any of the charges that were the basis for
+18 the involuntary commitment.
+19 L. The court shall annually report the following information for
+20 the previous year to the Arizona criminal justice commission:
+21 1. The number of court orders for a trial pursuant to section
+22 13-4517, subsection A, paragraph 4, including the number of jury trials
+23 that were held.
+24 2. The number of defendants who are committed after a trial
+25 pursuant to this section.
+26 3. The number of committed defendants who are conditionally
+27 released to a less restrictive alternative.
+28 4. The number of committed defendants who are restored to
+29 competency or determined to not be dangerous and who are discharged.
+30 Sec. 3. Section 36-425.06, Arizona Revised Statutes, is amended to
+31 read:
+32 36-425.06. Secure behavioral health residential facilities;
+33 license; annual report; definition
+34 A. The department shall license secure behavioral health
+35 residential facilities to provide secure twenty-four-hour on-site
+36 supportive treatment and supervision by staff with behavioral health
+37 training for persons who have been determined to be seriously mentally
+38 ill, who are chronically resistant to treatment for a mental disorder and
+39 who are placed in the facility pursuant to a court order issued pursuant
+40 to section 36-550.09 or who have been committed pursuant to a court order
+41 issued pursuant to section 13-4521. A secure behavioral health
+42 residential facility may provide services only to persons placed in or
+43 committed to the facility pursuant to a court order issued pursuant to
+44 section 36-550.09 or 13-4521 and may not provide services to any other
+45 persons on that facility's premises. PATIENTS WHO ARE COMMITTED PURSUANT
+46 TO SECTION 36-550.09 MAY NOT BE TREATED IN A SECURE BEHAVIORAL HEALTH
+47 RESIDENTIAL FACILITY THAT TREATS PATIENTS WHO ARE COMMITTED PURSUANT TO
+48 SECTION 13-4521. A secure behavioral health residential facility may not
+49 have more than sixteen beds.
+-4-
+
+Senate Amendments to S.B. 1604
+1 B. On or before September 1 of each year, the director of the
+2 Arizona health care cost containment system administration shall submit a
+3 report to the governor, the legislature and the supreme court that
+4 includes all of the following information:
+5 1. An accounting of where the monies appropriated to the Arizona
+6 health care cost containment system administration for secure behavioral
+7 health residential facilities were used during the previous year.
+8 2. The number of available beds in each secure behavioral health
+9 residential facility.
+10 C. For the purposes of this section, "secure" means premises that
+11 limit a patient's egress in the least restrictive manner consistent with
+12 the patient's court-ordered treatment plan.
+13 Enroll and engross to conform
+14 Amend title to conform
+HILDY ANGIUS
+1604FloorANGIUS1.docx
+03/03/2025
+4:43 PM
+C: AS
+-5-

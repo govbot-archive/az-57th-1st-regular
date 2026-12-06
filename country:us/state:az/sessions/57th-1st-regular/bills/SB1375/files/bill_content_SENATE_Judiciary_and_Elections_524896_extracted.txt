@@ -1,0 +1,874 @@
+Title: 
+Official Title: 
+Source: versions - SENATE - Judiciary and Elections (524896)
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+Fifty-seventh Legislature Judiciary and Elections
+First Regular Session S.B. 1375
+PROPOSED
+SENATE AMENDMENTS TO S.B. 1375
+(Reference to printed bill)
+Amendment instruction key:
+[GREEN UNDERLINING IN BRACKETS] indicates text added to statute or
+previously enacted session law.
+[Green underlining in brackets] indicates text added to new session law
+or text restoring existing law.
+[GREEN STRIKEOUT IN BRACKETS] indicates new text removed from statute
+or previously enacted session law.
+[Green strikeout in brackets] indicates text removed from existing statute,
+previously enacted session law or new session law.
+<<Green carets>> indicate a section added to the bill.
+<<Green strikeout in carets>> indicates a section removed from the bill.
+1 The bill as proposed to be amended is reprinted as follows:
+2 <<Section 1. Section 16-161, Arizona Revised Statutes, is amended
+3 to read:
+4 16-161. Official record of registration; federal form;
+5 reporting
+6 A. When the registration form is filled out, signed by the elector
+7 and received by the county recorder, it shall constitute an official
+8 public record of the registration of the elector.
+9 B. On the dates prescribed by section 16-168, subsection [G ] [I],
+10 the county recorder shall report to the secretary of state and shall
+11 prominently post on the recorder's website the number of persons who are
+12 registered to vote using the federal or state voter registration form and
+13 who have not provided proof of citizenship to the county recorder and,
+14 after each general election, shall post on the recorder's website the
+15 number of ballots cast by those persons who were eligible to vote a ballot
+16 containing federal offices only.>>
+17 Sec. 2. Section 16-168, Arizona Revised Statutes, is amended to
+18 read:
+19 16-168. Precinct registers; date of preparation; contents;
+20 registration rolls access; reports; statewide
+21 database; violation; classification
+22 A. By the tenth day preceding the primary and general elections the
+23 county recorder shall prepare from the original registration forms or from
+24 electronic media at least four lists that are printed or typed on paper,
+25 or at least two electronic media poll lists, or any combination of both,
+26 of all qualified electors in each precinct in the county, and the lists
+27 shall be the official precinct registers.
+28 B. The official precinct registers for use at the polling place
+29 shall contain at least the names in full, party preference, date of
+
+Senate Amendments to S.B. 1375
+1 registration and residence address of each qualified elector in the
+2 respective precincts. The names shall be in alphabetical order and, in a
+3 column to the left of the names, shall be numbered consecutively beginning
+4 with number 1 in each precinct register.
+5 C. For the purposes of transmitting voter registration information
+6 as prescribed by this subsection, electronic media shall be the principal
+7 media. [A county or state chairman who is eligible to receive copies of
+8 precinct lists as prescribed by this subsection may request that the
+9 recorder provide a paper copy of the precinct lists. In addition to
+10 preparing the official precinct lists, the county recorder shall provide a
+11 means for electronically reproducing the precinct lists. Unless otherwise
+12 agreed, the county recorder shall deliver one electronic media copy of
+13 each precinct list in the county without charge and on the same day within
+14 eight days after the close of registration for the primary and general
+15 elections to the county chairman and one electronic media copy to the
+16 state chairman of each party that has at least four candidates other than
+17 presidential electors appearing on the ballot in that county at the
+18 current election. The secretary of state shall establish a single format
+19 that prescribes the manner and template in which all county recorders
+20 provide this data to the secretary of state to ensure that the submissions
+21 are uniform from all counties in this state, that all submissions are
+22 identical in format, including the level of detail for voting history, and
+23 that information may readily be combined from two or more counties. The
+24 electronic media copies of the precinct lists that are delivered to the
+25 party chairmen shall include for each elector the following information:
+26 1. Name in full and appropriate title.
+27 2. Party preference.
+28 3. Date of registration.
+29 4. Residence address.
+30 5. Mailing address, if different from residence address.
+31 6. Zip code.
+32 7. Telephone number if given.
+33 8. Birth year.
+34 9. Occupation if given.
+35 10. Voting history for all elections in the prior four years and
+36 any other information regarding registered voters that the county recorder
+37 or city or town clerk maintains electronically and that is public
+38 information.
+39 11. All data relating to early voters, including ballot requests
+40 and ballot returns.
+41 D. The names on the precinct lists shall be in alphabetical order
+42 and the precinct lists in their entirety, unless otherwise agreed, shall
+43 be delivered to each county chairman and each state chairman within ten
+44 business days] of [AFTER] [the close of each date for counting registered
+45 voters prescribed by subsection] G [H] [of this section other than the
+46 primary and general election registered voter counts in the same format
+47 and media as prescribed by subsection C of this section. During the
+-2-
+
+Senate Amendments to S.B. 1375
+1 thirty-three days immediately preceding an election and on request from a
+2 county or state chairman, the county recorder shall provide at no cost a
+3 daily list of persons who have requested an early ballot and shall provide
+4 at no cost a weekly listing of persons who have returned their early
+5 ballots. The recorder shall provide the daily and weekly information
+6 through the Friday preceding the election. On request from a county
+7 chairman or state chairman, the county recorder of a county with a
+8 population of more than eight hundred thousand persons shall provide at no
+9 cost a daily listing of persons who have returned their early
+10 ballots. The daily listing shall be provided Mondays through Fridays,
+11 beginning with the first Monday following the start of early voting and
+12 ending on the Monday before the election.]
+13 [D.] [E.] THE COUNTY RECORDER SHALL PROVIDE ACCESS TO THE VOTER
+14 REGISTRATION ROLLS BY WAY OF AN INTERNET PORTAL THAT IS ACCESSIBLE TO THE
+15 PUBLIC AND THAT ALLOWS THE INFORMATION TO BE DOWNLOADED. THE COUNTY
+16 RECORDER MAY NOT CHARGE A FEE FOR THE ACCESS [OR FOR THE INFORMATION].
+17 [E.] [F.] Precinct registers and other lists and information
+18 derived from registration forms AND FROM THE VOTER REGISTRATION ROLLS may
+19 be used only for purposes relating to a political or political party
+20 activity, a political campaign or an election, for revising election
+21 district boundaries or for any other purpose specifically authorized by
+22 law and may not be used for a commercial purpose as defined in section
+23 39-121.03. The sale of registers, lists and information derived from
+24 registration forms to a candidate or a registered political committee for
+25 a use specifically authorized by this subsection does not constitute use
+26 for a commercial purpose. [The county recorder, the secretary of state
+27 and other officers in charge of elections] [SHALL PROVIDE FOR ELECTRONIC
+28 ACCESS TO VOTER REGISTRATION INFORMATION AND] [, on a request for]
+29 an authorized [A NONCOMMERCIAL] [use and within thirty days from receipt
+30 of the request, shall prepare additional copies of an official precinct
+31 list and furnish them to any person] requesting them [WHO ESTABLISHES AN
+32 ELECTRONIC PROFILE WITH THE INFORMATION PROVIDER AND ATTESTS THAT THE
+33 INFORMATION WILL NOT BE USED FOR A COMMERCIAL PURPOSE AND][on payment of a
+34 fee equal to the following amounts for the following number of voter
+35 registration records provided:
+36 1. For one to one hundred twenty-four thousand nine hundred
+37 ninety-nine records, $93.75 plus $0.0005 per record.
+38 2. For one hundred twenty-five thousand to two hundred forty-nine
+39 thousand nine hundred ninety-nine records, $156.25 plus $0.000375 per
+40 record.
+41 3. For two hundred fifty thousand to four hundred ninety-nine
+42 thousand nine hundred ninety-nine records, $203.13 plus $0.00025 per
+43 record.
+44 4. For five hundred thousand to nine hundred ninety-nine thousand
+45 nine hundred ninety-nine records, $265.63 plus $0.000125 per record.
+46 5. For one million or more records, $328.13 plus $0.0000625 per
+47 record.]
+-3-
+
+Senate Amendments to S.B. 1375
+1 [F.] [G.] Any person in possession of a precinct register or list,
+2 in whole or part, or any reproduction of a precinct register or list,
+3 shall not permit ALLOW the register or list to be used, bought, sold or
+4 otherwise transferred for any purpose except for uses otherwise authorized
+5 by this section. [A person in possession of information derived from
+6 voter registration forms or precinct registers shall not distribute, post
+7 or otherwise provide access to any portion of that information through the
+8 internet except as authorized by subsection] I [J] [of this section.]
+9 Nothing in [THIS SECTION] shall [DOES NOT] [preclude public inspection of
+10 voter registration records at the office of the county recorder for the
+11 purposes prescribed by this section, except that the month and day of
+12 birth date, the social security number or any portion thereof, the driver
+13 license number or nonoperating identification license number, the Indian
+14 census number, the father's name or mother's maiden name, the state or
+15 country of birth and the records containing a voter's signature and a
+16 voter's] e-mail [EMAIL] [address shall not be accessible or reproduced by
+17 any person other than the voter, by an authorized government official in
+18 the scope of the official's duties, for any purpose by an entity
+19 designated by the secretary of state as a voter registration agency
+20 pursuant to the national voter registration act of 1993 (P.L. 103-31; 107
+21 Stat. 77), for signature verification on petitions and candidate filings,
+22 for election purposes and for news gathering purposes by a person engaged
+23 in newspaper, radio, television or reportorial work, or connected with or
+24 employed by a newspaper, radio or television station or pursuant to a
+25 court order. Notwithstanding any other law, a voter's] e-mail [EMAIL]
+26 [address may not be released for any purpose. A person who violates this
+27 subsection or subsection] E [F] [of this section is guilty of a class 6
+28 felony.]
+29 [G.] [H.] The county recorder shall count the registered voters by
+30 political party by precinct, legislative district and congressional
+31 district as follows:
+32 1. In even numbered years, the county recorder shall count all
+33 persons who are registered to vote as of:
+34 (a) January 2.
+35 (b) April 1.
+36 (c) The last day on which a person may register to be eligible to
+37 vote in the next primary election.
+38 (d) The last day on which a person may register to be eligible to
+39 vote in the next general election.
+40 (e) The last day on which a person may register to be eligible to
+41 vote in the next presidential preference election.
+42 2. In odd numbered years, the county recorder shall count all
+43 persons who are registered to vote as of:
+44 (a) January 2.
+45 (b) April 1.
+46 (c) July 1.
+47 (d) October 1.
+-4-
+
+Senate Amendments to S.B. 1375
+1 [H.] [I.] The county recorder shall report the totals to the
+2 secretary of state as soon as is practicable following each of the dates
+3 prescribed in subsection [G ] [H] of this section. The report shall
+4 include completed registration forms returned in accordance with section
+5 16-134, subsection B. The county recorder shall also provide the report
+6 in a uniform electronic computer media format that shall be agreed on
+7 between the secretary of state and all county recorders. The secretary of
+8 state shall then prepare a summary report for the state and shall maintain
+9 that report as a permanent record.
+10 [I.] [J.] The county recorder and the secretary of state shall
+11 protect access to voter registration information in an auditable format
+12 and method specified in the secretary of state's electronic voting system
+13 instructions and procedures manual that is adopted pursuant to section
+14 16-452.
+15 [J.] [K.] The secretary of state shall develop and administer a
+16 statewide database of voter registration information that contains the
+17 name and registration information of every registered voter in this
+18 state. The statewide database is a matter of statewide concern and is not
+19 subject to modification or further regulation by a political
+20 subdivision. The database shall include an identifier that is unique for
+21 each individual voter. The database shall provide for access by voter
+22 registration officials and shall allow expedited entry of voter
+23 registration information after it is received by county recorders. As a
+24 part of the statewide voter registration database, county recorders shall
+25 provide for the electronic transmittal of that information to the
+26 secretary of state on a real time basis. The secretary of state shall
+27 provide for maintenance of the database, including provisions regarding
+28 removal of ineligible voters that are consistent with the national voter
+29 registration act of 1993 (P.L. 103-31; 107 Stat. 77; 52 United States Code
+30 sections 20501 through 20511) and the help America vote act of 2002
+31 (P.L. 107-252; 116 Stat. 1666; 52 United States Code sections 20901
+32 through 21145), provisions regarding removal of duplicate registrations
+33 and provisions to ensure that eligible voters are not removed in
+34 error. For the purpose of maintaining compliance with the help America
+35 vote act of 2002, each county voter registration system is subject to
+36 approval by the secretary of state for compatibility with the statewide
+37 voter registration database system.
+38 K. [L.] [Except as provided in subsection] L [M] [of this
+39 section, for requests for the use of registration forms and access to
+40 information as provided in subsections] E and [F] [AND G] [of this
+41 section, the county recorder shall receive and respond to requests
+42 regarding federal, state and county elections.]
+43 L. [M.] [Beginning January 1, 2008, recognized political parties
+44 shall request precinct lists and access to information as provided in
+45 subsections] E and [F] [AND G] [of this section during the time periods
+46 prescribed in subsection C or D of this section and the county recorder
+47 shall receive and respond to those requests. If the county recorder does
+-5-
+
+Senate Amendments to S.B. 1375
+1 not provide the requested materials within the applicable time prescribed
+2 for the county recorder pursuant to subsection C or D of this section, a
+3 recognized political party may request that the secretary of state provide
+4 precinct lists and access to information as provided in subsections] E and
+5 [F] [AND G] [of this section for federal, state and county elections. The
+6 secretary of state shall not provide access to precinct lists and
+7 information for recognized political parties unless the county recorder
+8 has failed or refused to provide the lists and materials as prescribed by
+9 this section. The secretary of state may charge the county recorder a fee
+10 determined by rule for each name or record produced.]
+11 M. [N.] [For municipal registration information in those
+12 municipalities in which the county administers the municipal elections,
+13 county and state party chairmen shall request and obtain voter
+14 registration information and precinct lists from the city or town clerk
+15 during the time periods prescribed in subsection C or D of this
+16 section. If the city or town clerk does not provide that information
+17 within the same time prescribed for county recorders pursuant to
+18 subsection C or D of this section, the county or state party chairman may
+19 request and obtain the information from the county recorder. The county
+20 recorder shall provide the municipal voter registration and precinct lists
+21 within the time prescribed in subsection C or D of this section.]
+22 N. [K.] [O.] The county recorders and the secretary of state
+23 shall not prohibit any person or entity prescribed in subsection C of this
+24 section from distributing a precinct list to any person or entity that is
+25 deemed to be using the precinct list in a lawful manner as prescribed in
+26 subsections [E and] F [AND G] of this section.
+27 <<Sec. 3. Section 16-244, Arizona Revised Statutes, is amended to
+28 read:
+29 16-244. Representation on ballot
+30 A. To be eligible to participate in the presidential preference
+31 election, a political party shall be either of the following:
+32 1. A political party that is entitled to continued representation
+33 on the state ballot pursuant to section 16-804.
+34 2. A new political party that has become eligible for recognition
+35 and that will be represented by an official party ballot pursuant to
+36 section 16-801. A petition for recognition of a new political party shall
+37 be filed with the secretary of state not less than one hundred fifty nor
+38 more than one hundred eighty days before the presidential preference
+39 election, and in the same manner as prescribed in section 16-801. The
+40 petition shall be processed and verified as prescribed in section 16-803.
+41 A political party that is eligible for the presidential preference
+42 election ballot shall be represented on the subsequent primary and general
+43 election ballots in the year of the presidential election.
+44 B. Notwithstanding the provisions of section 16-804, subsection A, the
+45 secretary of state shall determine the political parties entitled to
+46 continued representation on the state ballot pursuant to section 16-804,
+47 subsection B if, on October 1 of the year immediately preceding the
+-6-
+
+Senate Amendments to S.B. 1375
+1 presidential preference election, that party has registered voters equal
+2 to at least two-thirds of one per cent of the total number of registered
+3 voters in this state. Each county recorder shall furnish the secretary of
+4 state with the number of registered voters as prescribed by section
+5 16-168, subsection [G ] [H], paragraph 2, subdivision (d).>>
+6 <<Sec. 4. Section 16-322, Arizona Revised Statutes, is amended to
+7 read:
+8 16-322. Number of signatures required on nomination petitions
+9 A. Nomination petitions shall be signed by a number of qualified
+10 signers equal to:
+11 1. If for a candidate for the office of United States senator or
+12 for a state office, excepting members of the legislature and superior
+13 court judges, at least one-fourth of one percent but not more than ten
+14 percent of the total number of qualified signers in [the] [THIS] state.
+15 2. If for a candidate for the office of representative in Congress,
+16 at least one-half of one percent but not more than ten percent of the
+17 total number of qualified signers in the district from which the
+18 representative shall be elected[,] except that if for a candidate for a
+19 special election to fill a vacancy in the office of representative in
+20 Congress, at least one-fourth of one percent but not more than ten percent
+21 of the total number of qualified signers in the district from which the
+22 representative shall be elected.
+23 3. If for a candidate for the office of member of the legislature,
+24 at least one-half of one percent but not more than three percent of the
+25 total number of qualified signers in the district from which the member of
+26 the legislature may be elected.
+27 4. If for a candidate for a county office or superior court judge,
+28 at least one percent but not more than ten percent of the total number of
+29 qualified signers in the county or district, except that if for a
+30 candidate from a county with a population of two hundred thousand persons
+31 or more, at least one-fourth of one percent but not more than ten percent
+32 of the total number of qualified signers in the county or district.
+33 5. If for a candidate for a community college district, at least
+34 one-quarter of one percent but not more than ten percent of the total
+35 voter registration in the precinct as established pursuant to section
+36 15-1441. Notwithstanding the total voter registration in the community
+37 college district, the maximum number of signatures required by this
+38 paragraph is one thousand.
+39 6. If for a candidate for county precinct committeeman, at least
+40 two percent but not more than ten percent of the party voter registration
+41 in the precinct or ten signatures, whichever is less.
+42 7. If for a candidate for justice of the peace or constable, at
+43 least one percent but not more than ten percent of the number of qualified
+44 signers in the precinct.
+45 8. If for a candidate for mayor or other office nominated by a city
+46 at large, at least five percent and not more than ten percent of the
+47 designated party vote in the city, except that a city that chooses to hold
+-7-
+
+Senate Amendments to S.B. 1375
+1 nonpartisan elections may provide by ordinance that the minimum number of
+2 signatures required for the candidate be one thousand signatures or five
+3 percent of the vote in the city, whichever is less, but not more than ten
+4 percent of the vote in the city.
+5 9. If for an office nominated by ward, precinct or other district
+6 of a city, at least five percent and not more than ten percent of the
+7 designated party vote in the ward, precinct or other district, except that
+8 a city that chooses to hold nonpartisan elections may provide by ordinance
+9 that the minimum number of signatures required for the candidate be two
+10 hundred fifty signatures or five percent of the vote in the district,
+11 whichever is less, but not more than ten percent of the vote in the
+12 district.
+13 10. If for a candidate for an office nominated by a town at large,
+14 by a number of qualified electors who are qualified to vote for the
+15 candidate whose nomination petition they are signing equal to at least
+16 five percent and not more than ten percent of the vote in the town, except
+17 that a town that chooses to hold nonpartisan elections may provide by
+18 ordinance that the minimum number of signatures required for the candidate
+19 be one thousand signatures or five percent of the vote in the town,
+20 whichever is less, but not more than ten percent of the vote in the town.
+21 11. If for a candidate for a governing board of a school district
+22 or a career technical education district, at least one-half of one percent
+23 of the total voter registration in the school district or career technical
+24 education district if the board members are elected at large or one
+25 percent of the total voter registration in the single member district if
+26 governing board members are elected from single member districts or
+27 one-half of one percent of the total voter registration in the single
+28 member district if career technical education district board members are
+29 elected from single member districts. Notwithstanding the total voter
+30 registration in the school district, career technical education district
+31 or single member district of the school district or career technical
+32 education district, the maximum number of signatures required by this
+33 paragraph is four hundred.
+34 12. If for a candidate for a governing body of a special district
+35 as described in title 48, at least one-half of one percent of the vote in
+36 the special district but not more than two hundred fifty and not fewer
+37 than five signatures.
+38 B. The basis of percentage in each instance referred to in
+39 subsection A of this section, except in cities, towns and school
+40 districts, [shall be] [IS] the number of qualified signers as determined
+41 from the voter registration totals as reported pursuant to section 16-168,
+42 subsection [G ] [I] on January 2 of the year in which the general election
+43 is held. In cities, the basis of percentage [shall be] [IS] the vote of
+44 the party for mayor at the last preceding election at which a mayor was
+45 elected. In towns, the basis of percentage [shall be] [IS] the highest
+46 vote cast for an elected official of the town at the last preceding
+47 election at which an official of the town was elected. In school
+-8-
+
+Senate Amendments to S.B. 1375
+1 districts or career technical education districts, the basis of percentage
+2 [shall be] [IS] the total number of active registered voters in the school
+3 district or career technical education district or single member district,
+4 whichever applies. The total number of active registered voters for
+5 school districts or career technical education districts shall be
+6 calculated using the periodic reports prepared by the county recorder
+7 pursuant to section 16-168, subsection [G ] [I]. The count that is
+8 reported on January 2 of the year in which the general election is held
+9 [shall be] [IS] the basis for the calculation of total voter registration
+10 for school districts or career technical education districts.
+11 C. In primary elections[,] the signature requirement for party
+12 nominees, other than nominees of the parties entitled to continued
+13 representation pursuant to section 16-804, is at least one-tenth of one
+14 percent of the total vote for the winning candidate or candidates for
+15 governor or presidential electors at the last general election within the
+16 district. Signatures must be obtained from qualified electors who are
+17 qualified to vote for the candidate whose nomination petition they are
+18 signing.
+19 D. If new boundaries for congressional districts or legislative
+20 districts are established and effective subsequent to January 2 of the
+21 year of a general election and before the first date for filing of
+22 nomination petitions, the basis for determining the required number of
+23 nomination petition signatures is the number of qualified signers in the
+24 elective office or district that was effective on January 2 of the year of
+25 a general election. If new boundaries for supervisorial districts,
+26 justice precincts or election precincts are adopted after January 2 of the
+27 year of a general election and before the last date for filing of
+28 nomination petitions for the elective office, district or precinct, the
+29 basis for determining the required number of nomination petition
+30 signatures is the number of qualified signers in the elective office,
+31 district or precinct on the effective date of the new district or
+32 precinct.>>
+33 <<Sec. 5. Title 16, chapter 4, article 1, Arizona Revised Statutes,
+34 is amended by adding section 16-407.04, to read:
+35 16-407.04. Voting location ballot report; public record
+36 [NOTWITHSTANDING ANY OTHER LAW, BEFORE LEAVING A VOTING LOCATION AT
+37 THE END OF ELECTION DAY FOR EACH ELECTION, THE INSPECTOR SHALL SEND THE
+38 DATA FROM THE VOTING LOCATION BALLOT REPORT TO THE ELECTION DEPARTMENT AND
+39 THE OFFICER IN CHARGE OF ELECTIONS, NOT LATER THAN THE LAST POSTING OF
+40 ELECTION RESULTS FOR THAT NIGHT, SHALL MAKE THAT DATA AVAILABLE AS A
+41 PUBLIC RECORD.]>>
+-9-
+
+Senate Amendments to S.B. 1375
+1 <<Sec. 6. Section 16-602, Arizona Revised Statutes, is amended to
+2 read:
+3 16-602. Removal of ballots from ballot boxes; designated
+4 margin; hand counts; vote count verification
+5 committee
+6 A. For any primary, special or general election in which the votes
+7 are cast on an electronic voting machine or tabulator, the election judge
+8 shall compare the number of votes cast as indicated on the machine or
+9 tabulator with the number of votes cast as indicated on the poll list and
+10 the number of provisional ballots cast and that information shall be noted
+11 in a written report prepared and submitted to the officer in charge of
+12 elections along with other tally reports.
+13 B. For each countywide primary, special, general and presidential
+14 preference election, the county officer in charge of the election shall
+15 conduct a hand count at one or more secure facilities. The hand count
+16 shall be conducted as prescribed by this section and in accordance with
+17 hand count procedures established by the secretary of state in the
+18 official instructions and procedures manual adopted pursuant to section
+19 16-452. The hand count is not subject to the live video requirements of
+20 section 16-621, subsection D, but the party representatives who are
+21 observing the hand count may bring their own video cameras in order to
+22 record the hand count. The recording shall not interfere with the conduct
+23 of the hand count and the officer in charge of the election may prohibit
+24 from recording or remove from the facility persons who are taking actions
+25 to disrupt the count. The sole act of recording the hand count does not
+26 constitute sufficient grounds for the officer in charge of the election to
+27 prohibit observers from recording or to remove them from the facility.
+28 The hand count shall be conducted in the following order:
+29 1. At least two percent of the precincts in that county, or two
+30 precincts, whichever is greater, shall be selected at random from a pool
+31 consisting of every precinct in that county. The county political party
+32 chairperson for each political party that is entitled to continued
+33 representation on the state ballot or the chairperson's designee shall
+34 conduct the selection of the precincts to be hand counted. The precincts
+35 shall be selected by lot without the use of a computer, and the order of
+36 selection by the county political party chairpersons shall also be by
+37 lot. The selection of the precincts shall not begin until all ballots
+38 voted in the precinct polling places have been delivered to the central
+39 counting center. The unofficial vote totals from all precincts shall be
+40 made public before selecting the precincts to be hand counted. Only the
+41 ballots cast in the polling places and ballots from direct recording
+42 electronic machines shall be included in the hand counts conducted
+43 pursuant to this section. Provisional ballots, conditional provisional
+44 ballots and write-in votes shall not be included in the hand counts and
+45 the early ballots shall be grouped separately by the officer in charge of
+46 elections for purposes of a separate manual audit pursuant to subsection F
+47 of this section.
+-10-
+
+Senate Amendments to S.B. 1375
+1 2. The races to be counted on the ballots from the precincts that
+2 were selected pursuant to paragraph 1 of this subsection for each primary,
+3 special and general election shall include up to five contested races.
+4 After the county recorder or other officer in charge of elections
+5 separates the primary ballots by political party, the races to be counted
+6 shall be determined by selecting by lot without the use of a computer from
+7 those ballots as follows:
+8 (a) For a general election, one statewide ballot measure, unless
+9 there are no measures on the ballot.
+10 (b) One contested statewide race for statewide office.
+11 (c) One contested race for federal office, either United States
+12 senate or United States house of representatives. If the United States
+13 house of representatives race is selected, the names of the candidates may
+14 vary among the sampled precincts.
+15 (d) One contested race for state legislative office, either state
+16 house of representatives or state senate. In either case, the names of
+17 the candidates may vary among the sampled precincts.
+18 (e) If there are fewer than four contested races resulting from the
+19 selections made pursuant to subdivisions (a) through (d) of this paragraph
+20 and if there are additional contested federal, statewide or legislative
+21 races or ballot measures, additional contested races shall be selected by
+22 lot not using a computer until four races have been selected or until no
+23 additional contested federal, statewide or legislative races or ballot
+24 measures are available for selection.
+25 (f) If there are no contested races as prescribed by this
+26 paragraph, a hand count shall not be conducted for that precinct for that
+27 election.
+28 3. For the presidential preference election, select by lot two
+29 percent of the polling places designated and used pursuant to section
+30 16-248 and perform the hand count of those ballots.
+31 4. For the purposes of this section, a write-in candidacy in a race
+32 does not constitute a contested race.
+33 5. In elections in which there are candidates for president, the
+34 presidential race shall be added to the four categories of hand counted
+35 races.
+36 6. Each county chairperson of a political party that is entitled to
+37 continued representation on the state ballot or the chairperson's designee
+38 shall select by lot the individual races to be hand counted pursuant to
+39 this section.
+40 7. Political party designees who are selected pursuant to this
+41 paragraph shall perform the hand count under the supervision of the county
+42 officer in charge of elections. The county officer in charge of elections
+43 shall provide compensation for those selected to perform the hand count,
+44 not to include travel, meal or lodging expenses. The hand count shall not
+45 proceed unless the political parties provide the officer in charge of
+46 elections in writing a sufficient number of persons pursuant to this
+47 paragraph by 5:00 p.m. on the Thursday preceding the election and a
+-11-
+
+Senate Amendments to S.B. 1375
+1 sufficient number of persons prescribed by this paragraph arrive to
+2 perform the hand count. Political party designees shall be selected to
+3 perform the hand count as follows:
+4 (a) The county chairperson of each political party shall designate
+5 and provide to both the county officer in charge of elections and the
+6 state party chairperson the number of hand count board members as
+7 designated by the county officer in charge of elections. If the county
+8 party chairperson fails to designate a sufficient number of hand count
+9 board workers, the state party chairperson shall designate qualified
+10 electors to be hand count board workers. If the county chairpersons and
+11 the state party chairpersons fail to designate a sufficient number of hand
+12 count board workers, the highest-ranking official holding a statewide
+13 office of each political party shall designate qualified electors to be
+14 hand count board workers. For the purposes of this subdivision, the
+15 ranking of officials holding statewide office shall be governor, secretary
+16 of state, attorney general, state treasurer, superintendent of public
+17 instruction, corporation commissioners in order of seniority, mine
+18 inspector, senate majority and minority leaders and house of
+19 representatives majority and minority leaders.
+20 (b) The political parties shall provide to the county officer in
+21 charge of elections in writing the names of those persons intending to
+22 participate in the hand count at the audited precincts not later than
+23 5:00 p.m. on the second Tuesday preceding the election.
+24 (c) If the total number of hand count board workers provided by all
+25 parties is less than the number designated by the county officer in charge
+26 of elections, the county officer in charge of elections shall notify the
+27 parties of the shortage not later than 9:00 a.m. on the second Wednesday
+28 preceding the election and the political parties have until 9:00 a.m. on
+29 the second Thursday preceding the election to provide the county officer
+30 in charge of elections with an additional list of qualified electors who
+31 are willing to participate in the hand count.
+32 (d) The county officer in charge of elections shall distribute the
+33 list provided pursuant to subdivision (c) of this paragraph to the county
+34 chairperson and state chairperson of each recognized political party in
+35 the county and state not later than 5:00 p.m. on the second Friday
+36 preceding the election.
+37 (e) The selection of persons to perform the hand count shall ensure
+38 that not more than seventy-five percent of the persons conducting the hand
+39 count are members of the same political party.
+40 (f) The county recorder or county officer in charge of elections
+41 may prohibit persons from participating in the hand count if the persons
+42 are taking actions to disrupt the count or are unable to perform the
+43 duties as assigned.
+-12-
+
+Senate Amendments to S.B. 1375
+1 8. If a political party is not represented by a designated
+2 chairperson within a county, the state chairperson for that political
+3 party, or a person designated by the state chairperson, may perform the
+4 actions required by the county chairperson as specified in this section.
+5 C. If the randomly selected races result in a difference in any
+6 race that is less than the designated margin when compared to the
+7 electronic tabulation of those same ballots, the results of the electronic
+8 tabulation constitute the official count for that race. If the randomly
+9 selected races result in a difference in any race that is equal to or
+10 greater than the designated margin when compared to the electronic
+11 tabulation of those same ballots, a second hand count of those same
+12 ballots and races shall be performed. If the second hand count results in
+13 a difference in any race that is less than the designated margin when
+14 compared to the electronic tabulation for those same ballots, the
+15 electronic tabulation constitutes the official count for that race. If
+16 the second hand count results in a difference in any race that is equal to
+17 or greater than the designated margin when compared to the electronic
+18 tabulation for those same ballots, the hand count shall be expanded to
+19 include a total of twice the original number of randomly selected
+20 precincts. Those additional precincts shall be selected by lot without
+21 the use of a computer.
+22 D. In any expanded count of randomly selected precincts, if the
+23 randomly selected precinct hand counts result in a difference in any race
+24 that is equal to or greater than the designated margin when compared to
+25 the electronic tabulation of those same ballots, the final hand count
+26 shall be extended to include the entire jurisdiction for that race. If
+27 the jurisdictional boundary for that race would include any portion of
+28 more than one county, the final hand count shall not be extended into the
+29 precincts of that race that are outside of the county that is conducting
+30 the expanded hand count. If the expanded hand count results in a
+31 difference in that race that is less than the designated margin when
+32 compared to the electronic tabulation of those same ballots, the
+33 electronic tabulation constitutes the official count for that race.
+34 E. If a final hand count is performed for an entire jurisdiction
+35 for a race, the final hand count shall be repeated for that race until a
+36 hand count for that race for the entire jurisdiction results in a count
+37 that is identical to one other hand count for that race for the entire
+38 jurisdiction and that hand count constitutes the official count for that
+39 race.
+40 F. After the electronic tabulation of early ballots and at one or
+41 more times selected by the chairperson of the political parties entitled
+42 to continued representation on the ballot or the chairperson's designee,
+43 the chairpersons or the chairpersons' designees shall randomly select one
+44 or more batches of early ballots that have been tabulated to include at
+45 least one batch from each machine used for tabulating early ballots and
+46 those ballots shall be securely sequestered by the county recorder or
+47 officer in charge of elections along with their unofficial tally reports
+-13-
+
+Senate Amendments to S.B. 1375
+1 for a postelection manual audit. The chairpersons or the chairpersons'
+2 designees shall randomly select from those sequestered early ballots a
+3 number equal to one percent of the total number of early ballots cast or
+4 five thousand early ballots, whichever is less. From those randomly
+5 selected early ballots, the county officer in charge of elections shall
+6 conduct a manual audit of the same races that are being hand counted
+7 pursuant to subsection B of this section. If the manual audit of the
+8 early ballots results in a difference in any race that is equal to or
+9 greater than the designated margin when compared to the electronically
+10 tabulated results for those same early ballots, the manual audit shall be
+11 repeated for those same early ballots. If the second manual audit results
+12 in a difference in that race that is equal to or greater than the
+13 designated margin when compared to the electronically tabulated results
+14 for those same early ballots, the manual audit shall be expanded only for
+15 that race to a number of additional early ballots equal to one percent of
+16 the total early ballots cast or an additional five thousand ballots,
+17 whichever is less, to be randomly selected from the batch or batches of
+18 sequestered early ballots. If the expanded early ballot manual audit
+19 results in a difference for that race that is equal to or greater than the
+20 designated margin when compared to any of the earlier manual counts for
+21 that race, the manual counts shall be repeated for that race until a
+22 manual count results in a difference in that race that is less than the
+23 designated margin. If at any point in the manual audit of early ballots
+24 the difference between any manual count of early ballots is less than the
+25 designated margin when compared to the electronic tabulation of those
+26 ballots, the electronic tabulation shall be included in the canvass and no
+27 further manual audit of the early ballots shall be conducted.[AT THE
+28 DISCRETION OF THE COUNTY BOARD OF SUPERVISORS, THE COUNTY OFFICER IN
+29 CHARGE OF ELECTIONS MAY PERFORM AN EXPANDED POSTELECTION HAND COUNT OF UP
+30 TO ONE HUNDRED PERCENT OF BALLOTS CAST AGAINST THE TABULATION REPORT.]
+31 G. During any hand count of early ballots, the county officer in
+32 charge of elections and election board workers shall attempt to determine
+33 the intent of the voter in casting the ballot.
+34 H. Notwithstanding any other law, the county officer in charge of
+35 elections shall retain custody of the ballots for purposes of performing
+36 any required hand counts and the officer shall provide for security for
+37 those ballots.
+38 I. The hand counts prescribed by this section shall begin within
+39 twenty-four hours after the closing of the polls and shall be completed
+40 before the canvassing of the election for that county. The county shall
+41 make available on the county's website the results of those hand counts
+42 and shall provide the results to the secretary of state, who shall make
+43 those results publicly available on the secretary of state's website.
+44 J. For any county in which a hand count has been expanded to all
+45 precincts in the jurisdiction, the secretary of state shall make available
+46 the escrowed source code for that county to the superior court. The
+47 superior court shall appoint a special master to review the computer
+-14-
+
+Senate Amendments to S.B. 1375
+1 software. The special master shall have expertise in software
+2 engineering, shall not be affiliated with an election software vendor nor
+3 with a candidate, shall sign and be bound by a nondisclosure agreement
+4 regarding the source code itself and shall issue a public report to the
+5 court and to the secretary of state regarding the special master's
+6 findings on the reasons for the discrepancies. The secretary of state
+7 shall consider the reports for purposes of reviewing the certification of
+8 that equipment and software for use in this state.
+9 K. The vote count verification committee is established in the
+10 office of the secretary of state and all of the following apply:
+11 1. At least thirty days before the 2006 primary election, the
+12 secretary of state shall appoint seven persons to the committee, not more
+13 than three of whom are members of the same political party.
+14 2. Members of the committee shall have expertise in any two or more
+15 of the areas of advanced mathematics, statistics, random selection
+16 methods, systems operations or voting systems.
+17 3. A person is not eligible to be a committee member if that person
+18 has been affiliated with or received any income in the preceding five
+19 years from any person or entity that provides election equipment or
+20 services in this state.
+21 4. The vote count verification committee shall meet and establish
+22 one or more designated margins to be used in reviewing the hand counting
+23 of votes as required pursuant to this section. The committee shall review
+24 and consider revising the designated margins every two years for use in
+25 the applicable elections. The committee shall provide the designated
+26 margins to the secretary of state at least ten days before the primary
+27 election and at least ten days before the general election, and the
+28 secretary of state shall make that information publicly available on the
+29 secretary of state's website.
+30 5. Members of the vote count verification committee are not
+31 eligible to receive compensation but are eligible for reimbursement of
+32 expenses pursuant to title 38, chapter 4, article 2. The committee is a
+33 public body and its meetings are subject to title 38, chapter 3, article
+34 3.1 and its reports and records are subject to title 39, chapter 1.>>
+35 <<Sec. 7. Section 16-821, Arizona Revised Statutes, is amended to
+36 read:
+37 16-821. County committee; vacancy in office of precinct
+38 committeeman
+39 A. At the primary election the members of a political party [WHO
+40 ARE] entitled to representation pursuant to section 16-804 [residing] [AND
+41 WHO RESIDE] in each precinct shall choose one of their number as a county
+42 precinct committeeman, and the members shall choose one additional
+43 precinct committeeman for each one hundred twenty-five voters or major
+44 fraction thereof [WHO ARE] registered in the party in the precinct as
+45 reported pursuant to section 16-168, subsection [G ] [I] on January 2 of
+46 the year in which the general election is held. The whole number of
+-15-
+
+Senate Amendments to S.B. 1375
+1 precinct committeemen of a political party shall constitute the county
+2 committee of the party.
+3 B. The board of supervisors [upon] [ON] the recommendation of the
+4 county chairman, or the recommendation of a committee designated in the
+5 bylaws of the county committee for that purpose, shall determine when a
+6 vacancy exists in the office of precinct committeeman. If a vacancy
+7 exists, the vacancy shall be filled by the board of supervisors from a
+8 list of names submitted by the county chairman of the appropriate
+9 political party. Only a precinct committeeman [WHO IS] elected at the
+10 primary election [prior to] [BEFORE] the date of a state or county
+11 committee organizing meeting shall be permitted to vote at [such] [THE]
+12 meeting. The criteria used to establish when a vacancy exists in the
+13 office of precinct committeeman shall be as established in section
+14 38-291.>>
+15 <<Sec. 8. Section 45-415, Arizona Revised Statutes, is amended to
+16 read:
+17 45-415. Local initiation for active management area;
+18 procedures
+19 A. A groundwater basin that is not included within an initial
+20 active management area may be designated an active management area on
+21 petition by ten percent of the registered voters residing within the
+22 boundaries of the proposed active management area, as of the most recent
+23 report compiled by the county recorder in compliance with section 16-168,
+24 subsection [G ] [I], and a subsequent election held pursuant to the
+25 general election laws of this state. The form of the petition shall be
+26 the same as for initiative petitions, and the applicant for the petition
+27 shall comply with section 19-111.
+28 B. On application for a petition number with the clerk of the board
+29 of supervisors or county election officer, the director shall transmit a
+30 map of the groundwater basin to the county recorder of each county in
+31 which the proposed active management area is located. The map shall be on
+32 a scale adequate to show with substantial accuracy where the boundaries of
+33 the groundwater basin cross the boundaries of county voting
+34 precincts. The director shall also transmit to the county recorder all
+35 other factual data concerning the boundaries of the groundwater basin that
+36 may aid the county recorder in the determination of which registered
+37 voters of the county are residents of the groundwater basin.
+38 C. Any registered voter of a county whose residency in the
+39 groundwater basin is in question shall be allowed to vote. The ballot
+40 shall be placed in a separate envelope, the outside of which shall contain
+41 the precinct name and number, the signature of the voter, the residence
+42 address of the voter and the voter registration number of the voter, if
+43 available. The voter receipt card shall be attached to the envelope. The
+44 county recorder shall verify the ballot for proper residency of the voter
+45 before counting. Such verification shall be made within five business
+46 days following the election, and the voter receipt card shall be returned
+47 to the voter. Verified ballots shall be counted using the procedure
+-16-
+
+Senate Amendments to S.B. 1375
+1 outlined for counting early ballots. If residency in the groundwater
+2 basin is not verified, the ballot shall remain unopened and shall be
+3 destroyed.
+4 D. Except as provided in subsection E of this section, all election
+5 expenses incurred pursuant to this section are the responsibility of the
+6 county involved.
+7 E. If a groundwater basin is located in two or more counties, the
+8 following procedures apply:
+9 1. The petition shall be filed with the clerk of the board of
+10 supervisors or county election officer of the county in which the
+11 plurality of the registered voters in the groundwater basin resides.
+12 2. The number of registered voters required to sign the petition
+13 shall be ten percent of the registered voters residing within the
+14 boundaries of the proposed active management area, as of the most recent
+15 report compiled by the county recorder in compliance with section 16-168,
+16 subsection [G ] [I], within the county in which the plurality of the
+17 registered voters in the groundwater basin resides.
+18 3. The election shall be called by the board of supervisors of the
+19 county in which the petition is filed, and the board shall immediately
+20 notify the board of supervisors of any other county included in the
+21 groundwater basin of the date of the election. The election shall be held
+22 not less than sixty days or more than ninety days from the date of the
+23 call. The board of supervisors so notified shall then call the election
+24 in that county for the same date and follow the procedures for conducting
+25 the general elections in this state.
+26 4. All election expenses incurred pursuant to this subsection are
+27 the responsibilities of the counties involved on a proportional basis
+28 considering the number of registered voters of each county that are
+29 residents of the groundwater basin.
+30 F. The ballot shall be worded, "should the (insert name of basin)
+31 groundwater basin be designated an active management area?" followed by
+32 the words "yes" and "no".>>
+33 <<Sec. 9. Section 45-433, Arizona Revised Statutes, is amended to
+34 read:
+35 45-433. Local initiation for designation; procedures
+36 A. The designation of a subsequent irrigation non-expansion area
+37 may be initiated by the director or by petition to the director signed by
+38 either:
+39 1. Not less than twenty-five irrigation users of groundwater, or
+40 one-fourth of the irrigation users of groundwater within the boundaries of
+41 the groundwater basin or [sub-basin] [SUBBASIN] specified in the petition.
+42 2. Ten [per cent] [PERCENT] of the registered voters residing
+43 within the boundaries of the groundwater basin or [sub-basin] [SUBBASIN]
+44 specified in the petition as of the most recent report compiled by the
+45 county recorder in compliance with section 16-168, subsection [G ]
+46 [I]. The form of the petition shall be the same as for an initiative
+47 petition and the applicant for such petition shall comply with the
+-17-
+
+Senate Amendments to S.B. 1375
+1 provisions of section 19-111. If a groundwater basin or [sub-basin]
+2 [SUBBASIN] is located in two or more counties, the number of registered
+3 voters required to sign the petition shall be ten [per cent] [PERCENT] of
+4 the registered voters residing within the boundaries of the groundwater
+5 basin or [sub-basin] [SUBBASIN], as of the most recent report compiled by
+6 the county recorder in compliance with section 16-168, subsection [G ]
+7 [I], within the county in which the plurality of the registered voters in
+8 the groundwater basin or [sub-basin] [SUBBASIN] resides.
+9 B. [Upon] [ON] receipt of a petition pursuant to subsection A,
+10 paragraph 2 of this section, the director shall transmit the petition to
+11 the county recorder of each county in which the groundwater basin or
+12 [sub-basin] [SUBBASIN] is located for verification of signatures. In
+13 addition, the director shall transmit a map of the groundwater basin or
+14 [sub-basin] [SUBBASIN] to the county recorder of each such county
+15 included. The map shall be on a scale adequate to show with substantial
+16 accuracy where the boundaries of the groundwater basin or [sub-basin]
+17 [SUBBASIN] cross the boundaries of county voting precincts. The director
+18 shall also transmit to the county recorder all other factual data
+19 concerning the boundaries of the groundwater basin or [sub-basin]
+20 [SUBBASIN] that may aid the county recorder in the determination of which
+21 registered voters of the county are residents of the groundwater basin or
+22 [sub-basin] [SUBBASIN].>>
+23 Enroll and engross to conform
+24 Amend title to conform
+MARK FINCHEM
+1375FINCHEM.docx
+02/17/2025
+6:03 PM
+C: ED
+-18-

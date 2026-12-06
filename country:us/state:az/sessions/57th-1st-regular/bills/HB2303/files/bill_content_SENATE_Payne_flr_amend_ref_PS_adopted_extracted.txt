@@ -1,0 +1,205 @@
+Title: 
+Official Title: 
+Source: versions - SENATE - Payne flr amend (ref PS) adopted
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+Bill Number: H.B. 2303
+Payne Floor Amendment
+Reference to: Public Safety Committee amendment
+Amendment drafted by: Leg Council
+FLOOR AMENDMENT EXPLANATION
+1. Computes, as a valid signature, a notation directly associated with the electronic
+signature at or near the signature line on a form.
+2. Allows an agent which includes a motor vehicle dealer and an authorized third
+party, rather than an insurance company's authorized agent, to execute a power of
+attorney for a vehicle title and registration.
+3. Removes requiring the Arizona Department of Transportation (ADOT) to accept a
+repossession affidavit that is valid in another state if the lienholder of record is not
+licensed in Arizona.
+4. Restricts the liability exemption to relying in good faith on the content of an Arizona
+repossession affidavit, rather than an affidavit from Arizona or another state.
+5. Specifies that the Director of ADOT must prescribe the form and content of an
+Arizona repossession affidavit.
+6. Makes technical changes.
+Amendment explanation prepared by Nicholas Gustoff
+4/29/2025
+
+Fifty-seventh Legislature Payne
+First Regular Session H.B. 2303
+PAYNE FLOOR AMENDMENT
+SENATE AMENDMENTS TO H.B. 2303
+(Reference to PUBLIC SAFETY Committee amendment)
+Amendment instruction key:
+[GREEN UPPERCASE UNDERLINING IN BRACKETS] indicates that the amendment is adding text to
+statute or previously enacted session law.
+[Green lowercase underlining in brackets] indicates that the amendment is adding text to new
+session law or is restoring previously stricken text to existing statute.
+[GREEN UPPERCASE STRIKEOUT IN BRACKETS] indicates that the amendment is removing new text from
+statute or previously enacted session law.
+[Green lowercase strikeout in brackets] indicates that the amendment is removing text from
+existing statute, previously enacted session law or new session law.
+<<Double green carets enclosing an entire section>> indicates that the amendment is adding the
+section to the bill.
+<<Green strikeout with double green carets enclosing an entire section>> indicates that the
+amendment is removing the section to the bill.
+{{ORANGE UPPERCASE UNDERLINING IN DOUBLE CURLY BRACKETS}} indicates that the amendment to an
+amendment is adding text to statute or previously enacted session law.
+{{Orange lowercase underlining in double curly brackets}} indicates that the amendment to an
+amendment is adding text to new session law or is restoring previously stricken text to
+existing statute.
+{{ORANGE UPPERCASE STRIKEOUT IN DOUBLE CURLY BRACKETS}} indicates that the amendment to an
+amendment is removing new text from statute or previously enacted session law.
+{{Orange lowercase strikeout in double curly brackets}} indicates that the amendment to an
+amendment is removing text from existing statute, previously enacted session law or new
+session law.
+≤≤Double orange underlined carets enclosing an entire section≥≥ indicate that the amendment to
+an amendment is adding the section to the bill.
+≤≤Orange strikeout with double orange underlined carets enclosing an entire section≥≥
+indicates that the amendment to an amendment is removing the section from the bill.
+1 The bill as proposed to be amended is reprinted as follows:
+2 Section 1. Section 28-370, Arizona Revised Statutes, is amended to
+3 read:
+4 28-370. Oaths and acknowledgments; power of attorney;
+5 definitions
+6 A. The director and officers, agents and employees of the
+7 department WHO the director designates may administer oaths and
+8 acknowledge signatures, without REQUIRING THE PAYMENT OF a fee, in any
+9 matter connected with the administration of a law the enforcement of which
+10 is vested in the director.
+11 B. Notwithstanding title 14, chapter 5, article 5:
+12 1. The director or an officer, agent or employee of the department
+13 WHO IS designated by the director may witness a power of attorney to be
+14 used solely in the performance of vehicle title and registration
+15 activities.
+
+Senate Amendments to H.B. 2303
+1 2. For the purposes of executing a power of attorney in the
+2 performance of vehicle title and registration activities, the power of
+3 attorney is not required to be:
+4 (a) Notarized if it is witnessed by the director or an officer,
+5 agent or employee of the department WHO IS designated by the director.
+6 (b) Notarized if it is involving a total loss vehicle settlement
+7 and an insurance company that is licensed pursuant to title 20 OR AN
+8 {{INSURANCE COMPANY'S AUTHORIZED}} AGENT submits it electronically to the
+9 department in a manner approved by the director. THE POWER OF ATTORNEY
+10 MAY BE SIGNED ELECTRONICALLY AND PRINTED ON HARD COPY BY USING A
+11 COMMERCIAL PRODUCT THAT VALIDATES A PERSON'S IDENTITY BY USING THE
+12 NATIONAL INSTITUTE OF STANDARDS AND TECHNOLOGY'S IDENTITY ASSURANCE LEVEL
+13 2 OR HIGHER AUTHORIZATION WITHOUT BIOMETRICS. {{A NOTATION DIRECTLY
+14 ASSOCIATED WITH THE ELECTRONIC SIGNATURE AT OR NEAR THE SIGNATURE LINE ON
+15 THE FORM SHALL INDICATE THAT THE ELECTRONIC SIGNATURE WAS OBTAINED USING
+16 THE NATIONAL INSTITUTE OF STANDARDS AND TECHNOLOGY'S IDENTITY ASSURANCE
+17 LEVEL 2 OR HIGHER AUTHENTICATION PROCESS.}}
+18 (c) Witnessed if it is notarized.
+19 C. For the purposes of this section: ,
+20 1. "Agent" includes a motor vehicle dealer or a third party
+21 authorized pursuant to this title.
+22 2. "SIGN ELECTRONICALLY" MEANS TO ATTACH TO OR LOGICALLY ASSOCIATE
+23 WITH AN ELECTRONIC RECORD AN ELECTRONIC SOUND, SYMBOL OR PROCESS THAT IS
+24 USED BY A PERSON TO EXECUTE OR ADOPT THE ELECTRONIC RECORD WITH THE INTENT
+25 TO SIGN THE ELECTRONIC RECORD WITHOUT THE REQUIREMENT OF A PHYSICAL TOUCH.
+26 <<Sec. 2. Section 28-2060, Arizona Revised Statutes, is amended to
+27 read:
+28 28-2060. Transfer of ownership by operation of law
+29 A. Except as provided in subsection F of this section, when the
+30 title or interest of an owner of a registered vehicle passes to another
+31 other than by voluntary transfer, the transferee shall obtain a transfer
+32 of registration within thirty days after the passing of the title or
+33 interest.
+34 B. Within thirty days after passing of the title or interest of an
+35 owner of a registered or unregistered vehicle, the transferee of the
+36 vehicle shall obtain a new certificate of title on proper application and
+37 presentation of the last certificate of title, if available, and such
+38 instruments or documents of authority or certified copies of the
+39 instruments or documents that are sufficient or required by law to
+40 evidence or effect a transfer of title or interest in or to chattels that
+41 pass to another other than by voluntary transfer.
+42 C. If a motor vehicle has been forfeited to the federal government
+43 and is sold at public auction pursuant to federal law, the purchaser at
+44 the sale takes title free of any liens or encumbrances if federal law so
+45 provides. If a motor vehicle has been forfeited to any local or state
+46 government entity, agency or political subdivision or to any federal law
+47 enforcement agency after the disposition of all claims under the laws of
+48 this state, the order of the court forfeiting the vehicle shall transfer
+49 good and sufficient title to the transferee and to any subsequent
+-2-
+
+Senate Amendments to H.B. 2303
+1 purchaser or transferee. The purchaser or transferee shall register the
+2 motor vehicle within thirty days after the sale or transfer, and the
+3 department shall issue a certificate of title to the purchaser or
+4 transferee on presentation of the evidence of title without any reference
+5 to liens or encumbrances.
+6 D. The transferee of a vehicle required to have a certificate of
+7 title and be registered under section 28-2153 or a mobile home required to
+8 have a certificate of title under section 28-2063 may obtain a transfer of
+9 registration to the transferee and a new certificate of title if both of
+10 the following occur:
+11 1. The title or interest of the owner of the vehicle passes to
+12 another either:
+13 (a) Through notice and sale under the conditions contained in any
+14 security agreement, chattel mortgage, conditional sale or other evidence
+15 of lien or under the authority given by statute in cases arising under
+16 sections 33-1021 and 33-1022 or under section 33-1704.
+17 (b) For a mobile home the lien on which is also a lien on real
+18 property, through a contract for conveyance of real property, deed of
+19 trust or mortgage.
+20 2. Satisfactory evidence is presented to the director that the sale
+21 of the vehicle was fairly and lawfully conducted in conformity with all
+22 requirements of law after due notice to the former owner. In cases
+23 arising under section 33-1704, a declaration that is signed by both the
+24 seller and the buyer and that sets forth compliance with section 33-1704
+25 constitutes satisfactory evidence, and the director may rely on that
+26 declaration.
+27 E. Any administrator, executor, trustee or other representative of
+28 the owner, a peace officer or a person repossessing a vehicle under the
+29 terms of any conditional sales contract, lease, chattel mortgage or other
+30 security agreement or a purchaser at a sale foreclosing a lien, or the
+31 assignee or legal representative of any such person, may operate a vehicle
+32 from the place of repossession or place where it was formerly kept to a
+33 garage or place of storage in the county or state where the contract was
+34 recorded or where the person repossessing the vehicle resides or to any
+35 other garage or place of storage that is not more than seventy-five miles
+36 from the place of repossession or place where the vehicle was formerly
+37 kept by the owner if either of the following conditions exists:
+38 1. The license plates assigned to the vehicle are displayed on the
+39 vehicle.
+40 2. If license plates are not displayed, a written permit has been
+41 obtained from the department or the local authorities having jurisdiction
+42 over the highways and a placard that bears the name and address of the
+43 person authorizing the movement and that is legible from a distance of one
+44 hundred feet during daylight is displayed in plain sight on the vehicle.
+45 F. If ownership of a motor vehicle for which a certificate of title
+46 has been issued in this state or another state reverts through operation
+47 of state law to a lienholder of record through repossession pursuant to
+48 the terms of a security agreement or through another similar instrument
+49 that is valid in such state, [an] [A REPOSSESSION] affidavit by the
+-3-
+
+Senate Amendments to H.B. 2303
+1 lienholder of record [IN THIS STATE OR ANOTHER STATE] stating that the
+2 vehicle was repossessed on default of the terms stated in the security
+3 agreement or similar instrument is proof of ownership, right of possession
+4 and right of transfer [BY THE LIENHOLDER OF RECORD]. If the lienholder of
+5 record is [LICENSED IN THIS STATE AS] a financial institution as defined
+6 in section 28-4301, the lienholder of record shall electronically submit
+7 the repossession affidavit to the department[{{.}}][{{, AND}}] The
+8 director shall prescribe the form and content of the {{ARIZONA}}
+9 [REPOSSESSION] affidavit. [{{IF THE LIENHOLDER OF RECORD IS NOT LICENSED
+10 IN THIS STATE AS A FINANCIAL INSTITUTION AS DEFINED IN SECTION 28-4301,
+11 THE DEPARTMENT SHALL ACCEPT A REPOSSESSION AFFIDAVIT THAT IS VALID IN
+12 ANOTHER STATE.}}] This state and its agencies, employees and agents are
+13 not liable for relying in good faith on the content of the [REPOSSESSION]
+14 affidavit [{{FROM A LIENHOLDER OF RECORD IN THIS STATE OR ANOTHER
+15 STATE}}].>>
+16 Enroll and engross to conform
+17 Amend title to conform
+KEVIN PAYNE
+2303FloorPAYNE.docx
+04/23/2025
+02:46 PM
+C: JR
+-4-

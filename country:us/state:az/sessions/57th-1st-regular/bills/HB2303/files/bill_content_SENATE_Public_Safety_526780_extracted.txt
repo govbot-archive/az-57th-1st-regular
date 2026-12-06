@@ -1,0 +1,163 @@
+Title: 
+Official Title: 
+Source: versions - SENATE - Public Safety (526780)
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+Fifty-seventh Legislature Public Safety
+First Regular Session H.B. 2303
+PROPOSED
+SENATE AMENDMENTS TO H.B. 2303
+(Reference to House engrossed bill)
+Amendment instruction key:
+[GREEN UNDERLINING IN BRACKETS] indicates text added to statute or
+previously enacted session law.
+[Green underlining in brackets] indicates text added to new session law
+or text restoring existing law.
+[GREEN STRIKEOUT IN BRACKETS] indicates new text removed from statute
+or previously enacted session law.
+[Green strikeout in brackets] indicates text removed from existing statute,
+previously enacted session law or new session law.
+<<Green carets>> indicate a section added to the bill.
+<<Green strikeout in carets>> indicates a section removed from the bill.
+1 The bill as proposed to be amended is reprinted as follows:
+2 Section 1. Section 28-370, Arizona Revised Statutes, is amended to
+3 read:
+4 28-370. Oaths and acknowledgments; power of attorney;
+5 definitions
+6 A. The director and officers, agents and employees of the
+7 department WHO the director designates may administer oaths and
+8 acknowledge signatures, without REQUIRING THE PAYMENT OF a fee, in any
+9 matter connected with the administration of a law the enforcement of which
+10 is vested in the director.
+11 B. Notwithstanding title 14, chapter 5, article 5:
+12 1. The director or an officer, agent or employee of the department
+13 WHO IS designated by the director may witness a power of attorney to be
+14 used solely in the performance of vehicle title and registration
+15 activities.
+16 2. For the purposes of executing a power of attorney in the
+17 performance of vehicle title and registration activities, the power of
+18 attorney is not required to be:
+19 (a) Notarized if it is witnessed by the director or an officer,
+20 agent or employee of the department WHO IS designated by the director.
+21 (b) Notarized if it is involving a total loss vehicle settlement
+22 and an insurance company that is licensed pursuant to title 20 OR AN
+23 INSURANCE COMPANY'S AUTHORIZED AGENT submits it electronically to the
+24 department in a manner approved by the director. THE POWER OF ATTORNEY
+25 MAY BE SIGNED ELECTRONICALLY AND PRINTED ON HARD COPY BY USING A
+26 COMMERCIAL PRODUCT THAT VALIDATES A PERSON'S IDENTITY BY USING THE
+27 NATIONAL INSTITUTE OF STANDARDS AND TECHNOLOGY'S IDENTITY ASSURANCE LEVEL
+28 2 OR HIGHER AUTHORIZATION WITHOUT BIOMETRICS.
+
+Senate Amendments to H.B. 2303
+1 (c) Witnessed if it is notarized.
+2 C. For the purposes of this section: ,
+3 1. "Agent" includes a motor vehicle dealer or a third party
+4 authorized pursuant to this title.
+5 2. "SIGN ELECTRONICALLY" MEANS TO ATTACH TO OR LOGICALLY ASSOCIATE
+6 WITH AN ELECTRONIC RECORD AN ELECTRONIC SOUND, SYMBOL OR PROCESS THAT IS
+7 USED BY A PERSON TO EXECUTE OR ADOPT THE ELECTRONIC RECORD WITH THE INTENT
+8 TO SIGN THE ELECTRONIC RECORD WITHOUT THE REQUIREMENT OF A PHYSICAL TOUCH.
+9 <<Sec. 2. Section 28-2060, Arizona Revised Statutes, is amended to
+10 read:
+11 28-2060. Transfer of ownership by operation of law
+12 A. Except as provided in subsection F of this section, when the
+13 title or interest of an owner of a registered vehicle passes to another
+14 other than by voluntary transfer, the transferee shall obtain a transfer
+15 of registration within thirty days after the passing of the title or
+16 interest.
+17 B. Within thirty days after passing of the title or interest of an
+18 owner of a registered or unregistered vehicle, the transferee of the
+19 vehicle shall obtain a new certificate of title on proper application and
+20 presentation of the last certificate of title, if available, and such
+21 instruments or documents of authority or certified copies of the
+22 instruments or documents that are sufficient or required by law to
+23 evidence or effect a transfer of title or interest in or to chattels that
+24 pass to another other than by voluntary transfer.
+25 C. If a motor vehicle has been forfeited to the federal government
+26 and is sold at public auction pursuant to federal law, the purchaser at
+27 the sale takes title free of any liens or encumbrances if federal law so
+28 provides. If a motor vehicle has been forfeited to any local or state
+29 government entity, agency or political subdivision or to any federal law
+30 enforcement agency after the disposition of all claims under the laws of
+31 this state, the order of the court forfeiting the vehicle shall transfer
+32 good and sufficient title to the transferee and to any subsequent
+33 purchaser or transferee. The purchaser or transferee shall register the
+34 motor vehicle within thirty days after the sale or transfer, and the
+35 department shall issue a certificate of title to the purchaser or
+36 transferee on presentation of the evidence of title without any reference
+37 to liens or encumbrances.
+38 D. The transferee of a vehicle required to have a certificate of
+39 title and be registered under section 28-2153 or a mobile home required to
+40 have a certificate of title under section 28-2063 may obtain a transfer of
+41 registration to the transferee and a new certificate of title if both of
+42 the following occur:
+43 1. The title or interest of the owner of the vehicle passes to
+44 another either:
+-2-
+
+Senate Amendments to H.B. 2303
+1 (a) Through notice and sale under the conditions contained in any
+2 security agreement, chattel mortgage, conditional sale or other evidence
+3 of lien or under the authority given by statute in cases arising under
+4 sections 33-1021 and 33-1022 or under section 33-1704.
+5 (b) For a mobile home the lien on which is also a lien on real
+6 property, through a contract for conveyance of real property, deed of
+7 trust or mortgage.
+8 2. Satisfactory evidence is presented to the director that the sale
+9 of the vehicle was fairly and lawfully conducted in conformity with all
+10 requirements of law after due notice to the former owner. In cases
+11 arising under section 33-1704, a declaration that is signed by both the
+12 seller and the buyer and that sets forth compliance with section 33-1704
+13 constitutes satisfactory evidence, and the director may rely on that
+14 declaration.
+15 E. Any administrator, executor, trustee or other representative of
+16 the owner, a peace officer or a person repossessing a vehicle under the
+17 terms of any conditional sales contract, lease, chattel mortgage or other
+18 security agreement or a purchaser at a sale foreclosing a lien, or the
+19 assignee or legal representative of any such person, may operate a vehicle
+20 from the place of repossession or place where it was formerly kept to a
+21 garage or place of storage in the county or state where the contract was
+22 recorded or where the person repossessing the vehicle resides or to any
+23 other garage or place of storage that is not more than seventy-five miles
+24 from the place of repossession or place where the vehicle was formerly
+25 kept by the owner if either of the following conditions exists:
+26 1. The license plates assigned to the vehicle are displayed on the
+27 vehicle.
+28 2. If license plates are not displayed, a written permit has been
+29 obtained from the department or the local authorities having jurisdiction
+30 over the highways and a placard that bears the name and address of the
+31 person authorizing the movement and that is legible from a distance of one
+32 hundred feet during daylight is displayed in plain sight on the vehicle.
+33 F. If ownership of a motor vehicle for which a certificate of title
+34 has been issued in this state or another state reverts through operation
+35 of state law to a lienholder of record through repossession pursuant to
+36 the terms of a security agreement or through another similar instrument
+37 that is valid in such state, [an] [A REPOSSESSION] affidavit by the
+38 lienholder of record [IN THIS STATE OR ANOTHER STATE] stating that the
+39 vehicle was repossessed on default of the terms stated in the security
+40 agreement or similar instrument is proof of ownership, right of possession
+41 and right of transfer [BY THE LIENHOLDER OF RECORD]. If the lienholder of
+42 record is [LICENSED IN THIS STATE AS] a financial institution as defined
+43 in section 28-4301, the lienholder of record shall electronically submit
+44 the repossession affidavit to the department[. ][, AND] the director shall
+45 prescribe the form and content of the [REPOSSESSION] affidavit. [IF THE
+46 LIENHOLDER OF RECORD IS NOT LICENSED IN THIS STATE AS A FINANCIAL
+47 INSTITUTION AS DEFINED IN SECTION 28-4301, THE DEPARTMENT SHALL ACCEPT A
+-3-
+
+Senate Amendments to H.B. 2303
+1 REPOSSESSION AFFIDAVIT THAT IS VALID IN ANOTHER STATE.] This state and
+2 its agencies, employees and agents are not liable for relying in good
+3 faith on the content of the [REPOSSESSION] affidavit [FROM A LIENHOLDER OF
+4 RECORD IN THIS STATE OR ANOTHER STATE].>>
+5 Enroll and engross to conform
+6 Amend title to conform
+KEVIN PAYNE
+2303PAYNE.docx
+03/03/2025
+05:55 PM
+C: JR
+-4-

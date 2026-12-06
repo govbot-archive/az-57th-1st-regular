@@ -1,0 +1,216 @@
+Title: 
+Official Title: 
+Source: versions - SENATE - Health and Human Services
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+Fifty-seventh Legislature Health and Human Services
+First Regular Session S.B. 1377
+COMMITTEE ON HEALTH AND HUMAN SERVICES
+SENATE AMENDMENTS TO S.B. 1377
+(Reference to printed bill)
+Amendment instruction key:
+[GREEN UNDERLINING IN BRACKETS] indicates text added to statute or
+previously enacted session law.
+[Green underlining in brackets] indicates text added to new session law
+or text restoring existing law.
+[GREEN STRIKEOUT IN BRACKETS] indicates new text removed from statute
+or previously enacted session law.
+[Green strikeout in brackets] indicates text removed from existing statute,
+previously enacted session law or new session law.
+<<Green carets>> indicate a section added to the bill.
+<<Green strikeout in carets>> indicates a section removed from the bill.
+1 The bill as proposed to be amended is reprinted as follows:
+2 Section 1. Section 32-1909, Arizona Revised Statutes, is amended to
+3 read:
+4 32-1909. Donated medicine; donors; authorized recipients;
+5 requirements; immunity; definitions
+6 A. A donor may donate medicine to an authorized recipient, and an
+7 authorized recipient may receive donated medicine from donors. Before a
+8 donor may make its first donation to an authorized recipient, the
+9 authorized recipient must verify and record all the following:
+10 1. That the donor is legally authorized to possess the medicine.
+11 2. The donor's name, address and telephone number and permit or
+12 license number, if applicable.
+13 3. That the donor will remove or redact any patient names and
+14 prescription numbers on donated medicine or will otherwise maintain
+15 patient confidentiality by executing a confidentiality agreement with the
+16 authorized recipient.
+17 B. Notwithstanding any other law, an authorized recipient may
+18 transfer donated medicine to another authorized recipient or to an entity
+19 participating in a drug donation program operated by another state.
+20 Medicine transferred pursuant to this section may be transferred only
+21 once.
+22 C. An authorized recipient may accept into inventory only donated
+23 medicine that meets all of the following:
+24 1. Is in unopened, tamper-evident packaging or that has been
+25 repackaged under this section.
+26 2. Is not adulterated or misbranded.
+27 3. Has been maintained in accordance and in compliance with the
+28 United States food and drug administration risk evaluation and mitigation
+29 strategies pursuant to 21 United States Code section 355-1, if applicable.
+
+Senate Amendments to S.B. 1377
+1 4. Is accompanied by an attestation from the donor stating that the
+2 medicine being donated has been kept in a temperature-controlled
+3 environment and has not been adulterated.
+4 D. An authorized recipient may accept into inventory a donated
+5 biologic only if the donated biologic meets the requirements of subsection
+6 C of this section and is donated by a health care professional or an
+7 entity legally authorized to posses POSSESS the biologic.
+8 E. Donated medicine that does not meet the requirements of
+9 subsection C of this section must be disposed of by returning it to the
+10 donor, destroying it in an incinerator, medical waste hauler or other
+11 lawful method or transferring it to a returns processor. A record of
+12 disposed medicine shall contain a description of the disposal method, the
+13 date of disposal and the name, strength and quantity of each medicine
+14 disposed of. No other record of disposal is required.
+15 F. A drug manufacturer, repackager, dispenser or wholesaler, other
+16 than a returns processor, that participates in this program shall comply
+17 with the requirements of 21 United States Code sections 360eee-1 through
+18 360eee-4 relating to drug supply chain security.
+19 G. All donated medicine received by an authorized recipient but not
+20 yet accepted into inventory shall be kept in a separate designated area.
+21 Before or when accepting a donation or transfer into inventory, the
+22 authorized recipient shall maintain a written or electronic inventory of
+23 the donation consisting of the name, strength and quantity of each
+24 accepted medicine and the name, address and telephone number of the donor.
+25 This record is not required if the donor and authorized recipient are
+26 under common ownership or common control. No other record of donation is
+27 required.
+28 H. An authorized recipient must store and maintain donated medicine
+29 physically or electronically separated from other inventory and in a
+30 secure and temperature-controlled environment that meets the drug
+31 manufacturers' recommendations and United States pharmacopeia standards.
+32 I. Repackaged medicine shall be labeled with the drug's name,
+33 strength and expiration date and shall be kept in a separate designated
+34 area until inspected and initialed by a health care professional. If
+35 multiple packaged donated medicines with varied expiration dates are
+36 repackaged together, the earliest expiration date shall be used.
+37 J. An authorized recipient may administer or dispense only donated
+38 medicine that meets all of the following:
+39 1. Meets The requirements of subsection C of this section based on
+40 an inspection by a health care professional.
+41 2. If dispensed to an eligible patient, is repackaged into a new
+42 container or has all previous patient information on the donated container
+43 redacted or removed.
+44 3. Is properly labeled in accordance with board rules.
+45 4. Has an expiration or beyond-use date brought forward from the
+46 donated medicine that will not expire before the medicine is completely
+47 used by the eligible patient based on the prescribing practitioner's
+-2-
+
+Senate Amendments to S.B. 1377
+1 directions for use or, for over-the-counter medicine, on the package's
+2 label.
+3 K. An authorized recipient may dispense or administer donated
+4 medicine to an eligible patient only if otherwise allowed by law. Donated
+5 medicine may be dispensed or administered only to eligible patients
+6 pursuant to a valid prescription order and must have patient-specific
+7 written or electronic records maintained in accordance with board rules.
+8 L. Donated medicine may not be dispensed or administered to an
+9 eligible patient if the prescriber writes or clearly displays on the face
+10 of the prescription form "DAW", "dispense as written" or any other
+11 language that indicates a substitution is not allowed.
+12 M. The donation, transfer, receipt or facilitation of donated
+13 medicine pursuant to this section is not considered wholesale distribution
+14 and does not require licensing as a wholesale distributor.
+15 N. Medicine donated under this section may not be resold and is
+16 considered nonsaleable. Charging a handling, dispensing or administrative
+17 fee under this section is not reselling a donated medicine. The board
+18 shall prescribe in rule the limits on the fees that an authorized
+19 recipient may charge under this section considering the medicine's retail
+20 cost for a monthly supply.
+21 O. When performing any action under this section or otherwise
+22 processing donated medicine for tax, manufacturer or other credit, an
+23 authorized recipient is considered to be acting as a returns processor and
+24 shall comply with all recordkeeping requirements for nonsaleable returns
+25 under federal law.
+26 P. An authorized recipient shall retain all records required by
+27 this section in a physical or electronic format for a period of at least
+28 seven years. A donor and authorized recipient may contract with each
+29 other or a third party to create or maintain records on each other's
+30 behalf. An identifier, such as a serial number or barcode, may be used in
+31 place of any information required to be in a record or on a label pursuant
+32 to this section if the identifier allows for such information to be
+33 readily retrievable. On request by the board, the identifier used for
+34 requested records shall be replaced with the original information. An
+35 identifier may not be used on patient labels when dispensing or
+36 administering a donated medicine.
+37 Q. A donation or other transfer of possession or control is not a
+38 change of ownership unless it is specified as such by the authorized
+39 recipient. If a record of the donation's transaction information or
+40 history is required, the history must begin with the donor of the medicine
+41 and include all prior donations and, if the medicine was previously
+42 dispensed, must include only drug information required to be on the
+43 patient label in accordance with board rules.
+44 R. A donor or authorized recipient shall make all records available
+45 for audit by the board within five business days after the request.
+-3-
+
+Senate Amendments to S.B. 1377
+1 S. The following are not subject to civil liability, criminal
+2 liability or professional disciplinary action if acting in good faith
+3 under this section:
+4 1. A person involved in the supply chain of donated medicine,
+5 including a donor, authorized recipient, manufacturer, repackager,
+6 wholesaler or pharmacy.
+7 2. A person, including any employee, officer, volunteer, owner,
+8 partner, member, director, contractor or other person or entity associated
+9 with the person, that in compliance with this section prescribes, donates,
+10 receives, dispenses, administers, transfers, replenishes or repackages
+11 medicine, or facilitates any of the above pursuant to this section.
+12 T. This section does not prohibit otherwise legal activities
+13 related to nonprescription drugs.
+14 U. EACH [AUTHORIZED RECIPIENT][OF THE FOLLOWING ENTITIES] MAY POST
+15 ON THE [AUTHORIZED RECIPIENT'S][ENTITY'S] PUBLIC WEBSITE INFORMATION
+16 REGARDING WHERE AND HOW DONORS MAY DONATE MEDICINE, WHO QUALIFIES AS AN
+17 ELIGIBLE PATIENT AND HOW AN ELIGIBLE PATIENT MAY ACCESS DONATED
+18 MEDICINE[.][:
+19 1. AUTHORIZED RECIPIENTS.
+20 2. THE DEPARTMENT OF HEALTH SERVICES.
+21 3. THE ARIZONA HEALTH CARE COST CONTAINMENT SYSTEM.
+22 4. HEALTH PROFESSION REGULATORY BOARDS AS DEFINED IN SECTION
+23 32-3201.]
+24 U. V. For the purposes of this section:
+25 1. "Authorized recipient" means any entity that has a license or
+26 permit in good standing in this state and that is legally authorized to
+27 possess medicine, including a wholesaler, distributor, reverse
+28 distributor, repackager, hospital, pharmacy or health care institution.
+29 2. "Donor":
+30 (a) Means any person, any individual member of the public or any
+31 entity legally authorized to possess medicine, including a manufacturer,
+32 wholesaler, distributor, third-party logistic provider, pharmacy,
+33 dispenser, clinic, surgical center, health center, detention and
+34 rehabilitation center, laboratory, medical school, pharmacy school, health
+35 care professional or health care facility.
+36 (b) Includes government agencies and entities that are federally
+37 authorized to possess medicine, including drug manufacturers, repackagers,
+38 relabelers, outsourcing facilities, prisons and importers authorized by
+39 the United States food and drug administration.
+40 3. "Eligible patient" means an individual who is indigent,
+41 uninsured, underinsured or enrolled in a public health benefits program.
+42 4. "Health care professional" means a health care provider who is
+43 licensed or certified pursuant to this title and authorized to dispense or
+44 administer prescription drugs.
+45 5. "Medicine" means both prescription and nonprescription drugs,
+46 including drugs approved by the United States food and drug administration
+47 and labeled for investigational use.
+-4-
+
+Senate Amendments to S.B. 1377
+1 6. "Returns processor" has the same meaning prescribed in 21 United
+2 States Code section 360eee and includes a reverse distributor.
+3 7. "Unopened, tamper-evident packaging" has the same meaning as
+4 United States pharmacopeia packaging and storage requirements, including
+5 unopened unit-dose, multiple-dose and immediate, secondary and tertiary
+6 packaging.
+7 Enroll and engross to conform
+8 Amend title to conform
+1377HHS.docx
+02/06/2025
+3:30 PM
+C: MH
+-5-

@@ -1,0 +1,407 @@
+Title: 
+Official Title: 
+Source: versions - SENATE - Mesnard flr amend (ref Bill) adopted
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+Bill Number: H.B. 2324
+Mesnard Floor Amendment
+Reference to: House engrossed bill
+Amendment drafted by: Leg. Council
+FLOOR AMENDMENT EXPLANATION
+1. Specifies that the procedures for selling a forfeited digital asset and distributing
+sale proceeds only applies to digital assets that are forfeited by the Office of the
+Attorney General.
+2. Allows the State Treasurer to invest, reinvest and divest any monies in the Bitcoin
+and Digital Assets Reserve Fund (Fund) in digital assets or exchange traded funds
+that include digital assets and classifies any digital assets or exchange traded
+funds as property of the state.
+3. Requires monies earned from the investment, reinvestment and divestment of
+Fund monies to be credited to the Fund.
+4. Allows the State Treasurer to contract with a qualified custodian to hold digital
+assets.
+5. Defines qualified custodian as a company, federal or state chartered bank, trust
+company or special purpose depository institution that is licensed in Arizona to
+sell digital assets and offer custody services to customers.
+6. Makes technical and conforming changes.
+Amendment explanation prepared by Anastasia Lobo
+04/29/2025
+
+Fifty-seventh Legislature Mesnard
+First Regular Session H.B. 2324
+MESNARD FLOOR AMENDMENT
+SENATE AMENDMENTS TO H.B. 2324
+(Reference to House engrossed bill)
+Amendment instruction key:
+[GREEN UNDERLINING IN BRACKETS] indicates text added to statute or
+previously enacted session law.
+[Green underlining in brackets] indicates text added to new session law
+or text restoring existing law.
+[GREEN STRIKEOUT IN BRACKETS] indicates new text removed from statute
+or previously enacted session law.
+[Green strikeout in brackets] indicates text removed from existing statute,
+previously enacted session law or new session law.
+<<Green carets>> indicate a section added to the bill.
+<<Green strikeout in carets>> indicates a section removed from the bill.
+1 The bill as proposed to be amended is reprinted as follows:
+2 Section 1. Section 13-4301, Arizona Revised Statutes, is amended to
+3 read:
+4 13-4301. Definitions
+5 In this chapter, unless the context otherwise requires:
+6 1. "Abandoned THE property":
+7 (a) Means personal property that the owner OF PERSONAL PROPERTY has
+8 intentionally relinquished the right to and control over THE PERSONAL
+9 PROPERTY.
+10 (b) Does not include APPLY TO property that is obtained as a result
+11 of a peace officer requesting, requiring or inducing a person to execute a
+12 document that purports to disclaim an interest in or right to the property
+13 or that relinquished interest in or rights to the property.
+14 2. "Attorney for the state" means an attorney designated by the
+15 attorney general, by a county attorney or by a city attorney to
+16 investigate, commence and prosecute an action under this chapter.
+17 3. "Commercially reasonable" means a sale or disposal that would be
+18 commercially reasonable under title 47, chapter 9, article 6.
+19 4. "DIGITAL ASSET" MEANS ANY OF THE FOLLOWING THAT CONFERS
+20 ECONOMIC, PROPRIETARY OR ACCESS RIGHTS OR POWERS:
+21 (a) VIRTUAL CURRENCY.
+22 (b) CRYPTOCURRENCY.
+23 (c) ANY OTHER DIGITAL-ONLY ASSET.
+24 4. 5. "Injured person" means a person who has sustained economic
+25 loss, including medical loss, as a result of injury to his person,
+26 business or property by the conduct giving rise to the forfeiture of
+27 property, and who is not an owner of or an interest holder in the
+28 property. Injured person does not include a person who is responsible for
+29 the conduct giving rise to forfeiture or a person whose interest would not
+
+Senate Amendments to H.B. 2324
+1 be exempt from forfeiture if the person were an owner of or interest
+2 holder in the property.
+3 5. 6. "Interest holder" means a person in whose favor there is a
+4 security interest or who is the beneficiary of a perfected encumbrance
+5 pertaining to an interest in property.
+6 6. 7. "Owner" means a person who is not a secured party as defined
+7 in section 47-9102 and who has an interest in property, whether legal or
+8 equitable. A person who holds property for the benefit of or as agent or
+9 nominee for another is not an owner. A purported interest that is not in
+10 compliance with any statute requiring its recordation or reflection in
+11 public records in order to perfect the interest against a bona fide
+12 purchaser for value shall not be recognized as an interest against this
+13 state in an action pursuant to this chapter. An owner with power to
+14 convey property binds other owners, and a spouse binds his spouse, by his
+15 act or omission.
+16 7. 8. "Person known to have an interest" means a person whose
+17 interest in property is reflected in the public records in which his
+18 interest is required by law to be recorded or reflected in order to
+19 perfect his interest. If a person's interest in property is not required
+20 by law to be reflected in public records in order to perfect his interest
+21 in the property, a person shall be known to have an interest only if his
+22 interest can be readily ascertained at the time the forfeiture action
+23 commences pursuant to this chapter.
+24 8. 9. "Personal property" includes all interests in property, as
+25 defined in section 13-105, in whatever form, except real property and
+26 fixtures as defined in section 47-9102.
+27 9. 10. "Seizing agency" means any department or agency of this
+28 state or its political subdivisions that regularly employs peace officers
+29 and that employs the peace officer who seizes property for forfeiture, or
+30 such other agency as the seizing agency may designate in a particular case
+31 by its chief executive officer or the chief executive officer's designee.
+32 10. 11. "Seizure for forfeiture" means seizure of property by a
+33 peace officer and either:
+34 (a) There is an assertion by the seizing agency or by an attorney
+35 for the state that the property is subject to forfeiture.
+36 (b) The property has no evidentiary value.
+37 Sec. 2. Section 13-4304, Arizona Revised Statutes, is amended to
+38 read:
+39 13-4304. Property subject to forfeiture; exemptions; innocent
+40 owner
+41 A. Except as provided in subsections B, C and D of this section,
+42 all property, including all interests in such property, described in a
+43 statute providing for its forfeiture is subject to forfeiture if both of
+44 the following apply:
+45 1. The owner is convicted of an offense to which forfeiture
+46 applies.
+- 2 -
+
+Senate Amendments to H.B. 2324
+1 2. The state establishes by clear and convincing evidence that the
+2 property is subject to forfeiture as provided in subsection E of this
+3 section.
+4 B. A vehicle used by any person as a common carrier in the
+5 transaction of business as a common carrier may not be forfeited under
+6 this chapter unless the state proves by clear and convincing evidence that
+7 the owner or other person in charge of the vehicle was a consenting party
+8 or privy to the act or omission giving rise to forfeiture or knew of it.
+9 C. A vehicle may not be forfeited under this chapter following a
+10 conviction for any act or for an omission committed or omitted by a person
+11 other than the owner while the vehicle was unlawfully in the possession of
+12 a person other than the owner in violation of the criminal laws of this
+13 state or of the United States.
+14 D. Property may not be forfeited pursuant to section 13-3413,
+15 subsection A, paragraph 1 or 3 if the conduct giving rise to the seizure
+16 both:
+17 1. Did not involve an amount of unlawful substance greater than the
+18 statutory threshold amount as defined in section 13-3401.
+19 2. Was not committed for financial gain.
+20 E. After a person is convicted of an offense for which forfeiture
+21 applies, a court may order the person to forfeit any of the following:
+22 1. Property THAT the person acquired through the commission of the
+23 offense.
+24 2. Property that is directly traceable to property acquired through
+25 the commission of the offense.
+26 3. Any property or instrumentality that the person used in the
+27 commission of the offense or to facilitate the offense.
+28 4. Substitute assets as prescribed in section 13-2314, subsection
+29 D, paragraph 6, subdivision (d) and in accordance with section 13-4305,
+30 subsection C.
+31 5. ANY DIGITAL ASSET USED IN, ACQUIRED THROUGH OR TRACEABLE TO THE
+32 COMMISSION OF AN OFFENSE.
+33 F. The court may waive the conviction requirement if the
+34 prosecuting authority shows by clear and convincing evidence that there is
+35 no known owner of the seized property, diligent efforts have been made to
+36 identify the owner of the seized property and no person has asserted an
+37 ownership interest in the seized property or that, before conviction, the
+38 defendant or alleged criminal:
+39 1. Died.
+40 2. No longer resides in the United States or was deported.
+41 3. Was granted immunity or reduced punishment in exchange for
+42 testifying or assisting a law enforcement investigation or prosecution.
+43 4. Fled the jurisdiction of this state.
+44 5. Abandoned the property.
+- 3 -
+
+Senate Amendments to H.B. 2324
+1 G. This section does not prevent property from being forfeited by
+2 the terms of a plea agreement that is approved by a court or by other
+3 agreement of the parties in a criminal proceeding.
+4 H. A person who claims to be an innocent owner has the burden of
+5 production to show that the person either:
+6 1. Held a legal right, title or interest in the property seized at
+7 the time the illegal conduct that gave rise to the seizure of the property
+8 occurred.
+9 2. Acquired as a bona fide purchaser for value a legal right, title
+10 or interest in the property subject to forfeiture after the commission of
+11 the crime that gave rise to the seizure of the property.
+12 I. If a person establishes that the person is an innocent owner
+13 pursuant to subsection H of this section and the state pursues a
+14 forfeiture proceeding with respect to that person's property, other than
+15 property described in section 13-3413 to successfully forfeit the
+16 property, the state shall prove by clear and convincing evidence that the
+17 innocent owner had actual knowledge of the underlying crime that gave rise
+18 to the forfeiture.
+19 J. If the state is unable to prove the person is not an innocent
+20 owner as provided in subsections H and I of this section, the court shall
+21 find that the person is an innocent owner and order the state to
+22 relinquish all claims of title to the property and return the property to
+23 the innocent owner.
+24 Sec. 3. Section 13-4305, Arizona Revised Statutes, is amended to
+25 read:
+26 13-4305. Seizure of property
+27 A. Property subject to forfeiture under this chapter may be seized
+28 for forfeiture by a peace officer:
+29 1. On process issued pursuant to the Arizona rules of civil
+30 procedure or this title, including a seizure warrant.
+31 2. By making a seizure for forfeiture on property seized on process
+32 issued pursuant to law, including sections 13-3911, 13-3912, 13-3913,
+33 13-3914 and 13-3915.
+34 3. By making a seizure for forfeiture without court process if the
+35 officer has probable cause to believe that the property is subject to
+36 forfeiture and any of the following is true:
+37 (a) The seizure for forfeiture is of property seized incident to a
+38 lawful arrest for a crime or a lawful search.
+39 (b) The property subject to seizure for forfeiture has been the
+40 subject of a prior judgment in favor of this state or any other state or
+41 the federal government in a forfeiture proceeding.
+42 (c) The peace officer has probable cause to believe that the
+43 property is subject to forfeiture and that the delay occasioned by the
+44 need to obtain a court order would result in the removal or destruction of
+45 the property or otherwise frustrate the seizure.
+46 4. BY MAKING A SEIZURE OF A DIGITAL ASSET BY:
+- 4 -
+
+Senate Amendments to H.B. 2324
+1 (a) GAINING ACCESS TO A PRIVATE KEY, PASSPHRASE OR OTHER ACCESS
+2 MECHANISM.
+3 (b) SECURING A DIGITAL WALLET THROUGH BLOCKCHAIN TECHNOLOGY.
+4 (c) TRANSFERRING THE DIGITAL ASSET TO A STATE-APPROVED, SECURE
+5 DIGITAL WALLET OR PLATFORM.
+6 B. The court shall determine probable cause for seizure before real
+7 property may be seized for forfeiture. The court may make its
+8 determination ex parte if the state demonstrates that notice and an
+9 opportunity to appear would create a risk of harm to the public safety or
+10 welfare, including the risk of physical injury or the likelihood of
+11 property damage or financial loss.
+12 C. The court shall determine probable cause for seizure before
+13 property may be seized for forfeiture as a substitute asset pursuant to
+14 section 13-2314, subsection D or E, or pursuant to section 13-4313,
+15 subsection A. The court may issue a seizure warrant for such property if
+16 it determines that there is probable cause to believe that the property is
+17 subject to forfeiture and is not available for seizure for forfeiture for
+18 any reason described in section 13-4313, subsection A. The determinations
+19 shall be made ex parte unless real property is to be seized and subsection
+20 B of this section requires notice and an opportunity to appear.
+21 D. In establishing probable cause for seizure, a rebuttable
+22 presumption exists that the property of any person is subject to
+23 forfeiture if the state establishes all of the following by clear and
+24 convincing evidence:
+25 1. Conduct giving rise to forfeiture occurred.
+26 2. The person acquired the property during the period of the
+27 conduct giving rise to forfeiture or within a reasonable time after that
+28 period.
+29 3. There is no likely source for the property other than the
+30 conduct giving rise to forfeiture.
+31 E. The presence or possession of United States currency, debit
+32 cards or credit cards, without other indicia of a crime that subjects
+33 property to forfeiture, is insufficient probable cause for seizure of
+34 United States currency, debit cards or credit cards.
+35 [F. A DIGITAL ASSET THAT IS SEIZED PURSUANT TO THIS CHAPTER MUST BE
+36 STORED IN A STATE-APPROVED, SECURE DIGITAL WALLET SYSTEM THAT IS MANAGED
+37 BY AUTHORIZED PERSONNEL TO PREVENT LOSS, THEFT OR UNAUTHORIZED ACCESS.]
+38 Sec. 4. Section 13-4315, Arizona Revised Statutes, is amended to
+39 read:
+40 13-4315. Allocation of forfeited property
+41 A. Any property, including all interests in property, forfeited to
+42 the state under this title shall be transferred as requested by the
+43 attorney for the state to the seizing agency or to the agency or political
+44 subdivision employing the attorney for the state, which may do any of the
+45 following:
+- 5 -
+
+Senate Amendments to H.B. 2324
+1 1. Sell, lease, lend or transfer the property to any local or state
+2 government entity or agency or political subdivision, any law enforcement
+3 agency or prosecutorial agency or any federal law enforcement agency that
+4 operates within this state for official federal, state or political
+5 subdivision use within this state, with expenses for keeping and
+6 transferring such property to be paid by the recipient. Property may not
+7 be allocated for official use if the fair market value of the property
+8 substantially exceeds the agency's probable cost of purchasing other
+9 property equally suited for the intended official use. Property that is
+10 allocated for official use may not be assigned for use by any person who
+11 supervised or exercised discretion in its forfeiture unless the use is
+12 approved in writing by the head of the agency.
+13 2. Sell forfeited property by public or otherwise commercially
+14 reasonable sale with expenses of keeping and selling the property and the
+15 amount of all valid interests established by claimants paid out of the
+16 proceeds of the sale with the balance paid into the anti-racketeering
+17 revolving fund of the state or of the county in which the political
+18 subdivision seizing the property or prosecuting the action is located. A
+19 sale of forfeited property may not be made to any employee of the seizing
+20 agency, any person who participated in the forfeiture, any employee of a
+21 contractor selling the property on behalf of the seizing agency or any
+22 member of the immediate family of any of these employees or persons.
+23 3. SELL A FORFEITED DIGITAL ASSET BY PUBLIC OR OTHERWISE
+24 COMMERCIALLY REASONABLE SALE WITH EXPENSES OF KEEPING AND SELLING THE
+25 DIGITAL ASSET AND THE AMOUNT OF ALL VALID INTERESTS ESTABLISHED BY
+26 CLAIMANTS, INCLUDING ANY RESTITUTION THAT WAS ORDERED BY A COURT, PAID OUT
+27 OF THE PROCEEDS OF THE SALE. THE FIRST $300,000 OF ANY FORFEITED DIGITAL
+28 ASSET SHALL BE PAID TO THE OFFICE OF THE ATTORNEY GENERAL. IF THE
+29 FORFEITED DIGITAL ASSET IS MORE THAN $300,000, THE REMAINING BALANCE SHALL
+30 BE DIVIDED UP BY PAYING FIFTY PERCENT TO THE OFFICE OF THE ATTORNEY
+31 GENERAL, TWENTY-FIVE PERCENT SHALL BE DEPOSITED IN THE STATE GENERAL FUND
+32 AND THE REMAINING TWENTY-FIVE PERCENT SHALL BE DEPOSITED IN THE BITCOIN
+33 AND DIGITAL ASSETS RESERVE FUND ESTABLISHED BY SECTION 41-180. DIGITAL
+34 ASSETS MUST BE SOLD THROUGH STATE-APPROVED CRYPTOCURRENCY EXCHANGES OR
+35 OTHER SECURE PLATFORMS TO ENSURE ACCURATE VALUATION AND TRANSPARENCY. A
+36 DIGITAL ASSET MAY REMAIN IN ITS NATIVE FORM. [A DIGITAL ASSET THAT IS
+37 SEIZED PURSUANT TO THIS CHAPTER MUST BE STORED IN A STATE-APPROVED, SECURE
+38 DIGITAL WALLET SYSTEM THAT IS MANAGED BY AUTHORIZED PERSONNEL TO PREVENT
+39 LOSS, THEFT OR UNAUTHORIZED ACCESS.] THIS PARAGRAPH APPLIES TO A
+40 FORFEITURE THAT INVOLVES ONLY DIGITAL ASSETS [THAT ARE FORFEITED BY THE
+41 OFFICE OF THE ATTORNEY GENERAL].
+42 3. 4. Destroy or use for investigative purposes any illegal or
+43 controlled substances or other contraband at any time more than twenty
+44 days after seizure, on written approval of the attorney for the state,
+45 preserving only such material as may be necessary for evidence.
+- 6 -
+
+Senate Amendments to H.B. 2324
+1 4. 5. Sell, use or destroy all raw materials, products and
+2 equipment of any kind used or intended for use in manufacturing,
+3 compounding or processing a controlled substance.
+4 5. 6. Compromise and pay claims against property forfeited
+5 pursuant to any provision of this section.
+6 6. 7. Make any other disposition of forfeited property authorized
+7 by law for the disposition of property of the state, government entity,
+8 agency or political subdivision.
+9 B. Notwithstanding subsection A of this section or any other law to
+10 the contrary:
+11 1. If the property forfeited is money, and a law enforcement agency
+12 can specifically identify monies as being from its investigative funds or
+13 as being exchanged for property from its investigative property, the
+14 monies shall be remitted to the investigative fund. If there are
+15 additional forfeited monies or monies tendered on satisfaction by an
+16 interest holder that cannot be specifically identified, the court shall
+17 order the monies returned to each law enforcement agency that makes a
+18 showing of costs or expenses that it incurred in connection with the
+19 investigation and prosecution of the matter and shall order all excess
+20 monies remaining after such returns deposited in the anti-racketeering
+21 revolving fund of this state or of the county in which the political
+22 subdivision seizing the monies or prosecuting the action is located,
+23 established pursuant to section 13-2314.01 or 13-2314.03.
+24 2. If the property declared forfeited is an interest in a vehicle,
+25 the court shall order it forfeited to the local, state or other law
+26 enforcement agency seizing the vehicle for forfeiture or to the seizing
+27 agency.
+28 C. Monies in any anti-racketeering revolving fund established
+29 pursuant to this title may be used, in addition to any other lawful use,
+30 for:
+31 1. The payment of any expenses necessary to seize, detain,
+32 appraise, inventory, protect, maintain, preserve the availability of,
+33 advertise or sell property that is subject to forfeiture and that is
+34 seized, detained or forfeited pursuant to this title or of any other
+35 necessary expenses incident to the seizure, detention, preservation or
+36 forfeiture of the property. The payments may include payments for
+37 contract services and payments to reimburse any federal, state or local
+38 agency for any expenditures made to perform the investigative, storage and
+39 maintenance functions associated with the property held by the seizing
+40 agency.
+41 2. The payment of awards for information or assistance leading to a
+42 civil or criminal proceeding under this title.
+43 3. The payment of compensation from forfeited property to injured
+44 persons as provided in section 13-4310, subsection P, paragraph 3.
+- 7 -
+
+Senate Amendments to H.B. 2324
+1 D. Each attorney for the state shall submit a copy of each
+2 forfeiture judgment, including each order of forfeiture, to the Arizona
+3 criminal justice commission within sixty days after the forfeiture
+4 judgment becomes final or after the conclusion of appellate review, if
+5 any.
+6 Sec. 5. Title 41, chapter 1, article 4, Arizona Revised Statutes,
+7 is amended by adding section 41-180, to read:
+8 41-180. Bitcoin and digital assets reserve fund; definitions
+9 A. THE BITCOIN AND DIGITAL ASSETS RESERVE FUND IS ESTABLISHED TO
+10 STORE, MANAGE AND ALLOCATE DIGITAL ASSETS SECURELY. THE FUND CONSISTS OF
+11 FORFEITED DIGITAL ASSETS SEIZED OR DEPOSITED PURSUANT TO SECTIONS 13-4305
+12 AND 13-4315. THE STATE TREASURER SHALL ADMINISTER THE FUND. MONIES IN
+13 THE FUND ARE SUBJECT TO LEGISLATIVE APPROPRIATION. THE FORFEITED DIGITAL
+14 ASSET MAY BE IN THE FORMS OF A DIGITAL ASSET AND BITCOIN.
+15 [B. THE STATE TREASURER MAY INVEST, REINVEST AND DIVEST ANY MONIES
+16 IN THE BITCOIN AND DIGITAL ASSETS RESERVE FUND IN DIGITAL ASSETS OR
+17 EXCHANGE TRADED FUNDS THAT INCLUDE DIGITAL ASSETS, AND MONIES EARNED SHALL
+18 BE CREDITED TO THE FUND. ANY DIGITAL ASSETS OR EXCHANGE TRADED FUNDS ARE
+19 THE PROPERTY OF THIS STATE. THE STATE TREASURER MAY CONTRACT WITH A
+20 QUALIFIED CUSTODIAN TO HOLD DIGITAL ASSETS.]
+21 [B.] [C.] FOR THE PURPOSES OF THIS SECTION[:][, ]
+22 [1.] "DIGITAL ASSET" MEANS ANY OF THE FOLLOWING THAT CONFERS
+23 ECONOMIC, PROPRIETARY OR ACCESS RIGHTS OR POWERS:
+24 [1.] [(a)] VIRTUAL CURRENCY.
+25 [2.] [(b)] CRYPTOCURRENCY.
+26 [3.] [(c)] ANY OTHER DIGITAL-ONLY ASSET.
+27 [2. "QUALIFIED CUSTODIAN" MEANS ANY OF THE FOLLOWING ENTITIES THAT
+28 ARE LICENSED IN THIS STATE TO SELL DIGITAL ASSETS AND OFFER CUSTODY
+29 SERVICES TO CUSTOMERS:
+30 (a) A COMPANY.
+31 (b) A FEDERAL OR STATE CHARTERED BANK.
+32 (c) A TRUST COMPANY.
+33 (d) A SPECIAL PURPOSE DEPOSITORY INSTITUTION.]
+34 Enroll and engross to conform
+35 Amend title to conform
+J.D. MESNARD
+2324FloorMESNARD.docx
+04/22/2025
+09:33 AM
+C: SP
+- 8 -
