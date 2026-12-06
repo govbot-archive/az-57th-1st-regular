@@ -1,0 +1,36 @@
+Title: 
+Official Title: 
+Source: versions - HOUSE - Federalism, Military Affairs & Elections - Strike Everything
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+Fifty-seventh Legislature Federalism, Military Affairs & Elections
+First Regular Session S.B. 1289
+PROPOSED
+HOUSE OF REPRESENTATIVES AMENDMENTS TO S.B. 1289
+(Reference to Senate engrossed bill)
+1 Strike everything after the enacting clause and insert:
+2 "Section 1. Election worker communications platform; pilot program;
+3 appropriation; delayed repeal
+4 A. The secretary of state, in cooperation and consultation with
+5 county recorders and election officers, shall establish an election worker
+6 communications platform that is suitable for mobile application and use by
+7 election administrators and election workers, including poll workers,
+8 drivers, warehouse and supply workers, voter registration workers and
+9 central count center workers.
+10 B. The election worker communications platform shall be deployed in
+11 a pilot program in one or more counties or other jurisdictions or portions
+12 of counties or jurisdictions. The secretary of state may offer use of the
+13 platform to counties at reduced or no cost.
+14 C. The sum of $200,000 is appropriated from the state general fund
+15 in fiscal year 2025-2026 to the secretary of state for the purposes of this
+16 act.
+17 D. This section is repealed from and after December 31, 2026."
+18 Amend title to conform
+BRIAN GARCIA
+1289GARCIA SE.docx
+03/10/2025
+12:30 PM
+C: MR

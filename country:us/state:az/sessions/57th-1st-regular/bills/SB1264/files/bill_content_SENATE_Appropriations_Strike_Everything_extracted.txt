@@ -1,0 +1,27 @@
+Title: 
+Official Title: 
+Source: versions - SENATE - Appropriations - Strike Everything
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+Fifty-seventh Legislature Appropriations
+First Regular Session S.B. 1264
+COMMITTEE ON APPROPRIATIONS
+SENATE AMENDMENTS TO S.B. 1264
+(Reference to printed bill)
+1 Strike everything after the enacting clause and insert:
+2 "Section 1. Appropriation; university of Arizona; regional
+3 medical center; Yuma; intent
+4 A. The sum of $7,000,000 is appropriated from the state general fund
+5 in fiscal year 2025-2026 to the university of Arizona to construct a
+6 regional medical center in the city of Yuma.
+7 B. The legislature intends that the appropriation made in subsection
+8 A of this section be considered ongoing funding for the maintenance and
+9 operation of the regional medical center in future years."
+10 Amend title to conform
+1264APPROP.docx
+02/13/2025
+11:27 AM
+C: MEB

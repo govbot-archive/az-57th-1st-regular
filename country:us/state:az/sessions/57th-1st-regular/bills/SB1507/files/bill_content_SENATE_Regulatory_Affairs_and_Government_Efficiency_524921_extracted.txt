@@ -1,0 +1,437 @@
+Title: 
+Official Title: 
+Source: versions - SENATE - Regulatory Affairs and Government Efficiency (524921)
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+Fifty-seventh Legislature Regulatory Affairs and Government Efficiency
+First Regular Session S.B. 1507
+PROPOSED
+SENATE AMENDMENTS TO S.B. 1507
+(Reference to printed bill)
+Amendment instruction key:
+[GREEN UNDERLINING IN BRACKETS] indicates text added to statute or
+previously enacted session law.
+[Green underlining in brackets] indicates text added to new session law
+or text restoring existing law.
+[GREEN STRIKEOUT IN BRACKETS] indicates new text removed from statute
+or previously enacted session law.
+[Green strikeout in brackets] indicates text removed from existing statute,
+previously enacted session law or new session law.
+<<Green carets>> indicate a section added to the bill.
+<<Green strikeout in carets>> indicates a section removed from the bill.
+1 The bill as proposed to be amended is reprinted as follows:
+2 Section 1. Title 41, chapter [7] [8], article [10.1] [5], Arizona
+3 Revised Statutes, is amended by adding section [41-1279.08] [41-1384], to
+4 read:
+5 [41-1279.08] [41-1384]. Office of the independent corrections
+6 ombudsman; powers and duties; confidential
+7 communications; authority to investigate
+8 complaints; reporting requirements; definitions
+9 A. THE OFFICE OF THE INDEPENDENT CORRECTIONS OMBUDSMAN IS
+10 ESTABLISHED WITHIN THE OFFICE OF THE [AUDITOR GENERAL] [OMBUDSMAN-CITIZENS
+11 AIDE]. THE GOVERNOR SHALL APPOINT A QUALIFIED PERSON PURSUANT TO SECTION
+12 38-211 OF SOUND JUDGMENT, OBJECTIVITY AND INTEGRITY WHO HAS EXPERIENCE IN
+13 CORRECTIONS-RELATED LAW AND POLICY TO SERVE AS THE DIRECTOR OF THE OFFICE
+14 OF THE INDEPENDENT CORRECTIONS OMBUDSMAN. THE DIRECTOR SHALL SERVE FOR A
+15 TERM OF FIVE YEARS. THE LEGISLATURE, BY CONCURRENT RESOLUTION RECEIVING A
+16 MAJORITY OF THE MEMBERS OF EACH HOUSE, OR THE GOVERNOR MAY REMOVE THE
+17 DIRECTOR ONLY FOR NEGLECT OF DUTY, MISCONDUCT OR THE INABILITY TO PERFORM
+18 DUTIES. ANY VACANCY MUST BE FILLED BY SIMILAR APPOINTMENT PURSUANT TO
+19 THIS SUBSECTION FOR THE REMAINDER OF THE UNEXPIRED TERM.
+20 B. A PERSON IS NOT ELIGIBLE FOR APPOINTMENT TO THE OFFICE PURSUANT
+21 TO SUBSECTION A OF THIS SECTION IF THE PERSON OR THE PERSON'S SPOUSE MEETS
+22 ANY OF THE FOLLOWING [CRITERIA]:
+23 1. IS OR HAS BEEN EMPLOYED BY OR PARTICIPATES IN THE MANAGEMENT OF
+24 A BUSINESS OR OTHER ORGANIZATION THAT RECEIVED MONIES FROM THE DEPARTMENT
+25 WITHIN THE PREVIOUS TEN YEARS.
+26 2. OWNS OR CONTROLS, DIRECTLY OR INDIRECTLY, ANY INTEREST IN A
+27 BUSINESS OR OTHER ORGANIZATION THAT RECEIVED MONIES FROM THE DEPARTMENT
+28 WITHIN THE PREVIOUS FIVE YEARS.
+
+Senate Amendments to S.B. 1507
+1 3. USES OR RECEIVES ANY AMOUNT OF TANGIBLE GOODS, SERVICES OR
+2 MONIES FROM THE DEPARTMENT.
+3 4. IS REQUIRED TO REGISTER AS A LOBBYIST ON BEHALF OF A PROFESSION
+4 RELATED TO THE OPERATION OF THE DEPARTMENT.
+5 C. THE OFFICE SHALL:
+6 1. MONITOR THE CONDITIONS OF CONFINEMENT AND ASSESS THE
+7 DEPARTMENT'S COMPLIANCE WITH ANY APPLICABLE FEDERAL AND STATE RULES,
+8 POLICIES AND BEST PRACTICES THAT RELATE TO INMATE HEALTH, SAFETY, WELFARE
+9 AND REHABILITATION.
+10 2. PROVIDE INFORMATION, AS APPROPRIATE, TO INMATES, INMATES' FAMILY
+11 MEMBERS, INMATE REPRESENTATIVES, DEPARTMENT EMPLOYEES AND CONTRACTORS AND
+12 OTHER PERSONS REGARDING THE RIGHTS OF INMATES.
+13 3. PROMOTE PUBLIC AWARENESS AND UNDERSTANDING OF THE RIGHTS AND
+14 RESPONSIBILITIES OF INMATES.
+15 4. CREATE A SECURE TELEPHONE HOTLINE THAT IS AVAILABLE TO ALL
+16 DEPARTMENT EMPLOYEES, CONTRACTORS AND INMATES TO FILE COMPLAINTS AND MAKE
+17 INQUIRIES REGARDING ISSUES ON THEIR BEHALF.
+18 5. CREATE SECURE ONLINE FORMS FOR ALL DEPARTMENT EMPLOYEES, INMATES
+19 AND INMATES' FAMILY MEMBERS TO SUBMIT COMPLAINTS ELECTRONICALLY ON THE
+20 OFFICE'S WEBSITE.
+21 6. ESTABLISH PRIORITIES FOR THE USE OF THE OFFICE'S LIMITED
+22 RESOURCES.
+23 7. MONITOR AND PARTICIPATE IN ANY LEGISLATIVE AND POLICY
+24 DEVELOPMENTS AFFECTING CORRECTIONAL FACILITIES IN THIS STATE.
+25 8. ESTABLISH A STATEWIDE UNIFORM REPORTING SYSTEM TO COLLECT AND
+26 ANALYZE DATA RELATED TO COMPLAINTS RECEIVED BY THE DEPARTMENT.
+27 9. INSPECT EACH CORRECTIONAL FACILITY AT LEAST ONCE EVERY TWO
+28 YEARS.
+29 10. ADOPT ANY RULES NECESSARY TO IMPLEMENT THIS SECTION.
+30 11. ESTABLISH PROCEDURES TO GATHER STAKEHOLDER INPUT INTO THE
+31 OFFICE'S ACTIVITIES AND PRIORITIES, INCLUDING SCHEDULING QUARTERLY
+32 STAKEHOLDER MEETINGS.
+33 12. ON OR BEFORE DECEMBER 31 OF EACH YEAR, SUBMIT A REPORT TO THE
+34 PRESIDENT OF THE SENATE, THE SPEAKER OF THE HOUSE OF REPRESENTATIVES, THE
+35 MINORITY LEADER OF THE SENATE, THE MINORITY LEADER OF THE HOUSE OF
+36 REPRESENTATIVES, THE CHAIRPERSON OF THE SENATE JUDICIARY AND ELECTIONS
+37 COMMITTEE, OR ITS SUCCESSOR COMMITTEE, AND THE CHAIRPERSON OF THE HOUSE OF
+38 REPRESENTATIVES JUDICIARY COMMITTEE, OR ITS SUCCESSOR COMMITTEE, THAT
+39 INCLUDES ALL OF THE FOLLOWING:
+40 (a) THE BUDGET AND EXPENDITURES OF THE OFFICE.
+41 (b) THE NUMBER OF COMPLAINTS RECEIVED AND RESOLVED BY THE OFFICE.
+42 (c) A DESCRIPTION OF SIGNIFICANT SYSTEMIC OR INDIVIDUAL
+43 INVESTIGATIONS OR OUTCOMES ACHIEVED BY THE OFFICE DURING THE PREVIOUS
+44 YEAR.
+45 (d) THE NUMBER OF INMATE DEATHS WHILE THE INMATE WAS IN CUSTODY,
+46 INCLUDING SUICIDES AND THE NUMBER OF SUICIDE ATTEMPTS WHILE THE INMATE WAS
+47 IN CUSTODY.
+-2-
+
+Senate Amendments to S.B. 1507
+1 (e) ANY OUTSTANDING OR UNRESOLVED CONCERNS OR RECOMMENDATIONS OF THE
+2 OFFICE.
+3 (f) ALL OF THE FOLLOWING INFORMATION FROM THE DEPARTMENT:
+4 (i) THE NUMBER OF PHYSICAL AND SEXUAL ASSAULTS IN CUSTODY.
+5 (ii) THE NUMBER OF INMATES WHO WERE PLACED IN ADMINISTRATIVE
+6 SEGREGATION OR SOLITARY CONFINEMENT AND THE DURATION OF STAY IN
+7 SEGREGATION OR SOLITARY CONFINEMENT.
+8 (iii) THE NUMBER OF FACILITY LOCKDOWNS THAT LASTED LONGER THAN
+9 TWENTY-FOUR HOURS.
+10 (iv) THE NUMBER OF STAFF, THE TENURE OF EACH STAFF MEMBER, THE STAFF
+11 TURNOVER RATE, STAFF VACANCIES AND STAFF COMPENSATION AT EACH FACILITY.
+12 (v) THE NUMBER OF INMATES AT EACH FACILITY.
+13 (vi) THE INMATE-TO-STAFF RATIO AT EACH FACILITY.
+14 (vii) THE NUMBER OF IN-PERSON VISITS THAT WERE MADE FOR EACH INMATE
+15 AT EACH FACILITY.
+16 (viii) THE NUMBER OF IN-PERSON VISITS THAT WERE DENIED FOR EACH
+17 INMATE AT EACH FACILITY.
+18 (ix) THE NUMBER OF INMATE COMPLAINTS OR GRIEVANCES THAT WERE
+19 SUBMITTED TO THE DEPARTMENT, THE DEPARTMENT'S RESOLUTION OF THE COMPLAINT
+20 OR GRIEVANCE PURSUANT TO THE ADMINISTRATIVE REMEDIES PROCESS AND THE
+21 AMOUNT OF TIME IT TOOK THE DEPARTMENT TO RESOLVE EACH COMPLAINT OR
+22 GRIEVANCE.
+23 [(g) THE DEPARTMENT'S COMPLIANCE WITH ALL OF THE FOLLOWING:
+24 (i) THE TRANSITION PROGRAM ESTABLISHED PURSUANT TO SECTION 31-281.
+25 (ii) THE RELEASE AND REPORTING PROVISIONS PRESCRIBED IN SECTION
+26 31-285.
+27 (iii) THE REQUIREMENT AS PRESCRIBED IN SECTION 41-1602 TO PROVIDE
+28 REHABILITATION, AND THE NUMBER OF INMATES WHO ENROLL, PARTICIPATE IN AND
+29 COMPLETE THE DEPARTMENT'S REHABILITATIVE SELF-IMPROVEMENT AND TREATMENT
+30 PROGRAMS BY INSTITUTION AND A DESCRIPTION OF EACH PROGRAM.
+31 (iv) THE EARNED RELEASE CREDIT PROGRAM PURSUANT TO SECTIONS
+32 41-1604.06, 41-1604.07 AND 41-1604.10.
+33 (v) THE REPORTING REQUIREMENT PURSUANT TO SECTION 41-1604.14.
+34 (vi) THE DEPARTMENT'S OWN POLICIES REGARDING INDUSTRY-RECOMMENDED
+35 REPORTING GUIDELINES.]
+36 D. THE OFFICE MAY INITIATE AND ATTEMPT TO RESOLVE AN INVESTIGATION
+37 ON ITS OWN INITIATIVE OR AFTER RECEIVING A COMPLAINT FROM AN INMATE,
+38 INMATES' FAMILY MEMBER, INMATE REPRESENTATIVE, DEPARTMENT EMPLOYEE OR
+39 CONTRACTOR OR ANY OTHER PERSON REGARDING ANY OF THE FOLLOWING THAT MAY
+40 ADVERSELY AFFECT INMATE HEALTH, SAFETY, WELFARE AND RIGHTS:
+41 1. ABUSE OR NEGLECT.
+42 2. CONDITIONS OF CONFINEMENT.
+43 3. DEPARTMENT DECISIONS OR ADMINISTRATIVE ACTIONS.
+44 4. DEPARTMENT INACTIONS OR OMISSIONS.
+45 5. DEPARTMENT POLICIES, RULES OR PROCEDURES.
+46 6. ALLEGED VIOLATIONS OF LAW BY DEPARTMENT STAFF.
+-3-
+
+Senate Amendments to S.B. 1507
+1 E. THE OFFICE MAY DECLINE TO INVESTIGATE ANY COMPLAINT. IF THE
+2 OFFICE DOES NOT INVESTIGATE A COMPLAINT, THE OFFICE SHALL NOTIFY THE
+3 COMPLAINANT IN WRITING OF THE DECISION NOT TO INVESTIGATE AND THE REASONS
+4 FOR THE DECISION.
+5 F. THE OFFICE MAY NOT INVESTIGATE EITHER OF THE FOLLOWING
+6 COMPLAINTS:
+7 1. A COMPLAINT THAT RELATES TO AN INMATE'S UNDERLYING CRIMINAL
+8 CONVICTION.
+9 2. A COMPLAINT FROM A DEPARTMENT EMPLOYEE OR CONTRACTOR THAT
+10 RELATES TO THE EMPLOYEE'S OR CONTRACTOR'S EMPLOYMENT RELATIONSHIP WITH THE
+11 DEPARTMENT UNLESS THE COMPLAINT RELATES TO INMATE HEALTH, SAFETY, WELFARE
+12 OR REHABILITATION.
+13 G. THE OFFICE MAY REFER THE COMPLAINANT AND OTHERS TO APPROPRIATE
+14 RESOURCES OR STATE, TRIBAL OR FEDERAL AGENCIES.
+15 H. THE OFFICE MAY NOT LEVY ANY FEES FOR THE SUBMISSION OR
+16 INVESTIGATION OF COMPLAINTS.
+17 I. THE OFFICE SHALL REMAIN NEUTRAL AND IMPARTIAL AND MAY NOT ACT AS
+18 AN ADVOCATE FOR THE COMPLAINANT OR THE DEPARTMENT.
+19 J. AFTER INVESTIGATING A COMPLAINT, THE OFFICE SHALL RENDER A
+20 PUBLIC DECISION ON THE MERITS OF EACH COMPLAINT, EXCEPT THAT THE DOCUMENTS
+21 SUPPORTING THE DECISION ARE SUBJECT TO THE CONFIDENTIALITY PROVISIONS OF
+22 SUBSECTIONS N AND O OF THIS SECTION. THE OFFICE SHALL INFORM THE INMATE
+23 AND THE DEPARTMENT OF THE DECISION. THE OFFICE SHALL STATE THE OFFICE'S
+24 RECOMMENDATIONS AND REASONING IF, IN THE OFFICE'S OPINION, THE DEPARTMENT
+25 OR ANY DEPARTMENT EMPLOYEE OR CONTRACTOR SHOULD DO ANY OF THE FOLLOWING:
+26 1. CONSIDER THE MATTER FURTHER.
+27 2. MODIFY OR CANCEL ANY ACTION.
+28 3. ALTER A RULE, PRACTICE OR RULING.
+29 4. EXPLAIN IN DETAIL THE ADMINISTRATIVE ACTION IN QUESTION.
+30 5. RECTIFY AN OMISSION.
+31 K. ON THE REQUEST OF THE OFFICE, THE DEPARTMENT, WITHIN THE TIME
+32 SPECIFIED, SHALL INFORM THE OFFICE IN WRITING ABOUT ANY ACTION TAKEN ON
+33 THE RECOMMENDATIONS OR THE REASONS FOR NOT COMPLYING WITH THE
+34 RECOMMENDATIONS.
+35 L. IF THE OFFICE BELIEVES, BASED ON THE INVESTIGATION, THAT THERE
+36 HAS BEEN OR CONTINUES TO BE A SIGNIFICANT INMATE HEALTH, SAFETY, WELFARE
+37 OR REHABILITATION ISSUE, THE OFFICE SHALL REPORT THE FINDING TO THE
+38 GOVERNOR, THE ATTORNEY GENERAL, THE PRESIDENT OF THE SENATE, THE SPEAKER
+39 OF THE HOUSE OF REPRESENTATIVES AND THE DIRECTOR OF THE DEPARTMENT AND
+40 SHALL PROVIDE A COPY OF THIS REPORT TO THE SECRETARY OF STATE.
+41 M. BEFORE ANNOUNCING A CONCLUSION OR RECOMMENDATION THAT EXPRESSLY
+42 OR IMPLICITLY CRITICIZES A PERSON OR THE DEPARTMENT, THE OFFICE SHALL
+43 CONSULT WITH THAT PERSON OR THE DEPARTMENT. THE OFFICE MAY REQUEST TO BE
+44 NOTIFIED BY THE DEPARTMENT, WITHIN A SPECIFIED TIME, OF ANY ACTION TAKEN
+45 ON ANY RECOMMENDATION PRESENTED.
+46 N. ALL CORRESPONDENCE AND COMMUNICATION BETWEEN THE OFFICE AND THE
+47 DEPARTMENT ARE CONFIDENTIAL AND PRIVILEGED.
+-4-
+
+Senate Amendments to S.B. 1507
+1 O. THE OFFICE SHALL ESTABLISH CONFIDENTIALITY RULES AND PROCEDURES
+2 FOR ALL INFORMATION MAINTAINED BY THE OFFICE TO ENSURE THAT THE IDENTITY
+3 OF A COMPLAINANT REMAINS CONFIDENTIAL BEFORE, DURING AND AFTER AN
+4 INVESTIGATION TO THE GREATEST EXTENT PRACTICABLE. THE OFFICE MAY DISCLOSE
+5 A COMPLAINANT'S IDENTIFYING INFORMATION FOR THE SOLE PURPOSE OF CARRYING
+6 OUT AN INVESTIGATION.
+7 P. TO THE EXTENT THE OFFICE BELIEVES IS REASONABLY NECESSARY, THE
+8 OFFICE:
+9 1. SHALL REVEAL INFORMATION OBTAINED IN THE COURSE OF AN
+10 INVESTIGATION TO PREVENT REASONABLY CERTAIN DEATH OR SUBSTANTIAL BODILY
+11 HARM.
+12 2. MAY REVEAL INFORMATION OBTAINED IN THE COURSE OF AN
+13 INVESTIGATION TO PREVENT THE COMMISSION OF A CRIME.
+14 Q. IF THE OFFICE BELIEVES IT IS NECESSARY TO REVEAL INFORMATION
+15 PURSUANT TO SUBSECTION P OF THIS SECTION, THE OFFICE SHALL PROVIDE A COPY
+16 OF THE INTENDED DISCLOSURE TO THE DEPARTMENT FOR REVIEW BEFORE RELEASING
+17 THE INFORMATION TO ANY OTHER PERSON OR ENTITY. IF THE OFFICE RECEIVES
+18 PERSONALLY IDENTIFYING INFORMATION ABOUT A PERSON DURING THE COURSE OF AN
+19 INVESTIGATION THAT THE OFFICE DETERMINES IS UNRELATED OR UNNECESSARY TO
+20 THE INVESTIGATION, THE OFFICE MAY NOT FURTHER DISCLOSE SUCH INFORMATION.
+21 R. THE OFFICE SHALL HAVE ACCESS IN THE SAME MANNER AS THE DIRECTOR
+22 OF THE DEPARTMENT, IN PERSON AND WITH OR WITHOUT PRIOR NOTICE, TO ALL
+23 FACILITIES, INCLUDING ALL AREAS THAT ARE USED BY OR ARE OTHERWISE
+24 ACCESSIBLE TO INMATES, DEPARTMENT STAFF AND CONTRACTORS, TO PROGRAMS FOR
+25 INMATES AT REASONABLE TIMES, INCLUDING ACCESS DURING NORMAL WORKING HOURS
+26 AND VISITING HOURS AND TO ANY INMATE, DEPARTMENT EMPLOYEE OR CONTRACTOR OR
+27 OTHER PERSON TO CONDUCT INTERVIEWS FOR THE PURPOSE OF:
+28 1. PROVIDING INFORMATION ABOUT INDIVIDUAL RIGHTS AND THE SERVICES
+29 AVAILABLE FROM THE OFFICE, INCLUDING THE NAME, ADDRESS AND TELEPHONE
+30 NUMBER OF THE OFFICE FACILITIES OR STAFF.
+31 2. CONDUCTING OFFICIAL INSPECTIONS.
+32 S. THE OFFICE MAY ACCESS, INSPECT AND COPY ALL RELEVANT
+33 INFORMATION, RECORDS OR DOCUMENTS THAT ARE IN THE POSSESSION OR CONTROL OF
+34 THE DEPARTMENT AND THAT THE OFFICE CONSIDERS NECESSARY TO INVESTIGATE A
+35 COMPLAINT. THE DEPARTMENT SHALL ASSIST THE OFFICE IN OBTAINING THE
+36 NECESSARY RELEASES FOR THOSE DOCUMENTS THAT ARE SPECIFICALLY RESTRICTED OR
+37 PRIVILEGED FOR USE BY THE OFFICE.
+38 T. FOLLOWING NOTIFICATION FROM THE OFFICE WITH A WRITTEN DEMAND FOR
+39 ACCESS TO DEPARTMENT RECORDS, THE DESIGNATED DEPARTMENT STAFF SHALL
+40 PROVIDE THE OFFICE WITH ACCESS TO THE REQUESTED DOCUMENTATION NOT LATER
+41 THAN TWENTY BUSINESS DAYS AFTER THE OFFICE'S WRITTEN REQUEST FOR THE
+42 RECORDS. IF THE REQUESTED RECORDS PERTAIN TO AN INMATE DEATH, THREATS OF
+43 BODILY HARM, INCLUDING SEXUAL OR PHYSICAL ASSAULTS, OR THE DENIAL OF
+44 NECESSARY MEDICAL TREATMENT, THE DEPARTMENT SHALL PROVIDE THE RECORDS
+45 WITHIN FIVE DAYS, UNLESS THE OFFICE CONSENTS TO AN EXTENSION OF THAT TIME
+46 FRAME.
+-5-
+
+Senate Amendments to S.B. 1507
+1 U. THE OFFICE SHALL WORK WITH THE DEPARTMENT TO MINIMIZE DISRUPTION
+2 TO THE OPERATIONS OF THE DEPARTMENT DUE TO OFFICE ACTIVITIES AND SHALL
+3 COMPLY WITH THE DEPARTMENT'S REASONABLE SECURITY CLEARANCE PROCESSES, IF
+4 THESE PROCESSES DO NOT IMPEDE THE ACTIVITIES ALLOWED BY THIS SECTION.
+5 V. THE OFFICE MAY ISSUE SUBPOENAS TO THE DEPARTMENT FOR RECORDS,
+6 DOCUMENTS OR DATA IN THE DEPARTMENT'S POSSESSION AND FOR DEPARTMENT STAFF,
+7 CONTRACTORS OR REPRESENTATIVES. A SUBPOENA THAT IS SERVED, ON APPLICATION
+8 TO THE COURT, MAY BE ENFORCED IN THE SAME MANNER PROVIDED BY LAW FOR THE
+9 SERVICE AND ENFORCEMENT OF A SUBPOENA IN A CIVIL ACTION. IF THE
+10 DEPARTMENT FAILS TO COMPLY WITH A SUBPOENA, THE OFFICE MAY PURSUE
+11 ENFORCEMENT OF THE SUBPOENA IN A COURT OR REFER THE SUBPOENA TO THE
+12 SPEAKER OF THE HOUSE OF REPRESENTATIVES, THE PRESIDENT OF SENATE OR THE
+13 CHAIRPERSON OF ANY COMMITTEE OF THE LEGISLATURE FOR ENFORCEMENT IN THE
+14 SAME MANNER AND SUBJECT TO THE SAME PENALTIES PRESCRIBED IN ARTICLE 4 OF
+15 THIS CHAPTER.
+16 W. THE OFFICE'S ACTION OR LACK OF ACTION ON A COMPLAINT MADE
+17 PURSUANT TO THIS SECTION IS NOT DEEMED AN ADMINISTRATIVE PROCEDURE
+18 REQUIRED FOR EXHAUSTION OF REMEDIES BEFORE BRINGING AN ACTION PURSUANT TO
+19 42 UNITED STATES CODE SECTION 1997e OR FILING A NOTICE OF CLAIM PURSUANT
+20 TO SECTION 12-821.01.
+21 [X. THE OFFICE SHALL BE INDEPENDENT OF ANY SUPERVISION OR CONTROL
+22 BY THE OFFICE OF THE OMBUDSMAN-CITIZENS AIDE OR BY ANY BOARD OR OFFICER OF
+23 THE OFFICE OF THE OMBUDSMAN-CITIZENS AIDE.]
+24 [X.] [Y.] FOR THE PURPOSES OF THIS SECTION:
+25 1. "DEPARTMENT" MEANS THE STATE DEPARTMENT OF CORRECTIONS.
+26 2. "OFFICE" MEANS THE OFFICE OF THE INDEPENDENT CORRECTIONS
+27 OMBUDSMAN.
+28 Sec. 2. Section 41-1604, Arizona Revised Statutes, is amended to
+29 read:
+30 41-1604. Duties and powers of director
+31 A. The director shall:
+32 1. Be responsible for the overall operations and policies of the
+33 department.
+34 2. Maintain and administer all institutions and programs within the
+35 department, including prisons, reception and diagnostic centers,
+36 conservation camps, community correctional centers and such other
+37 facilities and programs as may be required and established for the
+38 custody, control, correction, treatment and rehabilitation of all adult
+39 offenders who are committed to the department.
+40 3. Be responsible for the administration and execution of all
+41 community supervision services, including those for adult offenders who
+42 are released in accordance with law.
+43 4. Develop a program to provide uniform statewide community
+44 supervision field services in this state and employ parole or community
+45 supervision officers based on qualifications prescribed by the director,
+46 including physical, psychological and educational qualifications and
+47 practical experience.
+-6-
+
+Senate Amendments to S.B. 1507
+1 5. Be responsible for the development of policies and programs that
+2 shall be recommended to the governor and the legislature for the purpose
+3 of improving the various adult correctional programs of this state.
+4 6. Develop and establish a uniform statewide method of reporting
+5 statistics as related to this chapter.
+6 7. Subject to chapter 4, article 4 of this title, employ deputy
+7 directors and other key personnel based on qualifications prescribed by
+8 the director that require education and practical experience.
+9 8. Adopt rules pursuant to chapter 6 of this title for the
+10 development of incentives to encourage good behavior and the faithful
+11 performance of work by prisoners.
+12 9. Adopt rules pursuant to chapter 6 of this title to limit inmate
+13 access to the internet through the use of a computer, computer system,
+14 network, computer service provider or remote computing service.
+15 10. Cooperate with the Arizona-Mexico commission in the governor's
+16 office and with researchers at universities in this state to collect data
+17 and conduct projects in the United States and Mexico on issues that are
+18 within the scope of the department's duties and that relate to quality of
+19 life, trade and economic development in this state in a manner that will
+20 help the Arizona-Mexico commission to assess and enhance the economic
+21 competitiveness of this state and of the Arizona-Mexico region.
+22 11. On or before December 31 of each year, submit a report to the
+23 president of the senate, the speaker of the house of representatives, the
+24 minority leader of the senate, the minority leader of the house of
+25 representatives, the chairperson of the senate judiciary committee, or its
+26 successor committee, and the chairperson of the house of representatives
+27 judiciary committee, or its successor committee, that includes all of the
+28 following:
+29 (a) The number of inmate deaths while the inmate was in custody,
+30 including suicides, and the number of suicide attempts while the inmate
+31 was in custody.
+32 (b) The number of physical and sexual assaults in custody.
+33 (c) The number of inmates who were placed in administrative
+34 segregation or solitary confinement and the duration of stay in
+35 segregation or confinement.
+36 (d) The number of facility lockdowns that lasted longer than
+37 twenty-four hours.
+38 (e) The number of staff, the tenure of each staff member, the staff
+39 turnover rate, staff vacancies and staff compensation at each facility.
+40 (f) The number of inmates at each facility.
+41 (g) The inmate-to-staff ratio at each facility.
+42 (h) The number of in-person visits that were made for each inmate at
+43 each facility.
+44 (i) The number of in-person visits that were denied for each inmate
+45 at each facility.
+46 (j) The number of inmate complaints or grievances that were
+47 submitted to the department, the department's resolution of the complaint
+-7-
+
+Senate Amendments to S.B. 1507
+1 or grievance pursuant to the administrative remedies process and the
+2 amount of time it took the department to resolve each complaint or
+3 grievance.
+4 B. The director may:
+5 1. Adopt rules to implement the purposes of the department and the
+6 duties and powers of the director.
+7 2. Take any administrative action to improve the efficiency of the
+8 department, including the following:
+9 (a) Create new divisions or units or consolidate divisions or
+10 units.
+11 (b) Subject to chapter 4, article 4 of this title, transfer
+12 employees between the various divisions and units of the department.
+13 (c) Shift duties between divisions or units.
+14 (d) Delegate to appropriate personnel the administrative functions,
+15 powers or duties that the director believes can be competently,
+16 efficiently and properly performed. The director shall not delegate the
+17 responsibilities in subsection A, paragraphs 1 and 5 of this section.
+18 (e) Transfer adult inmates between adult institutions or adult
+19 facilities.
+20 (f) Authorize work crews to perform acceptable tasks in any part of
+21 this state.
+22 (g) Accept unconvicted persons pursuant to a court order for the
+23 purposes of examination and treatment regarding competency to understand
+24 any stage of a criminal proceeding after indictment or information or
+25 their ability to assist in their own defense.
+26 (h) Accept convicted yet unsentenced persons pursuant to a court
+27 order for the purposes of conducting a mental health examination or a
+28 diagnostic evaluation.
+29 (i) Subject to chapter 4, article 4 and, as applicable, article 5
+30 of this title, appoint certain employees of the department to peace
+31 officer status for the purposes of guarding, transporting or pursuing
+32 persons who are under the jurisdiction of the department and appoint
+33 certain employees of the department to peace officer status for the
+34 purposes of investigating or arresting persons who commit or attempt to
+35 commit offenses directly relating to the operations of the department.
+36 Peace officers of the department shall not preempt the authority and
+37 jurisdiction of established agencies of this state and political
+38 subdivisions of this state. Such officers shall notify agencies of this
+39 state and political subdivisions of this state before conducting an
+40 investigation within the jurisdiction of the agency and before making an
+41 arrest within the jurisdiction of the agency and shall ask, except in an
+42 emergency, if the agency wishes to participate, perform the investigation
+43 or arrest the person to be arrested before proceeding. Personnel who are
+44 appointed as peace officers by the director shall have the minimum
+45 qualifications established for peace officers pursuant to section
+46 41-1822. Personnel who are appointed by the director pursuant to this
+47 subdivision are not eligible to participate in the public safety personnel
+-8-
+
+Senate Amendments to S.B. 1507
+1 retirement system except as otherwise provided in title 38, chapter 5,
+2 article 4.
+3 (j) Operate travel reduction programs that are subsidized by the
+4 department for employees who commute between work and home by vanpools,
+5 carpools and buses or in vehicles that are purchased or leased by the
+6 department.
+7 3. Establish by rule a onetime fee for conducting background checks
+8 on any person who enters a department facility to visit a prisoner. A fee
+9 shall not be charged for a person who is under eighteen years of age. The
+10 director may adopt rules that waive all or part of the fee. The director
+11 shall deposit, pursuant to sections 35-146 and 35-147, any monies
+12 collected pursuant to this paragraph in the department of corrections
+13 building renewal fund established by section 41-797.
+14 <<Sec. 3. Repeal
+15 [Section 41-1610.02, Arizona Revised Statutes, is repealed.]
+16 Sec. 4. Appropriation; office of the independent corrections
+17 ombudsman; intent; exemption
+18 [A. The sum of $1,500,000 is appropriated from the state general
+19 fund in fiscal year 2025-2026 to the office of the independent corrections
+20 ombudsman established by section 41-1384, Arizona Revised Statutes, as
+21 added by this act.
+22 B. The legislature intends that the appropriation made in
+23 subsection A of this section be considered ongoing funding in future
+24 years.
+25 C. The appropriation made in subsection A of this section is exempt
+26 from the provisions of section 35-190, Arizona Revised Statutes, relating
+27 to lapsing of appropriations.]>>
+28 Enroll and engross to conform
+29 Amend title to conform
+SHAWNNA BOLICK
+1507BOLICK.docx
+02/18/2025
+3:32 PM
+C: AH
+-9-

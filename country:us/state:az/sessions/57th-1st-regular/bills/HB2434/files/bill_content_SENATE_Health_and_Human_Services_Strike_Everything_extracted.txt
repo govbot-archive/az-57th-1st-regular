@@ -1,0 +1,126 @@
+Title: 
+Official Title: 
+Source: versions - SENATE - Health and Human Services - Strike Everything
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+Fifty-seventh Legislature Health and Human Services
+First Regular Session H.B. 2434
+COMMITTEE ON HEALTH AND HUMAN SERVICES
+SENATE AMENDMENTS TO H.B. 2434
+(Reference to House engrossed bill)
+1 Strike everything after the enacting clause and insert:
+2 "Section 1. Department of administration; grant program;
+3 technology solution; hospital interoperability;
+4 reports; delayed repeal; definitions
+5 A. Notwithstanding section 41-703.01, Arizona Revised Statutes, for
+6 fiscal years 2025-2026, 2026-2027 and 2027-2028, the department of
+7 administration shall administer a competitive grant program that provides a
+8 single company that licenses an interoperability software technology
+9 solution to support acute care for rural hospitals, health care providers
+10 and trauma centers with resources to further treatment and care
+11 coordination with a focus on reducing public and private health care costs
+12 and unnecessary transportation costs. The grant recipient may not use a
+13 third-party vendor to comply with any of the grant program requirements.
+14 The department of administration shall award the grant under this program
+15 not later than December 1, 2025.
+16 B. The Arizona health care cost containment system shall work with
+17 the department of administration to supplement the grant monies by
+18 identifying and applying to receive federal matching monies.
+19 C. The grant program shall enable the implementation of a single
+20 licensed interoperability software technology solution that is shared by
+21 hospitals and health care providers to benefit patients before and after
+22 discharge from provider care and that is accessible to current and future
+23 providers via a mobile, native smartphone application.
+24 D. The software shall be made available to rural hospitals, health
+25 care providers and trauma centers that wish to participate by enabling a
+26 hospital's electronic medical records system to interface with
+27 interoperability technology and other electronic medical records systems
+28 and providers to promote mobile connectivity between hospital systems and
+29 facilitate increased communication between hospital staff and providers
+30 that use different or distinctive online and mobile platforms and
+31 information systems when treating acute patients. The department of
+32 administration shall award one grant for an interoperability software
+33 technology solution that, at a minimum:
+34 1. Complies with the health insurance portability and accountability
+35 act privacy standards (45 Code of Federal Regulations part 160 and part
+36 164, subpart E).
+37 2. Captures and forwards clinical data, including laboratory results
+38 and images, and provides synchronous patient clinical data to health care
+39 providers regardless of geographic location.
+40 3. Provides a synchronous data exchange that is not batched or
+41 delayed, at the point the clinical data is captured and available in the
+42 hospital's electronic record system.
+
+Senate Amendments to H.B. 2434
+1 4. Is capable of providing proactive alerts to health care providers
+2 on their smartphones or a smart device.
+3 5. Allows both synchronous and asynchronous communication via a
+4 native smartphone application.
+5 6. Is mobile and can be used on multiple electronic devices. The
+6 mobile technology must include, at a minimum, the industry standard
+7 built-in application for the two most popular operating systems and a
+8 built-in application available to all users.
+9 7. Has patient-centric communication and is tracked with date and
+10 time stamping.
+11 8. Is connected to the appropriate physician resources.
+12 9. Provides data to update cost reports to enhance emergency triage
+13 and to treat and transport patients.
+14 E. The grant recipient shall demonstrate both of the following:
+15 1. That its interoperability software technology solution meets all
+16 of the requirements of subsection D of this section at least thirty days
+17 before applying for the grant.
+18 2. Proof of veteran employment.
+19 F. For fiscal years 2025-2026, 2026-2027 and 2027-2028, the grant
+20 recipient shall provide to the department of administration a report that
+21 provides metrics and quantifies cost and time savings for using an
+22 interoperable software solution in health care that complies with the
+23 health insurance portability and accountability act privacy standards (45
+24 Code of Federal Regulations part 160 and part 164, subpart E). On or
+25 before June 30 of each fiscal year, the department of administration in
+26 coordination with the Arizona health care cost containment system shall
+27 provide to the president of the senate, the speaker of the house of
+28 representatives, the chairpersons of the health and human services
+29 committees of the senate and the house of representatives and the directors
+30 of the joint legislative budget committee and the governor's office of
+31 strategic planning and budgeting a report on the allocation of grant
+32 funding and a compiled analysis of the reports provided by the grant
+33 recipient.
+34 G. Monies appropriated for the purposes of this section do not
+35 affect the monies appropriated in fiscal year 2022-2023 for
+36 interoperability software technology solutions or any grant awarded to or
+37 contract with a grant recipient pursuant to section 41-703.01, Arizona
+38 Revised Statutes.
+39 H. This section is repealed from and after December 31, 2028.
+40 I. For the purposes of this section:
+41 1. "Mobile" means available to end users on a smart device via a
+42 native application and not an internet page or web portal.
+43 2. "Native" means an application that is specifically developed for
+44 the hardware and operating system that runs the application.
+45 3. "Rural" means a county with a population of less than nine
+46 hundred thousand persons.
+47 4. "Veteran employment" means a business organization that employs
+48 an individual or has a company officer who served and who was honorably
+-2-
+
+Senate Amendments to H.B. 2434
+1 discharged from or released under honorable conditions from service in the
+2 United States armed forces.
+3 Sec. 2. Appropriation; department of administration; health
+4 care interoperability; grant program; exemption;
+5 exception
+6 A. The sum of $6,000,000 is appropriated from the state general fund
+7 in fiscal year 2025-2026 to the department of administration for a health
+8 care interoperability grant program.
+9 B. The appropriation made in subsection A of this section is exempt
+10 from the provisions of section 35-190, Arizona Revised Statutes, relating
+11 to lapsing of appropriations, except that any unencumbered and unspent
+12 monies remaining on June 30, 2028, revert to the state general fund."
+13 Amend title to conform
+2434HHS.docx
+03/21/2025
+12:35 PM
+C: MH
+-3-

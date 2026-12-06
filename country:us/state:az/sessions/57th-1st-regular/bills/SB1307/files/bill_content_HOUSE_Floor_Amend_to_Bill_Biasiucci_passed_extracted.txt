@@ -1,0 +1,119 @@
+Title: 
+Official Title: 
+Source: versions - HOUSE - Floor Amend to Bill - Biasiucci - passed
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HOUSE FLOOR AMENDMENT EXPLANATION
+Bill Number: SB 1307
+Floor Amendment
+Biasiucci
+1. Changes the date, from July 1 to September 1, 2026, for when the Arizona
+Department of Transportation (ADOT) must begin its outlined duties on
+Advanced Air Mobility (AAM) requirements.
+2. Clarifies that ADOT must develop a statewide plan or update the statewide
+aviation plan (Plan) through consultation with political subdivisions of this
+state owning or controlling a public airport, rather than all airports.
+3. Clarifies the Plan must include public vertiports, rather than all vertiports.
+4. Removes the requirement for ADOT to provide to local and regional
+jurisdictions a guidebook and technical resources to support uniform
+planning and zoning requirements across this state related to powered lift
+aircraft, vertiports, electric aircrafts and AAM.
+5. Permits a political subdivision to establish the location of public and private
+vertiports, electric aircraft charging stations and the infrastructure needs of
+AAM, in compliance with applicable federal laws as outlined.
+6. Makes a conforming change.
+Amendment explanation prepared by Luca Moldovan
+Phone Number 63250
+lm
+4/16/2025
+
+Fifty-seventh Legislature Biasiucci
+First Regular Session S.B. 1307
+ADDITIONAL COW
+BIASIUCCI FLOOR AMENDMENT
+HOUSE OF REPRESENTATIVES AMENDMENTS TO S.B. 1307
+(Reference to Senate engrossed bill)
+Amendment instruction key:
+[GREEN UNDERLINING IN BRACKETS] indicates text added to statute or
+previously enacted session law.
+[Green underlining in brackets] indicates text added to new session law
+or text restoring existing law.
+[GREEN STRIKEOUT IN BRACKETS] indicates new text removed from statute
+or previously enacted session law.
+[Green strikeout in brackets] indicates text removed from existing statute,
+previously enacted session law or new session law.
+<<Green carets>> indicate a section added to the bill.
+<<Green strikeout in carets>> indicates a section removed from the bill.
+1 The bill as proposed to be amended is reprinted as follows:
+2 Section 1. Title 28, chapter 25, Arizona Revised Statutes, is
+3 amended by adding article 9, to read:
+4 ARTICLE 9. ADVANCED AIR MOBILITY INFRASTRUCTURE
+5 28-9001. Definitions
+6 IN THIS ARTICLE, UNLESS THE CONTEXT OTHERWISE REQUIRES:
+7 1. "ADVANCED AIR MOBILITY" MEANS AN AIR TRANSPORTATION SYSTEM THAT
+8 PRIMARILY USES AN ELECTRIC AIRCRAFT, INCLUDING eCTOL, eVTOL AND POWERED
+9 LIFT AIRCRAFTS, TO CARRY PASSENGERS OR CARGO IN AN URBAN OR A REGIONAL
+10 AREA.
+11 2. "eCTOL" MEANS AN ELECTRIC CONVENTIONAL TAKEOFF AND LANDING
+12 AIRCRAFT.
+13 3. "eVTOL" MEANS AN ELECTRIC VERTICAL TAKEOFF AND LANDING AIRCRAFT.
+14 4. "POWERED LIFT AIRCRAFT" MEANS A HEAVIER-THAN-AIR AIRCRAFT THAT
+15 IS CAPABLE OF VERTICAL TAKEOFF, VERTICAL LANDING AND LOW-SPEED FLIGHT AND
+16 THAT PRIMARILY USES ENGINE-DRIVEN LIFT DEVICES OR ENGINE THRUST FOR
+17 LIFTING THE AIRCRAFT DURING A TAKEOFF AND AT LEAST ONE NONROTATING AIRFOIL
+18 FOR LIFTING THE AIRCRAFT DURING HORIZONTAL FLIGHT.
+19 5. "VERTIPORT" MEANS AN AREA OF LAND OR WATER OR A STRUCTURE THAT
+20 IS PRIMARILY USED FOR THE TAKEOFF OR LANDING OF A POWERED LIFT AIRCRAFT,
+21 INCLUDING ASSOCIATED BUILDINGS OR FACILITIES.
+22 28-9002. Vertiport and electric aviation planning
+23 [A.] BEGINNING [JULY] [SEPTEMBER] 1, 2026, THE DEPARTMENT SHALL:
+24 1. THROUGH CONSULTATION WITH POLITICAL SUBDIVISIONS OF THIS STATE
+25 THAT OWN OR CONTROL [AN] [A PUBLIC] AIRPORT, COMMERCIAL AIR CARRIERS, THE
+26 FEDERAL AVIATION ADMINISTRATION AND ANY OTHER RELEVANT STAKEHOLDERS,
+27 DEVELOP A STATEWIDE PLAN OR UPDATE THE STATEWIDE AVIATION PLAN TO INCLUDE
+28 [PUBLIC] VERTIPORTS AND ELECTRIC AIRCRAFT CHARGING STATIONS AND THE
+29 INFRASTRUCTURE NEEDS OF ADVANCED AIR MOBILITY.
+
+House Amendments to S.B. 1307
+1 2. DESIGNATE A PERSON WHO HAS EXPERTISE IN ADVANCED AIR MOBILITY
+2 WITHIN THE DEPARTMENT AS A RESOURCE FOR LOCAL AND REGIONAL JURISDICTIONS
+3 THAT ARE DEVELOPING OR IMPLEMENTING ADVANCED AIR MOBILITY, INCLUDING AN
+4 ELECTRIC POWERED LIFT AIRCRAFT AND ELECTRIC AIRCRAFT. THE PERSON SHALL
+5 ESTABLISH WORKING RELATIONSHIPS WITH POLITICAL SUBDIVISIONS OF THIS STATE
+6 THAT OWN OR CONTROL [AN] [A PUBLIC] AIRPORT, COMMERCIAL AIR CARRIERS, THE
+7 FEDERAL AVIATION ADMINISTRATION, THE UNITED STATES DEPARTMENT OF
+8 TRANSPORTATION AND ANY OTHER RELEVANT STAKEHOLDERS.
+9 [3. PROVIDE TO LOCAL AND REGIONAL JURISDICTIONS A GUIDEBOOK AND
+10 TECHNICAL RESOURCES TO SUPPORT UNIFORM PLANNING AND ZONING REQUIREMENTS
+11 ACROSS THIS STATE RELATED TO POWERED LIFT AIRCRAFT, VERTIPORTS, ELECTRIC
+12 AIRCRAFTS AND ADVANCED AIR MOBILITY.]
+13 [B. A POLITICAL SUBDIVISION OF THIS STATE, IN COMPLIANCE WITH
+14 APPLICABLE FEDERAL LAWS, INCLUDING THOSE LAWS THAT APPLY TO THE FEDERAL
+15 AVIATION ADMINISTRATION'S AND THE UNITED STATES DEPARTMENT OF
+16 TRANSPORTATION'S SAFETY STANDARDS, MAY ESTABLISH THE LOCATION OF PUBLIC
+17 AND PRIVATE VERTIPORTS, ELECTRIC AIRCRAFT CHARGING STATIONS AND THE
+18 INFRASTRUCTURE NEEDS OF ADVANCED AIR MOBILITY.]
+19 28-9003. Applicability
+20 THIS ARTICLE APPLIES ONLY TO ADVANCED AIR MOBILITY AIRCRAFTS,
+21 INCLUDING AN eCTOL, eVTOL AND A POWERED LIFT AIRCRAFT, THAT HAVE BOTH OF
+22 THE FOLLOWING:
+23 1. A GROSS TAKEOFF WEIGHT OF THREE HUNDRED POUNDS OR MORE.
+24 2. THE CAPABILITY OF CARRYING PASSENGERS AS DEFINED IN SECTION
+25 28-8201 OR CARGO.
+26 Sec. 2. Title 41, chapter 10, article 1, Arizona Revised Statutes,
+27 is amended by adding section 41-1529, to read:
+28 41-1529. Electric aviation educational materials
+29 THE AUTHORITY SHALL PROVIDE EDUCATIONAL MATERIALS TO LOCAL AND
+30 REGIONAL JURISDICTIONS ON THE BENEFITS OF ELECTRIC POWERED LIFT AIRCRAFTS
+31 AND ADVANCED AIR MOBILITY AS DEFINED IN SECTION 28-9001.
+32 Enroll and engross to conform
+33 Amend title to conform
+LEO BIASIUCCI
+1307FloorBIASIUCCI.docx
+04/15/2025
+02:45 PM
+C: JR
+- 2 -

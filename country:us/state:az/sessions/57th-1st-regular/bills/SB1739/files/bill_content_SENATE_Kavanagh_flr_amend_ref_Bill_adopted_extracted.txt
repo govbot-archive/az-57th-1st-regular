@@ -1,0 +1,1163 @@
+Title: 
+Official Title: 
+Source: versions - SENATE - Kavanagh flr amend (ref Bill) adopted
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+Bill Number: S.B. 1739
+Kavanagh Floor Amendment
+Reference to: printed bill
+Amendment drafted by: Leg. Council
+FLOOR AMENDMENT EXPLANATION
+1. Removes the requirement that the Department of Public Safety establish a fee to
+assess on cities and towns that utilize the Sexual Assault Kit Tracking System.
+2. Adds that it is the intent of the Legislature that $1,000,000 of state General Fund
+monies will be used in FY 2027 to fully cover the costs of the Corrections Officer
+Retirement Plan employer contribution increase, and that this amount is intended
+to fully cover the costs for all state agencies and local governments on an ongoing
+basis.
+3. As session law, establishes the Child and Family Representation Program
+(Program) within the Administrative Office of the Courts to collaborate with
+superior courts, judges and attorneys to ensure uniform, high-quality legal
+representation by attorneys appointed to represent juveniles, parents and
+guardians during juvenile court proceedings.
+4. Requires the Supreme Court to employ administrative and other personnel the
+court deems necessary to administer the Program, including a child and family
+representation compliance chief.
+5. Requires the Program to enhance legal representation for children and parents
+through various prescribed metrics, including auditing the practice of counsel to
+ensure compliance with relevant statutes and rules, and identifying or developing
+new funding sources for legal services for children and parents.
+6. Requires the Program to report to the Legislature and the Governor's Office of
+Strategic Planning and Budgeting by June 30 each year on the measures taken to
+assess and document the effectiveness of counsel.
+7. Repeals the Program on June 30, 2028.
+8. Makes technical changes.
+Amendment explanation prepared by Zack Dean
+06/19/2025
+
+Fifty-seventh Legislature Kavanagh
+First Regular Session S.B. 1739
+KAVANAGH FLOOR AMENDMENT
+SENATE AMENDMENTS TO S.B. 1739
+(Reference to printed bill)
+Amendment instruction key:
+[GREEN UNDERLINING IN BRACKETS] indicates text added to statute or
+previously enacted session law.
+[Green underlining in brackets] indicates text added to new session law
+or text restoring existing law.
+[GREEN STRIKEOUT IN BRACKETS] indicates new text removed from statute
+or previously enacted session law.
+[Green strikeout in brackets] indicates text removed from existing statute,
+previously enacted session law or new session law.
+<<Green carets>> indicate a section added to the bill.
+<<Green strikeout in carets>> indicates a section removed from the bill.
+1 The bill as proposed to be amended is reprinted as follows:
+2 Section 1. Section 11-392, Arizona Revised Statutes, is amended to
+3 read:
+4 11-392. Coordinated reentry planning services programs;
+5 cross-system recidivism tracking database; planning
+6 committee; annual report
+7 A. A county may establish a coordinated reentry planning services
+8 program within a county jail for the purpose of screening and assessing
+9 persons who are booked into a county jail and connecting those persons
+10 with behavioral health and substance use disorder treatment providers at
+11 the earliest possible stage in the criminal justice process.
+12 B. Subject to available monies, a coordinated reentry planning
+13 services program must:
+14 1. Allow entities to access and use a cross-system recidivism
+15 tracking database that incorporates data obtained from prearrest diversion
+16 programs, reentry screenings that occur during the booking process,
+17 reentry planning that occurs before and during release and postrelease
+18 treatment engagement.
+19 2. Allow entities to work in conjunction with counties, cities,
+20 towns and other political subdivisions of this state and with superior
+21 courts to establish an information exchange mechanism that includes
+22 reentry planning efforts.
+23 3. Allow county and community-wide collaborative efforts to be
+24 established and maintained for jail reentry planning services that include
+25 treatment, peer support, housing, transportation and employment services
+26 and all branches of the criminal justice and court systems by developing a
+27 new coalition or extending an existing coalition.
+
+Senate Amendments to S.B. 1739
+1 4. Establish working agreements with coalition partners in which
+2 treatment providers use the cross-system recidivism tracking database to
+3 record postrelease treatment engagement.
+4 5. Use the cross-system recidivism tracking database to record
+5 baseline and ongoing statistics for identified needs, referrals and future
+6 recidivism of reentry coordination participants.
+7 C. A county that establishes a coordinated reentry planning
+8 services program shall establish a planning committee to develop the
+9 program's policies and procedures, including eligibility criteria, AND
+10 program implementation and operation. At a minimum the planning committee
+11 shall consist of the following persons:
+12 1. Representatives of the law enforcement agencies participating in
+13 the program.
+14 2. A representative of the program services provider.
+15 3. A public defender or the public defender's designee.
+16 4. A prosecuting attorney or the prosecuting attorney's designee.
+17 5. A presiding superior court judge or the superior court judge's
+18 designee.
+19 6. A clerk of the court or the clerk's designee.
+20 7. Other stakeholders.
+21 D. ON OR BEFORE DECEMBER 1, 2027 AND EACH YEAR THEREAFTER, A COUNTY
+22 THAT RECEIVES MONIES TO ESTABLISH OR MAINTAIN A COORDINATED REENTRY
+23 PLANNING SERVICES PROGRAM SHALL REPORT TO THE GOVERNOR, THE GOVERNOR'S
+24 OFFICE OF STRATEGIC PLANNING AND BUDGETING, THE PRESIDENT OF THE SENATE,
+25 THE SPEAKER OF THE HOUSE OF REPRESENTATIVES AND THE JOINT LEGISLATIVE
+26 BUDGET COMMITTEE ALL OF THE FOLLOWING:
+27 1. FOR ALL PERSONS WHO COMPLETE SCREENING:
+28 (a) THE PERCENTAGE WITH LOW, MODERATE AND HIGH MENTAL HEALTH RISKS.
+29 (b) THE PERCENTAGE WITH LOW, MODERATE AND HIGH SUBSTANCE USE
+30 DISORDER RISKS.
+31 (c) THE PERCENTAGE WITH OTHER PRESENTING RISK FACTORS, INCLUDING:
+32 (i) NO PRIMARY CARE PROVIDER.
+33 (ii) NO EMPLOYMENT.
+34 (iii) NO INSURANCE.
+35 (iv) NO ACCESS TO TRANSPORTATION.
+36 (v) PHYSICAL HEALTH CONCERNS.
+37 (vi) NO HOME.
+38 (vii) VETERAN STATUS.
+39 2. INCIDENCE OF RECIDIVISM, INCLUDING:
+40 (a) OVERALL POPULATION RECIDIVISM RATES.
+41 (b) RECIDIVISM RATES BY MENTAL HEALTH AND SUBSTANCE USE RISK
+42 FACTORS.
+43 (c) RECIDIVISM RATES BY OTHER RISK FACTORS.
+44 3. THE PERCENTAGE OF RELEASED INDIVIDUALS WHO ARE CONNECTED AND
+45 DIVERTED TO SERVICES, INCLUDING BEHAVIORAL HEALTH AND HOUSING SERVICES.
+-2-
+
+Senate Amendments to S.B. 1739
+1 Sec. 2. Section 13-2314.01, Arizona Revised Statutes, is amended to
+2 read:
+3 13-2314.01. Anti-racketeering revolving fund; use of monies;
+4 reports; audit
+5 A. The anti-racketeering revolving fund is established. The
+6 attorney general shall administer the fund ONLY under the conditions and
+7 for the purposes provided by this section. Monies in the fund are exempt
+8 from the lapsing provisions of section 35-190 AND MAY NOT BE TRANSFERRED
+9 TO THE STATE GENERAL FUND.
+10 B. Any prosecution and investigation costs, including attorney
+11 fees, that are recovered for the state by the attorney general as a result
+12 of enforcement of civil and criminal statutes pertaining to any offense
+13 included in the definition of racketeering in section 13-2301, subsection
+14 D, paragraph 4 or section 13-2312, whether by final judgment, settlement
+15 or otherwise, shall be deposited in the fund established by this section.
+16 C. Any monies received by any department or agency of this state or
+17 any political subdivision of this state from any department or agency of
+18 the United States or another state as a result of participation in any
+19 investigation or prosecution, whether by final judgment, settlement or
+20 otherwise, shall be deposited in the fund established by this section or,
+21 if the recipient is a political subdivision of this state, may be
+22 deposited in the fund established pursuant to section 13-2314.03.
+23 D. Any monies obtained as a result of a forfeiture by any
+24 department or agency of this state under this title or under federal law
+25 shall be deposited in the fund established by this section. Any monies or
+26 other property obtained as a result of a forfeiture by any political
+27 subdivision of this state or the federal government may be deposited in
+28 the fund established by this section. Monies deposited in the fund
+29 pursuant to this section or section 13-4315 shall accrue interest and
+30 shall be held for the benefit of the agency or agencies responsible for
+31 the seizure or forfeiture to the extent of their contribution.
+32 E. Except as provided in subsections H and I of this section, the
+33 monies and interest shall be distributed within thirty days after
+34 application to the agency or agencies responsible for the seizure or
+35 forfeiture. The agency or agencies applying for monies must submit an
+36 application in writing to the attorney general that includes a description
+37 of what the requested monies will be used for. The attorney general may
+38 deny an application that requests monies for a purpose that is not
+39 authorized by this section, section 13-4315 or federal law. Monies in the
+40 fund used by the attorney general for capital projects in excess of
+41 $1,000,000 are subject to review by the joint committee on capital review.
+42 F. Monies in the fund may be used for the following:
+43 1. Funding gang prevention programs, substance abuse prevention
+44 programs, substance abuse education programs, programs that provide
+45 assistance to victims of a criminal offense that is listed in section
+46 13-2301 and witness protection pursuant to section 41-196 or for any
+-3-
+
+Senate Amendments to S.B. 1739
+1 purpose permitted by federal law relating to disposing of any property
+2 that is transferred to a law enforcement agency.
+3 2. Investigating and prosecuting any offense included in the
+4 definition of racketeering in section 13-2301, subsection D, paragraph 4
+5 or section 13-2312, including civil enforcement.
+6 3. Paying the relocation expenses of any law enforcement officer
+7 and the officer's immediate family if the law enforcement officer is the
+8 victim of a bona fide threat that occurred because of the law enforcement
+9 officer's duties.
+10 4. Paying the costs of the reports, audits and application
+11 approvals that are required by this section.
+12 G. Notwithstanding subsection F of this section, beginning from and
+13 after August 27, 2025 2027, the attorney general may not use monies from
+14 the fund to pay salaries for full-time equivalent positions in the
+15 attorney general's office.
+16 H. On or before January 28, April 28, July 28 and October 28 of
+17 each year, each department or agency of this state receiving monies
+18 pursuant to this section or section 13-2314.03 or 13-4315 or from any
+19 department or agency of the United States or another state as a result of
+20 participation in any investigation or prosecution shall file with the
+21 attorney general, the board of supervisors if the sheriff received the
+22 monies and the city or town council if the city's or town's department
+23 received the monies a report for the previous calendar quarter. The
+24 report shall be in an electronic form that is prescribed by the Arizona
+25 criminal justice commission and approved by the director of the joint
+26 legislative budget committee. The report shall set forth the sources of
+27 all monies and all expenditures as required by subsection L of this
+28 section. The report shall not include any identifying information about
+29 specific investigations. If a department or agency of this state fails to
+30 file a report within forty-five days after the report is due and there is
+31 no good cause as determined by the Arizona criminal justice commission,
+32 the attorney general shall make no expenditures from the fund for the
+33 benefit of the department or agency until the report is filed. The
+34 attorney general is responsible for collecting all reports from
+35 departments and agencies of this state and transmitting the reports to the
+36 Arizona criminal justice commission at the time that the report required
+37 pursuant to subsection I of this section is submitted.
+38 I. On or before February 21, May 21, August 21 and November 21 of
+39 each year, the attorney general shall file with the Arizona criminal
+40 justice commission a report for the previous calendar quarter. The report
+41 shall be in an electronic form that is prescribed by the Arizona criminal
+42 justice commission and approved by the director of the joint legislative
+43 budget committee. The report shall set forth the sources of all monies
+44 and all expenditures as required by subsections K and L of this section.
+45 The report shall not include any identifying information about specific
+46 investigations. If the attorney general fails to file a report within
+47 sixty days after the report is due and there is no good cause as
+-4-
+
+Senate Amendments to S.B. 1739
+1 determined by the Arizona criminal justice commission, the attorney
+2 general shall make no expenditures from the fund for the benefit of the
+3 attorney general until the report is filed. If a political subdivision of
+4 this state fails to file a report with the county attorney pursuant to
+5 section 13-2314.03 within forty-five days after the report is due and
+6 there is no good cause as determined by the Arizona criminal justice
+7 commission, the attorney general shall make no expenditures from the fund
+8 for the benefit of the political subdivision until the report is filed.
+9 J. On or before the last day of February, May, August and November
+10 of each year, the Arizona criminal justice commission shall compile the
+11 attorney general report and the reports of all departments and agencies of
+12 this state into a single comprehensive report for the previous calendar
+13 quarter and shall submit an electronic copy of the report to the governor,
+14 the director of the department of administration, the president of the
+15 senate, the speaker of the house of representatives, the director of the
+16 joint legislative budget committee and the secretary of state.
+17 K. The report that is required by subsection I of this section must
+18 include all of the following information if monies were obtained as a
+19 result of a forfeiture:
+20 1. The name of the law enforcement agency that seized the property.
+21 2. The date of the seizure for forfeiture.
+22 3. The type of property seized and a description of the property
+23 seized, including, if applicable, the make, the model and the serial
+24 number of the property.
+25 4. The location of the original seizure by law enforcement.
+26 5. The estimated value of the property seized for forfeiture, not
+27 excluding encumbrances.
+28 6. The criminal statute that allowed the seizure for forfeiture.
+29 7. The criminal statute charged in the criminal case that is
+30 related to the forfeiture case.
+31 8. The court case number of the criminal case that is related to
+32 the forfeiture case.
+33 9. The outcome of the criminal case that is related to the
+34 forfeiture case.
+35 10. If the property was seized by a state agency and submitted for
+36 state forfeiture proceedings but was transferred to federal authorities
+37 for forfeiture proceedings, the reason for the federal transfer.
+38 11. The forfeiture case number.
+39 12. The method of forfeiture proceeding, including whether it was
+40 criminal or civil, and if civil, whether a claim was filed by an owner or
+41 interest holder.
+42 13. The venue of the forfeiture action.
+43 14. Whether a person or entity filed a claim or counterclaim or
+44 submitted a petition asserting an interest in the property as an owner,
+45 interest holder or injured person.
+-5-
+
+Senate Amendments to S.B. 1739
+1 15. Whether the owner, interest holder or injured person was
+2 assisted by an attorney in the forfeiture case.
+3 16. The date of the forfeiture decision.
+4 17. Whether there was a forfeiture settlement agreement.
+5 18. Whether the property was awarded or partially awarded to the
+6 owner, partial owner or injured person or if the property was forfeited to
+7 the state.
+8 19. Whether the property was sold, destroyed or retained by law
+9 enforcement.
+10 20. The earliest date that the property was disposed of or sent for
+11 disposition.
+12 21. The net amount of monies and proceeds received from the
+13 forfeiture.
+14 22. The estimated administrative and storage costs and any other
+15 costs, including any costs of litigation.
+16 23. The amount of attorney fees, costs, expenses and damages
+17 awarded and to whom the fees, costs, expenses or damages were awarded.
+18 L. The reports that are required by subsections H and I of this
+19 section must include the following information with regard to all
+20 expenditures made from the fund for:
+21 1. Crime, gang and substance abuse prevention programs.
+22 2. Any injured person as defined in section 13-4301.
+23 3. Witness protection.
+24 4. Investigation costs, including informant fees and buy money.
+25 5. Regular-time salaries, overtime pay and employee benefits of
+26 prosecutors.
+27 6. Regular-time salaries, overtime pay and employee benefits of
+28 sworn law enforcement agency personnel other than prosecutors.
+29 7. Regular-time salaries, overtime pay and employee benefits of
+30 unsworn law enforcement agency personnel other than prosecutors.
+31 8. Professional or outside services, including services related to
+32 auditing, outside attorney fees, court reporting, expert witnesses and
+33 other court costs.
+34 9. Travel and meals.
+35 10. Training.
+36 11. Conferences.
+37 12. Vehicles purchased or leased.
+38 13. Vehicle maintenance.
+39 14. Canines, firearms and related equipment, including tactical
+40 gear.
+41 15. Other capital expenditures, including furniture, computers and
+42 office equipment.
+43 16. External publications and communications.
+44 17. Other operating expenses, including office supplies, postage
+45 and printing. Expenses listed under this paragraph must be separately
+46 categorized.
+-6-
+
+Senate Amendments to S.B. 1739
+1 M. Beginning in 2018 and every other year thereafter, the auditor
+2 general shall conduct a performance audit, as defined in section 41-1278,
+3 and a financial audit of the attorney general's use of monies in the fund.
+4 The audits must include all expenditures that were made by the attorney
+5 general's office from the fund for the previous two years. The auditor
+6 general shall submit copies of the performance and financial audits to the
+7 president of the senate, the speaker of the house of representatives and
+8 the chairpersons of the senate judiciary committee and the house of
+9 representatives judiciary and public safety committee, or their successor
+10 committees. The attorney general shall pay any fees and costs of the
+11 audits under this section from the fund.
+12 Sec. 3. Section 13-3828, Arizona Revised Statutes, is amended to
+13 read:
+14 13-3828. Sex offender management board; duties; report
+15 A. The sex offender management board is established WITHIN THE
+16 DEPARTMENT OF PUBLIC SAFETY and consists of members who represent urban
+17 and rural areas of this state, who have expertise in adult and juvenile
+18 issues that relate to sex offenders and who are appointed as follows:
+19 1. The chief justice of the supreme court shall appoint the
+20 following members, who may be active or retired and who have sufficient
+21 experience in the field:
+22 (a) One member who represents the judicial department.
+23 (b) One member who is a superior court judge.
+24 (c) One member who is either a juvenile court judge or a juvenile
+25 hearing officer.
+26 2. The director of the state department of corrections shall
+27 appoint one member who represents the state department of corrections.
+28 3. The director of the department of economic security shall
+29 appoint the following members:
+30 (a) one member who represents the department of economic security
+31 and who has recognizable expertise in child welfare and case management
+32 INTELLECTUAL AND DEVELOPMENTAL DISABILITIES.
+33 4. THE DIRECTOR OF THE DEPARTMENT OF CHILD SAFETY SHALL APPOINT THE
+34 FOLLOWING MEMBERS:
+35 (b) (a) One member who is a provider of out-of-home placement
+36 services and who has recognizable expertise in providing services to
+37 juveniles who have committed sexual offenses.
+38 (c) (b) One member who represents the department of child safety.
+39 4. 5. The director of the department of public safety shall
+40 appoint the following members:
+41 (a) Two members who are licensed mental health professionals and
+42 who have recognizable expertise in the treatment of adult sex offenders.
+43 (b) Two members who are licensed mental health professionals and
+44 who have recognizable expertise in the treatment of juveniles who have
+45 committed sexual offenses.
+46 (c) One member who is a public defender and who has recognizable
+47 expertise related to sexual offenses.
+-7-
+
+Senate Amendments to S.B. 1739
+1 (d) One member who represents law enforcement and who has
+2 recognizable expertise in addressing sexual offenses and victimization.
+3 (e) Three members who are recognized experts in the field of sexual
+4 abuse and who represent sexual abuse victims and victims' rights
+5 organizations.
+6 (f) One public member who has expertise related to the evaluation,
+7 treatment or supervision of sex offenders.
+8 (g) One member who is a clinical polygraph examiner and who is
+9 trained in postconviction sex offender testing.
+10 (h) One member who is a current or former probation representative
+11 and who has recognizable expertise related to sexual offenses.
+12 (i) One member who is a county director of human or social services
+13 and who is appointed after consultation with a statewide group
+14 representing counties.
+15 (j) Two members who are members of a county board of supervisors or
+16 who are members of the governing council for a jurisdiction that is a
+17 contiguous city and county, one of whom represents an urban or suburban
+18 county and one of whom represents a rural county, and who are appointed
+19 after consultation with a statewide group representing counties.
+20 (k) One member who represents the highway patrol division in the
+21 department of public safety.
+22 5. 6. The director of the Arizona prosecuting attorneys' advisory
+23 council shall appoint one member who represents the interests of
+24 prosecuting attorneys and who has recognizable expertise in prosecuting
+25 sexual offenses.
+26 6. 7. The superintendent of public instruction shall appoint one
+27 member who has experience with juveniles who have committed sexual
+28 offenses and who is in the public school system.
+29 7. 8. The speaker of the house of representatives shall appoint
+30 one member of the house of representatives who shall serve as
+31 cochairperson. The speaker of the house of representatives may appoint up
+32 to two additional PUBLIC members of the house of representatives WHO ARE
+33 from different political parties AND WHO HAVE EXPERTISE IN ADULT AND
+34 JUVENILE ISSUES THAT RELATE TO SEX OFFENDERS.
+35 8. 9. The president of the senate shall appoint one member of the
+36 senate who shall serve as cochairperson. The president of the senate may
+37 appoint up to two additional PUBLIC members of the senate WHO ARE from
+38 different political parties AND WHO HAVE EXPERTISE IN ADULT AND JUVENILE
+39 ISSUES THAT RELATE TO SEX OFFENDERS.
+40 9. 10. The governor may appoint up to two additional members WHO
+41 ARE from different political parties.
+42 11. THE DIRECTOR OF THE DEPARTMENT OF HEALTH SERVICES SHALL APPOINT
+43 ONE MEMBER WHO REPRESENTS THE ARIZONA COMMUNITY PROTECTION AND TREATMENT
+44 CENTER.
+45 B. THE BOARD SHALL ELECT A CHAIRPERSON FROM AMONG ITS MEMBERSHIP TO
+46 SERVE A TWO-YEAR TERM AS CHAIRPERSON.
+-8-
+
+Senate Amendments to S.B. 1739
+1 B. C. Appointed Members WHO ARE APPOINTED PURSUANT TO SUBSECTION A
+2 OF THIS SECTION serve at the pleasure of the appointing authority. The
+3 initial members shall assign themselves by lot to terms of two, three and
+4 four years. All subsequent members serve four-year terms of office. The
+5 cochairpersons CHAIRPERSON shall notify the governor's office of these
+6 terms. Board members are not eligible to receive compensation but are
+7 eligible for reimbursement of expenses pursuant to title 38, chapter 4,
+8 article 2.
+9 C. D. The board shall do all of the following and shall present
+10 its recommendations, as applicable, to the legislature:
+11 1. Develop, prescribe and revise, as appropriate, standard
+12 procedures to evaluate adult sex offenders, including adult sex offenders
+13 with developmental disabilities and serious mental illness. The
+14 recommended procedures shall:
+15 (a) Provide for evaluating adult sex offenders.
+16 (b) Recommend management, monitoring and treatment based on
+17 existing research.
+18 (c) Incorporate the concepts of the risk-need-responsivity or
+19 another evidence-based correctional model.
+20 2. Develop a procedure for evaluating, on a case-by-case basis,
+21 reliably lower-risk sex offenders whose risk to sexually reoffend may not
+22 be further reduced by participation in a treatment program that is
+23 implemented pursuant to paragraph 4 of this subsection.
+24 3. Develop and recommend methods of intervention for adult sex
+25 offenders. The methods must prioritize the physical and psychological
+26 safety of victims and potential victims. The methods must also be
+27 appropriate to the assessed needs of the particular adult sex offender.
+28 4. Develop, implement and revise, as appropriate, guidelines and
+29 standards to treat adult sex offenders, including adult sex offenders with
+30 intellectual and developmental disabilities and serious mental illness.
+31 The recommended guidelines and standards must incorporate the concepts of
+32 the risk-need-responsivity or another evidence-based correctional model.
+33 The guidelines and standards may be used in the treatment of adult sex
+34 offenders who are placed on probation, imprisoned in the state department
+35 of corrections or placed on community supervision. Programs recommended
+36 to be implemented pursuant to the guidelines and standards must:
+37 (a) Be as flexible as possible so that the programs may be accessed
+38 by each adult sex offender to prevent the adult sex offender from harming
+39 victims and potential victims.
+40 (b) Include a continuing monitoring process and a continuum of
+41 treatment options that are available to an adult sex offender as the adult
+42 sex offender proceeds through the criminal justice system. Treatment
+43 options must be determined by a current risk assessment and evaluation and
+44 may include group counseling, individual counseling, family counseling,
+45 outpatient treatment, inpatient treatment, shared living arrangements or
+46 treatment in a therapeutic community.
+-9-
+
+Senate Amendments to S.B. 1739
+1 (c) To the extent possible, be accessible to all adult sex
+2 offenders in the criminal justice system, including those adult sex
+3 offenders with behavioral, mental health and co-occurring disorders.
+4 5. Establish a subcommittee to make recommendations to the board on
+5 revising the guidelines and standards developed pursuant to paragraph 4 of
+6 this subsection. At least eighty percent of the members of the
+7 subcommittee must be approved treatment providers, including one polygraph
+8 examiner.
+9 6. Develop annual recommendations to allocate monies deposited in
+10 the state general fund pursuant to section 13-3821, subsection Q and
+11 section 13-3824, subsection B. These RECOMMENDATIONS shall include
+12 recommendations regarding the coordination of spending monies from the
+13 state general fund with any monies spent by the state department of
+14 corrections, the department of public safety or the judicial department to
+15 evaluate and treat adult sex offenders and juveniles who have committed
+16 sexual offenses. These recommendations shall be presented to the
+17 legislature before the start of each legislative session.
+18 7. Consult on and propose revisions to the legislature, as
+19 necessary, to the sex offender community notification risk assessment
+20 prescribed in section 13-3825. The board shall consider research on adult
+21 sex offender risk assessment and shall consider as one element the risk
+22 posed by an adult sex offender who suffers from a paraphilic disorder,
+23 psychopathy or a personality disorder that makes the person more likely to
+24 engage in sexually violent predatory offenses.
+25 8. Research, either through direct evaluation or through a review
+26 of relevant research articles and sex offender treatment empirical data,
+27 and analyze, through a comprehensive review of evidence-based practices,
+28 the effectiveness of the evaluation and treatment policies and procedures
+29 for adult sex offenders that are developed pursuant to paragraph 4 of this
+30 subsection. This research shall specifically include reviewing and
+31 researching recidivism and factors that contribute to recidivism for adult
+32 sex offenders, the effective use of cognitive behavioral therapy to
+33 prevent recidivism, the use of polygraphs in treatment and the containment
+34 model for adult sex offender management and treatment and its effective
+35 application. The board shall advise the legislature regarding revision of
+36 the guidelines and standards for evaluation, identification and treatment,
+37 as appropriate, based on the results of the board's research and
+38 analysis. The board shall also develop and recommend a system to
+39 implement the guidelines and standards that are developed pursuant to
+40 paragraph 4 of this subsection.
+41 9. In collaboration with the state department of corrections, the
+42 judicial department and the board of executive clemency, develop proposed
+43 criteria and make recommendations, as appropriate, for measuring an adult
+44 sex offender's progress in treatment. The recommended criteria shall
+45 assist the court and the board of executive clemency in determining
+46 whether an adult sex offender may appropriately be released from
+47 incarceration, whether the adult sex offender's level of supervision may
+-10-
+
+Senate Amendments to S.B. 1739
+1 be reduced or whether the adult sex offender may appropriately be
+2 discharged from probation or parole. At a minimum, the recommended
+3 criteria must be designed to assist the court and the board of executive
+4 clemency in determining whether the adult sex offender could be
+5 appropriately supervised in the community if the offender were released
+6 from incarceration, released to a reduced level of supervision or
+7 discharged from probation or parole.
+8 10. In collaboration with the state department of corrections, the
+9 judicial department, THE ARIZONA COMMUNITY PROTECTION AND TREATMENT CENTER
+10 and the board of executive clemency, make recommendations for the
+11 establishment of standards for community entities that provide supervision
+12 and treatment specifically designed for adult sex offenders who have
+13 developmental disabilities or who are deemed sexually violent persons. At
+14 a minimum, the recommended standards must determine whether an entity
+15 would provide adequate support and supervision to minimize any threat that
+16 the adult sex offender may pose to the community.
+17 11. Review the current delivery of services and the establishment
+18 of release conditions at the Arizona community protection and treatment
+19 center. The Arizona community protection and treatment center shall
+20 implement any guidelines and standards for sex offender treatment and
+21 supervision that are established by the board.
+22 12. Research, analyze and make recommendations that reflect best
+23 practices for living arrangements for and the location of adult sex
+24 offenders within the community, including shared living arrangements. At
+25 a minimum, the board shall consider the safety issues raised by the
+26 location of adult sex offender residences, especially in proximity to
+27 public or private schools and child care facilities, and public
+28 notification of the location of adult sex offender residences. The board
+29 shall make recommendations for the adoption and revision, as appropriate,
+30 of the guidelines as it deems appropriate regarding the living
+31 arrangements for and location of adult sex offenders and adult sex
+32 offender housing.
+33 13. Develop and make recommendations for revision, as appropriate,
+34 of recommended standard procedures to evaluate juveniles who have
+35 committed sexual offenses, including juveniles with developmental
+36 disabilities. The recommended procedures shall:
+37 (a) Provide for evaluating juvenile offenders.
+38 (b) Recommend behavior management, monitoring, treatment and
+39 compliance.
+40 (c) Incorporate the concepts of the risk-need-responsivity or
+41 another evidence-based correctional model based on the knowledge that all
+42 unlawful sexual behavior poses a risk to the community and that certain
+43 juveniles may have the capacity to change their behavior with appropriate
+44 intervention and treatment. The board shall develop and make
+45 recommendations for the implementation of methods of intervention for
+46 juveniles who have committed sexual offenses. The methods must have as a
+47 priority the physical and psychological safety of victims and potential
+-11-
+
+Senate Amendments to S.B. 1739
+1 victims and, if the methods do not reduce the safety of victims and
+2 potential victims, the methods must also be appropriate to the needs of
+3 the particular juvenile offender.
+4 14. Develop, implement and revise, as appropriate, guidelines and
+5 standards to treat juveniles who have committed sexual offenses, including
+6 juveniles with intellectual and developmental disabilities. The
+7 guidelines and standards must incorporate the concepts of the
+8 risk-need-responsivity or another evidence-based correctional model. The
+9 guidelines and standards may be used for juvenile offenders who are placed
+10 on probation or placed under the jurisdiction of the department of
+11 juvenile corrections or the state department of corrections. Programs
+12 recommended to be implemented pursuant to the guidelines and standards
+13 must:
+14 (a) Be as flexible as possible so that the programs may be accessed
+15 by each juvenile offender to prevent the juvenile from harming victims and
+16 potential victims.
+17 (b) Include a continuing monitoring process and a continuum of
+18 treatment options that are available to a juvenile offender as the
+19 juvenile proceeds through the justice system. Treatment options may
+20 include group counseling, individual counseling, family counseling,
+21 outpatient treatment, inpatient treatment, shared living arrangements and
+22 treatment in a therapeutic community.
+23 (c) To the extent possible, be accessible to all juveniles who have
+24 committed sexual offenses and who are in the justice system, including
+25 juveniles with behavioral, mental health or co-occurring disorders.
+26 15. Establish a subcommittee to make recommendations to the board
+27 on revising the guidelines and standards developed pursuant to paragraph
+28 13 of this subsection. At least eighty percent of the members of the
+29 subcommittee must be approved treatment providers, including one polygraph
+30 examiner.
+31 16. Research and analyze the effectiveness of the evaluation,
+32 identification and treatment procedures developed pursuant to paragraph 13
+33 of this subsection for juveniles who have committed sexual offenses. The
+34 board shall make recommendations for the revision of the guidelines and
+35 standards for evaluation, identification and treatment, as appropriate,
+36 based on the results of the board's research and analysis. The board
+37 shall also develop and prescribe a system to implement the guidelines and
+38 standards that are developed pursuant to paragraph 13 of this subsection.
+39 17. In collaboration with law enforcement agencies in this state,
+40 victim advocacy organizations, the department of education and the
+41 department of public safety, develop and revise, as appropriate, for use
+42 by schools educational materials regarding general information about adult
+43 sex offenders and juveniles who have committed sexual offenses, safety
+44 concerns related to the offenders and other relevant materials. The board
+45 shall provide the materials to the department of education, and the
+46 department of education shall make the materials available to schools in
+47 this state.
+-12-
+
+Senate Amendments to S.B. 1739
+1 D. E. If sufficient monies are appropriated to the department of
+2 public safety, the board may request that individuals or entities that
+3 provide evaluation, treatment or polygraph services specifically to sex
+4 offenders that conform with the standards developed by the board pursuant
+5 to subsection D, paragraph 4 of this section submit to the board data and
+6 information as determined by the board. The board may use this data and
+7 information to evaluate the effectiveness of the guidelines and standards
+8 developed pursuant to this section for all of the following:
+9 1. To evaluate the effectiveness of individuals or entities that
+10 provide evaluation, treatment or polygraph services specifically to sex
+11 offenders.
+12 2. For any other purpose consistent with this section.
+13 E. F. This section does not grant the board any rulemaking or
+14 spending authority.
+15 F. G. The attorney general, each county attorney and every agency
+16 and political subdivision of this state shall supply a cochairperson THE
+17 CHAIRPERSON OF THE BOARD, on request, with such assistance and information
+18 as is reasonably necessary to effectuate the purposes of this section.
+19 G. H. The board shall adopt recommendations by majority vote, but
+20 the recommendations to be voted on are subject to the discretion of the
+21 cochairpersons CHAIRPERSON, who must both approve a recommendation that is
+22 to be voted on.
+23 Sec. 4. Section 31-227, Arizona Revised Statutes, is amended to
+24 read:
+25 31-227. Expenses of prosecution; reimbursement of counties
+26 A. If a person is arrested within this state for any crime
+27 committed in or adjacent and related to a correctional facility under the
+28 jurisdiction of the state department of corrections or committed while
+29 escaped from a correctional facility under the jurisdiction of the
+30 department or from the custody of officials or employees of the department
+31 while away from the correctional facility, the clerk of the court in which
+32 the legal proceedings relating to the crime are held shall prepare an
+33 itemized claim PURSUANT TO AN EXISTING INTERGOVERNMENTAL AGREEMENT WITH
+34 THE STATE DEPARTMENT OF CORRECTIONS against the state for the court costs
+35 and any other costs or fees incurred by the county on the prosecution and
+36 defense of the case and the cost of confining and keeping the prisoner.
+37 The claim shall be certified by the judge of the court, AND sent to the
+38 state department of corrections.
+39 B. ON RECEIPT OF THE CLAIM, THE STATE DEPARTMENT OF CORRECTIONS
+40 SHALL FILE THE CLAIM WITH THE DEPARTMENT OF ADMINISTRATION and paid SHALL
+41 PAY THE CLAIM from the appropriation for the support of the state
+42 department of corrections to the county treasurer of the county where the
+43 legal proceedings were held. The county treasurer shall deposit the
+44 monies in the county general fund.
+-13-
+
+Senate Amendments to S.B. 1739
+1 Sec. 5. Section 38-867, Arizona Revised Statutes, is amended to
+2 read:
+3 38-867. Contributions; member; employer; pickup
+4 A. Each participant in the defined contribution plan shall
+5 contribute the following percentage of the participant's gross pensionable
+6 compensation by salary reduction that shall be deposited in the
+7 participant's annuity account:
+8 1. For a participant as defined in section 38-865, paragraph 7,
+9 subdivision (a), item (ii), three percent.
+10 2. For a participant as defined in section 38-865, paragraph 7,
+11 subdivision (a), item (i), nine percent.
+12 3. For a participant as defined in section 38-865, paragraph 7,
+13 subdivision (b), seven percent.
+14 B. A participant as defined in section 38-865 may make a onetime
+15 irrevocable election, before the participant is eligible to participate in
+16 any qualified plan of the employer, to contribute more than the percentage
+17 of the participant's gross pensionable compensation specified in this
+18 section, up to the amount allowable under section 415(c) of the internal
+19 revenue code. A participant as defined in section 38-865, paragraph 7,
+20 subdivision (b) may make a onetime irrevocable election, before the
+21 participant is eligible to participate in any qualified plan of the
+22 employer, to contribute less than the percentage of the participant's
+23 gross pensionable compensation specified in this section but may not elect
+24 to contribute less than five percent of the participant's gross
+25 pensionable compensation. The election made pursuant to this subsection
+26 shall be the participant's contribution rate for the remainder of the
+27 participant's employment.
+28 C. Although designated as employee contributions, all participant
+29 contributions made to the defined contribution plan shall be picked up and
+30 paid by the employer in lieu of contributions by the employee. The
+31 contributions picked up by an employer may be made through a reduction in
+32 the participant's compensation. A participant in the defined contribution
+33 plan may not choose to receive the contributed amounts directly instead of
+34 the employer paying the amounts to the defined contribution plan. All
+35 participant contributions that are picked up by the employer as provided
+36 in this subsection shall be treated as employer contributions under
+37 section 414(h) of the internal revenue code, shall be excluded from the
+38 participant's gross income for federal and state income tax purposes and
+39 are includable in the gross income of the participant or the participant's
+40 beneficiaries only in the taxable year in which they are distributed.
+41 D. Each employer shall annually make a contribution equal to the
+42 following percentages of each participant's gross pensionable
+43 compensation:
+44 1. For a participant as defined in section 38-865, paragraph 7,
+45 subdivision (a), item (ii), three percent.
+46 2. For a participant as defined in section 38-865, paragraph 7,
+47 subdivision (a), item (i), nine percent.
+-14-
+
+Senate Amendments to S.B. 1739
+1 3. For a participant as defined in section 38-865, paragraph 7,
+2 subdivision (b), five AND ONE-HALF percent.
+3 E. The pro rata share of the amount paid in subsection D of this
+4 section shall be paid on each date that a participant contribution is made
+5 and shall be credited to the participant's annuity account.
+6 F. Each participant as defined in section 38-865, paragraph 7,
+7 subdivision (a), item (i) and subdivision (b) and each employer shall
+8 contribute:
+9 1. To the public safety personnel defined contribution retirement
+10 plan disability program established by article 4.2 of this chapter.
+11 2. For participants who make an election pursuant to section
+12 38-869, an equal amount for the group health benefits plan payments as
+13 specified in section 38-869 as determined by actuarial valuations reported
+14 by the board to the employer and local board, which shall be deposited in
+15 a separate account established pursuant to section 38-869.
+16 G. A participant's contributions and earnings on those
+17 contributions are immediately vested.
+18 H. A participant as defined in section 38-865, paragraph 7,
+19 subdivision (a) or section 38-865.01 is fully vested in the defined
+20 contribution plan after ten years of service, with employer contributions
+21 vesting at a rate of ten percent per year. If a participant described in
+22 this subsection dies or is determined to be eligible for an accidental or
+23 catastrophic disability pension pursuant to section 38-844 before
+24 completing ten years of service, the employer contributions are
+25 immediately fully vested.
+26 I. A participant as defined in section 38-865, paragraph 7,
+27 subdivision (b) is fully vested in the defined contribution plan after
+28 three years of service, with the employer contributions vesting at the
+29 following rates:
+30 1. Twenty-five percent after the first year of service.
+31 2. Fifty percent after the second year of service.
+32 3. One hundred percent after the third year of service.
+33 J. If a participant as defined in section 38-865, paragraph 7,
+34 subdivision (b) dies or is determined to be eligible for an accidental or
+35 total and permanent disability pension pursuant to section 38-886 before
+36 completing three years of service, the employer contributions are
+37 immediately fully vested.
+38 <<Sec. 6. Title 41, chapter 12, article 2, Arizona Revised
+39 Statutes, is amended by adding section 41-1735, to read:
+40 41-1735. Sexual assault kit evidence tracking system; fees;
+41 rulemaking; definitions
+42 A. THE DEPARTMENT SHALL ESTABLISH A SEXUAL ASSAULT KIT EVIDENCE
+43 TRACKING SYSTEM TO TRACK SEXUAL ASSAULT KIT EVIDENCE THAT IS COLLECTED AS
+44 PRESCRIBED IN SECTION 13-1426. A MEDICAL PROVIDER, LAW ENFORCEMENT
+45 AGENCY, PUBLIC ACCREDITED CRIME LABORATORY OR OTHER PERSON OR ENTITY THAT
+46 HAS CUSTODY OR USE OF SEXUAL ASSAULT KIT EVIDENCE SHALL SUBMIT THAT
+-15-
+
+Senate Amendments to S.B. 1739
+1 INFORMATION TO THE SEXUAL ASSAULT KIT EVIDENCE TRACKING SYSTEM. THE
+2 SEXUAL ASSAULT KIT EVIDENCE TRACKING SYSTEM MUST:
+3 1. TRACK THE LOCATION AND STATUS OF EACH SEXUAL ASSAULT KIT,
+4 INCLUDING:
+5 (a) THE INITIAL COLLECTION OF EVIDENCE FOR THE KIT IN A FORENSIC
+6 MEDICAL EXAMINATION.
+7 (b) THE RECEIPT AND STORAGE OF THE KIT AT A LAW ENFORCEMENT AGENCY.
+8 (c) THE RECEIPT AND ANALYSIS OF THE KIT AT A PUBLIC ACCREDITED
+9 CRIME LABORATORY.
+10 (d) THE STORAGE AND DESTRUCTION OF THE KIT.
+11 2. ALLOW A HEALTH CARE FACILITY THAT PERFORMS A FORENSIC MEDICAL
+12 EXAMINATION OF A VICTIM, A LAW ENFORCEMENT AGENCY, A PUBLIC ACCREDITED
+13 CRIME LABORATORY, A PROSECUTOR OR ANOTHER ENTITY THAT PROVIDES A CHAIN OF
+14 CUSTODY FOR SEXUAL ASSAULT KIT EVIDENCE TO UPDATE AND TRACK THE STATUS AND
+15 LOCATION OF THE KITS.
+16 3. ALLOW A VICTIM TO ANONYMOUSLY TRACK AND RECEIVE UPDATES
+17 REGARDING THE STATUS AND LOCATION OF THE VICTIM'S SEXUAL ASSAULT KIT
+18 EVIDENCE, WITH ADVANCE NOTIFICATION OF DESTRUCTION OF THE KIT.
+19 B. SEXUAL ASSAULT KIT EVIDENCE RECORDS THAT ARE ENTERED INTO THE
+20 SEXUAL ASSAULT KIT EVIDENCE TRACKING SYSTEM ARE CONFIDENTIAL, EXCEPT THAT
+21 THE RECORDS MAY BE ACCESSED BY:
+22 1. THE VICTIM FOR WHOM THE SEXUAL ASSAULT KIT EVIDENCE WAS
+23 COMPLETED.
+24 2. AN EMPLOYEE OF AN ENTITY LISTED IN SUBSECTION A OF THIS SECTION
+25 FOR THE PURPOSES OF UPDATING OR TRACKING THE STATUS OR LOCATION OF THE
+26 SEXUAL ASSAULT KIT EVIDENCE.
+27 C. [BEGINNING FROM AND] AFTER JUNE 30, 2026, THE DEPARTMENT SHALL
+28 [DETERMINE, BASED ON USAGE, AND COLLECT ANNUAL FEES IN an AMOUNT NOT to
+29 EXCEED SIXTY PERCENT IN TOTAL OF THE SEXUAL ASSAULT KIT EVIDENCE TRACKING
+30 SYSTEM COST FROM CITIES OR TOWNS WITH SEXUAL ASSAULT KIT EVIDENCE TRACKING
+31 SYSTEM UTILIZATION RATES OF OVER THIRTY PERCENT] [ASSESS AND COLLECT FEES
+32 FROM CITIES AND TOWNS THAT UTILIZE A SEXUAL ASSAULT KIT EVIDENCE TRACKING
+33 SYSTEM. THE DIRECTOR SHALL ESTABLISH THE FEE BY RULE]. THE DEPARTMENT
+34 SHALL DEPOSIT THE FEES COLLECTED PURSUANT TO THIS SECTION IN THE
+35 DEPARTMENT'S IGA AND ISA FUND ESTABLISHED PURSUANT TO SECTION 35-142.
+36 D. THE DEPARTMENT IS EXEMPT FROM THE RULEMAKING REQUIREMENTS OF
+37 CHAPTER 6 OF THIS TITLE FOR THE PURPOSE OF DETERMINING THE SEXUAL ASSAULT
+38 KIT EVIDENCE TRACKING SYSTEM FEE PURSUANT TO THIS SECTION.
+39 E. FOR THE PURPOSES OF THIS SECTION:
+40 1. "LAW ENFORCEMENT AGENCY" HAS THE SAME MEANING PRESCRIBED IN
+41 SECTION 13-1426.
+42 2. "PUBLIC ACCREDITED CRIME LABORATORY" HAS THE SAME MEANING
+43 PRESCRIBED IN SECTION 13-1426.>>
+-16-
+
+Senate Amendments to S.B. 1739
+1 Sec. 6. Section 26-106, Arizona Revised Statutes, is transferred
+2 and renumbered for placement in title 41, chapter 12, article 2, Arizona
+3 Revised Statutes, as section 41-1736 and, as so renumbered, is amended to
+4 read:
+5 41-1736. Anti-human trafficking grant fund
+6 The anti-human trafficking grant fund is established consisting of
+7 monies appropriated by the legislature. Monies in the fund are
+8 continuously appropriated. The department of emergency and military
+9 affairs shall administer the fund and distribute monies from the fund to
+10 programs to reduce human trafficking in this state. To be eligible for
+11 grant monies, an anti-human trafficking program shall do either of the
+12 following:
+13 1. Work to reduce human trafficking by providing assistance and
+14 analytical services to law enforcement agencies.
+15 2. Provide services to victims and training to law enforcement
+16 agencies, prosecutorial agencies and the public on preventing and
+17 identifying human trafficking.
+18 Sec. 7. Section 41-2409, Arizona Revised Statutes, is amended to
+19 read:
+20 41-2409. State aid; administration; report
+21 A. The Arizona criminal justice commission shall administer the
+22 state aid to county attorneys fund established by section 11-539. On or
+23 before September 1 of each year, the commission shall distribute monies in
+24 the fund to each county according to the following composite index
+25 formula:
+26 1. The three-year average of the total felony filings in the
+27 superior court in the county, divided by the statewide three-year average
+28 of the total felony filings in the superior court.
+29 2. The county population, as adopted by the office of economic
+30 opportunity, divided by the statewide population, as adopted by the office
+31 of economic opportunity.
+32 3. The sum of paragraphs 1 and 2 of this subsection divided by two
+33 equals the composite index.
+34 4. The composite index for each county shall be used as the
+35 multiplier against the total funds MONIES appropriated from the state
+36 general fund and other monies distributed to the fund pursuant to section
+37 41-2421.
+38 B. The board of supervisors in each county shall separately account
+39 for the monies transmitted pursuant to subsection A of this section and
+40 may expend these monies only for the purposes specified in section
+41 11-539. The county treasurer shall invest these monies and interest
+42 earned shall be expended only for the purposes specified in section
+43 11-539.
+44 C. The Arizona criminal justice commission shall administer the
+45 state aid to indigent defense fund established by section 11-588. By
+46 September 1 of each fiscal year, the commission shall distribute monies in
+-17-
+
+Senate Amendments to S.B. 1739
+1 the fund to each county according to the following composite index
+2 formula:
+3 1. The three-year average of the total felony filings in the
+4 superior court in the county divided by the statewide three-year average
+5 of the total felony filings in the superior court.
+6 2. The county population, as adopted by the office of economic
+7 opportunity, divided by the statewide population, as adopted by the office
+8 of economic opportunity.
+9 3. The sum of paragraphs 1 and 2 of this subsection divided by two
+10 equals the composite index.
+11 4. The composite index for each county shall be used as the
+12 multiplier against the total funds MONIES appropriated from the state
+13 general fund and other monies distributed to the fund pursuant to section
+14 41-2421.
+15 D. The board of supervisors shall separately account for the monies
+16 transmitted pursuant to subsection C of this section and may expend these
+17 monies only for the purposes specified in section 11-588. The county
+18 treasurer shall invest these monies and interest earned shall be expended
+19 only for the purposes specified in section 11-588.
+20 E. The Arizona criminal justice commission shall administer the
+21 state aid for juvenile dependency proceedings fund established by section
+22 41-2410. On or before September 1 of each fiscal year, the Arizona
+23 criminal justice commission shall distribute monies in the fund to each
+24 eligible county in which the three-year average of the total juvenile
+25 dependency case filings in the superior court in the county exceeds the
+26 three-year average juvenile dependency case filings in the superior court
+27 of the county for fiscal years 2012-2013, 2013-2014 and 2014-2015 based on
+28 the proportional share of the increase in petitions FILINGS for each
+29 county IN THE MOST RECENT FISCAL YEAR FOR WHICH JUVENILE DEPENDENCY CASE
+30 FILING FIGURES ARE AVAILABLE. DISTRIBUTIONS FROM THE STATE AID FOR
+31 JUVENILE DEPENDENCY PROCEEDINGS FUND TO A COUNTY MAY NOT EXCEED $250,000
+32 IN ANY FISCAL YEAR. IF A COUNTY DISTRIBUTION IN ANY FISCAL YEAR IS
+33 PROJECTED TO EXCEED $250,000, THE ARIZONA CRIMINAL JUSTICE COMMISSION
+34 SHALL DISTRIBUTE MONIES IN EXCESS OF $250,000 TO THE REMAINING COUNTIES
+35 BASED ON THE PROPORTIONAL SHARE OF JUVENILE DEPENDENCY CASE FILINGS
+36 STATEWIDE FOR EACH COUNTY LESS THE JUVENILE DEPENDENCY CASE FILINGS FROM
+37 THE COUNTIES THAT HAVE REACHED THE MAXIMUM DISTRIBUTION IN THE FISCAL
+38 YEAR.
+39 F. The board of supervisors shall separately account for the monies
+40 distributed pursuant to subsection E of this section and may spend these
+41 monies only for the purposes specified in section 41-2410. The county
+42 treasurer shall invest these monies and interest earned shall be spent
+43 only for the purposes specified in section 41-2410.
+44 G. On or before January 8 each year, the commission shall report to
+45 each county board of supervisors, the governor, the legislature, the joint
+46 legislative budget committee, the chief justice of the supreme court and
+47 the attorney general on the expenditure of the monies in the state aid to
+-18-
+
+Senate Amendments to S.B. 1739
+1 county attorneys fund and the state aid to indigent defense fund for the
+2 prior fiscal year and on the progress made in achieving the goal of
+3 improved criminal case processing.
+4 Sec. 8. Delayed repeal
+5 Sections 41-2832 and 41-2833, Arizona Revised Statutes, are repealed
+6 from and after June 30, 2028.
+7 Sec. 9. Section 41-3030.11, Arizona Revised Statutes, is amended to
+8 read:
+9 41-3030.11. Department of public safety; termination July 1,
+10 2030
+11 A. The department of public safety terminates on July 1, 2030.
+12 B. SECTION 13-3828, title 41, chapter 12 and this section are
+13 repealed on January 1, 2031.
+14 Sec. 10. Repeal
+15 Section 41-3032.11, Arizona Revised Statutes, is repealed.
+16 Sec. 11. Section 44-1531.01, Arizona Revised Statutes, is amended
+17 to read:
+18 44-1531.01. Consumer protection-consumer fraud revolving
+19 fund; use of fund
+20 A. The consumer protection-consumer fraud revolving fund is
+21 established to be administered by the attorney general under the
+22 conditions and for the purposes provided by this section. Monies in the
+23 fund are subject to legislative appropriation. Monies in the fund are
+24 exempt from the provisions of section 35-190, relating to lapsing of
+25 appropriations.
+26 B. The fund consists of the following:
+27 1. Any investigative or court costs, attorney fees or civil
+28 penalties recovered for the state by the attorney general as a result of
+29 enforcement of either state or federal statutes pertaining to consumer
+30 protection or consumer fraud, whether by final judgment, settlement or
+31 otherwise, except that the costs, penalties or fees recovered by a county
+32 attorney shall be retained in the county and used for investigative
+33 operations for consumer protection in the county.
+34 2. Monies deposited pursuant to section 41-5603.
+35 C. The attorney general shall use the monies in the fund for
+36 operating expenses, including any cost or expense associated with the
+37 tobacco master settlement agreement arbitration, consumer fraud education
+38 and investigative and enforcement operations of the consumer protection
+39 division.
+40 D. NOTWITHSTANDING SUBSECTION C OF THIS SECTION, THE ATTORNEY
+41 GENERAL MAY USE UP TO $335,000 ANNUALLY FROM THE FUND TO CONTINUE THE
+42 OPERATION OF THE FEDERALLY RECOGNIZED INTERNET CRIMES AGAINST CHILDREN
+43 TASK FORCE PROGRAM. THIS PROGRAM SHALL COORDINATE A NATIONAL NETWORK OF
+44 TASK FORCES THAT ASSIST FEDERAL, STATE, LOCAL AND TRIBAL LAW ENFORCEMENT
+45 AGENCIES IN INVESTIGATIONS, FORENSIC EXAMINATIONS AND PROSECUTIONS RELATED
+46 TO THE TECHNOLOGY-FACILITATED SEXUAL EXPLOITATION OF CHILDREN AND INTERNET
+47 CRIMES AGAINST CHILDREN.
+-19-
+
+Senate Amendments to S.B. 1739
+1 D. E. On or before January 15, April 15, July 15 and October 15,
+2 the attorney general shall file with the governor, with copies to the
+3 director of the department of administration, the president of the senate,
+4 the speaker of the house of representatives, the secretary of state and
+5 the staff director of the joint legislative budget committee, a full and
+6 complete account of the receipts and disbursements from the fund in the
+7 previous calendar quarter.
+8 E. F. On or before January 15, April 15, July 15 and October 15,
+9 each county attorney who retains monies pursuant to subsection B of this
+10 section shall provide the county board of supervisors with a full and
+11 complete account of the receipts and disbursements of the monies in the
+12 previous calendar quarter.
+13 Sec. 12. Section 44-1531.02, Arizona Revised Statutes, is amended
+14 to read:
+15 44-1531.02. Consumer restitution and remediation revolving
+16 fund; subaccounts; annual report
+17 A. The consumer restitution and remediation revolving fund is
+18 established to be administered by the attorney general under the
+19 conditions and for the purposes provided by this section. On notice from
+20 the attorney general, the state treasurer shall invest and divest monies
+21 in the fund as provided by section 35-313, and monies earned from
+22 investment shall be credited to the appropriate subaccount of the fund.
+23 B. The consumer restitution subaccount of the consumer restitution
+24 and remediation revolving fund is established consisting of monies
+25 collected or received by the attorney general as the result of an order of
+26 a court of competent jurisdiction, or as the result of a settlement or
+27 compromise, for the purpose of compensating specific, identifiable
+28 persons, including this state, for economic loss resulting from violations
+29 or alleged violations of consumer protection laws. The attorney general
+30 shall administer the subaccount. Monies in the subaccount are
+31 continuously appropriated. Monies in the subaccount are exempt from the
+32 provisions of section 35-190 relating to lapsing of appropriations. The
+33 attorney general shall distribute monies in the subaccount to specific,
+34 identifiable persons as directed by a court order. The attorney general
+35 may distribute any unexpended monies in the consumer restitution
+36 subaccount to the consumer protection–consumer fraud revolving fund
+37 established by section 44-1531.01.
+38 C. The consumer remediation subaccount of the consumer restitution
+39 and remediation revolving fund is established consisting of monies
+40 collected or received by the attorney general from a party as the result
+41 of an order of a court of competent jurisdiction, or as the result of a
+42 settlement or compromise, to rectify violations or alleged violations of
+43 consumer protection laws, other than monies collected for the benefit of
+44 specific, identifiable persons and monies for investigative or court
+45 costs, attorney fees, civil penalties or other monies recovered as a
+46 result of the enforcement of consumer protection laws deposited in the
+47 consumer protection-consumer fraud revolving fund pursuant to section
+-20-
+
+Senate Amendments to S.B. 1739
+1 44-1531.01. The attorney general shall administer the subaccount. All
+2 monies deposited in the subaccount pursuant to opioid claims-related
+3 litigation or settlements are subject to legislative appropriation. All
+4 monies that are not from opioid claims-related litigation or settlements
+5 and that are in the subaccount up to the amount of $4,000,000 annually are
+6 continuously appropriated. Any amounts in excess of $4,000,000 are
+7 subject to legislative appropriation. Monies in the subaccount are exempt
+8 from the provisions of section 35-190 relating to lapsing of
+9 appropriations. The attorney general may spend monies in the subaccount
+10 for programs, including consumer fraud education programs, that are
+11 intended to rectify violations or alleged violations of consumer
+12 protection laws. The attorney general may spend monies in the consumer
+13 remediation subaccount for operating expenses incurred by the department
+14 of law in administering or implementing programs intended to rectify
+15 violations or alleged violations of consumer protection laws. The
+16 attorney general shall submit an expenditure plan to the joint legislative
+17 budget committee for review before spending any monies in the subaccount.
+18 D. On or before January 15, April 15, July 15 and October 15 each
+19 year, the attorney general shall file with the governor, with copies to
+20 the director of the department of administration, the president of the
+21 senate, the speaker of the house of representatives, the secretary of
+22 state and the staff director of the joint legislative budget committee, a
+23 full and complete account of the receipts and disbursements from the fund
+24 by subaccount in the previous calendar quarter. The account must include
+25 a separate delineated report that includes the receipts and disbursements
+26 for all opioid claims-related litigation monies.
+27 E. ON OR BEFORE DECEMBER 31 OF EACH YEAR, THE ATTORNEY GENERAL
+28 SHALL FILE WITH THE GOVERNOR'S OFFICE OF STRATEGIC PLANNING AND BUDGETING
+29 AND THE STAFF DIRECTOR OF THE JOINT LEGISLATIVE BUDGET COMMITTEE A REPORT
+30 ON THE ATTORNEY GENERAL'S CURRENT PROJECTIONS FOR TOTAL OPIOID
+31 CLAIMS-RELATED LITIGATION MONIES THAT ARE TO BE DEPOSITED IN THE FUND
+32 THROUGH THE LIFETIME OF ALL OPIOID SETTLEMENTS. THE REPORT SHALL ALSO
+33 INCLUDE A DETAILED ACCOUNTING OF ALL OPIOID CLAIMS-RELATED LITIGATION
+34 MONIES THAT THE ATTORNEY GENERAL HAS SPENT AS OF THE DATE OF THE REPORT,
+35 OUTLINED BY THE USE OF MONIES AND THE FISCAL YEAR.
+36 Sec. 13. Laws 2023, chapter 137, section 4, as amended by Laws
+37 2024, chapter 213, section 8 is amended to read:
+38 Sec. 4. Fentanyl prosecution, diversion and testing fund;
+39 exemption; delayed repeal; transfer of monies
+40 A. The fentanyl prosecution, diversion and testing fund is
+41 established consisting of monies appropriated by the legislature. The
+42 department of public safety shall administer the fund and may use monies
+43 in the fund for costs that are associated with administering the
+44 fund. Monies in the fund are continuously appropriated and are exempt
+45 from the provisions of section 35-190, Arizona Revised Statutes, relating
+46 to lapsing of appropriations. The department shall allocate monies in the
+47 fund on a first-come, first-served basis to:
+-21-
+
+Senate Amendments to S.B. 1739
+1 1. County attorneys, county sheriffs and courts to reimburse costs
+2 related to fentanyl prosecutions in this state that involve a violation of
+3 either of the following:
+4 (a) Section 13-3408, subsection A, paragraph 2, 3 or 4, Arizona
+5 Revised Statutes.
+6 (b) Section 13-3408, subsection A, paragraph 7, Arizona Revised
+7 Statutes, unless the violation involves the transfer or offer to transfer
+8 fentanyl.
+9 2. Law enforcement agencies in this state to reimburse costs
+10 related to fentanyl testing.
+11 3. Law enforcement agencies in this state to reimburse costs
+12 related to fentanyl diversion activities.
+13 B. From and after June 30, 2025 2027, this section is repealed and
+14 any unexpended or unencumbered monies in the fentanyl prosecution,
+15 diversion and testing fund established by this section are transferred to
+16 the state general fund.
+17 <<Sec. 14. Child and family representation; report; delayed
+18 repeal
+19 [A. The child and family representation program is established in
+20 the administrative office of the courts for the purpose of collaborating
+21 with superior courts, judges and attorneys to ensure uniform, high-quality
+22 legal representation by attorneys appointed pursuant to section 8-221,
+23 Arizona Revised Statutes.
+24 B. The supreme court shall employ administrative and other
+25 personnel that it determines are necessary to properly administer the
+26 program, including a child and family representation compliance chief.
+27 C. The program shall enhance the provision of legal representation
+28 for children and parents by doing the following:
+29 1. Assessing the provision and availability of high-quality,
+30 accessible training in this state for persons who serve as counsel for
+31 children and parents and for judges who regularly hear dependency matters.
+32 2. Making recommendations to the supreme court concerning the
+33 establishment or modification, by court rule, of minimum training
+34 requirements and practice standards that attorneys who serve as counsel
+35 shall meet, including appropriate maximum caseloads, minimum
+36 responsibilities and duties and practice guidelines.
+37 3. Auditing the practice of counsel to ensure compliance with all
+38 relevant statutes, court rules, other directives, policies or procedures
+39 and contract provisions.
+40 4. Filing ethical complaints against attorneys who violate the
+41 rules of professional conduct related to the representation of children
+42 and parents in dependency proceedings.
+43 5. Working cooperatively with the department of child safety, the
+44 office of the attorney general, judges, attorneys, children and parents
+45 who have been impacted by the child welfare system to form partnerships
+46 for the purpose of ensuring high quality legal representation for children
+47 and parents.
+-22-
+
+Senate Amendments to S.B. 1739
+1 6. Recommending fair and realistic compensation rates that are
+2 sufficient to attract and retain high quality, experienced attorneys to
+3 serve as court appointed counsel for children and parents.
+4 7. Seeking to enhance existing funding sources for the provision of
+5 high quality counsel services for children and parents and studying the
+6 availability of or developing new funding sources for the provision of
+7 counsel.
+8 8. Developing measures to assess and document the effectiveness of
+9 counsel and the outcomes achieved by children who are represented by
+10 counsel in consultation with state and national interest groups with an
+11 understanding of best practices for representing children and parents in
+12 dependency proceedings.
+13 9. Assisting foster parents, foster children, biological parents
+14 and other persons who have knowledge of an alleged violation with filing
+15 ethical complaints related to the representation of children and parents
+16 in dependency proceedings.
+17 D. On or before June 30 of each year, the program shall report to
+18 the president of the senate, the speaker of the house of representatives
+19 and the governor's office of strategic planning and budgeting on the
+20 measures taken to assess and document the effectiveness of counsel.
+21 E. This section is repealed from and after June 29, 2028.]>>
+22 <<Sec. 15. Legislative intent
+23 [The legislature intends that $1,000,000 of state general fund
+24 monies will be used in fiscal year 2026-2027 to fully cover the costs of
+25 the corrections officer retirement plan employer contribution rate
+26 increase as prescribed by section 38-867, Arizona Revised Statutes, as
+27 amended by this act. This amount is intended to fully cover the costs for
+28 all state agencies and local governments on an ongoing basis.]>>
+29 Sec. 16. Effective date
+30 Section 38-867, Arizona Revised Statutes, as amended by this act, is
+31 effective from and after June 30, 2026.
+32 Sec. 17. Retroactivity
+33 A. Section 13-2314.01, Arizona Revised Statutes, as amended by this
+34 act, applies retroactively to from and after August 26, 2025.
+35 B. Laws 2023, chapter 137, section 4, as amended by Laws 2024,
+36 chapter 213, section 8, applies retroactively to from and after June 29,
+37 2025.
+38 Enroll and engross to conform
+39 Amend title to conform
+JOHN KAVANAGH
+1739FloorKAVANAGH.docx
+06/19/2025
+1:43 PM
+C: AS
+-23-

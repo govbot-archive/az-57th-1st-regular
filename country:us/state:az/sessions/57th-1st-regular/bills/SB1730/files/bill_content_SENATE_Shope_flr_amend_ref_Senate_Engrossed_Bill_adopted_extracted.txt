@@ -1,0 +1,240 @@
+Title: 
+Official Title: 
+Source: versions - SENATE - Shope flr amend (ref Senate Engrossed Bill) adopted
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+Bill Number: S.B. 1730
+Shope ADD COW Floor Amendment
+Reference to: Senate engrossed bill
+Amendment drafted by: Leg Council
+FLOOR AMENDMENT EXPLANATION
+1. Requires the Arizona Department of Environmental Quality (ADEQ), by September
+1, 2025, and by September 1 every year thereafter, to compile a report on the
+Underground Storage Tank Revolving Fund preapproval process.
+2. Requires the report to include:
+a) the monies associated with applications that ADEQ has preapproved;
+b) the dollar amount associated with each preapproved application; and
+c) the dollar amount associated with each preapproved application that ADEQ has
+yet to distribute.
+3. Requires ADEQ to submit the report to the Governor, the Joint Legislative Budget
+Committee, the President of the Senate and the Speaker of the House of
+Representatives and provide a copy of the report to the Secretary of State.
+4. Removes the requirement that ADEQ fill all five unfilled full-time equivalent
+positions currently appropriated to ADEQ to administer the Underground Storage
+Tank Program.
+5. Removes the requirement that ADEQ, on ADEQ's approval of an application for
+preapproval relating to the Underground Storage Tank Program, set aside any
+preapproved monies from any other use or purpose.
+6. Makes conforming changes.
+Amendment explanation prepared by Sawyer Bessler
+03/05/2025
+
+Fifty-seventh Legislature Shope
+First Regular Session S.B. 1730
+ADDITIONAL COW
+SHOPE FLOOR AMENDMENT
+SENATE AMENDMENTS TO S.B. 1730
+(Reference to Senate engrossed bill)
+Amendment instruction key:
+[GREEN UNDERLINING IN BRACKETS] indicates text added to statute or
+previously enacted session law.
+[Green underlining in brackets] indicates text added to new session law
+or text restoring existing law.
+[GREEN STRIKEOUT IN BRACKETS] indicates new text removed from statute
+or previously enacted session law.
+[Green strikeout in brackets] indicates text removed from existing statute,
+previously enacted session law or new session law.
+<<Green carets>> indicate a section added to the bill.
+<<Green strikeout in carets>> indicates a section removed from the bill.
+1 The bill as proposed to be amended is reprinted as follows:
+2 <<Section 1. Section 49-1015, Arizona Revised Statutes, is amended
+3 to read:
+4 49-1015. Underground storage tank revolving fund; use;
+5 purpose
+6 A. The underground storage tank revolving fund is established and
+7 shall be administered by the director. Monies in the fund are exempt from
+8 lapsing under section 35-190. NOTWITHSTANDING SECTION 49-1053, SUBSECTION
+9 L, ON THE DEPARTMENT'S APPROVAL OF AN APPLICATION FOR PREAPPROVAL, THE
+10 DEPARTMENT SHALL SET ASIDE FROM ANY OTHER USE OR PURPOSE ANY PREAPPROVED
+11 MONIES.
+12 B. The fund consists of monies appropriated by the legislature,
+13 underground storage tank tax revenues collected and distributed pursuant
+14 to section 49-1036, monies obtained from the fees imposed by this chapter
+15 and the rules adopted under this chapter and monies reimbursed to the fund
+16 by the department. On notice from the director, the state treasurer shall
+17 invest and divest monies in the fund as provided by section 35-313, and
+18 monies earned from investment shall be credited to the fund.
+19 C. Monies from the fund may be used for the following:
+20 1. To provide state matching monies and to meet other obligations
+21 as prescribed by section 9003(h)(7)(B) of the solid waste disposal act
+22 (42 United States Code section 6991b(h)(7)(B)).
+23 2. For all the reasonable and necessary costs incurred in taking
+24 corrective actions pursuant to section 49-1017 and noncorrective actions
+25 pursuant to section 49-1017.02.
+
+Senate Amendments to S.B. 1730
+1 3. For the costs of recovering the expenses of corrective actions
+2 pursuant to section 49-1017 and noncorrective actions pursuant to section
+3 49-1017.02.
+4 4. To provide reimbursement for eligible costs.
+5 5. For the costs incurred in administering the regulatory
+6 requirements of this chapter.
+7 6. To reimburse the department for the reasonable and necessary
+8 costs incurred by the department in administering the corrective action
+9 requirements of this chapter.
+10 7. To reimburse the department for the reasonable and necessary
+11 costs incurred by the department in administering the underground storage
+12 tank site improvement program.
+13 8. To reimburse the department for the reasonable and necessary
+14 costs incurred by the department in administering the fund. The
+15 department may not pay from the fund any costs, payments or other expenses
+16 that result from a contract awarded pursuant to this section unless the
+17 contract includes performance standards and contractual penalties for
+18 nonperformance or inadequate performance under the contract.
+19 D. The director shall reimburse the fund for any corrective action
+20 costs or noncorrective action costs that are paid out of the fund and that
+21 are subsequently recovered by the department.
+22 E. Monies in the fund may not be used to implement the water
+23 quality assurance revolving fund program pursuant to chapter 2, article 5
+24 of this title.>>
+25 <<Section 1. Section 49-1024, Arizona Revised Statutes, is amended
+26 to read:
+27 49-1024. Reports; underground storage tank revolving fund
+28 program; preapproval process
+29 [A.] The department shall compile a report on the underground
+30 storage tank revolving fund program on or before December 31, 2017, and on
+31 or before December 31 every three years thereafter. The department shall
+32 submit the report to the governor, the president of the senate and the
+33 speaker of the house of representatives and provide a copy of each report
+34 to the secretary of state. The department shall post each report on an
+35 accessible, public web page on the department's website. The report shall
+36 contain the department's findings and shall include the following
+37 information:
+38 1. Underground storage tank revolving fund financial information,
+39 including revenues, expenditures and current account balances.
+40 2. The amount of any remaining unpaid time-barred claims.
+41 3. A description of the work completed for each program grant
+42 component.
+43 4. The amount of reimbursements made annually from the fund.
+44 5. A listing of new releases reported and sites closed, a listing
+45 of liabilities owed to small owners and other owners and projected
+46 liabilities for the fund through the termination of the program.
+-2-
+
+Senate Amendments to S.B. 1730
+1 6. A description of any state-led corrective actions, including the
+2 number of new sites, the number of new releases reported, the number of
+3 sites closed, the average cost of corrective action and projected
+4 liabilities for state-led corrective actions through the termination of
+5 the program.
+6 7. The total number of open releases that are cleaned to closure,
+7 the remaining number of open releases, the number of application or
+8 reimbursement denials by the department and the number of preapproval
+9 appeals.
+10 [B. ON OR BEFORE SEPTEMBER 1, 2025 AND ON OR BEFORE SEPTEMBER 1
+11 EVERY YEAR THEREAFTER, THE DEPARTMENT SHALL COMPILE A REPORT ON THE
+12 UNDERGROUND STORAGE TANK REVOLVING FUND PREAPPROVAL PROCESS. THE
+13 DEPARTMENT SHALL SUBMIT THE REPORT TO THE GOVERNOR, THE JOINT LEGISLATIVE
+14 BUDGET COMMITTEE, THE PRESIDENT OF THE SENATE AND THE SPEAKER OF THE HOUSE
+15 OF REPRESENTATIVES AND PROVIDE A COPY OF THE REPORT TO THE SECRETARY OF
+16 STATE. THE REPORT SHALL INCLUDE THE FOLLOWING INFORMATION:
+17 1. THE MONIES ASSOCIATED WITH APPLICATIONS THAT THE DEPARTMENT HAS
+18 PREAPPROVED PURSUANT TO SECTION 49-1051.
+19 2. THE DOLLAR AMOUNT ASSOCIATED WITH EACH PREAPPROVED APPLICATION.
+20 3. THE DOLLAR AMOUNT ASSOCIATED WITH EACH PREAPPROVED APPLICATION
+21 THAT THE DEPARTMENT HAS YET TO DISTRIBUTE.]>>
+22 Sec. 2. Section 49-1071, Arizona Revised Statutes, is amended to
+23 read:
+24 49-1071. Noncorrective action tank site improvement;
+25 purposes; priority
+26 A. Subject to the availability of monies in the underground storage
+27 tank revolving fund that are annually allocated by the director for each
+28 of the following types of actions, an owner, operator or person that meets
+29 the requirements of section 49-1016, subsection C may request that the
+30 department provide monies for that person to conduct one or more of the
+31 following actions, up to a maximum of $300,000 per site:
+32 1. Actions necessary to ensure that the underground storage tank,
+33 its piping and its under-dispenser containment comply with standards for
+34 new installations prescribed by section 49-1009 or other applicable
+35 federal requirements, including replacement of system components, up to a
+36 maximum of $200,000.
+37 2. Removal of underground storage tanks for purposes of permanent
+38 closure or replacement, up to a maximum of $25,000 per tank. If petroleum
+39 contaminated media that require over-excavation are encountered during
+40 removal of the underground storage tank, up to an additional $15,000 per
+41 site is available for reimbursement.
+42 3. Confirmation of a suspected release at a tank or site, up to a
+43 maximum of $20,000.
+44 4. Obtaining a baseline assessment of a site as prescribed in
+45 section 49-1052, up to a maximum of $40,000.
+46 B. In determining the priority for requests under subsection A of
+47 this section, the director may consider the following factors:
+-3-
+
+Senate Amendments to S.B. 1730
+1 1. The age, construction and operational history of the underground
+2 storage tank.
+3 2. The hydrogeologic characteristics of the site where the
+4 underground storage tank is located and the surrounding area.
+5 3. The proximity, quality and current and future uses of nearby
+6 surface water and groundwater.
+7 4. The potential effects of residual contamination on nearby
+8 surface water and groundwater.
+9 5. The degree of exposure.
+10 6. The financial resources of the applicant.
+11 C. An application for funding and request for reimbursement under
+12 this section shall be on a form provided by the department and shall
+13 include:
+14 1. Detailed information about the site, including the type, number
+15 and location of tanks.
+16 2. Information about the owner and operator, including the type of
+17 financial responsibility.
+18 3. A description of the evidence of any release or suspected
+19 release.
+20 4. The proposed actions necessary to meet tank and system
+21 performance standards.
+22 D. Monies may not be provided under this section for work that
+23 takes place more than five hundred forty-five days after the date that
+24 monies are approved.
+25 E. An application for monies pursuant to subsection A, paragraph 1,
+26 2 or 4 of this section may be filed with the department at any time but
+27 only those costs incurred after the department approves the application
+28 are eligible for reimbursement. For an application for monies pursuant to
+29 subsection A, paragraph 3 of this section, the department may reimburse
+30 costs incurred for work that takes place before the department's approval.
+31 The maximum amounts prescribed in this section apply to applications
+32 approved by the department whether before or after August 27, 2019.
+33 F. APPLICANTS FOR REIMBURSEMENT SHALL APPLY TO THE DEPARTMENT
+34 WITHIN ONE YEAR AFTER THE COMPLETION OF WORK INCURRED PURSUANT TO THIS
+35 SECTION. FOR PROJECTS APPROVED BEFORE SEPTEMBER 1, 2025, APPLICANTS SHALL
+36 APPLY FOR REIMBURSEMENT AND SUBMIT ALL REQUIRED DOCUMENTATION NEEDED FOR
+37 COST REIMBURSEMENT TO THE DEPARTMENT WITHIN THE LATER OF FEBRUARY 1, 2026
+38 OR ONE YEAR AFTER THE COMPLETION OF WORK. FROM AND AFTER SEPTEMBER 1,
+39 2025, ANY APPLICANT WHO HAS NOT TIMELY SUBMITTED AN APPLICATION FOR
+40 REIMBURSEMENT FOR ELIGIBLE COSTS UNDER THIS CHAPTER SHALL LOSE ELIGIBILITY
+41 FOR REIMBURSEMENT OF SUCH COSTS.
+42 F. Notwithstanding any other provision of this section, for
+43 applications made pursuant to this section that are received by the
+44 department before September 30, 2020, the department may reimburse costs
+45 incurred for work conducted on or after October 1, 2020, including costs
+46 incurred for work that occurred before the department's final
+47 determination.
+-4-
+
+Senate Amendments to S.B. 1730
+1 <<Sec. 3. Staffing; department of environmental quality
+2 The department of environmental quality shall fill all five unfilled
+3 full-time equivalent positions currently appropriated to the department of
+4 environmental quality to administer the underground storage tank
+5 program.>>
+6 Enroll and engross to conform
+7 Amend title to conform
+THOMAS "T.J." SHOPE
+1730FloorSHOPE2.docx
+03/04/2025
+02:16 PM
+C: CT
+-5-

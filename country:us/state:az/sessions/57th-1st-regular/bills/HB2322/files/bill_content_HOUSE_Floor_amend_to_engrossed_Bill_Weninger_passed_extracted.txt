@@ -1,0 +1,301 @@
+Title: 
+Official Title: 
+Source: versions - HOUSE - Floor amend to engrossed Bill - Weninger - passed
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HOUSE FLOOR AMENDMENT EXPLANATION
+Bill Number: HB 2322
+Weninger Floor Amendment
+Includes a conforming change relating to the allocation of common expense liabilities.
+Amendment explanation prepared by Paul Benny
+Phone Number 3848
+ra
+2/20/2025
+
+Fifty-seventh Legislature Weninger
+First Regular Session H.B. 2322
+ADDITIONAL COW
+WENINGER FLOOR AMENDMENT
+HOUSE OF REPRESENTATIVES AMENDMENTS TO H.B. 2322
+(Reference to House engrossed bill)
+Amendment instruction key:
+[GREEN UNDERLINING IN BRACKETS] indicates text added to statute or
+previously enacted session law.
+[Green underlining in brackets] indicates text added to new session law
+or text restoring existing law.
+[GREEN STRIKEOUT IN BRACKETS] indicates new text removed from statute
+or previously enacted session law.
+[Green strikeout in brackets] indicates text removed from existing statute,
+previously enacted session law or new session law.
+<<Green carets>> indicate a section added to the bill.
+<<Green strikeout in carets>> indicates a section removed from the bill.
+1 The bill as proposed to be amended is reprinted as follows:
+2 <<Section 1. Section 33-1202, Arizona Revised Statutes, is amended
+3 to read:
+4 33-1202. Definitions
+5 In the condominium documents, unless specifically provided otherwise
+6 or the context otherwise requires, and in this chapter:
+7 1. "Affiliate of a declarant" means any person who controls, is
+8 controlled by or is under common control with a declarant.
+9 2. "Allocated interests" means the undivided interests in the
+10 common elements, the common expense liability and votes in the association
+11 allocated to each unit.
+12 3. "Articles of incorporation" means the instrument by which an
+13 incorporated association or unit owners' association is formed and
+14 organized under this state's corporate statutes.
+15 4. "Assessment" means the share of monies that is required for the
+16 payment of common expenses and that the association assesses periodically
+17 against each unit.
+18 5. "Association" or "unit owners' association" means the unit
+19 owners' association organized under section 33-1241.
+20 6. "Board of directors" means the body, regardless of its name,
+21 designated in the declaration and given general management powers to act
+22 on behalf of the association.
+23 7. "Bylaws" means the bylaws required by section 33-1246.
+24 8. "Common elements" means all portions of a condominium other than
+25 the units.
+26 9. "Common expense liability" means the liability for common
+27 expenses allocated to each unit pursuant to section 33-1217 [OR 33-1255].
+
+House Amendments to H.B. 2322
+1 10. "Common expense lien" means the lien for assessments, charges
+2 for late payment of assessments if authorized in the declaration,
+3 reasonable collection fees and costs incurred or applied by the
+4 association and reasonable attorney fees and costs that are incurred with
+5 respect to those assessments, if the attorney fees and costs are awarded
+6 by a court.
+7 11. "Common expenses" means expenditures made by or financial
+8 liabilities of the association, together with any allocations to reserves.
+9 12. "Condominium" means real estate, portions of which are
+10 designated for separate ownership and the remainder of which is designated
+11 for common ownership solely by the owners of the separate portions. Real
+12 estate is not a condominium unless the undivided interests in the common
+13 elements are vested in the unit owners.
+14 13. "Condominium documents" means the declaration, bylaws, articles
+15 of incorporation, if any, and rules, if any.
+16 14. "Declarant" means any person or group of persons who reserves,
+17 is granted or succeeds to any special declarant right.
+18 15. "Declaration" means any instruments, however denominated, that
+19 create a condominium and any amendments to those instruments.
+20 16. "Development rights" means any right or combination of rights
+21 reserved by or granted to a declarant in the declaration to do any of the
+22 following:
+23 (a) Add real estate to a condominium.
+24 (b) Create easements, units, common elements or limited common
+25 elements within a condominium.
+26 (c) Subdivide units, convert units into common elements or convert
+27 common elements into units.
+28 (d) Withdraw real estate from a condominium.
+29 (e) Make the condominium part of a larger condominium or planned
+30 community.
+31 (f) Amend the declaration during any period of declarant control,
+32 pursuant to section 33-1243, subsection E, to comply with applicable law
+33 or to correct any error or inconsistency in the declaration, if the
+34 amendment does not adversely affect the rights of any unit owner.
+35 (g) Amend the declaration during any period of declarant control,
+36 pursuant to section 33-1243, subsection E, to comply with the rules or
+37 guidelines, in effect from time to time, of any governmental or
+38 quasi-governmental entity or federal corporation guaranteeing or insuring
+39 mortgage loans or governing transactions involving mortgage instruments.
+40 17. "Identifying number" means a symbol or address that identifies
+41 one unit in a condominium.
+42 18. "Leasehold condominium" means a condominium in which all or a
+43 portion of the real estate is subject to a lease the expiration or
+44 termination of which will terminate the condominium or reduce its size.
+45 19. "Limited common element" means a portion of the common elements
+46 specifically designated as a limited common element in the declaration and
+-2-
+
+House Amendments to H.B. 2322
+1 allocated by the declaration or by operation of section 33-1212, paragraph
+2 2 or 4 for the exclusive use of one or more but fewer than all of the
+3 units.
+4 20. "Person" means:
+5 (a) A natural person, corporation, business trust, estate, trust,
+6 partnership, association, joint venture, government, governmental
+7 subdivision or agency, or other legal or commercial entity.
+8 (b) In the case of a subdivision trust, as defined in section
+9 6-801, the beneficiary of the trust who holds the right to subdivide,
+10 develop or sell the real estate rather than the trust or trustee.
+11 21. "Real estate":
+12 (a) Means any legal, equitable, leasehold or other estate or
+13 interest in, over or under land, including structures, fixtures and other
+14 improvements and interests which by custom, usage or law pass with a
+15 conveyance of land though not described in the contract of sale or
+16 instrument of conveyance.
+17 (b) Includes parcels with or without upper or lower boundaries and
+18 spaces that may be filled with air or water.
+19 22. "Rules" means the provisions, if any, adopted pursuant to the
+20 declaration or bylaws governing maintenance and use of the units and
+21 common elements.
+22 23. "Special declarant rights" means any right or combination of
+23 rights reserved by or granted to a declarant in the declaration to do any
+24 of the following:
+25 (a) Construct improvements provided for in the declaration.
+26 (b) Exercise any development right.
+27 (c) Maintain sales offices, management offices, signs advertising
+28 the condominium, and models.
+29 (d) Use easements through the common elements for the purpose of
+30 making improvements within the condominium or within real estate that may
+31 be added to the condominium.
+32 (e) Appoint or remove any officer of the association or any board
+33 member during any period of declarant control.
+34 24. "Unit" means a portion of the condominium designated for
+35 separate ownership or occupancy.
+36 25. "Unit owner" means:
+37 (a) A declarant or other person who owns a unit or, unless
+38 otherwise provided in the lease, a lessee of a unit in a leasehold
+39 condominium whose lease expires simultaneously with any lease the
+40 expiration or termination of which will remove the unit from the
+41 condominium but does not include a person having an interest in a unit
+42 solely as security for an obligation.
+43 (b) In the case of a contract for conveyance, as defined in section
+44 33-741, of real property, the purchaser of the unit.
+45 26. "Unit owner expenses":
+-3-
+
+House Amendments to H.B. 2322
+1 (a) Means fees, charges, late charges and monetary penalties or
+2 interest that is imposed pursuant to section 33-1242, subsection A,
+3 paragraphs 10, 11 and 12.
+4 (b) Does not include any amount that is included in a common
+5 expense lien.>>
+6 <<Sec. 2. Section 33-1217, Arizona Revised Statutes, is amended to
+7 read:
+8 33-1217. Allocation of common element interests, votes and
+9 common expense liabilities
+10 A. [EXCEPT AS REQUIRED BY SECTION 33-1255,] the declaration shall
+11 allocate a fraction or percentage of undivided interests in the common
+12 elements and in the common expenses of the association, and a portion of
+13 the votes in the association, to each unit and state the formulas used to
+14 establish those allocations. Except as otherwise provided in this
+15 chapter, the allocations shall not discriminate in favor of units owned by
+16 the declarant.
+17 B. If units may be added to or withdrawn from the condominium, the
+18 declaration must state the formulas to be used to reallocate the allocated
+19 interests among all units included in the condominium after the addition
+20 or withdrawal.
+21 C. The declaration may provide:
+22 1. That different allocations of votes shall be made to the units
+23 on particular matters specified in the declaration.
+24 2. For cumulative voting only for the purpose of electing members
+25 of the board of directors.
+26 3. For class voting on specified issues affecting the class if
+27 necessary to protect valid interests of the class.
+28 D. Except for minor variations due to rounding, the sum of the
+29 undivided interests in the common elements and common expense liabilities
+30 allocated at any time to all the units must each equal one if stated as
+31 fractions or one hundred per cent if stated as percentages. If a
+32 discrepancy exists between an allocated interest and the result derived
+33 from application of the pertinent formula, the allocated interest
+34 prevails.
+35 E. Except as otherwise permitted by the provisions of this chapter,
+36 the common elements are not subject to partition, and any purported
+37 conveyance, encumbrance, judicial sale or other voluntary or involuntary
+38 transfer of an undivided interest in the common elements made without the
+39 unit to which that interest is allocated is void.>>
+40 Sec. 3. Section 33-1255, Arizona Revised Statutes, is amended to
+41 read:
+42 33-1255. Assessments for common expenses; commercial
+43 structures; applicability; definitions
+44 A. Until the association makes a common expense assessment, the
+45 declarant shall pay all common expenses. After any assessment has been
+-4-
+
+House Amendments to H.B. 2322
+1 made by the association, assessments shall be made at least annually,
+2 based on a budget adopted at least annually by the association.
+3 B. Except for assessments under subsections C, D, E, and F AND H of
+4 this section, all common expenses shall be assessed against all the units
+5 in accordance with the allocations set forth in the declaration pursuant
+6 to section 33-1217, subsection A. Any past due common expense assessment
+7 or installment bears interest at the rate established by the board subject
+8 to the condominium documents.
+9 C. Unless otherwise provided for in the declaration, all of the
+10 following apply:
+11 1. Any common expense associated with the maintenance, repair or
+12 replacement of a limited common element shall be equally assessed against
+13 the units to which the limited common element is assigned.
+14 2. Any common expense or portion of a common expense benefitting
+15 fewer than all of the units shall be assessed exclusively against the
+16 units benefitted.
+17 D. Assessments to pay a judgment against the association may be
+18 made only against the units in the condominium at the time the judgment
+19 was entered, in proportion to their common expense liabilities.
+20 E. If any common expense is caused by the misconduct of any unit
+21 owner, the association may assess that expense exclusively against that
+22 unit.
+23 F. If the declaration so provides, the common expense assessment
+24 for any unit on which construction has not been substantially completed
+25 may be an amount which THAT is not less than AT LEAST twenty-five per cent
+26 PERCENT of the common expense assessment for units which THAT have been
+27 substantially completed. However, this reduced common expense assessment
+28 shall not be permitted, ALLOWED unless the declarant is obligated under
+29 the declaration to pay to the association any deficiency in monies due to
+30 the declarant having paid a reduced common assessment and necessary for
+31 the association to be able to timely pay all common expenses.
+32 G. If common expense liabilities are reallocated, common expense
+33 assessments and any installment on the assessments not yet due shall be
+34 recalculated in accordance with the reallocated common expense
+35 liabilities.
+36 H. NOTWITHSTANDING ANY PROVISION IN THE CONDOMINIUM DOCUMENTS, IF A
+37 CONDOMINIUM INCLUDES ONE OR MORE COMMERCIAL STRUCTURES THAT ARE SEPARATE
+38 FROM ONE OR MORE RESIDENTIAL STRUCTURES, ALL OF THE FOLLOWING APPLY:
+39 1. ANY COMMON EXPENSE OR PORTION OF A COMMON EXPENSE THAT
+40 EXCLUSIVELY BENEFITS THE COMMERCIAL STRUCTURES SHALL BE ASSESSED
+41 EXCLUSIVELY AGAINST THE UNITS IN THE COMMERCIAL STRUCTURES, WHETHER
+42 ASSESSED IN A GENERAL ASSESSMENT OR SPECIAL ASSESSMENT OR OTHERWISE.
+43 2. ANY COMMON EXPENSE OR PORTION OF A COMMON EXPENSE THAT
+44 EXCLUSIVELY BENEFITS THE RESIDENTIAL STRUCTURES SHALL BE ASSESSED
+45 EXCLUSIVELY AGAINST THE UNITS IN THE RESIDENTIAL STRUCTURES, WHETHER
+46 ASSESSED IN A GENERAL ASSESSMENT OR SPECIAL ASSESSMENT OR OTHERWISE.
+-5-
+
+House Amendments to H.B. 2322
+1 3. ANY COMMON EXPENSE OR PORTION OF A COMMON EXPENSE THAT BENEFITS
+2 BOTH THE COMMERCIAL STRUCTURES AND THE RESIDENTIAL STRUCTURES SHALL BE
+3 ASSESSED IN PROPORTION TO THE CATEGORY OF THE STRUCTURES BENEFITTED,
+4 WHETHER ASSESSED IN A GENERAL ASSESSMENT OR SPECIAL ASSESSMENT OR
+5 OTHERWISE. THE PROPORTIONAL SHARE OF THE COMMON EXPENSES THAT BENEFIT THE
+6 COMMERCIAL STRUCTURES SHALL THEREAFTER BE ASSESSED AGAINST THE UNITS IN
+7 THE COMMERCIAL STRUCTURES ON A PRO RATA BASIS, AND THE PROPORTIONAL SHARE
+8 OF THE COMMON EXPENSES THAT BENEFIT THE RESIDENTIAL STRUCTURES SHALL
+9 THEREAFTER BE ASSESSED AGAINST THE UNITS IN THE RESIDENTIAL STRUCTURES ON
+10 A PRO RATA BASIS.
+11 4. IN ANY DISPUTE OVER THE ALLOCATION OF A COMMON EXPENSE OR
+12 PORTION OF A COMMON EXPENSE, THE ASSOCIATION SHALL MAKE AVAILABLE AS
+13 ALLOCATION OF A COMMON EXPENSE OR PORTION OF A COMMON EXPENSE. THE
+14 ASSOCIATION MAY NOT WITHHOLD A RECORD BASED ON THE PENDENCY OF LITIGATION
+15 RELATING TO THE ALLOCATION OF A COMMON EXPENSE OR PORTION OF A COMMON
+16 EXPENSE IF THE RECORD WOULD OTHERWISE BE AVAILABLE TO A UNIT OWNER UNDER
+17 SECTION 33-1258.
+18 5. AFTER ANY PERIOD OF DECLARANT CONTROL ENDS, THE UNIT OWNERS MAY
+19 APPROVE ONLY BY A UNANIMOUS VOTE A DIFFERENT ALLOCATION OF A COMMON
+20 EXPENSE OR PORTION OF A COMMON EXPENSE THAN IS PRESCRIBED BY THIS
+21 SUBSECTION.
+22 H. I. This section does not apply to timeshare plans or
+23 associations that are subject to chapter 20 of this title.
+24 J. FOR THE PURPOSES OF THIS SECTION:
+25 1. "COMMERCIAL STRUCTURE" MEANS A STRUCTURE IN WHICH A MAJORITY OF
+26 THE UNITS ARE DESIGNATED FOR COMMERCIAL OR WORK PURPOSES AND IS SEPARATE
+27 FROM A RESIDENTIAL STRUCTURE IF NO RESIDENTIAL UNITS ARE LOCATED ON TOP OF
+28 OR BELOW THE COMMERCIAL STRUCTURE.
+29 2. "COMMON EXPENSES" HAS THE SAME MEANING PRESCRIBED IN SECTION
+30 33-1202.
+31 3. "RESIDENTIAL STRUCTURE" MEANS A STRUCTURE IN WHICH A MAJORITY OF
+32 THE UNITS ARE DESIGNATED FOR RESIDENTIAL PURPOSES.
+33 Sec. 2. Applicability
+34 Section 33-1255, Arizona Revised Statutes, as amended by this act,
+35 applies to any condominium existing on or after the effective date of this
+36 act.
+37 Enroll and engross to conform
+38 Amend title to conform
+JEFF WENINGER
+2322FloorWENINGER.docx
+02/19/2025
+7:51 PM
+C: MR
+-6-

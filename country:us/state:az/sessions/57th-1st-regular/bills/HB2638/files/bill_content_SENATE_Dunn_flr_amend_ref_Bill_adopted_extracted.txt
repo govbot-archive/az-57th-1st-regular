@@ -1,0 +1,227 @@
+Title: 
+Official Title: 
+Source: versions - SENATE - Dunn flr amend (ref Bill) adopted
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+Bill Number: H.B. 2638
+Dunn Floor Amendment
+Reference to: House Engrossed bill
+Amendment drafted by: Leg Council
+FLOOR AMENDMENT EXPLANATION
+1. Requires the University of Arizona Cooperative Extension to submit the outlined
+written report relating to the On-Farm Irrigation Efficiency Pilot Program to the
+Joint Legislative Budget Committee.
+2. Requires the outlined report to include:
+a) the total number of applications received and approved;
+b) the total monies awarded and the total monies encumbered per application;
+c) the total acres subject to application;
+d) the total number of acres subject to awarded and encumbered monies;
+e) the types of proposed technology;
+f) the total administrative costs of the program in the previous fiscal year;
+g) the total monies saved, if the University of Arizona cooperative extension
+achieved any administrative savings in the previous year, and a description of
+how the University of Arizona Cooperative Extension used the savings to
+advance the purposes of the On-Farm Irrigation Efficiency Pilot Program;
+h) an overview of any monies used for irrigation efficiency demonstration,
+research and education; and
+i) for each approved application:
+i) the amount of monies awarded; and
+ii) the number of acres approved.
+3. Requires the University of Arizona, within 90 days after the general effective
+date, to provide an aggregate report as outlined for each year since the
+inception of the On-Farm Irrigation Efficiency Pilot Program.
+4. Makes technical and conforming changes.
+Amendment explanation prepared by Sarah Nutter
+04/22/2025
+
+Fifty-seventh Legislature Dunn
+First Regular Session H.B. 2638
+DUNN FLOOR AMENDMENT
+SENATE AMENDMENTS TO H.B. 2638
+(Reference to House engrossed bill)
+Amendment instruction key:
+[GREEN UNDERLINING IN BRACKETS] indicates text added to statute or
+previously enacted session law.
+[Green underlining in brackets] indicates text added to new session law
+or text restoring existing law.
+[GREEN STRIKEOUT IN BRACKETS] indicates new text removed from statute
+or previously enacted session law.
+[Green strikeout in brackets] indicates text removed from existing statute,
+previously enacted session law or new session law.
+<<Green carets>> indicate a section added to the bill.
+<<Green strikeout in carets>> indicates a section removed from the bill.
+1 The bill as proposed to be amended is reprinted as follows:
+2 Section 1. Laws 2022, chapter 322, section 1 is amended to read:
+3 Section 1. On-farm irrigation efficiency pilot program;
+4 on-farm irrigation efficiency fund; grants;
+5 requirements; annual report; delayed repeal;
+6 definitions
+7 A. The on-farm irrigation efficiency pilot program is established
+8 for the purpose of providing grants and collecting data for on-farm
+9 irrigation efficiency systems to reduce on-farm use of groundwater,
+10 surface water, mainstream Colorado River water or water delivered through
+11 the central Arizona project while minimizing or eliminating the use of
+12 flood irrigation or fallowing to reduce on-farm use. For applicants where
+13 their on-farm irrigation use of mainstream Colorado River water or water
+14 delivered through the central Arizona project was not delivered as a
+15 result of water shortages in Lake Mead, water savings may be used to farm
+16 fallowed irrigated acreage. For all other applicants, water savings may
+17 not be used to irrigate additional lands.
+18 B. The on-farm irrigation efficiency fund is established consisting
+19 of legislative appropriations, grants from federal agencies and monies
+20 from any other lawful source. Monies in the fund are continuously
+21 appropriated and exempt from the provisions of section 35-190, Arizona
+22 Revised Statutes, relating to lapsing of appropriations.
+23 C. The university of Arizona cooperative extension shall administer
+24 the on-farm irrigation efficiency fund and may use not more than ten
+25 percent of the monies in the fund for the costs of administering the fund
+26 and the on-farm irrigation efficiency pilot program. In addition, the
+27 university of Arizona cooperative extension may use up to $1,000,000 of
+28 program funds for irrigation efficiency demonstration, research and
+29 education. The university of Arizona cooperative extension may accept and
+
+Senate Amendments to H.B. 2638
+1 deposit in the fund monies, grants, gifts, contributions and devises to
+2 assist in carrying out the purposes of this section.
+3 D. The university of Arizona cooperative extension may grant monies
+4 from the fund to qualified applicants for acquiring and installing an
+5 on-farm irrigation efficiency system that is approved by the university of
+6 Arizona cooperative extension to replace or modify flood irrigation
+7 systems if:
+8 1. The grant does not exceed $1,000,000 for a single applicant or
+9 related applicants on the same farm unit.
+10 2. The grant does not exceed $1,500 per acre of irrigable land that
+11 is served by the on-farm irrigation efficiency system.
+12 3. The approved system has demonstrated at least a twenty percent
+13 savings in the amount of water used as compared to flood irrigation
+14 systems. The demonstration must be made through independently verified
+15 demonstration projects in this state or an accredited university analysis
+16 that examines irrigation and energy efficiency and any other benefits to
+17 the irrigable land and to crops grown on the irrigable land that take into
+18 account this state's climate and crop and farming practices.
+19 4. The projected water savings from the approved on-farm irrigation
+20 system, the crop type and estimated water usage based on water frequency
+21 and durations, is likely to result in a water savings of twenty precent or
+22 more, as compared to normal flood irrigation practices.
+23 5. The applicant provides [A] record of active farming for three of
+24 the previous five years for the proposed acreage at the time of
+25 application.
+26 6. The type of crop to be irrigated with the installed system has
+27 been grown in the agricultural region over the previous five years at the
+28 time of application to allow for an appropriate comparison of water
+29 savings.
+30 E. In determining whether to approve an on-farm irrigation
+31 efficiency system application, the university of Arizona cooperative
+32 extension may give preference to a system that the university of Arizona
+33 cooperative extension determines will:
+34 1. Most cost-effectively reduce on-farm water usage.
+35 2. Minimize energy usage to the benefit of this state.
+36 3. Maximize any other benefits to the irrigable land or crops grown
+37 on the irrigable land.
+38 4. Provide opportunities for data collection for diverse high
+39 agricultural water use regions in the state.
+40 F. The application for a grant of monies shall be on a form
+41 prescribed by the university of Arizona cooperative extension and shall
+42 include all of the following:
+43 1. The name of the landowner in which title to the real property is
+44 vested.
+45 2. The name of the irrigation district delivering water to the
+46 land, if applicable.
+-2-
+
+Senate Amendments to H.B. 2638
+1 3. The legal description of the irrigated fields that are intended
+2 to benefit from the grant.
+3 4. A description of the water right or entitlement that currently
+4 supports the irrigated agriculture.
+5 5. Water use and cropping history for the five calendar years
+6 immediately preceding the application.
+7 6. A description of the current irrigation delivery system and the
+8 proposed on-farm irrigation efficiency system technology.
+9 7. Any other information that the university of Arizona cooperative
+10 extension may require.
+11 G. Recipients of monies under this program may not receive a state
+12 tax credit for that portion of an on-farm irrigation efficiency system
+13 that is purchased with grant monies under the on-farm irrigation
+14 efficiency pilot program.
+15 H. As a condition of the grant, the university of Arizona
+16 cooperative extension shall require the applicant to certify the
+17 installation of the new on-farm irrigation efficiency system, agree to use
+18 the new system for three years and report on the individual fields that
+19 receive the benefit of the monies in order to demonstrate water delivery
+20 reductions on the affected fields.
+21 I. Before December 31 of each year, the university of Arizona
+22 cooperative extension shall submit to the [JOINT LEGISLATIVE BUDGET
+23 COMMITTEE, THE] speaker of the house of representatives and the president
+24 of the senate a written report describing the activities of the university
+25 of Arizona cooperative extension for the preceding fiscal year related to
+26 expenditures from the on-farm irrigation efficiency fund for on-farm
+27 irrigation efficiency systems and shall provide a copy of the report to
+28 the secretary of state. The report shall include an accounting of
+29 expenditures from the fund and how the monies were used to implement
+30 on-farm irrigation efficiency systems. The report shall[:
+31 1.] Identify [at least] the following:
+32 [(a) THE TOTAL NUMBER OF APPLICATIONS RECEIVED AND APPROVED.
+33 (b) THE TOTAL MONIES AWARDED AND THE TOTAL MONIES ENCUMBERED PER
+34 APPLICATION.
+35 (c) THE TOTAL NUMBER OF ACRES SUBJECT TO APPLICATION AND THE TOTAL
+36 NUMBERS OF ACRES SUBJECT TO AWARDED AND ENCUMBERED MONIES.
+37 (d) THE TYPES OF PROPOSED TECHNOLOGY.
+38 (e) FOR EACH APPROVED APPLICATION:
+39 (i) THE AMOUNT OF MONIES AWARDED.
+40 (ii) THE NUMBER OF ACRES APPROVED.]
+41 [1.] [(iii)] The specific fields where implementation occurred.
+42 [2.] [(iv)] The legal character of the water used on those fields.
+43 [3.] [(v)] The soil type and types of crops produced.
+44 [4.] [(vi)] The quantity of water conserved by the implementation
+45 of the system.
+-3-
+
+Senate Amendments to H.B. 2638
+1 [5.] [(vii)] Any other relevant data to better inform future
+2 decisions on strategically deploying on-farm irrigation efficiency systems
+3 or programs to more efficiently use agricultural water in this state.
+4 [(f) THE TOTAL ADMINISTRATIVE COSTS OF THE PROGRAM IN THE PREVIOUS
+5 FISCAL YEAR.
+6 (g) IF THE UNIVERSITY OF ARIZONA COOPERATIVE EXTENSION ACHIEVED ANY
+7 ADMINISTRATIVE SAVINGS IN THE PREVIOUS YEAR, THE TOTAL MONIES SAVED AND A
+8 DESCRIPTION OF HOW THE UNIVERSITY OF ARIZONA COOPERATIVE EXTENSION USED
+9 THE SAVINGS TO ADVANCE THE PURPOSES OF THE PILOT PROGRAM.
+10 2. INCLUDE AN OVERVIEW OF ANY MONIES USED FOR IRRIGATION EFFICIENCY
+11 DEMONSTRATION, RESEARCH AND EDUCATION PURSUANT TO SUBSECTION C OF THIS
+12 SECTION.]
+13 J. This section is repealed from and after December 31, 2026 2029.
+14 K. For the purposes of this section:
+15 1. "Farm unit" means one or more farms which are irrigated with
+16 groundwater, surface water, mainstream Colorado River water or water
+17 delivered through the central Arizona project and which are contiguous or
+18 in proximity to each other with similar soil conditions.
+19 2. "On-farm irrigation efficiency system" means a water delivery
+20 system consisting of all component parts and equipment necessary to
+21 deliver water to an irrigable field through a method other than flood
+22 irrigation.
+23 3. "Qualified applicant" means an agricultural landowner, or lessee
+24 of agricultural land with the landowner’s consent[, THAT IS] required by
+25 state law to hold a grower permit issued by the Arizona department of
+26 agriculture pursuant to section 3-363, Arizona Revised Statutes, [AND]
+27 that has actively farmed the land in three of the five calendar years
+28 immediately preceding the date of the application using some quantity of
+29 groundwater, surface water, Colorado River water or water delivered
+30 through the central Arizona project.
+31 <<Sec. 2. Applicability
+32 [Within ninety days after the effective date of this act, the
+33 university of Arizona cooperative extension shall provide an aggregate
+34 report consistent with the requirements of Laws 2022, chapter 322, section
+35 1, as amended by this act, for each year since the inception of the
+36 on-farm irrigation efficiency pilot program.]>>
+37 Enroll and engross to conform
+38 Amend title to conform
+TIMOTHY "TIM" DUNN
+2638FloorDUNN.docx
+04/22/2025
+1:14 PM
+C: CT
+-4-

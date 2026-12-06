@@ -1,0 +1,291 @@
+Title: 
+Official Title: 
+Source: versions - HOUSE - Commerce - Strike Everything
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+Fifty-seventh Legislature
+First Regular Session
+COMMITTEE ON COMMERCE
+HOUSE OF REPRESENTATIVES AMENDMENTS TO H.B. 2328
+(Reference to printed bill)
+1 Strike everything after the enacting clause and insert:
+2 "Section 1. Section 5-1201, Arizona Revised Statutes, is amended to
+3 read:
+4 5-1201. Definitions
+5 In this chapter, unless the context otherwise requires:
+6 1. "Applicant" means any person that has applied for a license as a
+7 fantasy sports contest operator or that has been approved for any act
+8 related to fantasy sports contests.
+9 2. "Application" means a request to issue a license as a fantasy
+10 sports contest operator or to approve any act related to fantasy sports
+11 contests.
+12 3. "Athletic event":
+13 (a) Means a real-world professional, collegiate or nationally
+14 recognized sports game, contest or competition that involves the physical
+15 exertion and skill of the participating individual athletes who are each
+16 physically present at the location in which the sports game, contest or
+17 competition occurs, and the outcome of the sports game, contest or
+18 competition is directly dependent on the performance of the participating
+19 athletes.
+20 (b) Includes events involving motor vehicles.
+21 4. "Department" means the department of gaming.
+
+House Amendments to H.B. 2328
+1 5. "Entry fee" means cash or A cash equivalent that is paid by a
+2 participant to a fantasy sports contest operator to participate in a
+3 fantasy sports contest.
+4 6. "Fantasy sports contest" means a simulated game or contest that
+5 is offered to the public with an entry fee IN WHICH PARTICIPANTS COMPETE
+6 AGAINST EACH OTHER OR A SINGLE PARTICIPANT COMPETES AGAINST A TARGET SCORE
+7 SET BY THE OPERATOR and that meets all of the following conditions:
+8 (a) No fantasy sports contest team is composed of the entire roster
+9 of a real-world sports team.
+10 (b) No fantasy sports contest team is composed entirely of
+11 individual athletes who are members of the same real-world sports team.
+12 (c) Each prize or award or the value of all prizes or awards offered
+13 to winning fantasy sports contest players is made known to the fantasy
+14 sports contest players in advance of the fantasy sports contest.
+15 (d) Each winning outcome reflects the relative knowledge and skill
+16 of the fantasy sports contest players and is determined by the aggregated
+17 statistical results of the performance of multiple individual athletes or
+18 participants selected by the fantasy sports contest player to form the
+19 fantasy sports contest team, whose individual performances in the fantasy
+20 sports contest directly correspond with the actual performance of those
+21 athletes or participants in the athletic events in which those individual
+22 athletes or participants participated.
+23 (e) A winning outcome is not based on randomized or historical
+24 events or on the score, point spread or performance in an athletic event of
+25 a single real-world sports team, a single athlete or any combination of
+26 real-world sports teams.
+27 (f) The fantasy sports contest does not constitute or involve and is
+28 not based on any of the following:
+29 (i) Racing that involves animals.
+30 (ii) A game or contest ordinarily offered by a horse track or casino
+31 for money, credit or any representative of value, including any races,
+-2-
+
+House Amendments to H.B. 2328
+1 games or contests that involve horses or that are played with cards or
+2 dice.
+3 (iii) A slot machine or other mechanical, electromechanical or
+4 electronic device, equipment or machine.
+5 (iv) Poker, blackjack, faro, monte, keno, bingo, fan-tan,
+6 twenty-one, seven and a half, klondike, craps, chuck-a-luck, Chinese
+7 chuck-a-luck, wheel of fortune, chemin de fer, baccarat, pai gow, beat the
+8 banker, panguingue, roulette or other banking or percentage games.
+9 (v) Any other game or device that is authorized or that is not
+10 authorized by this state.
+11 (vi) A high school or youth sporting event or any event that is not
+12 an athletic event.
+13 (vii) A contest that involves or results in betting on a race, a
+14 game, a contest or a sport that constitutes event wagering as defined in
+15 section 5-1301.
+16 7. "Fantasy sports contest adjusted revenues" means the amount equal
+17 to the total of all entry fees that a fantasy sports contest operator
+18 collects from all fantasy sports contest players minus the total of all
+19 sums paid out as prizes or awards to all fantasy sports contest players,
+20 multiplied by the in-state percentage.
+21 8. "Fantasy sports contest operator" or "operator" means a person
+22 that is engaged in the business of professionally conducting paid fantasy
+23 sports contests for cash or other prizes or awards for members of the
+24 general public that requires cash or cash equivalent as an entry fee to be
+25 paid by a member of the general public who participates in a paid fantasy
+26 sports contest.
+27 9. "Fantasy sports contest platform" means the hardware, software,
+28 firmware, communications technology or other equipment, including operator
+29 procedures implemented to allow player participation in digital or online
+30 fantasy sports contests, and if supported, the corresponding equipment
+31 related to the display of the outcomes, and other similar information
+32 necessary to facilitate player participation in which a player is provided
+-3-
+
+House Amendments to H.B. 2328
+1 with the means to establish a player account and the fantasy sports contest
+2 operator is provided with the means to review player accounts, suspend
+3 fantasy sports contests, generate various financial transaction and account
+4 reports, input outcomes for fantasy sports contests and set any
+5 configurable parameters.
+6 10. "Fantasy sports contest player" or "player" means an individual
+7 who participates in a fantasy sports contest offered by a fantasy sports
+8 contest operator.
+9 11. "Fantasy sports contest team" means the simulated team composed
+10 of multiple individual athletes, each of whom is a member of a real-world
+11 sports team that a fantasy sports contest player selects to compete in a
+12 fantasy sports contest.
+13 12. "Highly experienced player" means a fantasy sports contest
+14 player who has done at least one of the following:
+15 (a) Entered more than one thousand fantasy sports contests offered
+16 by a single fantasy sports contest operator.
+17 (b) Won more than three prizes or awards valued at $1,000 each or
+18 more from a single fantasy sports contest operator.
+19 13. "Holding company" means a corporation, firm, partnership,
+20 limited partnership, limited liability company, trust or other form of
+21 business organization that is not an individual and that directly or
+22 indirectly does either of the following:
+23 (a) Holds an ownership interest of ten percent or more, as
+24 determined by the holding company's board, in a fantasy sports contest
+25 operator.
+26 (b) Holds voting rights with the power to vote ten percent or more
+27 of the outstanding voting rights of a fantasy sports contest operator.
+28 14. "In-state percentage" means, for each fantasy sports contest,
+29 the percentage, rounded to the nearest tenth of a percent, equal to the
+30 total entry fees collected from all in-state participants divided by the
+31 total entry fees collected from all participants in the fantasy sports
+32 contest, unless otherwise prescribed by the department.
+-4-
+
+House Amendments to H.B. 2328
+1 15. "Key employee" means an employee of a fantasy sports contest
+2 operator who has the power to exercise significant influence over decisions
+3 concerning the fantasy sports contest operator.
+4 16. "License" means an approval that is issued by the department to
+5 any person or entity to be involved in a fantasy sports operation.
+6 17. "Management company" means a person retained by a fantasy sports
+7 contest operator to manage a fantasy sports contest platform and provide
+8 general administration and other operational services.
+9 18. "Person" means an individual, partnership, corporation,
+10 association, limited liability company, federally recognized Indian tribe
+11 or other legal entity.
+12 19. "Player account" means an account that is established by a
+13 patron for the purpose of participating in fantasy sports contests,
+14 including deposits, withdrawals, entry fees and payouts.
+15 20. "Prize or award" means anything of value or any amount of cash
+16 or cash equivalents.
+17 21. "Protected information" means information related to playing
+18 fantasy sports contests by a fantasy sports contest player that is not
+19 readily available to the general public and that is obtained as a result of
+20 a person's employment in relation to a fantasy sports contest.
+21 22. "Script" means a list of commands that a fantasy SPORTS
+22 contest-related computer program can execute and that is created by a
+23 fantasy sports contest player or by a third party for a fantasy sports
+24 contest player to automate processes on a fantasy sports contest platform.
+25 Sec. 2. Section 5-1202, Arizona Revised Statutes, is amended to
+26 read:
+27 5-1202. Fantasy sports contests; exceptions; rules; licensure
+28 A. Except as otherwise provided in this section, a person may not
+29 offer fantasy sports contests in this state unless the person is licensed
+30 by the department as a fantasy sports contest operator.
+31 B. An individual may offer one or more fantasy sports contests
+32 WITHOUT A LICENSE if all of the following apply:
+-5-
+
+House Amendments to H.B. 2328
+1 1. The fantasy sports contests are not made available to the general
+2 public.
+3 2. Each of the fantasy sports contests is limited to not more than
+4 fifteen total fantasy sports contest players.
+5 3. The individual collects not more than $10,000 in total entry fees
+6 for all fantasy sports contests offered in a calendar year, at least
+7 ninety-five percent of which are awarded to the fantasy sports contest
+8 players.
+9 C. An Indian tribe that lawfully conducts class III gaming pursuant
+10 to a tribal-state gaming compact with this state, directly or through a
+11 third-party operator, may offer and conduct fantasy sports contests without
+12 applying for or holding a license pursuant to this section if all
+13 activities of the fantasy sports contest occur within the boundary of its
+14 Indian lands and the Indian tribe complies with any regulations that are
+15 included in the compact or its appendices regarding fantasy sports
+16 contests.
+17 D. To ensure the integrity of fantasy sports contests, the
+18 department has jurisdiction over each person involved in conducting a
+19 fantasy sports contest. The department may adopt rules related to
+20 conducting fantasy sports contests, including rules prescribing penalties
+21 for violating this chapter or any rules adopted under this chapter.
+22 E. Every applicant for licensure shall submit a completed
+23 application, along with any required information, to the department OF
+24 GAMING. The department OF GAMING shall determine the form and content of
+25 the application. Each application shall be accompanied by the applicant's
+26 current photograph and the fee required by the department OF GAMING. The
+27 applicant must also submit a full set of fingerprints to the department OF
+28 GAMING for the purpose of obtaining a state and federal criminal records
+29 check pursuant to section 41-1750 and Public Law 92-544. The department of
+30 public safety may exchange this fingerprint data with the federal bureau of
+31 investigation.
+-6-
+
+House Amendments to H.B. 2328
+1 F. The information required by the department shall include
+2 documentation of all of the following:
+3 1. The name of the applicant.
+4 2. The location of the applicant's principal place of business.
+5 3. The applicant's telephone number.
+6 4. The applicant's social security number or, if applicable, the
+7 applicant's federal tax identification number.
+8 5. The name and address of each individual that holds a ten percent
+9 or more ownership interest in the applicant or in shares of the applicant.
+10 6. The applicant's criminal record, if any, or if the applicant is a
+11 business entity, on request, any criminal record of an individual who is a
+12 director, officer or key employee of, or any individual who has a ten
+13 percent or more ownership interest in, the applicant.
+14 7. Any ownership interest that a director, officer, key employee or
+15 individual owner of ten percent or more of the applicant holds in a person
+16 that is or was a fantasy sports contest operator or similar entity in any
+17 jurisdiction.
+18 8. An identification of any business, including, if applicable, the
+19 state of incorporation or registration, in which an applicant, director,
+20 officer, key employee or individual owner of ten percent or more of the
+21 applicant, has an equity interest of five percent or more.
+22 9. Whether an applicant, director, officer, key employee or
+23 individual owner of ten percent or more of the applicant has ever applied
+24 for or been granted any license, registration or certificate issued by a
+25 licensing authority in this state or any other jurisdiction for a gaming
+26 activity.
+27 10. Whether an applicant, director, officer, key employee or
+28 individual owner of ten percent or more of the applicant has filed or been
+29 served with a complaint or other notice filed by a public body regarding
+30 the delinquency in payment of or dispute over filings concerning the
+31 payment of any tax required under federal, state or local law, including
+-7-
+
+House Amendments to H.B. 2328
+1 the amount of tax, the type of tax, the taxing agency and the time periods
+2 involved.
+3 11. A description of any physical facility operated by the applicant
+4 in this state, the employees who work at the facility and the nature of the
+5 business conducted at the facility.
+6 12. Information sufficient to show, as determined by the department,
+7 that the applicant can meet the requirements of procedures submitted by the
+8 applicant under section 5-1203 and under any rules adopted under this
+9 chapter.
+10 G. The department may require licensure of a holding company, a
+11 management company or any other person it considers sufficiently connected
+12 to the fantasy sports contest operator if that licensure is necessary to
+13 preserve the integrity of fantasy sports contests and protect fantasy
+14 sports contest players.
+15 H. A license issued under this section is valid for two years. The
+16 department shall renew a license biennially if the applicant demonstrates
+17 continued eligibility for licensure under this chapter and pays the renewal
+18 fee. Notwithstanding this subsection, the department may investigate a
+19 licensee at any time the department determines it is necessary to ensure
+20 that the licensee remains in compliance with this chapter and the rules
+21 adopted pursuant to this chapter.
+22 I. The department shall establish the initial license fee and the
+23 license renewal fee. The department may assess investigative costs if the
+24 cost of a licensure investigation exceeds the amount of the initial license
+25 or renewal fee.
+26 J. On receipt of a completed application and the required fee, the
+27 department shall conduct the necessary background investigation to
+28 determine if the applicant meets the qualifications for licensure. On
+29 completion of the necessary background investigation, the department shall
+30 either issue a license or deny the application. If the application for
+31 licensure is denied, a statement setting forth the grounds for denial shall
+-8-
+
+House Amendments to H.B. 2328
+1 be forwarded to the applicant together with all other documents relied on
+2 by the department, to the extent allowed by law.
+3 K. A FANTASY SPORTS CONTEST CONDUCTED BY AN OPERATOR DEFINED TERM
+4 PURSUANT TO THIS CHAPTER DOES NOT CONSTITUTE EVENT WAGERING AS DEFINED IN
+5 SECTION 5-1301."
+6 Amend title to conform
+And, as so amended, it do pass
+JEFF WENINGER
+CHAIRMAN
+2328COMMERCE.docx
+02/18/2025
+08:26 PM
+H: PB/ls
+-9-

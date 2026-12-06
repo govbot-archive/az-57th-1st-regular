@@ -1,0 +1,73 @@
+Title: 
+Official Title: 
+Source: versions - SENATE - Appropriations - Strike Everything
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+Fifty-seventh Legislature Appropriations
+First Regular Session S.B. 1350
+COMMITTEE ON APPROPRIATIONS
+SENATE AMENDMENTS TO S.B. 1350
+(Reference to printed bill)
+1 Strike everything after the enacting clause and insert:
+2 "Section 1. Section 28-3395, Arizona Revised Statutes, is amended to
+3 read:
+4 28-3395. Supreme court authority and duties; rules; record
+5 A. The supreme court may contract with a public or private agency
+6 that does not provide defensive driving schools in this state pursuant to
+7 this article to provide assistance in carrying out the duties of this
+8 article.
+9 B. The supreme court shall:
+10 1. Supervise the use of defensive driving schools by the courts in
+11 this state.
+12 2. Make public the amount of the court diversion fee assessed by
+13 each court in this state pursuant to this article and the total cost to
+14 attend a defensive driving school in each court.
+15 3. Establish an automated statewide database for keeping a record of
+16 persons who attend a defensive driving school. This database shall not
+17 include a record of persons who attend a defensive driving school for a
+18 driver education program pursuant to section 28-3174.
+19 4. Adopt rules that establish criteria for the certification of
+20 qualified defensive driving schools and instructors used by the courts.
+21 5. Establish procedures for courts and schools to remit reports that
+22 are required by the supreme court.
+23 6. Certify and monitor defensive driving schools and instructors
+24 that serve as a court authorized diversion program.
+25 7. Require that a defensive driving school class not exceed a total
+26 of four and one-half hours, including any testing, reviewing and grading
+27 related to the defensive driving school class.
+28 8. Require each defensive driving school to submit to the supreme
+29 court the school's future schedule of classroom defensive driving courses,
+30 including the dates, start and end times, instructors' names and location
+31 for each course. Each scheduled defensive driving school class shall admit
+32 only students who are registered with that school. A defensive driving
+33 school certified instructor may not teach or facilitate a defensive driving
+34 school class for more than one certified defensive driving school during
+35 the same class instruction time period. A course's date, time and location
+36 may not be changed or canceled except for extraordinary circumstances.
+
+Senate Amendments to S.B. 1350
+1 9. ADOPT RULES TO ALLOW A PERSON WHO ATTENDS DEFENSIVE DRIVING
+2 SCHOOL TO PAY THE FOLLOWING OVER A PERIOD OF TIME NOT TO EXCEED ONE HUNDRED
+3 TWENTY DAYS AFTER THE DATE THE COURT AUTHORIZES THE PERSON TO ATTEND
+4 DEFENSIVE DRIVING SCHOOL:
+5 (a) THE COURT DIVERSION FEE ASSESSED BY THE COURT PURSUANT TO THIS
+6 ARTICLE.
+7 (b) THE DEFENSIVE DRIVING SCHOOL FEE ESTABLISHED PURSUANT TO SECTION
+8 28-3397.
+9 (c) ANY ADDITIONAL FINES, FEES, SURCHARGES OR ASSESSMENTS OWED IN
+10 ORDER TO COMPLETE A DEFENSIVE DRIVING SCHOOL CLASS.
+11 10. PARAGRAPH 9 OF THE SUBSECTION DOES NOT APPLY TO ANY FEE CHARGED
+12 BY THE DEFENSIVE DRIVING SCHOOL FOR A DEFENSIVE DRIVING SCHOOL CLASS.
+13 C. The information contained in the database required by this
+14 section is not a public record.
+15 Sec. 2. Effective date
+16 This act is effective from and after December 31. 2025."
+17 Amend title to conform
+1350APPROP.docx
+02/21/2025
+08:14 AM
+C: JR
+-2-

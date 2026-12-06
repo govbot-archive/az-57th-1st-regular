@@ -1,0 +1,424 @@
+Title: 
+Official Title: 
+Source: versions - HOUSE - SUB Floor Amend to APPROP - Gress - passed
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HOUSE FLOOR AMENDMENT EXPLANATION
+Bill Number: HB 2945
+Floor Amendment
+Gress
+Developmental Disabilities Medicaid Program Supplemental
+1. Removes the Arizona Competes Fund and the Housing Trusts Fund as funding
+sources for the Developmental Disabilities Medicaid Program supplemental.
+2. Increases the FY 2025 appropriation from the Prescription Drug Rebate Fund
+to the Department of Economic Security (DES) for Developmental Disabilities
+Medicaid Program expenses from $61,200,300 to $109,200,300.
+Capitation Rates
+3. Removes the requirement that capitation rate adjustments for the succeeding
+fiscal year for the Arizona Health Care Cost Containment System (AHCCCS)
+and DES for persons with developmental disabilities be specified in the
+General Appropriations Act.
+Parents as Paid Caregivers Program
+4. Removes the requirement for AHCCCS to submit a waiver amendment
+request to the Centers for Medicare and Medicaid Services (CMS) to lower
+the Parents as Paid Caregivers (PPCG) Program weekly care services cap to
+20 hours per child.
+5. Requires DES to implement an electric visit verification system that includes
+modifiers to delineate whether a parent or a nonparent provider is providing
+direct care services.
+6. Directs DES to implement unique modifiers for delineating:
+a) whether a parent or nonparent provided the direct care services; and
+b) attendant care services and habilitation services.
+7. Prohibits a parent from billing for attendant services provided while the minor
+child is not present, including when the minor child is:
+a) at school;
+b) in inpatient care; or
+c) receiving care in a clinical setting.
+Amendment explanation prepared by J. Bassham
+Phone Number 6-5725
+ls
+4/23/2025
+
+8. Prohibits a parent caregiver from billing for attendant care services for
+housekeeping, laundry or meal preparation that would ordinarily be performed
+by a parent of a minor child who does not have a disability.
+9. Specifies that a parent caregiver may only provide attendant care and
+habilitation services under the PPCG Program between 6:00 AM and 10:00
+PM, except as otherwise provided in the minor child's plan of care.
+10. Specifies that a parent may only be employed by a single agency to provide
+services under the PPCG Program.
+11. Requires, subject to approval by CMS, a parent to be a resident of this state for
+at least six months before being eligible to provide care under the PPCG
+Program.
+12. Requires AHCCCS and DES to provide the staff of the Joint Legislative Budget
+Committee (JLBC) quarterly reports on the utilization of attendant care and
+habilitation services by parent caregivers under the PPCG Program.
+13. Outlines requirements for the quarterly report.
+14. Tasks AHCCCS with developing and DES with implementing, by October 1,
+2025, a strengthened assessment tool to determine the need for extraordinary
+care for minor children under the PPCG Program.
+15. Directs the assessment tool to separate household tasks that would ordinarily
+be performed by the parent of a minor child who does not have a disability.
+Waivers
+16. Removes the requirement for AHCCCS to obtain legislative approval before
+submitting to CMS or its successor agency any new, renewal or termination
+request for any waiver or waiver amendments.
+17. Prohibits AHCCCS from submitting to CMS or its successor agency any new
+waiver amendment proposal or proposal for a new provision in a waiver
+extension without first obtaining legislative approval in the form of an
+authorizing statute if the waiver:
+a) expands eligibility;
+b) adds new categories of covered services or benefits; or
+c) will lead to an annual increase in utilization greater than 10% for
+specific services affected by the request.
+18. Requires AHCCCS to notify JLBC in writing of any submitted waiver
+application or amendment, regardless of whether legislative approval is
+required, at the time the application or amendment is posted for public
+comment.
+19. Tasks AHCCCS with determining if a new waiver amendment proposal is
+subject to legislative approval.
+Amendment explanation prepared by Jeremy Bassham
+Page 2
+_________________________________________
+
+20. Requires any proposed changes that are subject to legislative approval to be
+reviewed by the Health and Human Services (HHS) Committees of Reference
+or its successor committees of reference.
+21. Instructs the HHS Committees of Reference or its successor committees of
+reference to forward their recommendation to the Senate and the House of
+Representatives on whether to approve the proposed changes.
+22. Directs AHCCCS, for proposed waiver changes not subject to legislative
+approval, to monitor changes in annual utilization for services impacted by the
+waiver changes for three years after the implementation of the changes to
+determine whether they led to an annual increase in service utilization above
+10%.
+23. Requires AHCCCS, if AHCCCS determines the annual utilization rose above
+10% for a specified service due to a waiver change that was not subject to
+legislative approval, to:
+a) notify the Speaker of the House of Representatives, President of the
+Senate and the Chairperson of JLBC; and
+b) submit a request to CMS or its successor agency to terminate the new
+waiver changes if the legislature has not enacted a statute authorizing
+the specific waiver change within one year of AHCCC's notification of
+increased service utilization.
+Auditor General
+24. Instructs the Auditor General to conduct or contract for a special audit of the
+PPCG Program.
+25. Outlines reporting requirements for the special audit that is due August 1,
+2026.
+26. Appropriates $355,000 from the Prescription Drug Rebate Fund in FY 2025 to
+the Auditor General for the special audit.
+27. Exempts the appropriation from lapsing.
+Miscellaneous
+28. Defines terms.
+29. Makes technical and conforming changes.
+Amendment explanation prepared by Jeremy Bassham
+Page 3
+_________________________________________
+
+Fifty-seventh Legislature Gress
+First Regular Session H.B. 2945
+GRESS SUBSTITUTE FLOOR AMENDMENT
+HOUSE OF REPRESENTATIVES AMENDMENTS TO H.B. 2945
+I move the following SUBSTITUTE amendment to the APPROPRIATIONS Committee Amendment to
+HOUSE BILL 2945 (Reference to printed bill)
+Amendment instruction key:
+[GREEN UNDERLINING IN BRACKETS] indicates text added to statute or
+previously enacted session law.
+[Green underlining in brackets] indicates text added to new session law
+or text restoring existing law.
+[GREEN STRIKEOUT IN BRACKETS] indicates new text removed from statute
+or previously enacted session law.
+[Green strikeout in brackets] indicates text removed from existing statute,
+previously enacted session law or new session law.
+<<Green carets>> indicate a section added to the bill.
+<<Green strikeout in carets>> indicates a section removed from the bill.
+1 The bill as proposed to be amended is reprinted as follows:
+2 <<Section 1. Section 36-2901.06, Arizona Revised Statutes, is
+3 amended to read:
+4 36-2901.06. Capitation rate adjustments; limit
+5 A. Capitation rate adjustments shall be limited to utilization of
+6 existing services and inflation unless policy changes, including creation
+7 or expansion of programs, have been approved by the legislature or are
+8 specifically required by federal law or court mandate.
+9 B. CAPITATION RATE ADJUSTMENTS FOR THE SUCCEEDING FISCAL YEAR FOR
+10 THE DEPARTMENT, FOR PERSONS WITH DEVELOPMENTAL DISABILITIES, AND THE
+11 SYSTEM SHALL BE AS SPECIFIED IN THE GENERAL APPROPRIATIONS ACT.>>
+12 <<Section 1. Title 36, chapter 29, Arizona Revised Statutes, is
+13 amended by adding article 2.1, to read:
+14 ARTICLE 2.1. PARENTS AS PAID CAREGIVERS
+15 36-2970. Definitions
+16 [IN THIS ARTICLE, UNLESS THE CONTEXT OTHERWISE REQUIRES:
+17 1. "ADMINISTRATION" MEANS THE ARIZONA HEALTH CARE COST CONTAINMENT
+18 SYSTEM ADMINISTRATION.
+19 2. "DEPARTMENT" MEANS THE DEPARTMENT OF ECONOMIC SECURITY.
+20 3. "PARENT" MEANS A PARENT OF OR THE LEGALLY RESPONSIBLE INDIVIDUAL
+21 FOR THE MINOR CHILD.
+22 4. "PROGRAM" MEANS THE PARENTS AS PAID CAREGIVERS PROGRAM APPROVED
+23 BY THE CENTERS FOR MEDICARE AND MEDICAID SERVICES TO THIS STATE'S SECTION
+24 1115(a) DEMONSTRATION WAIVER ON FEBRUARY 16, 2024.]
+25 36-2970.01. Verification and billing; direct care services;
+26 assessment
+27 [A. THE DEPARTMENT SHALL IMPLEMENT THE FOLLOWING:
+
+House Amendments to H.B. 2945
+1 1. AN ELECTRONIC VISIT VERIFICATION SYSTEM THAT DELINEATES THAT A
+2 PARENT OR A NONPARENT PROVIDER IS PROVIDING THE DIRECT CARE SERVICES.
+3 2. UNIQUE MODIFIERS FOR DELINEATING BOTH:
+4 (a) WHETHER A PARENT OR NONPARENT PROVIDED THE DIRECT CARE
+5 SERVICES.
+6 (b) ATTENDANT CARE SERVICES AND HABILITATION SERVICES.
+7 B. A PARENT MAY NOT BILL FOR ATTENDANT CARE SERVICES PROVIDED WHILE
+8 THE MINOR CHILD IS NOT PRESENT, INCLUDING WHILE THE MINOR CHILD IS AT
+9 SCHOOL, OR WHEN THE MINOR CHILD IS IN INPATIENT CARE OR RECEIVING CARE IN
+10 A CLINICAL SETTING. A PARENT CAREGIVER MAY NOT BILL FOR ATTENDANT CARE
+11 SERVICES FOR HOUSEKEEPING, LAUNDRY OR MEAL PREPARATION THAT WOULD
+12 ORDINARILY BE PERFORMED BY A PARENT OF A MINOR CHILD WHO DOES NOT HAVE A
+13 DISABILITY.
+14 C. THE ADMINISTRATION AND THE DEPARTMENT SHALL PROVIDE TO THE STAFF
+15 OF THE JOINT LEGISLATIVE BUDGET COMMITTEE AT THE END OF EACH CALENDAR
+16 QUARTER A REPORT ON THE UTILIZATION OF ATTENDANT CARE SERVICES AND
+17 HABILITATION SERVICES BY PARENT CAREGIVERS UNDER THE PARENTS AS PAID
+18 CAREGIVERS PROGRAM. THE REPORT SHALL ALSO INCLUDE ALL OF THE FOLLOWING:
+19 1. THE ANNUAL GROWTH IN THE NUMBER OF PARENTS AND MEMBERS ENROLLED
+20 IN THE PROGRAM.
+21 2. THE NUMBER OF EMERGENCY DEPARTMENT VISITS AND INPATIENT
+22 HOSPITALIZATIONS IN THE CALENDAR QUARTER.
+23 3. THE APPROVED ANNUAL HOURS DELINEATED BY PRIMARY DIAGNOSIS.
+24 4. HOW LONG A MEMBER WHO RECEIVES CARE UNDER THE PARENTS AS PAID
+25 CAREGIVERS PROGRAM HAS BEEN ENROLLED IN THE ARIZONA LONG-TERM CARE SYSTEM.
+26 D. ON OR BEFORE OCTOBER 1, 2025, THE ADMINISTRATION SHALL ADOPT AND
+27 THE DEPARTMENT SHALL IMPLEMENT A STRENGTHENED STANDARDIZED ASSESSMENT TOOL
+28 TO DETERMINE THE NEED FOR EXTRAORDINARY CARE FOR MINOR CHILDREN UNDER THE
+29 PROGRAM. THE ASSESSMENT TOOL SHALL SEPARATE HOUSEHOLD TASKS THAT WOULD
+30 ORDINARILY BE PERFORMED BY A PARENT OF A MINOR CHILD WHO DOES NOT HAVE A
+31 DISABILITY.]
+32 36-2970.02. Provision of care
+33 [A. EXCEPT AS OTHERWISE PROVIDED IN THE MINOR CHILD'S PLAN OF CARE,
+34 A PARENT MAY PROVIDE ATTENDANT CARE SERVICES AND HABILITATION SERVICES
+35 UNDER THE PROGRAM ONLY BETWEEN 6:00 A.M. AND 10:00 P.M.
+36 B. A PARENT MAY BE EMPLOYED BY ONLY A SINGLE AGENCY TO PROVIDE
+37 ATTENDANT CARE SERVICES AND HABILITATION SERVICES UNDER THE PROGRAM.]>>
+38 Sec. 2. Title 36, Arizona Revised Statutes, is amended by adding
+39 chapter 33, to read:
+40 CHAPTER 33
+41 WAIVERS
+42 ARTICLE 1. REQUIREMENTS
+43 36-3301. Definitions
+44 IN THIS CHAPTER, UNLESS THE CONTEXT OTHERWISE REQUIRES:
+45 1. "ADMINISTRATION" MEANS THE ARIZONA HEALTH CARE COST CONTAINMENT
+46 SYSTEM ADMINISTRATION.
+47 2. "DEPARTMENT" MEANS THE DEPARTMENT OF ECONOMIC SECURITY.
+-2-
+
+House Amendments to H.B. 2945
+1 36-3302. Waiver proposal; legislative approval required;
+2 notification
+3 [A.] THE ADMINISTRATION MAY NOT SUBMIT TO THE CENTERS FOR MEDICARE
+4 AND MEDICAID SERVICES, OR THE SUCCESSOR AGENCY, A NEW [REQUEST, A RENEWAL
+5 REQUEST OR A TERMINATION REQUEST FOR ANY WAIVER OR WAIVER AMENDMENT
+6 WITHOUT FIRST OBTAINING LEGISLATIVE APPROVAL IN THE FORM OF A STATUTE
+7 AUTHORIZING THE PROPOSED WAIVER OR WAIVER AMENDMENT.] [AMENDMENT PROPOSAL
+8 FOR A DEMONSTRATION WAIVER UNDER SECTION 1115 OF THE SOCIAL SECURITY ACT,
+9 OR INCLUDE ANY NEW PROPOSED PROVISION IN A SECTION 1115 WAIVER EXTENSION,
+10 UNLESS THE PROPOSED AMENDMENT OR PROVISION HAS BEEN AUTHORIZED BY THE
+11 LEGISLATURE IN THE FORM OF A STATUTE, IF THE WAIVER DOES ANY OF THE
+12 FOLLOWING:
+13 1. EXPANDS ELIGIBILITY FOR TITLE XIX OR TITLE XXI COVERAGE TO
+14 POPULATIONS NOT AUTHORIZED BY CHAPTER 29 OF THIS TITLE AS OF JANUARY 1,
+15 2025.
+16 2. ADDS NEW CATEGORIES OF COVERED SERVICES OR BENEFITS NOT
+17 AUTHORIZED BY CHAPTER 29 OF THIS TITLE AS OF JANUARY 1, 2025.
+18 3. WILL, AS A RESULT OF THE CHANGES BEING PROPOSED, LEAD TO AN
+19 ANNUAL INCREASE IN UTILIZATION GREATER THAN TEN PERCENT FOR SPECIFIC
+20 SERVICES AFFECTED BY THE PROPOSED AMENDMENT OR PROVISION ABOVE WHAT THE
+21 UTILIZATION WOULD HAVE BEEN WITHOUT THE PROPOSED AMENDMENT OR PROVISION.
+22 B. BEFORE SUBMITTING A NEW AMENDMENT PROPOSAL FOR A DEMONSTRATION
+23 WAIVER UNDER SECTION 1115 OF THE SOCIAL SECURITY ACT OR INCLUDING A NEW
+24 PROPOSED PROVISION IN A WAIVER EXTENSION, THE ADMINISTRATION SHALL
+25 DETERMINE WHETHER THE PROPOSED CHANGES ARE SUBJECT TO SUBSECTION A OF THIS
+26 SECTION. ANY PROPOSED CHANGES THAT ARE SUBJECT TO SUBSECTION A OF THIS
+27 SECTION SHALL BE REVIEWED BY THE HEALTH AND HUMAN SERVICES COMMITTEES OF
+28 REFERENCE, OR THEIR SUCCESSOR COMMITTEES OF REFERENCE, AND THE COMMITTEES
+29 OF REFERENCE SHALL FORWARD THEIR RECOMMENDATION TO THE SENATE AND HOUSE OF
+30 REPRESENTATIVES ON WHETHER TO APPROVE THE PROPOSED CHANGES.
+31 C. IF THE ADMINISTRATION DETERMINES THE PROPOSED CHANGES ARE NOT
+32 SUBJECT TO SUBSECTION A OF THIS SECTION, THE ADMINISTRATION SHALL MONITOR
+33 CHANGES IN ANNUAL UTILIZATION SPECIFIC TO THE SERVICES IMPACTED BY THE NEW
+34 WAIVER CHANGES FOR THREE YEARS AFTER THE IMPLEMENTATION OF THE CHANGES TO
+35 DETERMINE WHETHER THE CHANGES LED TO AN ANNUAL INCREASE IN UTILIZATION
+36 GREATER THAN TEN PERCENT FOR THE SPECIFIC SERVICES AFFECTED BY THE WAIVER
+37 CHANGE ABOVE WHAT THE UTILIZATION WOULD HAVE BEEN WITHOUT THE WAIVER
+38 CHANGE.
+39 D. IF THE MONITORING REQUIRED BY SUBSECTION C OF THIS SECTION
+40 DEMONSTRATES THAT THE CHANGES LED TO AN ANNUAL INCREASE IN UTILIZATION
+41 GREATER THAN TEN PERCENT FOR THE SPECIFIC SERVICES AFFECTED BY THE WAIVER
+42 CHANGE ABOVE WHAT THE UTILIZATION WOULD HAVE BEEN WITHOUT THE WAIVER
+43 CHANGE, THE ADMINISTRATION SHALL NOTIFY THE PRESIDENT OF THE SENATE, THE
+44 SPEAKER OF THE HOUSE OF REPRESENTATIVES AND THE CHAIRPERSON OF THE JOINT
+45 LEGISLATIVE BUDGET COMMITTEE AND, IF THE LEGISLATURE HAS NOT ENACTED A
+46 STATUTE AUTHORIZING THE SPECIFIC WAIVER CHANGE THAT LED TO THE INCREASED
+47 UTILIZATION WITHIN ONE YEAR AFTER THE ADMINISTRATION'S NOTIFICATION
+-3-
+
+House Amendments to H.B. 2945
+1 PURSUANT TO THIS SUBSECTION, THE ADMINISTRATION SHALL SUBMIT A REQUEST TO
+2 THE CENTERS FOR MEDICARE AND MEDICAID SERVICES, OR THE SUCCESSOR AGENCY,
+3 TO TERMINATE THE NEW WAIVER CHANGES THAT WERE NOT AUTHORIZED BY THE
+4 LEGISLATURE.
+5 E. THE ADMINISTRATION SHALL NOTIFY THE JOINT LEGISLATIVE BUDGET
+6 COMMITTEE IN WRITING OF ANY SECTION 1115 WAIVER APPLICATION OR AMENDMENT
+7 SUBMITTED, REGARDLESS OF WHETHER LEGISLATIVE APPROVAL IS REQUIRED PURSUANT
+8 TO SUBSECTION A OF THIS SECTION, AT THE TIME THE APPLICATION OR AMENDMENT
+9 IS POSTED FOR PUBLIC COMMENT.]
+10 ARTICLE 2. WAIVERS
+11 36-3311. Parents as paid caregivers program; waiver
+12 amendment; implementation
+13 BEGINNING FROM AND AFTER JUNE 30, 2025, PURSUANT TO THE PARENTS AS
+14 PAID CAREGIVERS PROGRAM AMENDMENT APPROVAL BY THE CENTERS FOR MEDICARE AND
+15 MEDICAID SERVICES TO THIS STATE'S SECTION 1115(a) DEMONSTRATION WAIVER
+16 DATED FEBRUARY 16, 2024, THE ADMINISTRATION AND THE DEPARTMENT SHALL
+17 IMPLEMENT THE FORTY HOURS OF CARE SERVICES PER WEEK PER CHILD LIMIT.
+18 36-3312. Parents as paid caregivers program; residency
+19 requirement
+20 [ON OR BEFORE OCTOBER 1, 2025, THE ADMINISTRATION SHALL SUBMIT A
+21 WAIVER AMENDMENT REQUEST TO THE CENTERS FOR MEDICARE AND MEDICAID SERVICES
+22 TO REDUCE THE PARENTS AS PAID CAREGIVERS PROGRAM CARE SERVICES PER WEEK
+23 PER CHILD LIMIT TO TWENTY HOURS. THE WAIVER AMENDMENT DOES NOT LIMIT THE
+24 TOTAL DIRECT CARE SERVICES HOURS AVAILABLE TO AN ELIGIBLE MEMBER.]
+25 [SUBJECT TO THE APPROVAL BY THE CENTERS FOR MEDICARE AND MEDICAID
+26 SERVICES, A PARENT MUST BE A RESIDENT OF THIS STATE FOR AT LEAST SIX
+27 MONTHS TO BE ELIGIBLE TO PROVIDE CARE UNDER THE PARENTS AS PAID CAREGIVERS
+28 PROGRAM.]
+29 Sec. 3. Section 41-723, Arizona Revised Statutes, is amended to
+30 read:
+31 41-723. Governor's office of strategic planning and
+32 budgeting; duties
+33 The director of the governor's office of strategic planning and
+34 budgeting shall:
+35 1. Confer with officials of federal agencies concerning
+36 grants-in-aid generally, and particularly in regard to federal-aid
+37 programs in progress in this state.
+38 2. ON OR BEFORE SEPTEMBER 1 OF EACH YEAR OR WITH THE SUBMISSION OF
+39 BUDGET ESTIMATES AS PROVIDED IN SECTION 35-113, report to the legislature
+40 at each regular session STAFF OF THE JOINT LEGISLATIVE BUDGET COMMITTEE
+41 findings and recommendations in the following areas:
+42 (a) The total amount of federal grants-in-aid received by agencies
+43 of this state during the preceding fiscal year.
+44 (b) The total amount of federal grants-in-aid available to agencies
+45 of this state during the preceding fiscal year, giving reasons for any
+46 difference between the amount of monies available to and the amount of
+-4-
+
+House Amendments to H.B. 2945
+1 monies accepted by agencies of this state in all federal grant-in-aid
+2 programs.
+3 (c) The adequacy of grant-in-aid programs in progress in this
+4 state.
+5 (a) EXCEPT FOR A UNIVERSITY UNDER THE JURISDICTION OF THE ARIZONA
+6 BOARD OF REGENTS, [A REPORT ON] THE USE OF FEDERAL MONIES BY ANY STATE
+7 AGENCY THAT RECEIVES FEDERAL MONIES, THAT ANTICIPATES RECEIPT OF FEDERAL
+8 MONIES OR THAT ADMINISTERS A PROGRAM SUPPORTED BY FEDERAL MONIES. A
+9 UNIVERSITY SHALL SUBMIT AN AUDITED SCHEDULE OF FEDERAL AWARD SPENDING FOR
+10 THE PRECEDING FISCAL YEAR TO THE STAFF OF THE JOINT LEGISLATIVE BUDGET
+11 COMMITTEE. THE REPORTS THAT ALL STATE AGENCIES, EXCEPT UNIVERSITIES, ARE
+12 REQUIRED TO SUBMIT MUST:
+13 (i) DELINEATE THE FEDERAL MONIES RECEIVED FOR THE PRECEDING FISCAL
+14 YEAR.
+15 (ii) DELINEATE THE FEDERAL MONIES TO BE USED BY THE STATE AGENCY
+16 FOR THE CURRENT AND UPCOMING FISCAL YEAR, INCLUDING ANY PROGRAMS SUPPORTED
+17 BY FEDERAL MONIES IN WHICH THE LOSS OF FEDERAL MONIES MAY IMPACT THE
+18 CONTINUITY OR DELIVERY OF SERVICES.
+19 (iii) IDENTIFY THE DATE, IF KNOWN, ON WHICH FEDERAL MONIES ARE SET
+20 TO EXPIRE.
+21 (iv) IDENTIFY ANY OBLIGATIONS, AGREEMENTS, JOINT EXERCISE OF POWERS
+22 AGREEMENTS, MAINTENANCE OF EFFORTS AGREEMENTS OR MEMORANDA OF
+23 UNDERSTANDING THAT MAY BE IMPACTED BY FEDERAL OR STATE DECISIONS REGARDING
+24 FEDERAL RECEIPTS, INCLUDING ANY STATE MATCHING REQUIREMENTS.
+25 (v) CALCULATE THE PERCENTAGE OF FEDERAL MONIES FROM THE TOTAL
+26 MONIES AVAILABLE FOR THE STATE AGENCY FOR THE FISCAL YEAR.
+27 (b) IF ANY STATE AGENCY RECEIVED NOTICE OF A REDUCTION IN FEDERAL
+28 MONIES FROM A SPECIFIC FEDERAL GRANT OF FIFTY PERCENT OR MORE FROM THE
+29 PREVIOUS FISCAL YEAR'S FUNDING, IDENTIFY THE PLAN TO EITHER REDUCE OR
+30 ELIMINATE THE SERVICES PROVIDED THROUGH THE GRANT OR TO CONTINUE SERVICES
+31 WITHOUT ANY INCREASE TO ANY STATE RESOURCES.
+32 (d) (c) Federal grant-in-aid programs in which the THIS state does
+33 not participate.
+34 (e) (d) Legislation necessary for activation of federal programs
+35 in which the THIS state does not participate.
+36 (f) (e) Legislation necessary for improved operation of federal
+37 grant-in-aid programs in progress in the THIS state of Arizona.
+38 (g) (f) [THE] advisability of accepting new grant-in-aid programs
+39 or discontinuing programs already in progress.
+40 3. Have access to the books, accounts, reports and vouchers and all
+41 other pertinent records of all state agencies for the purpose of carrying
+42 out the provisions of this section.
+43 <<Sec. 4. Special audit; delayed repeal
+44 [A. The auditor general shall conduct or contract for a special
+45 audit of the parents as paid caregivers program in the department of
+46 economic security. The special audit shall review the department of
+47 economic security's implementation of the strengthened standardized
+-5-
+
+House Amendments to H.B. 2945
+1 assessment tool that is required by section 36-2970.01, Arizona Revised
+2 Statutes, as added by this act, and that is used by support coordinators
+3 under the program, including a comparison of this state's parents as paid
+4 caregivers program components to best practices in other states of similar
+5 programs.
+6 B. On or before August 1, 2026, the auditor general shall submit a
+7 report of its special audit, including any findings and recommendations,
+8 to the governor, the president of the senate and the speaker of the house
+9 of representatives and shall provide a copy of its report to the secretary
+10 of state.
+11 C. The department of economic security and the Arizona health care
+12 cost containment system shall cooperate with and provide information
+13 necessary for the special audit in the time frame and format specified to
+14 facilitate the completion of the special audit.
+15 D. This section is repealed from and after December 31, 2026.]>>
+16 Sec. 5. Supplemental appropriations; department of economic
+17 security; developmental disabilities program;
+18 auditor general; exemption
+19 A. In addition to any other appropriations made in fiscal year
+20 2024-2025, the following amounts from the following sources are
+21 appropriated in fiscal year 2024-2025 to the department of economic
+22 security for developmental disabilities medicaid program expenses:
+23 [1. $10,000,000 from the Arizona competes fund established by
+24 section 41-1545.01, Arizona Revised Statutes.
+25 2. $38,000,000 from the housing trust fund established by section
+26 41-3955, Arizona Revised Statutes.
+27 3. $61,200,300] [1. $109,200,300] from the prescription drug
+28 rebate fund established by section 36-2930, Arizona Revised Statutes.
+29 [4.] [2.] $403,000,000 from developmental disabilities medicaid
+30 expenditure authority.
+31 B. In addition to any other appropriations made in fiscal year
+32 2024-2025, the sum of $13,100,000 is appropriated from the prescription
+33 drug rebate fund established by section 36-2930, Arizona Revised Statutes,
+34 in fiscal year 2024-2025 to the department of economic security for
+35 developmental disabilities cost effectiveness study ─ client services.
+36 [C. In addition to any other appropriations made in fiscal year
+37 2024-2025, the sum of $355,000 is appropriated from the prescription drug
+38 rebate fund established by section 36-2930, Arizona Revised Statutes, in
+39 fiscal year 2024-2025 to the auditor general for the special audit of the
+40 parents as paid caregivers program.
+41 D. The appropriation made in subsection C of this section is exempt
+42 from the provisions of section 35-190, Arizona Revised Statutes, relating
+43 to lapsing of appropriations.]
+44 Sec. 6. Emergency
+45 This act is an emergency measure that is necessary to preserve the
+46 public peace, health or safety and is operative immediately as provided by
+47 law.
+-6-
+
+House Amendments to H.B. 2945
+1 Enroll and engross to conform
+2 Amend title to conform
+MATT GRESS
+2945FloorGRESS2.docx
+04/23/2025
+05:39 PM
+C: JR
+-7-

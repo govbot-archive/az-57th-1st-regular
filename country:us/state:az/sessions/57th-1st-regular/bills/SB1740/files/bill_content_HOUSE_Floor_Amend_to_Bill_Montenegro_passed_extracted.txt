@@ -1,0 +1,758 @@
+Title: 
+Official Title: 
+Source: versions - HOUSE - Floor Amend to Bill - Montenegro - passed
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HOUSE FLOOR AMENDMENT EXPLANATION
+Bill Number: SB 1740
+Floor Amendment
+Montenegro
+Adds Sec. 13
+- Establishes the Fire Incident Management Grant Program.
+- Requires the Department of Administration (ADOA) to:
+Administer the grant program;
+o
+Award grants from monies appropriated to ADOA in FY 2026 and from
+o
+previously appropriated monies;
+Use not more than $250,000 to administer the program beginning July
+o
+1, 2025; and
+Use any remaining monies to provide grants to municipal fire
+o
+departments and fire districts for software that meets prescribes
+requirements.
+- Allows each municipal fire department or fire district to submit a grant request
+to ADOA for the costs of the secure incident management software system that
+meets the required criteria.
+- Requires ADOA to award grants on a first come, first serve basis.
+- Requires grants that are awarded to:
+Fully fund the costs of the secure incident management software system
+o
+for each municipal fire department or fire district for three years; and
+Contain certain requirements relating to encumbered funds returning
+o
+to ADOA.
+- Allows ADOA to review proposed contracts between grant recipients and state
+vendors and perform audits to ensure that grant monies are used in accordance
+with the program.
+- Requires ADOA, on or before December 31, 2025, to submit a report including
+the name of each applicant that applied for a grant, the name of each entity
+that was awarded a grant and the amount awarded to each entity.
+Adds Sec. 14
+Amendment explanation prepared by Corbin W
+Phone Number 63458
+ls
+6/26/2025
+
+- Requires any portion of a grant that is made with monies appropriated for fire
+incident management grants that is not fully encumbered within 12 months
+after the initial award to be returned to ADOA.
+- Allows ADOA to use returned monies to award additional grants for the fire
+incident management grant program.
+Amendment explanation prepared by Corbin Wright
+Page 2
+_________________________________________
+
+Fifty-seventh Legislature Montenegro
+First Regular Session S.B. 1740
+MONTENEGRO FLOOR AMENDMENT
+HOUSE OF REPRESENTATIVES AMENDMENTS TO S.B. 1740
+(Reference to Senate engrossed bill)
+Amendment instruction key:
+[GREEN UNDERLINING IN BRACKETS] indicates text added to statute or
+previously enacted session law.
+[Green underlining in brackets] indicates text added to new session law
+or text restoring existing law.
+[GREEN STRIKEOUT IN BRACKETS] indicates new text removed from statute
+or previously enacted session law.
+[Green strikeout in brackets] indicates text removed from existing statute,
+previously enacted session law or new session law.
+<<Green carets>> indicate a section added to the bill.
+<<Green strikeout in carets>> indicates a section removed from the bill.
+1 The bill as proposed to be amended is reprinted as follows:
+2 Section 1. Title 3, chapter 1, article 1, Arizona Revised Statutes,
+3 is amended by adding section 3-109.04, to read:
+4 3-109.04. Agriculture and water innovation fund pilot
+5 program; fund; grants; requirements; annual
+6 report; definitions
+7 A. THE AGRICULTURE AND WATER INNOVATION FUND PILOT PROGRAM IS
+8 ESTABLISHED TO PROVIDE GRANTS AND COLLECT DATA FOR WATER-FOCUSED
+9 INNOVATION IN AGRICULTURE. THE DEPARTMENT SHALL ADMINISTER THE PILOT
+10 PROGRAM.
+11 B. THE AGRICULTURE AND WATER INNOVATION FUND IS ESTABLISHED
+12 CONSISTING OF LEGISLATIVE APPROPRIATIONS, GRANTS FROM FEDERAL AGENCIES AND
+13 MONIES APPROPRIATED BY ANY OTHER LAWFUL SOURCE. MONIES IN THE FUND ARE
+14 CONTINUOUSLY APPROPRIATED AND EXEMPT FROM THE PROVISIONS OF SECTION 35-190
+15 RELATING TO LAPSING OF APPROPRIATIONS. THE DEPARTMENT SHALL ADMINISTER
+16 THE FUND AND MAY USE NOT MORE THAN TEN PERCENT OF THE MONIES IN THE FUND
+17 ANNUALLY FOR THE COSTS OF ADMINISTERING THE FUND AND THE AGRICULTURE AND
+18 WATER INNOVATION FUND PILOT PROGRAM.
+19 C. THE DEPARTMENT MAY GRANT MONIES FROM THE FUND TO QUALIFIED
+20 APPLICANTS TO ACQUIRE OR CONTRACT FOR IMPLEMENTING INNOVATIVE TECHNOLOGY
+21 THAT IMPROVES WATER USE EFFICIENCY BY IMPROVING SOIL HEALTH.
+22 D. AS A CONDITION OF THE GRANT, THE DEPARTMENT SHALL REQUIRE THE
+23 QUALIFIED APPLICANT TO:
+24 1. CERTIFY THE INSTALLATION OF THE NEW INNOVATIVE TECHNOLOGY.
+25 2. REPORT ON THE INDIVIDUAL FIELDS THAT RECEIVE THE BENEFIT OF THE
+26 GRANT MONIES TO DEMONSTRATE INCREASED WATER USE EFFICIENCY ON THE AFFECTED
+27 FIELDS.
+
+House Amendments to S.B. 1740
+1 E. ON OR BEFORE DECEMBER 31 OF EACH YEAR, THE DEPARTMENT SHALL
+2 SUBMIT A WRITTEN REPORT TO THE PRESIDENT OF THE SENATE AND THE SPEAKER OF
+3 THE HOUSE OF REPRESENTATIVES DESCRIBING THE ACTIVITIES OF THE DEPARTMENT
+4 FOR THE PRECEDING FISCAL YEAR RELATED TO THE AGRICULTURE AND WATER
+5 INNOVATION FUND AND SHALL PROVIDE A COPY OF THE REPORT TO THE SECRETARY OF
+6 STATE. THE REPORT SHALL INCLUDE AN ACCOUNTING OF EXPENDITURES FROM THE
+7 FUND AND HOW THE MONIES WERE USED TO IMPROVE WATER EFFICIENCY AND SOIL
+8 HEALTH.
+9 F. FOR THE PURPOSES OF THIS SECTION:
+10 1. "INNOVATIVE TECHNOLOGY" MEANS PRODUCTS OR SERVICES THAT IMPROVE
+11 WATER USE EFFICIENCY BY IMPROVING SOIL HEALTH IN AGRICULTURE WITHOUT
+12 REQUIRING NONNATIVE SOIL AMENDMENTS OR IMPROVEMENTS TO IRRIGATION
+13 INFRASTRUCTURE.
+14 2. "QUALIFIED APPLICANT" MEANS EITHER OF THE FOLLOWING:
+15 (a) AN AGRICULTURAL LANDOWNER, BENEFICIAL OWNER OF TRUST LAND OR
+16 LESSEE OF AGRICULTURAL LAND THAT HAS ACTIVELY FARMED THE LAND OR COMMITTED
+17 THE LAND TO INTENTIONAL WATER CONSERVATION IN THREE OF THE FIVE CALENDAR
+18 YEARS IMMEDIATELY PRECEDING THE DATE OF THE APPLICATION.
+19 (b) AN IRRIGATION DISTRICT ESTABLISHED PURSUANT TO TITLE 48,
+20 CHAPTER 19 THAT APPLIES FOR THE BENEFIT OF MEMBERS OF THE IRRIGATION
+21 DISTRICT.
+22 Sec. 2. Delayed repeal
+23 Section 3-109.04, Arizona Revised Statutes, as added by this act, is
+24 repealed from and after December 31, 2028.
+25 Sec. 3. Section 17-269, Arizona Revised Statutes, is amended to
+26 read:
+27 17-269. Game and fish publications revolving fund
+28 A THE game and fish publications revolving fund is established
+29 consisting of monies received from the sale of publications pursuant to
+30 section 17-231, subsection B, paragraph 9. The monies in the fund are
+31 appropriated to the department to produce and distribute department
+32 publications and information. Monies in the game and fish publications
+33 revolving fund that at any time are in excess of eighty thousand dollars
+34 $250,000 shall immediately revert to the game and fish fund. Monies in
+35 the game and fish publications revolving fund up to an amount of eighty
+36 thousand dollars $250,000 are exempt from the provisions of section 35-190
+37 relating to lapsing of appropriations.
+38 Sec. 4. Section 26-107, Arizona Revised Statutes, is amended to
+39 read:
+40 26-107. Hazard mitigation revolving fund
+41 The hazard mitigation revolving fund is established consisting of
+42 monies appropriated by the legislature and monies received from the
+43 federal government. Monies in the fund are continuously appropriated.
+44 The department of emergency and military affairs shall administer the
+45 fund. Monies in the fund may SHALL be used in fiscal years 2023-2024,
+- 2 -
+
+House Amendments to S.B. 1740
+1 2024-2025, 2025-2026, 2026-2027 and 2027-2028 in accordance with the
+2 guidelines established pursuant to the safeguarding tomorrow through
+3 ongoing risk mitigation act (P.L. 116-284; 134 Stat. 4869).
+4 Sec. 5. Section 37-132, Arizona Revised Statutes, is amended to
+5 read:
+6 37-132. Powers and duties
+7 A. The commissioner shall:
+8 1. Exercise and perform all powers and duties vested in or imposed
+9 on the department and prescribe such rules as are necessary to discharge
+10 those duties.
+11 2. Exercise the powers of surveyor-general except for the powers of
+12 the surveyor-general exercised by the STATE treasurer as a member of the
+13 selection board pursuant to section 37-202.
+14 3. Make long-range plans for the future use of state lands in
+15 cooperation with other state agencies, local planning authorities and
+16 political subdivisions.
+17 4. Promote the infill and orderly development of state lands in
+18 areas beneficial to the trust and prevent urban sprawl or leapfrog
+19 development on state lands.
+20 5. Classify and appraise all state lands, together with the
+21 improvements on state lands, for the purpose of sale, lease or grant of
+22 rights-of-way. The commissioner may impose such conditions and covenants
+23 and make such reservations in the sale of state lands as the commissioner
+24 deems to be in the best interest of the state trust. The provisions of
+25 this paragraph are subject to hearing procedures pursuant to title 41,
+26 chapter 6, article 10 and, except as provided in section 41-1092.08,
+27 subsection H, are subject to judicial review pursuant to title 12, chapter
+28 7, article 6.
+29 6. Have authority to lease for grazing, agricultural, homesite or
+30 other purposes, except commercial, all land owned or held in trust by this
+31 state.
+32 7. Have authority to lease for commercial purposes and sell all
+33 land owned or held in trust by this state, but any such lease for a term
+34 longer than ten years for commercial purposes or any such sale shall first
+35 be approved by the board of appeals.
+36 8. Except as otherwise provided, determine all disputes, grievances
+37 or other questions pertaining to the administration of state lands.
+38 9. Appoint deputies and other assistants and employees necessary to
+39 perform the duties of the department and assign their duties subject to
+40 title 41, chapter 4, article 4 and require of them such surety bonds as
+41 the commissioner deems proper. The compensation of the deputy, assistants
+42 or employees shall be as determined pursuant to section 38-611.
+43 10. Make a written report to the governor annually, not later than
+44 September 1, disclosing in detail the activities of the department for the
+45 preceding fiscal year and publish it for distribution. The report shall
+- 3 -
+
+House Amendments to S.B. 1740
+1 include an evaluation of auctions of state land leases held during the
+2 preceding fiscal year considering the advantages and disadvantages to the
+3 state trust of the existence and exercise of preferred rights to lease
+4 reclassified state land.
+5 11. Withdraw state land from surface or subsurface sales or lease
+6 applications if the commissioner deems it to be in the best interest of
+7 the trust. This closure of state lands to new applications for sale or
+8 lease does not affect the rights that existing lessees have under law for
+9 renewal of their leases and reimbursement for improvements.
+10 B. The commissioner may:
+11 1. Take evidence relating to, and may require of the various county
+12 officers information on, any matter that the commissioner has the power to
+13 investigate or determine.
+14 2. Under such rules as the commissioner adopts, use private real
+15 estate brokers to assist in any sale or long-term lease of state land and
+16 pay, from fees collected under section 37-107, subsection B, paragraph 1,
+17 a commission to a broker that is licensed pursuant to title 32, chapter 20
+18 and that provides the purchaser or lessee at auction. The purchaser or
+19 lessee at auction is not eligible to receive a commission pursuant to this
+20 subsection PARAGRAPH. A commission shall not be paid on a sale or a
+21 long-term lease if the purchaser or lessee is a political subdivision of
+22 this state.
+23 3. Require a permittee, lessee or grantee to post a surety bond or
+24 any form of collateral deemed sufficient by the commissioner for
+25 performance or restoration purposes. The commissioner shall use the
+26 proceeds of a bond or collateral only for the purposes determined at the
+27 time the bond or collateral is posted. For agricultural lessees, the
+28 commissioner may require collateral as follows:
+29 (a) As security for payment of the annual assessments levied by the
+30 irrigation district in which the state land is located if the lessee has a
+31 history of late payments or defaults. The amount of the collateral
+32 required may not exceed the annual assessment levied by the irrigation
+33 district.
+34 (b) As security for payment of rent, if an extension of time for
+35 payment is requested or if the lessee has a history of late payments of
+36 rent. The collateral shall be submitted at the time any extension of time
+37 for payment is requested. The amount of the collateral required may not
+38 exceed the annual amount of rent for the land.
+39 (c) A surety bond shall be required only if the commissioner
+40 determines that other forms of collateral are insufficient.
+41 4. Withhold market and economic analyses, preliminary engineering,
+42 site and area studies and appraisals that are collected during the urban
+43 planning process from public viewing before they are submitted to local
+44 planning and zoning authorities.
+- 4 -
+
+House Amendments to S.B. 1740
+1 5. Withhold from public inspection proprietary information received
+2 during lease negotiations. The proprietary information shall be released
+3 to public inspection unless the release may harm the competitive position
+4 of the applicant and the information could not have been obtained by other
+5 legitimate means.
+6 6. Issue permits for short-term use of state land for specific
+7 purposes as prescribed by rule.
+8 7. Contract with a third party to sell recreational permits. A
+9 third party under contract pursuant to this paragraph may assess a
+10 surcharge for its services as provided in the contract, in addition to the
+11 fees prescribed pursuant to section 37-107.
+12 8. Close urban lands to specific uses as prescribed by rule if
+13 necessary for dust abatement, to reduce a risk from hazardous
+14 environmental conditions that pose a risk to human health or safety or for
+15 remediation purposes.
+16 9. Notwithstanding subsection A, paragraph 4 of this section,
+17 authorize, in the best interest of the trust, the extension of public
+18 services and facilities either:
+19 (a) That are necessary to implement plans of the local governing
+20 body, including plans adopted or amended pursuant to section 9-461.06 or
+21 11-805.
+22 (b) Across state lands that are either:
+23 (i) Classified as suitable for conservation PURPOSES pursuant to
+24 section 37-312.
+25 (ii) Sold or leased at auction for conservation purposes.
+26 10. CONTRACT WITH A QUALIFIED THIRD-PARTY REVIEWER THAT IS SELECTED
+27 BY THE COMMISSIONER TO REVIEW ANY APPLICATION SUBMITTED TO THE DEPARTMENT
+28 IF THE COMMISSIONER DETERMINES THAT THE DEPARTMENT WILL NOT BE ABLE TO
+29 TAKE ACTION ON THE APPLICATION WITHIN SIXTY WORKING DAYS AFTER THE
+30 APPLICATION IS SUBMITTED TO THE DEPARTMENT. A THIRD-PARTY REVIEWER THAT
+31 REVIEWS AN APPLICATION PURSUANT TO THIS PARAGRAPH SHALL DO BOTH OF THE
+32 FOLLOWING:
+33 (a) REVIEW THE APPLICATION AND TAKE ALL OTHER RELATED ACTIONS IN
+34 ACCORDANCE WITH ALL REQUIREMENTS THAT ARE ADOPTED BY THE DEPARTMENT.
+35 (b) NOTIFY THE DEPARTMENT AND THE APPLICANT OF THE FINDINGS OF THE
+36 REVIEW.
+37 C. The commissioner or any deputy or employee of the department may
+38 not have, own or acquire, directly or indirectly, any state lands or the
+39 products on any state lands, any interest in or to such lands or products,
+40 or improvements on leased state lands, or be interested in any state
+41 irrigation project affecting state lands.
+- 5 -
+
+House Amendments to S.B. 1740
+1 Sec. 6. Section 37-527, Arizona Revised Statutes, is amended to
+2 read:
+3 37-527. Trust land management fund
+4 A. The trust land management fund is established. The fund
+5 consists of up to ten per cent PERCENT of the annual proceeds of:
+6 1. Each beneficiary's trust lands granted to this state by the
+7 United States.
+8 2. All sales of timber, mineral, gravel or other natural products
+9 or property from each beneficiary's trust lands granted to this state by
+10 the United States.
+11 B. The commissioner shall determine the percentage of trust land
+12 proceeds to be deposited in the fund each fiscal year. The percentage
+13 shall be the same for all beneficiaries. The commissioner shall notify
+14 the joint legislative budget committee and the governor's office of
+15 strategic planning and budgeting of the determination on or before
+16 September 1 of the preceding fiscal year.
+17 C. The monies in the fund:
+18 1. Are subject to legislative appropriation. THE DEPARTMENT MAY
+19 RETAIN AN AMOUNT OF MONIES FROM THE FUND THAT IS SUFFICIENT TO PAY THE
+20 DEPARTMENT'S COSTS FOR CONTRACTING WITH A QUALIFIED THIRD-PARTY REVIEWER
+21 AS PRESCRIBED IN SECTION 37-132, SUBSECTION A, PARAGRAPH 12.
+22 2. Shall be used exclusively to manage trust lands as prescribed by
+23 law.
+24 D. The commissioner shall administer the fund. On notice from the
+25 commissioner, the state treasurer shall invest and divest monies in the
+26 fund as provided by section 35-313, and monies earned from investment
+27 shall be credited to the fund.
+28 E. Monies in the fund are exempt from the provisions of section
+29 35-190 relating to lapsing of appropriations, but if the balance in the
+30 fund at the end of any fiscal year exceeds two times the budget of the
+31 department for the management of trust lands for the next fiscal year, the
+32 excess amount shall be credited proportionately to the several permanent
+33 funds based on the last fiscal year's deposits.
+34 F. This section does not prevent the legislature from appropriating
+35 state general fund monies for the purposes described in this section.
+36 Sec. 7. Section 37-1311, Arizona Revised Statutes, as added by Laws
+37 2025, chapter 167, section 2, is amended to read:
+38 37-1311. Wildfire mitigation plan; hearing; rules; fees;
+39 definitions
+40 A. The state forester shall review and approve a submitted wildfire
+41 mitigation plan if the state forester finds that the wildfire mitigation
+42 plan:
+43 1. Complies with title 30, chapter 7, article 1 or title 40,
+44 chapter 8, article 1 and any other applicable rules.
+- 6 -
+
+House Amendments to S.B. 1740
+1 2. Is reasonable considering the public power entity's or electric
+2 utility's size and resources.
+3 3. Is in the public interest.
+4 4. Meets the requirements of subsection H of this section.
+5 5. Is designed to meet the specific conditions and risk of the
+6 public power entity's or electric utility's service area in which the
+7 public power entity or the electric utility operates.
+8 B. The state forester shall provide public notice and an
+9 opportunity for public comment on a submitted wildfire mitigation plan.
+10 The state forester shall publish the notice on the Arizona department of
+11 forestry and fire management's website and in the Arizona administrative
+12 register.
+13 C. Within fourteen days after receiving a submitted wildfire
+14 mitigation plan, the state forester shall:
+15 1. Identify the counties and cities and towns that are located
+16 within the geographic region as described in the public power entity's or
+17 electric utility's wildfire mitigation plan.
+18 2. Establish the time period and instructions for the affected
+19 counties and cities and towns to provide public comment.
+20 3. Provide the information prescribed in paragraphs 1 and 2 of this
+21 subsection to the public power entity or electric utility.
+22 D. Within ten days after receipt of the information prescribed in
+23 subsection C of this section, the public power entity or electric utility
+24 shall provide written notice to the identified counties and cities and
+25 towns of the opportunity to provide comment on the wildfire mitigation
+26 plan.
+27 E. Within forty-five days after receipt of any wildfire mitigation
+28 plan, the state forester shall hold a public meeting to solicit comments
+29 on any proposed wildfire mitigation plan. The state forester shall
+30 provide for remote attendance at the public meeting using telephonic or
+31 video conferencing.
+32 F. The state forester may request additional information or request
+33 modification to the submitted wildfire mitigation plan within one hundred
+34 twenty days after the initial receipt of the wildfire mitigation plan by
+35 providing written notice to the public power entity or electric utility.
+36 If the state forester does not request additional information or a
+37 modification to the wildfire mitigation plan, the wildfire mitigation plan
+38 is deemed administratively approved after the one hundred twenty-day
+39 review period.
+40 G. Within ninety days after receipt of the notice prescribed in
+41 subsection F of this section, the public power entity or electric utility
+42 shall respond to the state forester's request for information and, if
+43 necessary, may revise the wildfire mitigation plan. The state forester
+44 shall have sixty days after receipt of the responses or a revised wildfire
+45 mitigation plan, whichever is later, to consider the approval or denial of
+- 7 -
+
+House Amendments to S.B. 1740
+1 the wildfire mitigation plan. If the state forester does not request
+2 further additional information or a modification to the wildfire
+3 mitigation plan, the wildfire mitigation plan is deemed administratively
+4 approved at the expiration of sixty days. The wildfire mitigation plan is
+5 deemed approved during the pendency of any judicial action pursuant to
+6 title 12, chapter 7, article 6 that seeks review of the state forester's
+7 approval or denial of the wildfire mitigation plan or any portion of the
+8 wildfire mitigation plan.
+9 H. The wildfire mitigation plan shall do the following:
+10 1. Identify Preventive actions, protective equipment and monitoring
+11 programs that the public power entity or electric utility will carry out,
+12 install, repair, replace or implement to minimize the risk of a wildfire.
+13 2. Include:
+14 (a) A description of areas within the geographic region where the
+15 public power entity's or electric utility's facilities may be subject to a
+16 heightened risk of wildfire.
+17 (b) A description of the procedures, standards and time frames that
+18 the public power entity or electric utility will use to inspect and
+19 operate the public power entity's or electric utility's infrastructure to
+20 mitigate the risk of wildfires.
+21 (c) A description of the key individuals or position titles of
+22 those persons who are responsible for implementing the wildfire mitigation
+23 plan.
+24 (d) A description of the procedures for deenergizing power lines
+25 and disabling reclosers to mitigate potential wildfires or provide a
+26 public safety power shut off SHUTOFF plan.
+27 (e) A description of the procedures, standards and time frames that
+28 the public power entity or electric utility will use to carry out
+29 vegetation management.
+30 (f) A summary of the procedures the public power entity or electric
+31 utility intends to use to restore the public power entity's or electric
+32 utility's electrical system in the event of a wildfire.
+33 (g) A description of community outreach and public awareness
+34 efforts.
+35 (h) A description of potential participation, if applicable, with
+36 state or local wildfire protection efforts.
+37 (i) A description of how the public power entity or electric
+38 utility will monitor compliance with the wildfire mitigation plan.
+39 I. A public power entity or electric utility may reference
+40 procedures and standards that are not specifically enumerated in the
+41 wildfire mitigation plan in lieu of the requirements prescribed in
+42 subsection H of this section. Referenced material shall be included as
+43 attachments to the wildfire mitigation plan submission.
+- 8 -
+
+House Amendments to S.B. 1740
+1 J. During the pendency of any review and approval process by the
+2 state forester prescribed in this section, any wildfire mitigation plan
+3 previously approved by the state forester shall remain approved and in
+4 effect.
+5 K. The state forester may adopt rules to implement this section.
+6 L. Any action by the state forester pursuant to this section and
+7 any comments on the wildfire mitigation plan provided by any county, city,
+8 town or other governmental entity pursuant to this section are the
+9 exercise of an administrative function involving the determination of
+10 fundamental governmental policy as prescribed in SECTION 12-820.01.
+11 M. The state forester may charge reasonable fees to public power
+12 entities and electric utilities for the review and approval of wildfire
+13 mitigation plans as prescribed in this section. In establishing the fees,
+14 the state forester may consider factors such as the time and materials
+15 necessary to review the wildfire mitigation plans with consideration given
+16 to the relative size, resources and service territory complexity of the
+17 public power entity or electric utility submitting a wildfire mitigation
+18 plan. THE STATE FORESTER SHALL DEPOSIT FEES COLLECTED PURSUANT TO THIS
+19 SUBSECTION IN THE COOPERATIVE FORESTRY FUND ESTABLISHED BY SECTION
+20 37-1306.
+21 N. For the purposes of this SECTION:
+22 1. "Electric utility" has the same meaning prescribed in sections
+23 30-901 and 40-1301.
+24 2. "Public power entity" has the same meaning prescribed in
+25 sections 30-901 and 40-1301.
+26 3. "Public safety power shut off SHUTOFF" means the intentional
+27 temporary shut off SHUTOFF of power during certain weather or
+28 environmental conditions to reduce the risk of wildfire.
+29 4. "Wildfire" has the same meaning prescribed in sections 30-901
+30 and 40-1301.
+31 5. "Wildfire mitigation plan" has the same meaning prescribed in
+32 section 30-901 or 40-1301.
+33 Sec. 8. Title 45, chapter 1, article 1, Arizona Revised Statutes,
+34 is amended by adding section 45-119, to read:
+35 45-119. Colorado River litigation fund
+36 A. THE COLORADO RIVER LITIGATION FUND IS ESTABLISHED CONSISTING OF
+37 LEGISLATIVE APPROPRIATIONS. THE DEPARTMENT SHALL ADMINISTER THE FUND.
+38 MONIES IN THE FUND ARE CONTINUOUSLY APPROPRIATED AND ARE EXEMPT FROM THE
+39 PROVISIONS OF SECTION 35-190 RELATING TO LAPSING OF APPROPRIATIONS.
+40 B. MONIES IN THE FUND SHALL BE USED BY THE DEPARTMENT FOR THE SOLE
+41 PURPOSE OF INITIATING, DEFENDING OR PARTICIPATING IN LITIGATION RELATED TO
+42 THIS STATE'S APPORTIONMENT OF COLORADO RIVER WATER OR ANY OTHER RIGHTS OF
+43 THIS STATE REGARDING COLORADO RIVER WATER UNDER THE COLORADO RIVER COMPACT
+44 OF 1922, BOULDER CANYON PROJECT ACT OF 1928, COLORADO RIVER DECREE OF
+45 1964, COLORADO RIVER BASIN PROJECT ACT OF 1968 OR ANY OTHER FEDERAL LAW
+- 9 -
+
+House Amendments to S.B. 1740
+1 THAT AFFECTS THIS STATE'S APPORTIONMENT OF COLORADO RIVER WATER OR THE
+2 RIGHT TO DIVERT WATER CONTROLLED BY THE UNITED STATES OR TO EXERCISE THIS
+3 STATE'S ENTITLEMENT TO WATER.
+4 C. ON NOTICE FROM THE DIRECTOR, THE STATE TREASURER SHALL INVEST
+5 AND DIVEST MONIES IN THE FUND AS PROVIDED BY SECTION 35-313, AND MONIES
+6 EARNED FROM INVESTMENT SHALL BE CREDITED TO THE FUND.
+7 D. NOTWITHSTANDING SUBSECTION B OF THIS SECTION, MONIES IN THE FUND
+8 MAY NOT BE USED BY THE DEPARTMENT FOR THE PURPOSE OF INITIATING LITIGATION
+9 AGAINST ANY ENTITY THAT HOLDS AN ENTITLEMENT TO THIS STATE'S APPORTIONMENT
+10 OF COLORADO RIVER WATER.
+11 Sec. 9. Repeal
+12 Laws 2023, chapter 138, section 2 is repealed.
+13 Sec. 10. Laws 2023, chapter 138, section 3, as amended by Laws
+14 2024, chapter 214, section 5, is amended to read:
+15 Sec. 3. Fire incident management fund; exemption; delayed
+16 repeal; transfer of monies
+17 A. The fire incident management fund is established consisting of
+18 legislative appropriations. The department of administration shall
+19 administer the fund. Not more than $200,000 of monies appropriated to the
+20 fund may be used by the department of administration to administer the
+21 fund. Monies in the fund are continuously appropriated and are exempt
+22 from the provisions of section 35-190, Arizona Revised Statutes, relating
+23 to lapsing of appropriations. The department of administration shall
+24 distribute monies from the fund to provide grants to municipal fire
+25 departments and fire districts for hardware and software that:
+26 1. Enables the statewide deployment of a secure incident management
+27 platform to fire and law enforcement agencies.
+28 2. Provides a standardized incident command and management platform
+29 based on federal emergency management agency standards that enable diverse
+30 incident management and support entities to work together and ensure the
+31 following:
+32 (a) A clearly defined chain of command.
+33 (b) The use of common terminology.
+34 (c) The safety of first responders and others.
+35 (d) The achievement of response objectives.
+36 (e) The efficient use of resources.
+37 3. Provides a collaboration and communications solution that does
+38 the following:
+39 (a) Identifies the location, status and assignment of assigned
+40 resources.
+41 (b) Allows status updates, tracking and management of an incident.
+42 (c) Allows secure messaging and file sharing to all users involved
+43 in an incident.
+44 (d) Allows the sharing of collaborative maps, building floor plans
+45 and images between public safety agencies.
+- 10 -
+
+House Amendments to S.B. 1740
+1 (e) Allows collaboration and information sharing between disparate
+2 agencies during a mass casualty incident.
+3 (f) Defines a federal emergency management agency or national
+4 incident management systems-based organizational structure for the
+5 management of incidents.
+6 (g) Provides the ability to print standard integrated computer
+7 solutions forms for tracking and cost reimbursement.
+8 (h) Provides enhanced telemetry-based firefighter safety
+9 monitoring.
+10 (i) Works in areas without internet access in a disconnected mode.
+11 (j) Provides a seamless and connected platform for notification,
+12 response and rostering.
+13 (k) Provides cross-platform functionality.
+14 (l) Provides a smartphone-based application for notification,
+15 accountability and situational awareness.
+16 B. Each municipal fire department or fire district in this state
+17 may submit a grant request to the department of administration for the
+18 costs of the secure incident management system that meets all of the
+19 criteria described in subsection A of this section.
+20 C. The department of administration shall award grants on a
+21 first-come, first-served basis. Grants that are awarded shall fully fund
+22 the costs of the secure incident management system for each municipal fire
+23 department or fire district for three years.
+24 D. From and after June 30, 2025 2027, this section is repealed and
+25 all unexpended and unencumbered monies in the fire incident management
+26 fund established by this section revert to the state general fund.
+27 Sec. 11. Laws 2025, chapter 56, section 1 is amended to read:
+28 Section 1. Appropriations; nuclear emergency management fund
+29 Pursuant to sections 26-306.01 and 26-306.02, Arizona Revised
+30 Statutes, the sum of $2,617,991 $2,667,991 in fiscal year 2025-2026 and
+31 the sum of $2,711,339 $2,761,339 in fiscal year 2026-2027 are appropriated
+32 from the nuclear emergency management fund established by section
+33 26-306.02, Arizona Revised Statutes, as follows:
+34 1. For use by the division of emergency management of the
+35 department of emergency and military affairs as provided in section
+36 26-306.02, Arizona Revised Statutes, the sum of $1,266,916 and 8 full time
+37 equivalent positions in fiscal year 2025-2026 and the sum of $1,311,566
+38 and 8 full time equivalent positions in fiscal year 2026 2027.
+39 2. For use by the Arizona department of agriculture for programs
+40 relating to off-site nuclear emergency response plans, the sum of $347,109
+41 and 2.44 full-time equivalent positions in fiscal year 2025-2026 and the
+42 sum of $352,877 and 2.44 full-time equivalent positions in fiscal year
+43 2026-2027.
+44 3. For disbursement by the division of emergency management of the
+45 department of emergency and military affairs to departments and agencies
+- 11 -
+
+House Amendments to S.B. 1740
+1 of Maricopa county that are assigned responsibilities under the off-site
+2 nuclear emergency response plan, the sum of $953,966 in fiscal year
+3 2025-2026 and the sum of $996,896 in fiscal year 2026-2027.
+4 4. For disbursement by the division of emergency management of the
+5 department of emergency and military affairs to departments and agencies
+6 of the city of Buckeye that are assigned responsibilities under the
+7 off-site nuclear emergency response plan, the sum of $100,000 in fiscal
+8 year 2025-2026 and the sum of $100,000 in fiscal year 2026-2027.
+9 Sec. 12. Laws 2025, chapter 56, section 2 is amended to read:
+10 Sec. 2. Assessments
+11 Pursuant to section 26-306.01, Arizona Revised Statutes, the sum of
+12 $2,617,991 $2,667,991 in fiscal year 2025-2026 and the sum of $2,711,339
+13 $2,761,339 in fiscal year 2026-2027, plus any applicable interest, are
+14 assessed against each consortium of public service corporations and
+15 municipal corporations engaged in constructing or operating a commercial
+16 nuclear generating station in this state.
+17 <<Sec. 13. Fire incident management grant program; department
+18 of administration; report
+19 [A. The fire incident management grant program is established. The
+20 department of administration shall:
+21 1. Administer the grant program.
+22 2. Award grants for the purposes of this section from monies
+23 appropriated to the department of administration in fiscal year 2025-2026
+24 and from previously appropriated monies appropriated to the department of
+25 administration pursuant to section 14 of this act.
+26 3. From and after June 30, 2025, use not more than $250,000 of
+27 monies appropriated to administer the program, including conducting audits
+28 of grant recipients.
+29 4. Use any remaining monies to provide grants to municipal fire
+30 departments and fire districts for software that:
+31 (a) Enables the statewide deployment of a secure incident
+32 management platform to fire and law enforcement agencies.
+33 (b) Provides a standardized incident command and management
+34 platform based on federal emergency management agency standards that
+35 enables diverse incident management and support entities to work together
+36 and ensures the following:
+37 (i) A clearly defined chain of command.
+38 (ii) The use of common terminology.
+39 (iii) The safety of first responders and other persons.
+40 (iv) The achievement of response objectives.
+41 (v) The efficient use of resources.
+42 (c) Provides a collaboration and communications solution that does
+43 the following:
+44 (i) Identifies the location, status and assignment of assigned
+45 resources.
+- 12 -
+
+House Amendments to S.B. 1740
+1 (ii) Allows status updates, tracking and management of an incident.
+2 (iii) Allows secure messaging and file sharing to all users
+3 involved in an incident.
+4 (iv) Allows the sharing of collaborative maps, building floor plans
+5 and images between public safety agencies.
+6 (v) Allows collaboration and information sharing between disparate
+7 agencies during a mass casualty incident.
+8 (vi) Defines a federal emergency management agency or national
+9 incident management systems based organizational structure for the
+10 management of incidents.
+11 (vii) Provides the ability to print standard integrated computer
+12 solutions forms for tracking and cost reimbursement.
+13 (viii) Provides enhanced telemetry-based firefighter safety
+14 monitoring.
+15 (ix) Works in areas without internet access in a disconnected mode.
+16 (x) Provides a seamless and connected platform for notification,
+17 response and rostering.
+18 (xi) Provides cross-platform functionality.
+19 (xii) Provides a smartphone-based application for notification,
+20 accountability and situational awareness.
+21 B. Each municipal fire department or fire district in this state
+22 may submit a grant request to the department of administration for the
+23 costs of the secure incident management software system that meets all of
+24 the criteria described in subsection a, paragraph 4 of this section.
+25 C. The department of administration shall award grants on a
+26 first-come, first-served basis. Grants that are awarded:
+27 1. Shall fully fund the costs of the secure incident management
+28 software system for each municipal fire department or fire district for
+29 three years.
+30 2. Must contain a requirement that:
+31 (a) Any portion of a grant award that is not fully encumbered by a
+32 municipal fire department or fire district within one year after the award
+33 is made shall be returned to the department of administration and may be
+34 used by the department of administration to award additional grants
+35 pursuant to this section.
+36 (b) Any municipal fire department or fire district that is awarded a
+37 grant shall sign a contract with a state vendor within one year after
+38 receiving the award. If a grant recipient fails to sign a contract within
+39 one year after the award is made, the grant award shall be returned to the
+40 department of administration and may be used by the department of
+41 administration to award additional grants as prescribed by this section.
+42 A municipal fire department or fire district that fails to sign a contract
+43 within one year after the award is made may reapply for a new grant.
+- 13 -
+
+House Amendments to S.B. 1740
+1 D. The department of administration may review proposed contracts
+2 between grant recipients and state vendors and perform audits to ensure
+3 that grant monies are used in accordance with this section.
+4 E. On or before December 31, 2025, the department of administration
+5 shall submit a report on the grant program to the president of the senate,
+6 the speaker of the house of representatives and the governor and shall
+7 provide a copy of this report to the secretary of state. The report shall
+8 include:
+9 1. The name of each applicant that applied for a grant.
+10 2. The name of each entity that was awarded a grant and the amount
+11 awarded to each entity.]>>
+12 <<Sec. 14. Fire incident management grant program awards;
+13 encumbrance; return; additional awards
+14 [Any portion of a grant award that is made with monies appropriated
+15 for fire incident management grants pursuant to Laws 2022, chapter 313,
+16 section 5 or Laws 2023, chapter 133, section 6, as amended by Laws 2023,
+17 chapter 170, section 11, and that is not fully encumbered by a municipal
+18 fire department or fire district within twelve months after the initial
+19 award of the grant shall be returned to the department of administration
+20 and may be used by the department of administration to award additional
+21 grants for the fire incident management grant program.]>>
+22 Sec. 15. Underground storage tank revolving fund; use of
+23 monies
+24 Notwithstanding any other law, in fiscal year 2025-2026, the
+25 department of environmental quality may use up to $6,531,000 from the
+26 underground storage tank revolving fund established by section 49-1015,
+27 Arizona Revised Statutes, in fiscal year 2025-2026 for:
+28 1. Administrative costs of the department.
+29 2. Remediating sewage discharge issues in Naco, Arizona and other
+30 border areas of this state.
+31 Sec. 16. Arizona water banking fund; use of monies
+32 In addition to the purposes provided in section 45-2425, Arizona
+33 Revised Statutes, monies appropriated to the Arizona navigable stream
+34 adjudication commission from the Arizona water banking fund established by
+35 section 45-2425, Arizona Revised Statutes, may be used in fiscal year
+36 2025-2026 to pay legal fees.
+37 Sec. 17. Arizona water protection fund; use of monies
+38 Notwithstanding section 45-2114, Arizona Revised Statutes, in fiscal
+39 year 2025-2026, the Arizona water protection fund commission may grant to
+40 the department of water resources up to $336,000 of the unobligated
+41 balance in the Arizona water protection fund established by section
+42 45-2111, Arizona Revised Statutes, to pay for administrative costs of the
+43 department in fiscal year 2025-2026.
+- 14 -
+
+House Amendments to S.B. 1740
+1 Sec. 18. Water quality assurance revolving fund; use of
+2 monies
+3 Notwithstanding section 49-282, Arizona Revised Statutes, the
+4 $18,000,000 transfer from the state general fund to the water quality
+5 assurance revolving fund established by section 49-282, Arizona Revised
+6 Statutes, for fiscal year 2025-2026 is suspended.
+7 Sec. 19. Department of environmental quality; vehicle
+8 emissions testing fees; definition
+9 A. Notwithstanding any other law, in fiscal year 2025-2026, the
+10 director of the department of environmental quality shall maintain fees
+11 for tests conducted in area A at the area A emission fee level as of June
+12 30, 2025.
+13 B. For the purposes of this subsection, "area A" has the same
+14 meaning prescribed in section 49-541, Arizona Revised Statutes.
+15 Sec. 20. State land department; application processing
+16 timeline report
+17 On or before February 1, 2026, the state land department shall
+18 provide a report to the president of the senate, the speaker of the house
+19 of representatives, the chairperson of the senate committee on natural
+20 resources and the chairperson of the house of representatives committee on
+21 natural resources, energy and water that includes the total number of
+22 applications that are currently pending at the state land department in
+23 the following phases:
+24 1. The administrative completeness review phase of the overall
+25 application processing timeline, including the average number of days
+26 these applications have been pending in the administrative completeness
+27 review phase.
+28 2. The substantive review phase of the overall application
+29 processing timeline, including the average number of days these
+30 applications have been pending in the substantive review phase.
+31 Sec. 21. Retroactivity
+32 Laws 2023, chapter 138, section 3, as amended by Laws 2024, chapter
+33 214, section 5 and this act, [applies] [and section 13 of this act apply]
+34 retroactively to from and after June 29, 2025.
+35 Enroll and engross to conform
+36 Amend title to conform
+STEVE B. MONTENEGRO
+1740FloorMONTENEGRO1.docx
+06/26/2025
+4:11 PM
+C: CT
+- 15 -

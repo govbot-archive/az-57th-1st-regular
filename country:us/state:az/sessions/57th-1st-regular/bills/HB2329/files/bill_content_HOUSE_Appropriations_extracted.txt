@@ -1,0 +1,67 @@
+Title: 
+Official Title: 
+Source: versions - HOUSE - Appropriations
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+Fifty-seventh Legislature Appropriations
+First Regular Session H.B. 2329
+PROPOSED
+HOUSE OF REPRESENTATIVES AMENDMENTS TO H.B. 2329
+(Reference to printed bill)
+Amendment instruction key:
+[GREEN UNDERLINING IN BRACKETS] indicates text added to statute or
+previously enacted session law.
+[Green underlining in brackets] indicates text added to new session law
+or text restoring existing law.
+[GREEN STRIKEOUT IN BRACKETS] indicates new text removed from statute
+or previously enacted session law.
+[Green strikeout in brackets] indicates text removed from existing statute,
+previously enacted session law or new session law.
+<<Green carets>> indicate a section added to the bill.
+<<Green strikeout in carets>> indicates a section removed from the bill.
+1 The bill as proposed to be amended is reprinted as follows:
+2 Section 1. Health care directives registry; reports; delayed
+3 repeal
+4 A. On or before December 31, 2025 and June 30, 2026, the department
+5 of health services shall submit to the governor, the speaker of the house
+6 of representatives and president of the senate a report that includes the
+7 following information:
+8 1. An overview of the operations and technological capabilities of
+9 the health care directives registry.
+10 2. The total number of individual accounts.
+11 3. The number of individual accounts created in the preceding six
+12 months.
+13 4. The total number of document uploads.
+14 5. The total number of document uploads in the preceding six
+15 months.
+16 6. The total subscriber organizations using the health care
+17 directives registry.
+18 7. A description of the subscriber organizations using the health
+19 care directives registry in the preceding six months.
+20 8. The total number of active health care directives registry
+21 users.
+22 9. The total number of participant searches.
+23 10. The average time to process documents.
+24 11. An overview of the past growth in the health care directives
+25 registry year over year.
+26 B. The department shall provide a copy of the reports required by
+27 subsection A of this section to the secretary of state.
+28 C. This section is repealed from and after December 31, 2026.
+
+House Amendments to H.B. 2329
+1 Sec. 2. Appropriation; department of health services; health
+2 care directives registry
+3 The sum of [$____] [$500,000] is appropriated from the state general
+4 fund in fiscal year 2025-2026 to the department of health services for the
+5 operation of the health care directives registry.
+6 Enroll and engross to conform
+7 Amend title to conform
+DAVID LIVINGSTON
+2329LIVINGSTON.docx
+02/20/2025
+6:34 PM
+C: MEB
+-2-

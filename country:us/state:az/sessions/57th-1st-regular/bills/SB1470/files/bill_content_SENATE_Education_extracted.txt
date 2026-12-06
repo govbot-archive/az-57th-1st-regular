@@ -1,0 +1,259 @@
+Title: 
+Official Title: 
+Source: versions - SENATE - Education
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+Fifty-seventh Legislature Education
+First Regular Session S.B. 1470
+COMMITTEE ON EDUCATION
+SENATE AMENDMENTS TO S.B. 1470
+(Reference to printed bill)
+Amendment instruction key:
+[GREEN UNDERLINING IN BRACKETS] indicates text added to statute or
+previously enacted session law.
+[Green underlining in brackets] indicates text added to new session law
+or text restoring existing law.
+[GREEN STRIKEOUT IN BRACKETS] indicates new text removed from statute
+or previously enacted session law.
+[Green strikeout in brackets] indicates text removed from existing statute,
+previously enacted session law or new session law.
+<<Green carets>> indicate a section added to the bill.
+<<Green strikeout in carets>> indicates a section removed from the bill.
+1 The bill as proposed to be amended is reprinted as follows:
+2 Section 1. Section 15-241, Arizona Revised Statutes, is amended to
+3 read:
+4 15-241. School, charter school and school district
+5 accountability; annual achievement profiles;
+6 classification; letter grade system; profiles;
+7 appeals process; failing schools tutoring fund;
+8 definition
+9 A. On or before November 1 of each year, the department of
+10 education shall compile for each public school and local education agency,
+11 and shall recommend to the state board of education, an annual achievement
+12 profile that consists of an educational dashboard that reflects the
+13 achievement for each public school and local education agency on the
+14 academic and educational performance indicators prescribed in subsection D
+15 of this section, except that a career technical education district may not
+16 be assigned a letter grade pursuant to this section. The department shall
+17 provide any technical assistance needed by the state board to make final
+18 adoption of the annual achievement profile.
+19 B. Each school, charter holder and school district shall submit to
+20 the department of education any data that is required and requested and
+21 that is necessary to compile the achievement profile. A school or local
+22 education agency that fails to submit the information that is necessary is
+23 not eligible to receive monies from the classroom site fund established by
+24 section 15-977.
+25 C. The annual achievement profile compiled by the department of
+26 education and recommended to the state board of education shall be used to
+27 determine a standard measurement of acceptable academic progress for each
+28 school and local education agency and a school and local education agency
+29 classification pursuant to subsection G of this section. Any disclosure
+
+Senate Amendments to S.B. 1470
+1 of educational records compiled by the department pursuant to this section
+2 shall comply with the family educational rights and privacy act of 1974
+3 (20 United States Code section 1232g).
+4 D. The annual achievement profile for schools and local education
+5 agencies shall include, at a minimum, the following academic and
+6 educational performance indicators:
+7 1. Multiple measures of academic performance or other academically
+8 relevant indicators of school quality that are appropriate to assess the
+9 educational impact of a school during the academic year as determined by
+10 the state board of education.
+11 2. Academic progress on assessments adopted pursuant to sections
+12 15-741 and 15-741.02 in English language arts and mathematics.
+13 3. Academic progress on the English language learner assessments
+14 administered pursuant to section 15-756, subsection B and section
+15 15-756.05.
+16 4. Progress toward college and career readiness for all schools and
+17 local education agencies that offer instruction in any of grades nine
+18 through twelve.
+19 5. Academic progress on assessments administered pursuant to
+20 section 15-741.02.
+21 6. Multiple measures of educational performance or other relevant
+22 indicators of school quality that assess a school's educational impact,
+23 such as:
+24 (a) Graduation rates. and FOR THE PURPOSES OF THIS SUBDIVISION, THE
+25 SCHOOL ACCOUNTABILITY SYSTEM THAT IS ADOPTED BY THE STATE BOARD OF
+26 EDUCATION SHALL GIVE A CHILD WITH A DISABILITY AS DEFINED IN SECTION
+27 15-761 WHO GRADUATES IN A FIFTH, SIXTH OR SEVENTH YEAR COHORT [SHALL BE]
+28 THE SAME WEIGHT AS A STUDENT WHO GRADUATES IN A FOURTH YEAR COHORT.
+29 (b) Attendance rates.
+30 E. If neither the school nor the school district meets the minimum
+31 student count as recommended by the department of education and approved
+32 by the state board of education for any of the performance indicators
+33 prescribed in subsection D of this section, the performance indicator
+34 shall not be factored into the letter grade assigned pursuant to this
+35 section.
+36 F. Subject to final adoption by the state board of education, the
+37 department of education shall determine the criteria for each school and
+38 local education agency classification on each performance indicator of the
+39 annual achievement profile prescribed in subsection D of this section
+40 using a researched-based RESEARCH-BASED methodology and shall recommend to
+41 the state board for final adoption the criteria for each school and local
+42 education agency classification. The department shall develop the
+43 methodology in collaboration with a coalition of qualified technical and
+44 policy stakeholders appointed by the state board. The department shall
+45 provide technical assistance and, on request, student or statewide
+46 performance indicator data needed to determine and calculate the
+-2-
+
+Senate Amendments to S.B. 1470
+1 methodology and final letter grades. At a minimum, the methodology shall
+2 include the performance of pupils at all achievement levels, account for
+3 pupil mobility, account for the distribution of pupil achievement at each
+4 school and local education agency and include longitudinal indicators of
+5 academic performance. For the purposes of this subsection,
+6 "researched-based RESEARCH-BASED methodology" means the systematic and
+7 objective application of statistical and quantitative research principles
+8 to calculate the indicators used to determine A through F letter grades.
+9 G. The annual achievement profile shall use classifications based
+10 on an A through F letter grade system adopted by the state board of
+11 education in which a letter grade of A reflects an excellent level of
+12 performance and a letter grade of F reflects a failing level of
+13 performance. The A through F letter grade system shall be applied to each
+14 performance indicator of the annual achievement profile prescribed in
+15 subsection D of this section, and the state board shall assign an overall
+16 letter grade for the public school or local education agency. The A
+17 through F letter grade system shall indicate expected standards of
+18 performance for all schools on each performance indicator of the annual
+19 achievement profile prescribed in subsection D of this section and the
+20 manner in which schools may rise above or fall below those expected
+21 standards of performance. The state board may also assign a school a
+22 letter grade of F on each performance indicator of the annual achievement
+23 profile prescribed in subsection D of this section if the state board
+24 determines that the school is among the persistently lowest-achieving
+25 schools in the state on the majority of the performance indicators of the
+26 annual achievement profile under the federal school accountability
+27 requirements pursuant to section 1003(g) of the elementary and secondary
+28 education act (20 United States Code section 6303).
+29 H. The classification on each performance indicator of the annual
+30 achievement profile for each school and the criteria used to determine
+31 classification pursuant to subsections F and G of this section shall be
+32 included on the school report card prescribed in section 15-746.
+33 I. Subject to final adoption by the state board of education, the
+34 department of education shall use achievement profiles appropriately to
+35 assess the educational impact of accommodation schools, alternative
+36 schools and extremely small schools, may develop profiles for schools that
+37 participate in the board examination system prescribed in chapter 7,
+38 article 6 of this title and schools that participate in Arizona online
+39 instruction pursuant to section 15-808 and may develop other exceptions as
+40 prescribed by the state board for the purposes of this section.
+41 J. The department of education shall establish a process, including
+42 a deadline for when requests must be submitted, for a school or local
+43 education agency to correct student data used to determine the school's or
+44 local education agency's annual achievement profile. If a correction to
+45 student data is required, the department shall notify the school or local
+46 education agency of the data correction process and shall annually process
+-3-
+
+Senate Amendments to S.B. 1470
+1 student data correction requests. The state board of education shall
+2 establish an appeals process to allow a school or local education agency
+3 to appeal the school's or local education agency's final letter grade, or
+4 a letter grade applied to a performance indicator prescribed in subsection
+5 D of this section, based on mitigating factors, including achievement
+6 profile designations based on incorrect data, identified by the
+7 department.
+8 K. The failing schools tutoring fund is established consisting of
+9 monies collected pursuant to section 42-5029, subsection E and section
+10 42-5029.02, subsection A, paragraph 8 as designated for this purpose. The
+11 department of education shall administer the fund. The department may use
+12 monies from the fund to purchase materials designed to assist students to
+13 meet the Arizona academic standards and to achieve a passing score on
+14 assessments adopted by the state board of education.
+15 L. For the purposes of this section, "academic progress" means
+16 measures of both proficiency and academic gain.
+17 Sec. 2. Section 15-764, Arizona Revised Statutes, is amended to
+18 read:
+19 15-764. Powers and duties of the school district governing
+20 board or county school superintendent
+21 A. The governing board of each school district or the county school
+22 superintendent shall:
+23 1. Provide special education and related services for all children
+24 with disabilities and make such programs and services available to all
+25 eligible children with disabilities who are at least three years but less
+26 than twenty-two years of age, except that a person who is being provided
+27 special education services at the time the person reaches twenty-two years
+28 of age shall continue to receive special education services from that
+29 school district until the end of that school year. AN INDIVIDUALIZED
+30 EDUCATION PROGRAM TEAM MAY DETERMINE THAT A STUDENT MAY BENEFIT FROM
+31 SPECIAL EDUCATION AND RELATED SERVICES, INCLUDING TRANSITION PLANNING AND
+32 TRANSITION SERVICES, UNTIL THE END OF THE SCHOOL YEAR IN WHICH THE STUDENT
+33 REACHES TWENTY-TWO YEARS OF AGE. THE GOVERNING BOARD OF A SCHOOL DISTRICT
+34 OR THE COUNTY SCHOOL SUPERINTENDENT MAY NOT REQUIRE A STUDENT TO GRADUATE
+35 FROM HIGH SCHOOL BEFORE THE GRADUATION DATE THAT IS DETERMINED BY THE
+36 STUDENT'S INDIVIDUALIZED EDUCATION PROGRAM TEAM. THE DEPARTMENT MAY NOT
+37 IMPOSE A PENALTY AGAINST A SCHOOL OR WITHHOLD FUNDING FROM A SCHOOL FOR
+38 PROVIDING SPECIAL EDUCATION AND RELATED SERVICES PURSUANT TO THIS
+39 PARAGRAPH TO A HIGH SCHOOL STUDENT FOR MORE THAN FOUR YEARS IF THE
+40 STUDENT'S INDIVIDUALIZED EDUCATION PROGRAM EXTENDS THE STUDENT'S
+41 GRADUATION FROM HIGH SCHOOL BEYOND FOUR YEARS.
+42 2. Employ supportive special personnel, which may include a
+43 director of special education, for the operation of special school
+44 programs and services for exceptional children.
+-4-
+
+Senate Amendments to S.B. 1470
+1 3. To the extent appropriate, educate children with disabilities in
+2 the regular education classes. Special classes, separate schooling or
+3 other removal of children with disabilities from the regular educational
+4 environment shall occur only if, and to the extent that, the nature or
+5 severity of the disability is such that education in regular classes, even
+6 with the use of supplementary aids and services, cannot be accomplished
+7 satisfactorily.
+8 4. Provide necessary specialized transportation in connection with
+9 any educational program, class or service as required by the pupil's
+10 individualized education program.
+11 5. Establish A policy with regard to allowable pupil-teacher ratios
+12 and pupil-staff ratios within the school district or county for provision
+13 of special education services.
+14 B. The special education programs and services established pursuant
+15 to this section and section 15-765 shall be conducted only in a school
+16 facility which THAT houses regular education classes or in other
+17 facilities approved by the division of special education.
+18 C. The governing body of each school district, county or agency
+19 involved in intergovernmental agreements, in cooperation with another
+20 school district or districts, may establish special education programs for
+21 exceptional children. When two or more governing bodies determine to
+22 carry out by joint agreement the duties in regard to the special education
+23 programs for exceptional children, the governing bodies, in accordance
+24 with state law and the rules of the division of special education, shall
+25 establish a written agreement for the provision of services. In such
+26 agreements, one governing body of each school district, an agency involved
+27 in intergovernmental agreements or the county shall administer the program
+28 in accordance with the contract agreement between the school
+29 districts. Tuition students may be included in the agreement. The
+30 agreement may also include lease-purchase of facilities for the special
+31 education programs for exceptional children.
+32 D. The county school superintendent, upon ON approval of the
+33 division of special education, may establish special education programs in
+34 the county accommodation schools under the jurisdiction of the
+35 superintendent or may cooperate with other school districts by agreement
+36 to provide such services for such special programs in accordance with the
+37 rules of the division of special education. At the beginning of each
+38 school year, the county school superintendent shall present an estimate of
+39 the current year's accommodation school exceptional programs tuition cost
+40 to each school district that has signed an agreement to use the services
+41 of the accommodation school. The tuition shall be the estimated per
+42 capita cost based on the number of pupils that each school district has
+43 estimated will enroll in the program, and the school district shall pay
+44 the tuition quarterly in advance on July 1, October 1, January 1 and
+45 April 1. Increases in enrollment during the school year over the school
+46 district's estimate of July 1 shall cause the tuition charges to be
+-5-
+
+Senate Amendments to S.B. 1470
+1 adjusted accordingly. In the event of overpayment by the school district
+2 of residence, the necessary adjustment shall be made at the close of the
+3 school year.
+4 Enroll and engross to conform
+5 Amend title to conform
+1470ED.docx
+02/11/2025
+08:44 AM
+C: VS
+-6-

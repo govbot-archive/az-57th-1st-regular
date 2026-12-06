@@ -1,0 +1,1063 @@
+Title: 
+Official Title: 
+Source: versions - SENATE - Public Safety
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+Fifty-seventh Legislature Public Safety
+First Regular Session S.B. 1272
+COMMITTEE ON PUBLIC SAFETY
+SENATE AMENDMENTS TO S.B. 1272
+(Reference to printed bill)
+Amendment instruction key:
+[GREEN UNDERLINING IN BRACKETS] indicates text added to statute or
+previously enacted session law.
+[Green underlining in brackets] indicates text added to new session law
+or text restoring existing law.
+[GREEN STRIKEOUT IN BRACKETS] indicates new text removed from statute
+or previously enacted session law.
+[Green strikeout in brackets] indicates text removed from existing statute,
+previously enacted session law or new session law.
+<<Green carets>> indicate a section added to the bill.
+<<Green strikeout in carets>> indicates a section removed from the bill.
+1 The bill as proposed to be amended is reprinted as follows:
+2 Section 1. Heading change
+3 The title heading of title 4, Arizona Revised Statutes, is changed
+4 from "ALCOHOLIC BEVERAGES" to "ALCOHOLIC BEVERAGES AND VAPOR PRODUCTS".
+5 Sec. 2. Section 4-101, Arizona Revised Statutes, is amended to
+6 read:
+7 4-101. Definitions
+8 In this title, unless the context otherwise requires:
+9 1. "Act of violence":
+10 (a) Means an incident that consists of a riot, a fight, an
+11 altercation or tumultuous conduct and that meets at least one of the
+12 following criteria:
+13 (i) Bodily injuries are sustained by any person and the injuries
+14 would be obvious to a reasonable person.
+15 (ii) Is of sufficient intensity as to require the intervention of a
+16 peace officer to restore normal order.
+17 (iii) A weapon is brandished, displayed or used.
+18 (iv) A licensee or an employee or contractor of the licensee fails
+19 to follow a clear and direct lawful order from a law enforcement officer
+20 or a fire marshal.
+21 (b) Does not include the use of nonlethal devices by a peace
+22 officer.
+23 2. "Aggrieved party" means a person who resides at, owns or leases
+24 property within a one-mile radius of premises proposed to be licensed and
+25 who filed a written request with the department to speak in favor of or
+26 opposition to the issuance of the license not later than sixty days after
+27 filing the application or fifteen days after action by the local governing
+28 body, whichever is sooner.
+29 3. "Beer":
+
+Senate Amendments to S.B. 1272
+1 (a) Means any beverage obtained by the alcoholic fermentation,
+2 infusion or decoction of barley malt, hops, rice, bran or other grain,
+3 glucose, sugar or molasses, or any combination of them, and may include,
+4 as adjuncts in fermentation, honey, fruit, fruit juice, fruit concentrate,
+5 herbs, spices and other food materials.
+6 (b) Includes beer aged in an empty wooden barrel previously used to
+7 contain wine or distilled spirits and as such is not considered a dilution
+8 or mixture of any other spirituous liquor.
+9 4. "Biometric identity verification device" means a device
+10 authorized by the department that instantly verifies the identity and age
+11 of a person by an electronic scan of a biometric of the person, through a
+12 fingerprint, iris image, facial image or other biometric characteristic,
+13 or any combination of these characteristics, that references the person's
+14 identity and age against any record described in section 4-241, subsection
+15 K, and that meets all of the following conditions:
+16 (a) The authenticity of the record was previously verified by an
+17 electronic authentication process.
+18 (b) The identity of and information about the record holder was
+19 previously verified through either:
+20 (i) A secondary, electronic authentication process or set of
+21 processes using commercially available data, such as a public records
+22 query or a knowledge-based authentication quiz.
+23 (ii) Using a state or federal government system of records for
+24 digital authentication.
+25 (c) The authenticated record was securely linked to biometrics
+26 contemporaneously collected from the verified record holder and is stored
+27 in a centralized, highly secured, encrypted biometric database.
+28 5. "Board" means the state liquor board.
+29 6. "Bona fide guest" means:
+30 (a) An individual who is personally familiar to the member, who is
+31 personally sponsored by the member and whose presence as a guest is in
+32 response to a specific and personal invitation.
+33 (b) In the case of a club that meets the criteria prescribed in
+34 paragraph 8, subdivision (a) of this section, a current member of the
+35 armed services of the United States who presents proper military
+36 identification and any member of a recognized veterans' organization of
+37 the United States and of any country allied with the United States during
+38 current or past wars or through treaty arrangements.
+39 7. "Broken package" means any container of spirituous liquor on
+40 which the United States tax seal has been broken or removed or from which
+41 the cap, cork or seal placed on the container by the manufacturer has been
+42 removed.
+43 8. "Club" includes any of the following organizations where the
+44 sale of spirituous liquor for consumption on the premises is made only to
+45 members, spouses of members, families of members, bona fide guests of
+46 members and guests at other events authorized in this title:
+-2-
+
+Senate Amendments to S.B. 1272
+1 (a) A post, chapter, camp or other local unit composed solely of
+2 veterans and its duly recognized auxiliary that has been chartered by the
+3 Congress of the United States for patriotic, fraternal or benevolent
+4 purposes and that has, as the owner, lessee or occupant, operated an
+5 establishment for that purpose in this state.
+6 (b) A chapter, aerie, parlor, lodge or other local unit of an
+7 American national fraternal organization that has, as the owner, lessee or
+8 occupant, operated an establishment for fraternal purposes in this state.
+9 An American national fraternal organization as used in this subdivision
+10 shall actively operate in at least thirty-six states or have been in
+11 active continuous existence for at least twenty years.
+12 (c) A hall or building association of a local unit mentioned in
+13 subdivisions (a) and (b) of this paragraph of which all of the capital
+14 stock is owned by the local unit or the members and that operates the
+15 clubroom facilities of the local unit.
+16 (d) A golf club that has more than fifty bona fide members and that
+17 owns, maintains or operates a bona fide golf links together with a
+18 clubhouse.
+19 (e) A social club that has more than one hundred bona fide members
+20 who are actual residents of the county in which it is located, that owns,
+21 maintains or operates club quarters, that is authorized and incorporated
+22 to operate as a nonprofit club under the laws of this state, and that has
+23 been continuously incorporated and operating for a period of at least one
+24 year. The club shall have had, during this one-year period, a bona fide
+25 membership with regular meetings conducted at least once each month, and
+26 the membership shall be and shall have been actively engaged in carrying
+27 out the objects of the club. The club's membership shall consist of bona
+28 fide dues-paying members paying dues of at least $6 per year, payable
+29 monthly, quarterly or annually, which have been recorded by the secretary
+30 of the club, and the members at the time of application for a club license
+31 shall be in good standing having for at least one full year paid dues. At
+32 least fifty-one percent of the members shall have signified their
+33 intention to secure a social club license by personally signing a
+34 petition, on a form prescribed by the board, which shall also include the
+35 correct mailing address of each signer. The petition shall not have been
+36 signed by a member at a date earlier than one hundred eighty days before
+37 the filing of the application. The club shall qualify for exemption from
+38 the payment of state income taxes under title 43. It is the intent of
+39 this subdivision that a license shall not be granted to a club that is, or
+40 has been, primarily formed or activated to obtain a license to sell
+41 liquor, but solely to a bona fide club, where the sale of liquor is
+42 incidental to the main purposes of the club.
+43 (f) An airline club operated by or for airlines that are
+44 certificated by the United States government and that maintain or operate
+45 club quarters located at airports with international status.
+46 9. "Company" or "association", when used in reference to a
+47 corporation, includes successors or assigns.
+-3-
+
+Senate Amendments to S.B. 1272
+1 10. "Control" means the power to direct or cause the direction of
+2 the management and policies of an applicant or licensee, whether through
+3 the ownership of voting securities or a partnership interest, by agreement
+4 or otherwise. Control is presumed to exist if a person has the direct or
+5 indirect ownership of or power to vote ten percent or more of the
+6 outstanding voting securities of the applicant or licensee or to control
+7 in any manner the election of one or more of the directors of the
+8 applicant or licensee. In the case of a partnership, control is presumed
+9 to mean the general partner or a limited partner who holds ten percent or
+10 more of the voting rights of the partnership. For the purposes of
+11 determining the percentage of voting securities owned, controlled or held
+12 by a person, there shall be aggregated with the voting securities
+13 attributed to the person the voting securities of an officer, partner,
+14 employee or agent of the person or a spouse, parent or child of the
+15 person. Control is also presumed to exist if a creditor of the applicant
+16 or licensee holds a beneficial interest in ten percent or more of the
+17 liabilities of the licensee. The presumptions in this paragraph regarding
+18 control are rebuttable.
+19 11. "Controlling person" means a person directly or indirectly
+20 possessing control of an applicant or licensee.
+21 12. "Craft distiller" means a distiller in the United States or in
+22 a territory or possession of the United States that holds a license
+23 pursuant to section 4-205.10.
+24 13. "Craft producer" means a licensed farm winery, a licensed
+25 microbrewery or a licensed craft distiller.
+26 14. "Department" means the department of liquor licenses and
+27 control.
+28 15. "Director" means the director of the department of liquor
+29 licenses and control.
+30 16. "Distilled spirits" includes alcohol, brandy, whiskey, rum,
+31 tequila, mescal, gin, absinthe, a compound or mixture of any of them or of
+32 any of them with any vegetable or other substance, alcohol bitters,
+33 bitters containing alcohol, fruits preserved in ardent spirits, and any
+34 alcoholic mixture or preparation, whether patented or otherwise, that may
+35 in sufficient quantities produce intoxication.
+36 17. "Employee":
+37 (a) Means any person who performs any service on licensed premises
+38 on a full-time, part-time or contract basis with consent of the licensee,
+39 whether or not the person is denominated an employee or independent
+40 contractor or otherwise. Employee
+41 (b) Does not include a person who is exclusively on the premises
+42 for musical or vocal performances, for repair or maintenance of the
+43 premises or for the delivery of goods to the licensee.
+44 18. "Farm winery" means a winery in the United States or in a
+45 territory or possession of the United States that holds a license pursuant
+46 to section 4-205.04.
+-4-
+
+Senate Amendments to S.B. 1272
+1 19. "Government license" means a license to serve and sell
+2 spirituous liquor on specified premises available only to a state agency,
+3 state board, state commission, county, city, town, community college or
+4 state university or the national guard or Arizona coliseum and exposition
+5 center on application by the governing body of the state agency, state
+6 board, state commission, county, city, town, community college or state
+7 university or the national guard or Arizona exposition and state fair
+8 board.
+9 20. "Legal drinking age" means twenty-one years of age or older.
+10 21. "License" means a license or an interim retail permit issued
+11 pursuant to this title.
+12 22. "Licensee" means a person who has been issued a license or an
+13 interim retail permit pursuant to this title or a special event licensee.
+14 23. "License fees" means fees collected for license issuance,
+15 license application, license renewal, interim permit issuance and license
+16 transfer between persons or locations.
+17 24. "Manager" means a natural person who meets the standards
+18 required of licensees and who has authority to organize, direct, carry on,
+19 control or otherwise operate a licensed business on a temporary or
+20 full-time basis.
+21 25. "Menu food item" means a food item from a regular menu, special
+22 menu or happy hour menu that is prepared by the licensee or the licensee's
+23 employee.
+24 26. "Microbrewery" means a brewery in the United States or in a
+25 territory or possession of the United States that meets the requirements
+26 of section 4-205.08.
+27 27. "Mixed cocktail":
+28 (a) Means any drink combined at the premises of an authorized
+29 licensee that contains a spirituous liquor and that is combined with at
+30 least one other ingredient, which may include additional spirituous
+31 liquors, fruit juice, vegetable juice, mixers, cream, flavored syrup or
+32 other ingredients except water, and that when combined contains more than
+33 one-half of one percent of alcohol by volume.
+34 (b) Does not include a drink sold in an original manufacturer's
+35 packaging or any drink poured from an original manufacturer's package
+36 without the addition of all of the cocktail's other ingredients at the
+37 premises of the licensed bar, liquor store or restaurant.
+38 28. "Off-sale retailer" means any person that operates a bona fide
+39 regularly established retail liquor store that sells spirituous liquors,
+40 wines and beer and any established retail store that sells commodities
+41 other than spirituous liquors and that is engaged in the sale of
+42 spirituous liquors only in the original unbroken package, to be taken away
+43 from the premises of the retailer and to be consumed off the premises.
+44 29. "On-sale retailer" means any person operating an establishment
+45 where spirituous liquors are sold in the original container for
+46 consumption on or off the premises or in individual portions for
+47 consumption on the premises.
+-5-
+
+Senate Amendments to S.B. 1272
+1 30. "Permanent occupancy" means the maximum occupancy of the
+2 building or facility as set by the office of the state fire marshal for
+3 the jurisdiction in which the building or facility is located.
+4 31. "Person" includes a partnership, limited liability company,
+5 association, company or corporation, as well as a natural person.
+6 32. "Premises" or "licensed premises":
+7 (a) Means the area from which the licensee is authorized to sell,
+8 dispense or serve spirituous liquors under the provision of the license.
+9 (b) Includes a patio that is not contiguous to the remainder of the
+10 premises or licensed premises if the patio is separated from the remainder
+11 of the premises or licensed premises by a public or private walkway or
+12 driveway not to exceed thirty feet, subject to rules the director may
+13 adopt to establish criteria for noncontiguous premises.
+14 33. "Registered alcohol delivery contractor":
+15 (a) Means a person who delivers spirituous liquor to a consumer on
+16 behalf of a bar, beer and wine bar, liquor store, beer and wine store or
+17 restaurant.
+18 (b) Does not include:
+19 (i) A motor carrier as defined in section 28-5201.
+20 (ii) An independent contractor, a subcontractor of an independent
+21 contractor, an employee of an independent contractor or an employee of a
+22 subcontractor as provided in section 4-203, subsection J.
+23 34. "Registered mail" includes certified mail.
+24 35. "Registered retail agent" means any person who is authorized
+25 pursuant to section 4-222 to purchase spirituous liquors for and on behalf
+26 of the person and other retail licensees.
+27 36. "Repeated acts of violence" means:
+28 (a) For licensed premises with a permanent occupancy of two hundred
+29 or fewer persons, two or more acts of violence occurring within seven days
+30 or three or more acts of violence occurring within thirty days.
+31 (b) For licensed premises with a permanent occupancy of more than
+32 two hundred but not more than four hundred persons, four or more acts of
+33 violence within thirty days.
+34 (c) For licensed premises with a permanent occupancy of more than
+35 four hundred but not more than six hundred fifty persons, five or more
+36 acts of violence within thirty days.
+37 (d) For licensed premises with a permanent occupancy of more than
+38 six hundred fifty but not more than one thousand fifty persons, six or
+39 more acts of violence within thirty days.
+40 (e) For licensed premises with a permanent occupancy of more than
+41 one thousand fifty persons, seven or more acts of violence within thirty
+42 days.
+43 37. "Sell" includes soliciting or receiving an order for, keeping
+44 or exposing for sale, directly or indirectly delivering for value,
+45 peddling, keeping with intent to sell and trafficking in.
+46 38. "Spirituous liquor" includes alcohol, brandy, whiskey, rum,
+47 tequila, mescal, gin, wine, porter, ale, beer, any malt liquor or malt
+-6-
+
+Senate Amendments to S.B. 1272
+1 beverage, absinthe, a compound or mixture of any of them or of any of them
+2 with any vegetable or other substance, alcohol bitters, bitters containing
+3 alcohol, any liquid mixture or preparation, whether patented or otherwise,
+4 that produces intoxication, fruits preserved in ardent spirits, and
+5 beverages containing more than one-half of one percent of alcohol by
+6 volume.
+7 39. "Tamperproof sealed" means designed to prevent consumption
+8 without the removal of a tamperproof cap, seal, cork or closure that has a
+9 device, mechanism or adhesive that clearly shows whether a container has
+10 been opened.
+11 40. "TIMELY FILED PREMARKET TOBACCO PRODUCT APPLICATION" MEANS AN
+12 APPLICATION THAT MEETS BOTH OF THE FOLLOWING CRITERIA:
+13 (a) WAS FILED PURSUANT TO 21 UNITED STATES CODE SECTION 387j FOR A
+14 VAPOR PRODUCT THAT CONTAINS NICOTINE DERIVED FROM TOBACCO AND THAT WAS
+15 MARKETED IN THE UNITED STATES AS OF AUGUST 8, 2016.
+16 (b) WAS SUBMITTED TO THE UNITED STATES FOOD AND DRUG ADMINISTRATION
+17 ON OR BEFORE SEPTEMBER 9, 2020 AND ACCEPTED FOR FILING.
+18 41. "VAPOR PRODUCT":
+19 (a) MEANS ANY NONCOMBUSTIBLE PRODUCT THAT CONTAINS NICOTINE AND
+20 THAT EMPLOYS A HEATING ELEMENT, POWER SOURCE, ELECTRONIC CIRCUIT OR OTHER
+21 ELECTRONIC, CHEMICAL OR MECHANICAL MEANS, REGARDLESS OF SHAPE OR SIZE, TO
+22 PRODUCE VAPOR FROM NICOTINE IN A SOLUTION.
+23 (b) INCLUDES A CONSUMABLE NICOTINE LIQUID SOLUTION SUITABLE FOR USE
+24 IN A VAPOR PRODUCT, WHETHER SOLD WITH THE PRODUCT OR SEPARATELY.
+25 (c) DOES NOT INCLUDE ANY PRODUCT REGULATED BY THE UNITED STATES
+26 FOOD AND DRUG ADMINISTRATION UNDER SUBCHAPTER V OF THE FEDERAL FOOD, DRUG,
+27 AND COSMETIC ACT (52 STAT. 1040; 21 UNITED STATES CODE SECTIONS 351
+28 THROUGH 360FFF-8).
+29 40. 42. "Vehicle" means any means of transportation by land, water
+30 or air, and includes everything made use of in any way for such
+31 transportation.
+32 41. 43. "Vending machine" means a machine that dispenses
+33 merchandise through the means of coin, token, credit card or other
+34 nonpersonal means of accepting payment for merchandise received.
+35 42. 44. "Veteran" means a person who has served in the United
+36 States air force, army, navy, marine corps or coast guard, as an active
+37 nurse in the services of the American red cross, in the army and navy
+38 nurse corps in time of war, or in any expedition of the armed forces of
+39 the United States, and who has received a discharge other than
+40 dishonorable.
+41 43. 45. "Voting security" means any security presently entitling
+42 the owner or holder of the security to vote for the election of directors
+43 of an applicant or a licensee.
+44 44. 46. "Wine" means the product obtained by the fermentation of
+45 grapes, other agricultural products containing natural or added sugar or
+46 cider or any such alcoholic beverage fortified with grape brandy and
+47 containing not more than twenty-four percent of alcohol by volume.
+-7-
+
+Senate Amendments to S.B. 1272
+1 Sec. 3. Section 4-112, Arizona Revised Statutes, is amended to
+2 read:
+3 4-112. Powers and duties of board and director of department
+4 of liquor licenses and control; investigations;
+5 county and municipal regulation; definition
+6 A. The board shall:
+7 1. Grant and deny applications in accordance with the provisions of
+8 this title.
+9 2. Adopt rules in order to carry out the provisions of this
+10 section.
+11 3. Hear appeals and hold hearings as provided in this section.
+12 4. COORDINATE AND SHARE INFORMATION WITH THE ATTORNEY GENERAL
+13 REGARDING INVESTIGATIONS AND VIOLATIONS OF CHAPTER 4 OF THIS TITLE.
+14 B. Except as provided in subsection A of this section, the director
+15 shall administer the provisions of this title, including AND SHALL DO THE
+16 FOLLOWING:
+17 1. Adopting ADOPT rules:
+18 (a) For carrying out the provisions of this title.
+19 (b) For the proper conduct of the business to be carried on under
+20 each specific type of spirituous liquor license.
+21 (c) To enable and assist state officials and political subdivisions
+22 to collect taxes levied or imposed in connection with spirituous liquors.
+23 (d) For the issuance and revocation of certificates of registration
+24 of retail agents, including provisions governing the shipping, storage and
+25 delivery of spirituous liquors by registered retail agents, the keeping of
+26 records and the filing of reports by registered retail agents.
+27 (e) To establish requirements for licensees under section 4-209,
+28 subsection B, paragraph 12.
+29 (f) TO ESTABLISH AND MAINTAIN A DIRECTORY OF VAPOR PRODUCTS AND
+30 MANUFACTURERS OF VAPOR PRODUCTS, CONDUCT INSPECTIONS AND TAKE ENFORCEMENT
+31 ACTION.
+32 2. Subject to title 41, chapter 4, article 4, employing EMPLOY
+33 necessary personnel and fixing FIX their compensation pursuant to section
+34 38-611.
+35 3. Keeping KEEP an index record that is a public record open to
+36 public inspection and that contains the name and address of each licensee
+37 and the name and address of any person having an interest, either legal or
+38 equitable, in each license as shown by any written document that is placed
+39 on file in the office of the board.
+40 4. Providing PROVIDE the board with supplies and personnel as
+41 directed by the board.
+42 5. Responding RESPOND in writing to any law enforcement agency that
+43 submits an investigative report to the department relating to a violation
+44 of this title, setting forth what action, if any, the department has taken
+45 or intends to take on the report and, if the report lacks sufficient
+46 information or is otherwise defective for use by the department, what the
+47 agency must do to remedy the report.
+-8-
+
+Senate Amendments to S.B. 1272
+1 6. Taking TAKE steps that are necessary to maintain effective
+2 liaison with THE ATTORNEY GENERAL, the department of public safety and all
+3 local law enforcement agencies in the enforcement of this title, including
+4 the laws of this state against the consumption of spirituous liquor by
+5 persons under the legal drinking age.
+6 7. Providing PROVIDE training to law enforcement agencies in the
+7 proper investigation and reporting of violations of this title.
+8 C. The director shall establish within the department a separate
+9 investigations unit that has as its sole responsibility the investigation
+10 of compliance with this title, including the investigation of licensees
+11 alleged to have sold or distributed spirituous liquor in any form to
+12 persons under the legal drinking age. Investigations conducted by this
+13 unit may include covert undercover investigations.
+14 D. All employees of the department of liquor licenses and control,
+15 except members of the state liquor board and the director of the
+16 department, shall be employed by the department in the manner prescribed
+17 by the department of administration.
+18 E. The director may enter into a contract or agreement with any
+19 public agency for any joint or cooperative action as provided for by title
+20 11, chapter 7, article 3.
+21 F. The board or the director may take evidence, administer oaths or
+22 affirmations, issue subpoenas requiring attendance and testimony of
+23 witnesses, cause depositions to be taken and require by subpoena duces
+24 tecum the production of books, papers and other documents that are
+25 necessary for the enforcement of this title. Proceedings held during the
+26 course of a confidential investigation are exempt from title 38, chapter
+27 3, article 3.1. If a person refuses to obey a subpoena or fails to answer
+28 questions as provided by this subsection, the board or the director may
+29 apply to the superior court in the manner provided in section 12-2212.
+30 The board or director may serve subpoenas by personal service or certified
+31 mail, return receipt requested.
+32 G. The director may:
+33 1. Examine books, records and papers of a licensee OR A RETAILER,
+34 DISTRIBUTOR OR WHOLESALER OF VAPOR PRODUCTS.
+35 2. Require applicants, licensees, employees who serve, sell or
+36 furnish spirituous liquors to retail customers, managers and managing
+37 agents to take training courses approved by the director in spirituous
+38 liquor handling and spirituous liquor laws and rules. The director shall
+39 adopt rules that set standards for approving training courses. The
+40 director may suspend or revoke the previous approval of trainers who do
+41 not adhere to course administration requirements prescribed by the
+42 department or who do not meet course standards. If the director suspends
+43 or revokes the previous approval of a trainer pursuant to this paragraph,
+44 the trainer may appeal to the board pursuant to section 4-210.02 as if the
+45 suspension or revocation was a sanction against a licensee. After
+46 January 1, 2019, The rules for on-sale retailer basic training and on-sale
+47 retailer management training shall include security procedures for
+-9-
+
+Senate Amendments to S.B. 1272
+1 security personnel assigned to monitor admission of patrons, interaction
+2 with patrons, calls to law enforcement and strategies for use of force and
+3 for the use of de-escalation techniques. If the retailer uses a
+4 registered security guard, the retailer shall attempt to verify the
+5 validity and status of the security guard's registration certificate. The
+6 department's licensed investigators may participate and receive
+7 compensation as lecturers at approved training courses within this state's
+8 jurisdiction that are conducted by other entities but shall not
+9 participate in in-house training programs for licensees.
+10 3. Delegate to employees of the department authority to exercise
+11 powers of the director in order to administer the department.
+12 4. Regulate signs that advertise a spirituous liquor product at
+13 licensed retail premises.
+14 5. Cause to be removed from the marketplace spirituous liquor that
+15 may be contaminated.
+16 6. Regulate the age and conduct of erotic entertainers at licensed
+17 premises. The age limitation governing these erotic entertainers may be
+18 different from other employees of the licensee.
+19 7. Issue and enforce cease and desist orders against any person or
+20 entity that sells beer, wine or spirituous liquor without an appropriate
+21 license or permit AND IMPOSE PENALTIES AND TAKE OTHER ACTION AGAINST
+22 RETAILERS, DISTRIBUTORS, WHOLESALERS OR MANUFACTURERS OF VAPOR PRODUCTS.
+23 8. Confiscate wines carrying a label including a reference to
+24 Arizona or any Arizona city, town or place unless at least seventy-five
+25 percent by volume of the grapes used in making the wine were grown in this
+26 state.
+27 9. Accept and expend private grants of monies, gifts and devises
+28 for conducting educational programs for parents and students on the
+29 repercussions of underage alcohol consumption. State general fund monies
+30 shall not be expended for the purposes of this paragraph. If the director
+31 does not receive sufficient monies from private sources to carry out the
+32 purposes of this paragraph, the director shall not provide the educational
+33 programs prescribed in this paragraph. Grant monies received pursuant to
+34 this paragraph are nonlapsing and do not revert to the state general fund
+35 at the close of the fiscal year.
+36 10. Procure fingerprint scanning equipment and provide fingerprint
+37 services to license applicants and licensees. The department may charge a
+38 fee for providing these services.
+39 11. Accept electronic signatures on all department and licensee
+40 forms and documents and applications. The director may adopt requirements
+41 that would require facsimile signatures to be followed by original
+42 signatures within a specified time period.
+43 12. For use after January 1, 2019, Adopt a form that is required to
+44 be used by all on-sale retailers that hire or designate employees to serve
+45 as security personnel. All security personnel job applicants and
+46 employees for on-sale retailers shall complete the form, which shall be
+47 notarized, before assignment to a security role. The form shall require
+-10-
+
+Senate Amendments to S.B. 1272
+1 the applicant or other person to disclose whether in the previous five
+2 years the person has been a registered sex offender or pled guilty TO,
+3 pled no contest TO or been convicted of any offense that constitutes
+4 assault, homicide, domestic violence, sexual misconduct, misconduct
+5 involving a deadly weapon or a drug violation that constitutes the illegal
+6 sale, manufacturing, cultivation or transportation for sale of marijuana,
+7 a dangerous drug or a narcotic drug. A licensee may not hire or assign to
+8 a role as security personnel any person who fails to complete the form or
+9 if the WHOSE form discloses one of the listed offenses within the previous
+10 five years. The licensee shall maintain on file affidavits of all
+11 security personnel hired or designated by the licensee. The form may not
+12 be required for a peace officer who is certified by the Arizona peace
+13 officer standards and training board or other security personnel who hold
+14 a current security guard registration certificate or armed security guard
+15 registration certificate issued pursuant to title 32, chapter 26.
+16 H. A county or municipality may enact and enforce ordinances
+17 regulating the age and conduct of erotic entertainers at licensed premises
+18 in a manner at least as restrictive as rules adopted by the director.
+19 I. For the purposes of this section, "security personnel":
+20 1. Includes individuals whose primary assigned responsibilities
+21 include the security and safety of employees and patrons of an on-sale
+22 retailer premises. Security personnel
+23 2. Does not include a person whose primary responsibilities include
+24 checking the identification cards of patrons to determine compliance with
+25 age requirements.
+26 Sec. 4. Section 4-114, Arizona Revised Statutes, is amended to
+27 read:
+28 4-114. Interest in business prohibited; forfeiture of office
+29 A. Except for a member designated by the governor to be appointed
+30 from the industry, no member of the board or the director or any employee
+31 of the department shall be financially interested directly or indirectly
+32 in any business THAT IS licensed to deal in spirituous liquors OR THAT
+33 MANUFACTURERS OR SELLS VAPOR PRODUCTS.
+34 B. Violation of this section by the director or any member of the
+35 board shall be deemed a resignation by such person, and a violation by an
+36 employee of the department shall result in his THE EMPLOYEE'S immediate
+37 dismissal.
+38 Sec. 5. Section 4-118, Arizona Revised Statutes, is amended to
+39 read:
+40 4-118. Inspection of premises
+41 The director, the director's agents and any peace officer may, in
+42 enforcing the provisions of this title, visit during the hours in which
+43 the premises are occupied and inspect the premises of a licensee OR A
+44 RETAILER, DISTRIBUTOR OR WHOLESALER OF VAPOR PRODUCTS.
+-11-
+
+Senate Amendments to S.B. 1272
+1 Sec. 6. Section 4-209, Arizona Revised Statutes, is amended to
+2 read:
+3 4-209. Fees for license, application, issuance, renewal,
+4 transfer and certification; late renewal penalty;
+5 seasonal operation; surcharges
+6 A. A fee shall accompany an application for an original license or
+7 transfer of a license, or in case of renewal, shall be paid in advance.
+8 Every license expires annually, except that a license may be renewed for a
+9 two-year period pursuant to subsection M of this section if no compliance
+10 penalties have been issued to that location during the year before the
+11 renewal. A licensee who fails to renew the license on or before the due
+12 date shall pay a penalty of $150, which the licensee shall pay with the
+13 renewal fee. A license renewal that is deposited, properly addressed and
+14 postage prepaid in an official depository of the United States mail on or
+15 before the due date shall be deemed filed and received by the department
+16 on the date shown by the postmark or other official mark of the United
+17 States postal service stamped on the envelope. If the due date falls on a
+18 Saturday, Sunday or other legal holiday, the renewal shall be considered
+19 timely if it is received by the department on the next business day. The
+20 director may waive a late renewal penalty if good cause is shown by the
+21 licensee. A licensee who fails to renew the license on or before the due
+22 date may not sell, purchase or otherwise deal in spirituous liquor until
+23 the license is renewed. A license that is not renewed within sixty days
+24 after the due date is deemed terminated. The director may renew the
+25 terminated license if good cause is shown by the licensee. Except an
+26 application fee for a permit pursuant to section 4-203.07 and section
+27 4-205.02, subsection K and leases pursuant to sections 4-203.06 and
+28 4-203.07, an application fee for an original license or the transfer of a
+29 license shall be $100, which shall be retained by this state.
+30 B. Issuance fees for original licenses shall be:
+31 1. For an in-state producer's license to manufacture or produce
+32 spirituous liquor in this state, $1,500.
+33 2. Except as provided in paragraph 15 of this subsection, for an
+34 out-of-state producer's, exporter's, importer's or rectifier's license,
+35 $200.
+36 3. For a microbrewery license, $300.
+37 4. For a wholesaler's license to sell spirituous liquors, $1,500.
+38 5. For a government license issued in the name of a state agency,
+39 state commission, state board, county, city, town, community college or
+40 state university or the national guard, $100.
+41 6. For a bar license, which is an on-sale retailer's license to
+42 sell all spirituous liquors primarily by individual portions and in the
+43 original containers, $1,500.
+44 7. For a beer and wine bar license, which is an on-sale retailer's
+45 license to sell beer and wine primarily by individual portions and in the
+46 original containers, $1,500.
+-12-
+
+Senate Amendments to S.B. 1272
+1 8. For a conveyance license issued to an operating railroad
+2 company, to sell all spirituous liquors in individual portions or in the
+3 original containers on all passenger trains operated by the railroad
+4 company, or to an operating airline company, to sell or serve spirituous
+5 liquors solely in individual portions on all passenger planes operated by
+6 the airline company, or to a boat operating in the waters of this state,
+7 to sell all spirituous liquors in individual portions or in the original
+8 containers for consumption on the boat, $1,500.
+9 9. For a liquor store license, which is an off-sale retailer's
+10 license to sell all spirituous liquors, $1,500.
+11 10. For a beer and wine store license, which is an off-sale
+12 retailer's license to sell beer and wine, $1,500.
+13 11. For a hotel-motel license issued as such, to sell and serve
+14 spirituous liquors solely for consumption on the licensed premises of the
+15 hotel or motel, $1,500.
+16 12. For a restaurant license issued as such, to sell and serve
+17 spirituous liquors solely for consumption on the licensed premises of the
+18 restaurant, $1,500. For a permit issued under section 4-205.02,
+19 subsection H allowing for the sale of beer for the consumption off the
+20 licensed premises pursuant to section 4-244, paragraph 32, subdivision
+21 (c), the director may charge a fee. For an application for a permit
+22 pursuant to section 4-203.07 and section 4-205.02, subsection K, the
+23 director may charge a fee. The director may establish and charge fees for
+24 lease applications pursuant to sections 4-203.06 and 4-203.07.
+25 13. For a farm winery license, $100. The director may charge a
+26 licensed farm winery a fee pursuant to section 4-205.04, subsection K.
+27 14. For a club license issued in the name of a bona fide club
+28 qualified under this title to sell all spirituous liquors on-sale, $1,000.
+29 15. For an out-of-state winery that sells not more than two hundred
+30 forty gallons of wine in this state in a calendar year, $25.
+31 16. The department may charge a fee for a craft distiller license.
+32 17. The department may charge a fee for registering an alcohol
+33 delivery contractor pursuant to section 4-205.13.
+34 C. The department may issue licenses with staggered renewal dates
+35 to distribute the renewal workload as uniformly as practicable throughout
+36 the twelve months of the calendar year. If a license is issued less than
+37 six months before the scheduled renewal date of the license, as provided
+38 by the department's staggered license renewal system, one-half of the
+39 annual license fee shall be charged.
+40 D. The annual fees for licenses shall be:
+41 1. For an in-state producer's license to manufacture or produce
+42 spirituous liquors in this state, $350.
+43 2. Except as provided in paragraph 15 of this subsection, for an
+44 out-of-state producer's, exporter's, importer's or rectifier's license,
+45 $50.
+46 3. For a microbrewery license, $300.
+47 4. For a wholesaler's license, to sell spirituous liquors, $250.
+-13-
+
+Senate Amendments to S.B. 1272
+1 5. For a government license issued to a county, city or town,
+2 community college or state university or the national guard, $100.
+3 6. For a bar license, which is an on-sale retailer's license to
+4 sell all spirituous liquors primarily by individual portions and in the
+5 original containers, $150.
+6 7. For a beer and wine bar license, which is an on-sale retailer's
+7 license to sell beer and wine primarily by individual portions and in the
+8 original containers, $75.
+9 8. For a conveyance license issued to an operating railroad
+10 company, to sell all spirituous liquors in individual portions or in the
+11 original containers on all passenger trains operated by the railroad
+12 company, or to an operating airline company, to sell or serve spirituous
+13 liquors solely in individual portions on all passenger planes operated by
+14 the airline company, or to a boat operating in the waters of this state,
+15 to sell all spirituous liquor in individual portions or in the original
+16 containers for consumption on the boat, $225.
+17 9. For a liquor store license, which is an off-sale retailer's
+18 license to sell all spirituous liquors, $50.
+19 10. For a beer and wine store license, which is an off-sale
+20 retailer's license to sell beer and wine, $50.
+21 11. For a hotel-motel license issued as such, to sell and serve
+22 spirituous liquors solely for consumption on the licensed premises of the
+23 hotel or motel, $500.
+24 12. For a restaurant license issued as such, to sell and serve
+25 spirituous liquors solely for consumption on the licensed premises of the
+26 restaurant, $500, and for a restaurant license that is allowed to continue
+27 operating as a restaurant pursuant to section 4-213, subsection E, an
+28 additional amount established by the director. The department shall
+29 transfer this amount to the state treasurer for deposit in the state
+30 general fund. The director may establish an annual fee for a permit
+31 pursuant to section 4-203.07 and section 4-205.02, subsection K. The
+32 director may charge annual lease amounts pursuant to sections 4-203.06 and
+33 4-203.07.
+34 13. For a farm winery license, $100. The director may charge a
+35 licensed farm winery an annual fee pursuant to section 4-205.04,
+36 subsection K.
+37 14. For a club license issued in the name of a bona fide club
+38 qualified under this title to sell all spirituous liquors on-sale, $150.
+39 15. For an out-of-state winery that sells not more than two hundred
+40 forty gallons of wine in this state in a calendar year, $25.
+41 16. The director may charge a fee for the annual renewal of a craft
+42 distiller license.
+43 17. The department may charge a fee for the annual registration
+44 renewal of a registered alcohol delivery contractor pursuant to section
+45 4-205.13.
+46 E. Where the business of an on-sale retail licensee is seasonal,
+47 not extending over periods of more than six months in any calendar year,
+-14-
+
+Senate Amendments to S.B. 1272
+1 the licensee may designate the periods of operation and a license may be
+2 granted for those periods only, on payment of one-half of the fee
+3 prescribed in subsection D of this section.
+4 F. Transfer fees from person to person for licenses transferred
+5 pursuant to section 4-203, subsection C shall be $300.
+6 G. Transfer fees from location to location, as provided for in
+7 section 4-203, shall be $100.
+8 H. Assignment fees for a change of agent, as provided for in
+9 section 4-202, subsection A, an acquisition of control, as provided for in
+10 section 4-203, subsection F, or a restructuring, as provided for in
+11 section 4-203, subsection H, shall be $100, except that where a licensee
+12 holds multiple licenses and requests multiple, simultaneous changes, the
+13 change of agent, acquisition of control or restructuring fee for the first
+14 license shall be $100 and the fee for all remaining licenses shall be $50
+15 each, except that the aggregate fees shall not exceed $1,000 for all
+16 change of agents, $1,000 for all acquisitions of control and $1,000 for
+17 all restructurings.
+18 I. No fee shall be charged by the department for an assignment of a
+19 liquor license in probate or an assignment pursuant to the provisions of a
+20 will or pursuant to a judicial decree in a domestic relations proceeding
+21 that assigns ownership of a business that includes a spirituous liquor
+22 license to one of the parties in the proceeding. In the case of
+23 nontransferable licenses, no fee shall be charged by the department for
+24 the issuance of a license for a licensed business pursuant to a transfer
+25 of the business in probate or pursuant to the provisions of a will or
+26 pursuant to a judicial decree in a domestic relations proceeding that
+27 assigns ownership of the business to one of the parties in the proceeding.
+28 J. The director shall assess a surcharge of $30 on all licenses
+29 prescribed in subsection D, paragraphs 6, 7 and 12 of this section.
+30 Monies from the surcharge shall be used by the department exclusively for
+31 the costs of an auditor and support staff to review compliance by
+32 applicants and licensees with the requirements of section 4-205.02,
+33 subsection E. The department shall assess the surcharge as part of the
+34 annual license renewal fee.
+35 K. The director shall assess a surcharge of $35 on all licenses
+36 prescribed in this section. Monies from the surcharge shall be used by
+37 the department exclusively for the costs of an enforcement program to
+38 investigate licensees who have been the subject of multiple complaints to
+39 the department. The enforcement program shall respond to complaints
+40 against licensees by neighborhood associations, by neighborhood civic
+41 groups and from municipal and county governments. The department shall
+42 assess the surcharge as part of the annual license renewal fee.
+43 L. The director shall assess a surcharge of $20 on all licenses
+44 prescribed in subsection D, paragraphs 11 and 12 of this section and $35
+45 on all other licenses prescribed in this section. Monies from the
+46 surcharge and from surcharges imposed pursuant to subsection K of this
+47 section shall be used by the department exclusively for the costs of a
+-15-
+
+Senate Amendments to S.B. 1272
+1 neighborhood association interaction and liquor enforcement management
+2 unit. The unit shall respond to complaints from neighborhood
+3 associations, neighborhood civic groups and local governing authorities
+4 regarding liquor violations. The director shall report the unit's
+5 activities and the use of monies from the surcharge or surcharges imposed
+6 pursuant to subsection K of this section to the board at each board
+7 meeting or as the board may direct.
+8 M. Licenses may be renewed every two years with payment of license
+9 fees that are twice the amount designated in subsection D of this section
+10 and other applicable fees. Licensees renewing every two years must comply
+11 with annual reporting requirements. The director may adopt reasonable
+12 rules to allow licensees to renew every two years.
+13 N. THE DEPARTMENT SHALL CHARGE A FEE FOR THE CERTIFICATION REQUIRED
+14 PURSUANT TO SECTION 4-401. THE DEPARTMENT SHALL USE ALL MONIES RECEIVED
+15 FROM FEES FOR CERTIFICATIONS SUBMITTED PURSUANT TO SECTION 4-401 TO
+16 IMPLEMENT AND ENFORCE SECTION 4-401.
+17 N. O. The department shall use all monies received from
+18 application fees for permits issued pursuant to section 4-205.02,
+19 subsection K, leases pursuant to sections 4-203.06 and 4-203.07 and
+20 registrations pursuant to section 4-205.13 for administrative costs
+21 associated with the permit, registration or lease and enforcement of this
+22 chapter.
+23 Sec. 7. Title 4, Arizona Revised Statutes, is amended by adding
+24 chapter 4, to read:
+25 CHAPTER 4
+26 VAPOR PRODUCTS
+27 ARTICLE 1. GENERAL PROVISIONS
+28 4-401. Vapor products; certification; fees; directory;
+29 violation; classification; civil penalties;
+30 manufacturer's agent; surety bonds; annual report
+31 A. ON OR BEFORE OCTOBER 1, 2025 AND ANNUALLY THEREAFTER, EACH
+32 MANUFACTURER OF A VAPOR PRODUCT THAT IS SOLD FOR RETAIL SALE OR TO A
+33 CONSUMER, WHETHER DIRECTLY OR THROUGH AN IMPORTER, WHOLESALER,
+34 DISTRIBUTOR, RETAILER OR SIMILAR INTERMEDIARY OR INTERMEDIARIES, SHALL
+35 EXECUTE AND SUBMIT TO THE DIRECTOR A CERTIFICATION ON A FORM AND IN A
+36 MANNER PRESCRIBED BY THE DIRECTOR AND UNDER PENALTY OF PERJURY THAT THE
+37 MANUFACTURER IS COMPLIANT WITH THIS CHAPTER AND THAT, FOR EACH VAPOR
+38 PRODUCT SOLD FOR RETAIL SALE OR TO A CONSUMER, ONE OF THE FOLLOWING
+39 APPLIES:
+40 1. THE MANUFACTURER RECEIVED A MARKETING GRANTED ORDER FOR THE
+41 VAPOR PRODUCT FROM THE UNITED STATES FOOD AND DRUG ADMINISTRATION PURSUANT
+42 TO 21 UNITED STATES CODE SECTION 387j.
+43 2. THE MANUFACTURER SUBMITTED A TIMELY FILED PREMARKET TOBACCO
+44 PRODUCT APPLICATION FOR THE VAPOR PRODUCT TO THE UNITED STATES FOOD AND
+45 DRUG ADMINISTRATION PURSUANT TO 21 UNITED STATES CODE SECTION 387j AND THE
+46 APPLICATION MEETS ONE OF THE FOLLOWING CRITERIA:
+-16-
+
+Senate Amendments to S.B. 1272
+1 (a) REMAINS UNDER REVIEW BY THE UNITED STATES FOOD AND DRUG
+2 ADMINISTRATION.
+3 (b) HAS RECEIVED A DENIAL ORDER THAT HAS BEEN AND REMAINS STAYED BY
+4 THE UNITED STATES FOOD AND DRUG ADMINISTRATION OR COURT ORDER, RESCINDED
+5 BY THE UNITED STATES FOOD AND DRUG ADMINISTRATION OR VACATED BY A COURT.
+6 B. THE MANUFACTURER IS NOT REQUIRED TO SUBMIT AN ADDITIONAL
+7 MARKETING GRANTED ORDER OR PREMARKET TOBACCO PRODUCT APPLICATION FOR THE
+8 VAPOR PRODUCT SOLELY BECAUSE OF CHANGES TO THE NAME, BRAND STYLE OR
+9 PACKAGING OF A VAPOR PRODUCT THAT IS COVERED UNDER SUBSECTION A, PARAGRAPH
+10 1 OR 2 OF THIS SECTION.
+11 C. AN ANNUAL CERTIFICATION FILED PURSUANT TO SUBSECTION A OF THIS
+12 SECTION SHALL COMPLY WITH THE FOLLOWING CONDITIONS:
+13 1. SEPARATELY LIST EACH BRAND NAME, PRODUCT NAME, CATEGORY AND
+14 FLAVOR FOR EACH VAPOR PRODUCT THAT IS SOLD IN THIS STATE.
+15 2. BE ACCOMPANIED BY EITHER OF THE FOLLOWING:
+16 (a) A COPY OF [BOTH][EITHER]:
+17 (i) THE MARKETING GRANTED ORDER ISSUED BY THE UNITED STATES FOOD
+18 AND DRUG ADMINISTRATION PURSUANT TO 21 UNITED STATES CODE SECTION 387j.
+19 (ii) THE ACCEPTANCE LETTER ISSUED BY THE UNITED STATES FOOD AND
+20 DRUG ADMINISTRATION PURSUANT TO 21 UNITED STATES CODE SECTION 387j FOR A
+21 TIMELY FILED PREMARKET TOBACCO PRODUCT APPLICATION.
+22 (b) A DOCUMENT ISSUED BY THE UNITED STATES FOOD AND DRUG
+23 ADMINISTRATION OR BY A COURT CONFIRMING THAT THE TIMELY FILED PREMARKET
+24 TOBACCO PRODUCT APPLICATION HAS RECEIVED A DENIAL ORDER THAT HAS BEEN AND
+25 REMAINS STAYED BY THE UNITED STATES FOOD AND DRUG ADMINISTRATION OR COURT
+26 ORDER, RESCINDED BY THE UNITED STATES FOOD AND DRUG ADMINISTRATION OR
+27 VACATED BY A COURT.
+28 D. AN ANNUAL CERTIFICATION SUBMITTED PURSUANT TO SUBSECTION A OF
+29 THIS SECTION SHALL BE ACCOMPANIED BY A FEE FOR EACH VAPOR PRODUCT THE
+30 FIRST TIME A MANUFACTURER SUBMITS A CERTIFICATION FOR THAT VAPOR PRODUCT
+31 AND AN ANNUAL FEE FOR EACH VAPOR PRODUCT EACH TIME A MANUFACTURER SUBMITS
+32 AN ANNUAL CERTIFICATION FOR THAT VAPOR PRODUCT. THE FEE SHALL BE
+33 PRESCRIBED BY THE DIRECTOR PURSUANT TO SECTION 4-209.
+34 E. INFORMATION SUBMITTED TO THE DEPARTMENT BY THE MANUFACTURER
+35 PURSUANT TO SUBSECTION C, PARAGRAPH 2 OF THIS SECTION SHALL BE CONSIDERED
+36 CONFIDENTIAL COMMERCIAL OR FINANCIAL INFORMATION AND IS EXEMPT FROM TITLE
+37 39, CHAPTER 1, ARTICLE 2. THE MANUFACTURER MAY REDACT CERTAIN
+38 CONFIDENTIAL COMMERCIAL OR FINANCIAL INFORMATION PROVIDED UNDER SUBSECTION
+39 C, PARAGRAPH 2 OF THIS SECTION.
+40 F. A MANUFACTURER REQUIRED TO SUBMIT A CERTIFICATION PURSUANT TO
+41 SUBSECTION A OF THIS SECTION SHALL NOTIFY THE DIRECTOR WITHIN THIRTY DAYS
+42 AFTER ANY MATERIAL CHANGE TO THE CERTIFICATION FORM, INCLUDING THE
+43 ISSUANCE OR DENIAL OF A MARKETING AUTHORIZATION OR OTHER ORDER BY THE
+44 UNITED STATES FOOD AND DRUG ADMINISTRATION PURSUANT TO 21 UNITED STATES
+45 CODE SECTION 387J OR ANY OTHER ORDER OR ACTION BY THE UNITED STATES FOOD
+46 AND DRUG ADMINISTRATION OR ANY COURT THAT AFFECTS THE ABILITY OF THE VAPOR
+-17-
+
+Senate Amendments to S.B. 1272
+1 PRODUCT TO BE INTRODUCED OR DELIVERED INTO INTERSTATE COMMERCE FOR
+2 COMMERCIAL DISTRIBUTION IN THE UNITED STATES.
+3 G. BEGINNING DECEMBER 1, 2025, THE DIRECTOR SHALL MAINTAIN AND MAKE
+4 PUBLICLY AVAILABLE ON THE DEPARTMENT'S OFFICIAL WEBSITE A DIRECTORY THAT
+5 LISTS ALL VAPOR PRODUCT MANUFACTURERS AND ALL VAPOR PRODUCTS FOR WHICH
+6 CERTIFICATION FORMS HAVE BEEN SUBMITTED AND APPROVED BY THE DIRECTOR. THE
+7 DIRECTORY SHALL INCLUDE ALL OF THE FOLLOWING:
+8 1. BRAND NAMES.
+9 2. PRODUCT NAMES.
+10 3. VAPOR PRODUCT CATEGORIES.
+11 4. FLAVORS.
+12 H. THE DIRECTOR SHALL UPDATE THE DIRECTORY REQUIRED PURSUANT TO
+13 SUBSECTION G OF THIS SECTION AT LEAST MONTHLY. THE DIRECTOR SHALL
+14 ESTABLISH A PROCESS TO PROVIDE RETAILERS, DISTRIBUTORS, WHOLESALERS AND
+15 OTHER RELEVANT PARTIES NOTICE OF THE INITIAL PUBLICATION OF THE DIRECTORY
+16 AND ANY CHANGES MADE TO THE DIRECTORY FROM THE PRIOR MONTH.
+17 I. A MANUFACTURER OR VAPOR PRODUCT MAY NOT BE INCLUDED OR RETAINED
+18 IN THE DIRECTORY IF THE DIRECTOR DETERMINES THAT ANY OF THE FOLLOWING
+19 APPLIES:
+20 1. THE MANUFACTURER FAILED TO SUBMIT A COMPLETE AND ACCURATE
+21 CERTIFICATION AS REQUIRED BY SUBSECTION A OF THIS SECTION.
+22 2. THE MANUFACTURER SUBMITTED A CERTIFICATION PURSUANT TO
+23 SUBSECTION A OF THIS SECTION THAT DOES NOT COMPLY WITH THE REQUIREMENTS OF
+24 SUBSECTION C OF THIS SECTION.
+25 3. THE MANUFACTURER FAILED TO SUBMIT THE FEE REQUIRED BY SUBSECTION
+26 D OF THIS SECTION.
+27 4. THE MANUFACTURER SOLD VAPOR PRODUCTS IN THIS STATE THAT ARE
+28 REQUIRED TO BE CERTIFIED UNDER THIS SECTION DURING A PERIOD WHEN EITHER
+29 THE MANUFACTURER OR THE VAPOR PRODUCT HAD NOT BEEN CERTIFIED AND LISTED ON
+30 THE DIRECTORY.
+31 5. THE INFORMATION PROVIDED BY THE MANUFACTURER AS PART OF THE
+32 CERTIFICATION IS DETERMINED BY THE DIRECTOR TO CONTAIN FALSE INFORMATION
+33 OR TO CONTAIN MATERIAL MISREPRESENTATIONS OR OMISSIONS. A MANUFACTURER
+34 THAT KNOWINGLY FALSELY REPRESENTS, MATERIALLY MISREPRESENTS OR OMITS ANY
+35 INFORMATION REQUIRED BY A CERTIFICATION AND THAT ON NOTICE FROM THE
+36 DIRECTOR DOES NOT CORRECT THE FALSE MATERIAL MISREPRESENTED OR OMITTED
+37 INFORMATION IS GUILTY OF A CLASS 3 MISDEMEANOR FOR EACH FALSE
+38 REPRESENTATION, MATERIAL MISREPRESENTATION OR OMISSION.
+39 J. THE DIRECTOR SHALL PROVIDE A MANUFACTURER NOTICE OF DEFICIENCIES
+40 IN A CERTIFICATION AND AN OPPORTUNITY TO CURE DEFICIENCIES IN A
+41 CERTIFICATION BEFORE REMOVING THE MANUFACTURER OR A VAPOR PRODUCT FROM THE
+42 DIRECTORY. THE DIRECTOR MAY NOT REMOVE A MANUFACTURER OR A VAPOR PRODUCT
+43 FROM THE DIRECTORY FOR AT LEAST THIRTY DAYS AFTER THE MANUFACTURER HAS
+44 BEEN GIVEN NOTICE BY THE DIRECTOR OF AN INTENDED ACTION TO REMOVE THE
+45 MANUFACTURER OR VAPOR PRODUCT FROM THE DIRECTORY. THE NOTICE OF AN
+46 INTENDED ACTION TO REMOVE THE MANUFACTURER OR VAPOR PRODUCT FROM THE
+47 DIRECTORY SHALL CLEARLY DESCRIBE THE REASONS FOR THE INTENDED ACTION.
+-18-
+
+Senate Amendments to S.B. 1272
+1 NOTICE SHALL BE CONSIDERED SUFFICIENT AND BE DEEMED RECEIVED BY THE
+2 MANUFACTURER IF THE NOTICE IS PROVIDED EITHER ELECTRONICALLY TO AN EMAIL
+3 ADDRESS OR BY FAX TO A NUMBER PROVIDED BY THE MANUFACTURER IN THE
+4 MANUFACTURER'S MOST RECENT CERTIFICATION. THE MANUFACTURER HAS FIFTEEN
+5 DAYS AFTER THE DATE OF SERVICE OF THE NOTICE OF THE INTENDED ACTION TO
+6 CURE THE DEFICIENCIES IN THE CERTIFICATION OR OTHERWISE ESTABLISH THAT THE
+7 MANUFACTURER OR VAPOR PRODUCT SHOULD BE INCLUDED IN THE DIRECTORY.
+8 K. RETAILERS, DISTRIBUTORS AND WHOLESALERS HAVE THIRTY DAYS TO SELL
+9 A MANUFACTURER'S VAPOR PRODUCTS THAT WERE IN THE RETAILER'S, DISTRIBUTOR'S
+10 OR WHOLESALER'S INVENTORY AS OF THE DATE OF REMOVAL OF THE MANUFACTURER OR
+11 VAPOR PRODUCT FROM THE DIRECTORY. THIRTY DAYS AFTER REMOVAL FROM THE
+12 DIRECTORY, THE VAPOR PRODUCTS OF A MANUFACTURER REMOVED FROM THE DIRECTORY
+13 ARE SUBJECT TO SEIZURE, FORFEITURE AND DESTRUCTION OR DISPOSAL AND MAY NOT
+14 BE PURCHASED OR SOLD. THE COST OF SEIZURE, FORFEITURE AND DESTRUCTION OR
+15 DISPOSAL PURSUANT TO THIS SUBSECTION SHALL BE PAID BY THE PERSON OR ENTITY
+16 FROM WHOM THE VAPOR PRODUCTS ARE CONFISCATED.
+17 L. BEGINNING DECEMBER 1, 2025 OR ON THE DATE THAT THE DIRECTOR
+18 FIRST MAKES THE DIRECTORY AVAILABLE FOR PUBLIC INSPECTION, WHICHEVER IS
+19 LATER, VAPOR PRODUCTS NOT INCLUDED IN THE DIRECTORY MAY NOT BE SOLD,
+20 EITHER DIRECTLY OR THROUGH AN IMPORTER, DISTRIBUTOR, WHOLESALER, RETAILER
+21 OR SIMILAR INTERMEDIARY OR INTERMEDIARIES. THE FOLLOWING EXCEPTIONS
+22 APPLY:
+23 1. EACH RETAILER HAS SIXTY DAYS AFTER THE DATE THAT THE DIRECTOR
+24 FIRST MAKES THE DIRECTORY AVAILABLE TO SELL VAPOR PRODUCTS THAT WERE IN
+25 THE RETAILER'S INVENTORY AND NOT INCLUDED IN THE DIRECTORY OR SHALL REMOVE
+26 THOSE VAPOR PRODUCTS FROM INVENTORY.
+27 2. EACH DISTRIBUTOR OR WHOLESALER HAS SIXTY DAYS AFTER THE DATE
+28 THAT THE DIRECTOR FIRST MAKES THE DIRECTORY AVAILABLE TO REMOVE THOSE
+29 VAPOR PRODUCTS INTENDED FOR RETAIL SALE FROM THE DISTRIBUTOR'S OR
+30 WHOLESALER'S INVENTORY.
+31 M. SIXTY DAYS AFTER THE DIRECTOR MAKES THE DIRECTORY AVAILABLE,
+32 VAPOR PRODUCTS NOT LISTED IN THE DIRECTORY AND INTENDED FOR RETAIL SALE
+33 ARE SUBJECT TO SEIZURE, FORFEITURE, DESTRUCTION OR DISPOSAL AND MAY NOT BE
+34 PURCHASED OR SOLD FOR RETAIL SALE OR TO A CONSUMER EXCEPT AS PROVIDED IN
+35 SUBSECTIONS K AND L OF THIS SECTION. THE COST OF SEIZURE, FORFEITURE,
+36 DESTRUCTION OR DISPOSAL SHALL BE PAID BY THE PERSON OR ENTITY FROM WHOM
+37 THE VAPOR PRODUCTS ARE CONFISCATED.
+38 N. THE DIRECTOR OR THE ATTORNEY GENERAL MAY IMPOSE THE FOLLOWING
+39 CIVIL PENALTIES FOR VIOLATIONS OF THIS SECTION:
+40 1. A RETAILER, DISTRIBUTOR, WHOLESALER OR IMPORTER WHO SELLS OR
+41 OFFERS FOR SALE A VAPOR PRODUCT FOR RETAIL SALE OR TO A CONSUMER THAT IS
+42 NOT INCLUDED IN THE DIRECTORY SHALL BE SUBJECT TO A CIVIL PENALTY OF $500
+43 FOR EACH DAY OF THE VIOLATION UNTIL THE VAPOR PRODUCT IS REMOVED FROM THE
+44 MARKET OR PROPERLY LISTED IN THE DIRECTORY. FOR A SECOND VIOLATION OF
+45 THIS PARAGRAPH WITHIN A TWELVE-MONTH PERIOD, THE CIVIL PENALTY SHALL BE AT
+46 LEAST $750 BUT NOT MORE THAN $1,000 PER DAY. FOR A THIRD OR SUBSEQUENT
+-19-
+
+Senate Amendments to S.B. 1272
+1 VIOLATION OF THIS PARAGRAPH WITHIN A TWELVE-MONTH PERIOD, THE CIVIL
+2 PENALTY SHALL BE AT LEAST $1,000 BUT NOT MORE THAN $1,500 PER DAY.
+3 2. A MANUFACTURER WHOSE VAPOR PRODUCTS ARE NOT LISTED IN THE
+4 DIRECTORY AND THAT CAUSES THE VAPOR PRODUCTS THAT ARE NOT LISTED TO BE
+5 SOLD FOR RETAIL SALE OR TO A CONSUMER, WHETHER DIRECTLY OR THROUGH AN
+6 IMPORTER, DISTRIBUTOR, WHOLESALER, RETAILER OR SIMILAR INTERMEDIARY OR
+7 INTERMEDIARIES, IS SUBJECT TO A CIVIL PENALTY OF $10,000 FOR EACH
+8 INDIVIDUAL VAPOR PRODUCT OFFERED FOR SALE IN VIOLATION OF THIS SECTION
+9 UNTIL THE VAPOR PRODUCT THAT IS THE SUBJECT OF THE VIOLATION IS REMOVED
+10 FROM THE MARKET OR IS LISTED ON THE DIRECTORY. A SECOND OR SUBSEQUENT
+11 VIOLATION OF THIS PARAGRAPH SHALL CONSTITUTE AN UNFAIR OR DECEPTIVE ACT OR
+12 PRACTICE PURSUANT TO SECTION 44-1522. THE ATTORNEY GENERAL MAY
+13 INVESTIGATE THE ACT OR PRACTICE AND TAKE ACTION PURSUANT TO TITLE 44,
+14 CHAPTER 10, ARTICLE 7.
+15 O. IN AN ACTION TO ENFORCE THIS SECTION, THE DEPARTMENT SHALL BE
+16 ENTITLED TO RECOVER COSTS, INCLUDING THE COSTS OF INVESTIGATION, EXPERT
+17 WITNESS FEES AND REASONABLE ATTORNEY FEES.
+18 P. AS A CONDITION TO HAVING A NAME OR VAPOR PRODUCT LISTED AND
+19 RETAINED IN THE DIRECTORY, A MANUFACTURER THAT IS NOT REGISTERED TO DO
+20 BUSINESS IN THIS STATE SHALL APPOINT AND CONTINUALLY ENGAGE WITHOUT
+21 INTERRUPTION A REGISTERED AGENT IN THIS STATE FOR SERVICE OF PROCESS ON
+22 WHOM ALL PROCESS AND ANY ACTION ARISING OUT OF THE ENFORCEMENT OF THIS
+23 ARTICLE MAY BE SERVED. THE MANUFACTURER SHALL PROVIDE TO THE DIRECTOR THE
+24 NAME, ADDRESS AND TELEPHONE NUMBER OF THE MANUFACTURER'S AGENT AND SHALL
+25 PROVIDE ANY OTHER INFORMATION RELATING TO THE MANUFACTURER'S AGENT AS
+26 REQUESTED BY THE DIRECTOR. A MANUFACTURER LOCATED OUTSIDE OF THE UNITED
+27 STATES SHALL CAUSE EACH OF THE MANUFACTURER'S IMPORTERS OF ANY OF THE
+28 MANUFACTURER'S VAPOR PRODUCTS TO BE SOLD IN THIS STATE TO APPOINT AND
+29 CONTINUALLY ENGAGE WITHOUT INTERRUPTION THE SERVICES OF A REGISTERED AGENT
+30 IN THIS STATE. ALL OBLIGATIONS OF THIS SUBSECTION WITH RESPECT TO THE
+31 APPOINTMENT OF AN AGENT APPLY TO AN IMPORTER OF VAPOR PRODUCTS.
+32 Q. A MANUFACTURER SHALL PROVIDE WRITTEN NOTICE TO THE DIRECTOR
+33 THIRTY DAYS BEFORE THE TERMINATION OF THE AUTHORITY OF AN AGENT APPOINTED
+34 PURSUANT TO SUBSECTION P OF THIS SECTION. NOT LESS THAN FIVE DAYS BEFORE
+35 THE TERMINATION OF AN EXISTING AGENT APPOINTMENT, THE MANUFACTURER SHALL
+36 PROVIDE TO THE DIRECTOR THE NAME, ADDRESS AND TELEPHONE NUMBER OF THE
+37 MANUFACTURER'S NEWLY APPOINTED AGENT AND SHALL PROVIDE ANY OTHER
+38 INFORMATION RELATING TO THE NEW APPOINTMENT AS MAY BE REQUESTED BY THE
+39 DIRECTOR. IF AN AGENT TERMINATES THE APPOINTMENT, THE MANUFACTURER SHALL
+40 NOTIFY THE DIRECTOR OF THE TERMINATION WITHIN FIVE DAYS AND SHALL INCLUDE
+41 PROOF OF THE APPOINTMENT OF A NEW AGENT.
+42 R. ANY NONRESIDENT OR FOREIGN MANUFACTURER THAT HAS NOT REGISTERED
+43 TO DO BUSINESS IN THIS STATE AS A FOREIGN CORPORATION OR BUSINESS ENTITY
+44 SHALL SUBMIT TO THE DIRECTOR A SURETY BOND OR OTHER CASH SECURITY PAYABLE
+45 TO THIS STATE IN THE AMOUNT OF $25,000. THE BOND SHALL BE POSTED BY A
+46 CORPORATE SURETY LOCATED WITHIN THE UNITED STATES. THE BOND SHALL BE
+47 CONDITIONED ON THE PERFORMANCE BY THE MANUFACTURER OF ALL REQUIREMENTS AND
+-20-
+
+Senate Amendments to S.B. 1272
+1 OBLIGATIONS IMPOSED BY THIS SECTION. A SURETY ON A MANUFACTURER'S BOND
+2 SHALL BE LIABLE UP TO THE AMOUNT OF THE BOND AND THIS STATE MAY EXECUTE ON
+3 SUCH SURETY BOND FOR THE PAYMENT OF FINES AND CIVIL PENALTIES IMPOSED ON
+4 THE MANUFACTURER PURSUANT TO THIS SECTION AND FOR THE COSTS OF SEIZURE AND
+5 DESTRUCTION OF VAPOR PRODUCTS SOLD IN VIOLATION OF THIS SECTION. IF THIS
+6 STATE EXECUTES ON THE SURETY BOND, THIS STATE MAY REQUIRE THE MANUFACTURER
+7 TO PROVIDE AN ADDITIONAL BOND AS A CONDITION FOR RETAINING THE
+8 MANUFACTURER OR ITS VAPOR PRODUCTS IN THE DIRECTORY. A SURETY ON A BOND
+9 FURNISHED BY A MANUFACTURER SHALL BE RELEASED AND DISCHARGED FROM
+10 LIABILITY TO THIS STATE ACCRUING ON THE BOND SIXTY DAYS AFTER THE DATE ON
+11 WHICH THE SURETY HAS LODGED WITH THE DIRECTOR A WRITTEN REQUEST TO BE
+12 RELEASED AND DISCHARGED. A RELEASE AND DISCHARGE DOES NOT RELIEVE,
+13 RELEASE OR DISCHARGE THE SURETY FROM LIABILITY ALREADY ACCRUED OR THAT
+14 ACCRUES BEFORE THE SIXTY-DAY PERIOD EXPIRES. ON RECEIVING A WRITTEN
+15 REQUEST FROM A SURETY TO BE RELEASED AND DISCHARGED, THE DIRECTOR SHALL
+16 NOTIFY THE MANUFACTURER WHO FURNISHED THE BOND. UNLESS THE MANUFACTURER,
+17 ON OR BEFORE THE EXPIRATION OF THE SIXTY-DAY PERIOD, FILES WITH THE
+18 DIRECTOR A NEW BOND AND THE DIRECTOR APPROVES AND ACCEPTS THE SURETY, THE
+19 DIRECTOR SHALL REMOVE THE MANUFACTURER AND ITS VAPOR PRODUCTS FROM THE
+20 DIRECTORY.
+21 S. EACH RETAILER, DISTRIBUTOR AND WHOLESALER THAT SELLS OR
+22 DISTRIBUTES VAPOR PRODUCTS IN THIS STATE SHALL BE SUBJECT TO UNANNOUNCED
+23 COMPLIANCE CHECKS FOR PURPOSES OF ENFORCING THIS SECTION. UNANNOUNCED
+24 FOLLOW-UP COMPLIANCE CHECKS OF ALL NONCOMPLIANT RETAILERS, DISTRIBUTORS
+25 AND WHOLESALERS SHALL BE CONDUCTED WITHIN THIRTY DAYS AFTER ANY VIOLATION
+26 OF THIS SECTION. THE DIRECTOR SHALL PUBLISH THE RESULTS OF ALL COMPLIANCE
+27 CHECKS AT LEAST ANNUALLY AND SHALL MAKE THE RESULTS AVAILABLE TO THE
+28 PUBLIC ON REQUEST.
+29 T. THE DIRECTOR OR THE ATTORNEY GENERAL MAY ENFORCE THIS SECTION
+30 AND MAY DESIGNATE AGENTS TO ENFORCE THIS SECTION. THE DIRECTOR, THE
+31 ATTORNEY GENERAL OR THEIR DESIGNEES MAY EXAMINE THE STOCK OF VAPOR
+32 PRODUCTS ON THE PREMISES AND THE BOOKS, PAPERS, INVOICES AND OTHER RECORDS
+33 OF A PERSON THAT POSSESSES, CONTROLS OR OCCUPIES A PREMISES WHERE VAPOR
+34 PRODUCTS ARE PLACED, STORED, SOLD OR OFFERED FOR SALE. EACH PERSON THAT
+35 POSSESSES, CONTROLS OR OCCUPIES A PREMISES WHERE VAPOR PRODUCTS ARE
+36 PLACED, SOLD OR OFFERED FOR SALE MUST ALLOW THE DIRECTOR, THE ATTORNEY
+37 GENERAL OR THEIR DESIGNEES THE MEANS, FACILITIES AND OPPORTUNITY FOR THE
+38 EXAMINATIONS AUTHORIZED BY THIS SECTION.
+39 U. A VAPOR PRODUCT OFFERED FOR SALE IN VIOLATION OF THIS SECTION IS
+40 CONTRABAND AND MAY BE SEIZED WITHOUT A WARRANT BY THE DIRECTOR, THE
+41 ATTORNEY GENERAL OR THEIR DESIGNEES OR EMPLOYEES OR BY ANY LAW ENFORCEMENT
+42 OFFICER OF THIS STATE IF DIRECTED BY THE DIRECTOR OR ATTORNEY GENERAL.
+43 V. THE DIRECTOR AND THE ATTORNEY GENERAL MAY ESTABLISH RULES
+44 NECESSARY TO EFFECT THE PURPOSES OF THIS SECTION. THE RULES SHALL ENSURE
+45 THAT THE DIRECTOR AND ATTORNEY GENERAL SHARE INFORMATION REGARDING
+46 INSPECTION AND ENFORCEMENT ACTIVITIES RELATED TO THIS CHAPTER.
+-21-
+
+Senate Amendments to S.B. 1272
+1 W. BEGINNING JANUARY 1, 2026, AND ON OR BEFORE JANUARY 1 OF EACH
+2 YEAR, THE DIRECTOR SHALL PROVIDE TO THE PRESIDENT OF THE SENATE AND THE
+3 SPEAKER OF THE HOUSE OF REPRESENTATIVES A REPORT THAT PROVIDES ALL OF THE
+4 FOLLOWING:
+5 1. THE STATUS OF THE DIRECTORY, INCLUDING A DISCUSSION OF THE DATE
+6 OF INITIAL PUBLICATION, DATES OF UPDATED VERSIONS AND ISSUES THE DIRECTOR
+7 HAS ENCOUNTERED RELATING TO MAKING UPDATES TO THE DIRECTORY.
+8 2. REVENUE AND EXPENDITURES RELATED TO ADMINISTRATION OF THIS
+9 SECTION.
+10 3. ENFORCEMENT ACTIVITIES UNDERTAKEN PURSUANT TO THIS SECTION.
+11 4. A COPY OF THE MOST RECENT VERSION OF THE DIRECTORY.
+12 Enroll and engross to conform
+13 Amend title to conform
+1272PS.docx
+02/04/2025
+10:02 AM
+C: LAT
+-22-

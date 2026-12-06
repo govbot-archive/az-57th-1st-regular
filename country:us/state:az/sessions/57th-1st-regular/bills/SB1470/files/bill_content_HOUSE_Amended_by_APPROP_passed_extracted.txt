@@ -1,0 +1,46 @@
+Title: 
+Official Title: 
+Source: versions - HOUSE - Amended by APPROP - passed
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+Fifty-seventh Legislature
+First Regular Session
+COMMITTEE ON APPROPRIATIONS
+HOUSE OF REPRESENTATIVES AMENDMENTS TO S.B. 1470
+(Reference to Senate engrossed bill)
+1 Strike everything after the enacting clause and insert:
+2 "Section 1. Arizona health care cost containment system
+3 administration; appropriation reductions; fiscal
+4 year 2025-2026
+5 A. In addition to any other appropriations made in fiscal year
+6 2025-2026, notwithstanding section 36-2901.07, Arizona Revised Statutes,
+7 the sum of $(2,000,000) is reduced from appropriations made from the state
+8 general fund in fiscal year 2025-2026 to the Arizona health care cost
+9 containment system administration for a freeze on enrollment for
+10 individuals who are eligible pursuant to section 36-2901.07, Arizona
+11 Revised Statutes.
+12 B. In addition to any other appropriations made in fiscal year
+13 2025-2026, notwithstanding section 36-2901.01, Arizona Revised Statutes,
+14 the sum of $(31,000,000) is reduced from appropriations made from the state
+15 general fund in fiscal year 2025-2026 to the Arizona health care cost
+16 containment system administration for a freeze on enrollment for
+17 individuals without dependent children who are eligible pursuant to section
+18 36-2901.01, Arizona Revised Statutes.
+19 C. In addition to any other appropriations made in fiscal year
+20 2025-2026, the sum of $(75,000,000) is reduced from appropriations made
+21 from the state general fund in fiscal year 2025-2026 to the Arizona health
+22 care cost containment system administration and, notwithstanding section
+23 36-2901.09, Arizona Revised Statutes, monies from the hospital assessment
+24 fund established by section 36-2901.09, Arizona Revised Statutes, are
+25 redirected to cover the nonfederal share of the costs of the traditional
+26 medicaid population."
+27 Amend title to conform
+DAVID LIVINGSTON
+CHAIRMAN
+1470APPROPRIATIONS.docx
+06/17/2025
+02:51 PM
+C: MH

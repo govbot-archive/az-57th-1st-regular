@@ -1,0 +1,45 @@
+Title: 
+Official Title: 
+Source: versions - HOUSE - Commerce
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+Fifty-seventh Legislature Commerce
+First Regular Session H.B. 2654
+PROPOSED
+HOUSE OF REPRESENTATIVES AMENDMENTS TO H.B. 2654
+(Reference to proposed WENINGER s/e amendment dated: 2/14/25; 12:58 pm)
+1 Page 1, line 1, after the first comma, strike remainder of line
+2 Strike line 2, insert "Arizona Revised Statutes, is amended by adding
+3 chapter 7, to read:
+4 CHAPTER 7
+5 CRYPTOCURRENCY AND BLOCKCHAIN
+6 ARTICLE 1. GENERAL PROVISIONS"
+7 Page 4, between lines 24 and 25, insert:
+8 "Sec. 2. Title 41, chapter 27, article 2, Arizona Revised Statutes,
+9 is amended by adding section 41-3028.16, to read:
+10 41-3028.16. Arizona cryptocurrency and blockchain commission;
+11 termination July 1, 2028
+12 A. THE ARIZONA CRYPTOCURRENCY AND BLOCKCHAIN COMMISSION TERMINATES
+13 ON JULY 1, 2028.
+14 B. TITLE 18, CHAPTER 7, ARTICLE 1 AND THIS SECTION ARE REPEALED ON
+15 JANUARY 1, 2029.
+16 Sec. 3. Purpose
+17 Pursuant to section 41-2955, subsection E, Arizona Revised Statutes,
+18 the legislature establishes the Arizona cryptocurrency and blockchain
+19 commission to advise on cryptocurrency and blockchain-related matters.
+20 Sec. 4. Emergency
+
+House Amendments to H.B. 2654
+1 This act is an emergency measure that is necessary to preserve the
+2 public peace, health or safety and is operative immediately as provided by
+3 law."
+4 Amend title to conform
+JEFF WENINGER
+2654WENINGER.docx
+02/17/2025
+10:23 AM
+H: PB/ls
+-2-
