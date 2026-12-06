@@ -1,0 +1,385 @@
+Title: 
+Official Title: 
+Source: versions - HOUSE - Floor Amend to APPROP - Griffin - passed
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HOUSE FLOOR AMENDMENT EXPLANATION
+Bill Number: SB 1300
+Floor Amendment
+Griffin
+Adds Sec. 1
+- Excludes acres of land that use other sources of water for irrigation that are
+not groundwater from the regulations of a subsequent irrigation non-
+expansion area (INA) designation.
+- Requires the use of a water measuring device and to annually file a report
+estimating the quantity of groundwater withdrawn for a person withdrawing
+from a non- exempt well for:
+an irrigation use; and
+o
+a non-irrigation use, if more than 10 acre-feet of groundwater is
+o
+withdrawn.
+- Prohibits withdraws for groundwater for irrigation from a non-exempt well of
+more than five acre-feet per acre of land.
+- Allows the Director of ADWR to assess and collect a $150 penalty from the
+groundwater withdrawer for violation of the five acre-feet per irrigated acre
+regulation.
+- Clarifies exemptions respective to a person withdrawing groundwater in an
+initial INA and provides exemptions for a person withdrawing groundwater in
+a subsequent INA.
+Adds Sec. 2
+- Allows a person in a subsequent INA to:
+permanently retire acres from irrigation and substitute the same
+o
+number of acres in the same INA if the person demonstrates the
+substitution will not lead to a net increase in groundwater withdrawals.
+Construct a new or replacement non-exempt well for an irrigation use if
+o
+certain conditions are met.
+- Requires any rules the Director of ADWR adopts governing the location of new
+and replacement wells in subsequent INAs be the same rules as in active
+Amendment explanation prepared by Corbin W
+Phone Number 63458
+ls
+4/16/2025
+
+management areas (AMAs), if the new or replacement well is for an irrigation
+use.
+Amends Sec. 3 and Adds Sec. 4
+- Allows, prior to July 2, 2026, the Cochise County and Graham County boards
+of supervisors to vote to place a question on the 2026 general election ballot of
+whether to designate the San Simon Valley groundwater subbasin an INA.
+- If the BOS approve the question to designate the San Simon Valley
+Groundwater subbasin as an INA, an irrigation user may only irrigate with
+groundwater from a non-exempt well if the following apply:
+the acres of land that are irrigated with groundwater from a non-exempt
+o
+well at any time during the five years preceding the date of the vote; and
+the person irrigates with five or fewer acre-feet of groundwater per acre
+o
+of land the person irrigates annually.
+Amendment explanation prepared by Lindsay Suppa
+Page 2
+_________________________________________
+
+Fifty-seventh Legislature Griffin
+First Regular Session S.B. 1300
+GRIFFIN FLOOR AMENDMENT
+HOUSE OF REPRESENTATIVES AMENDMENTS TO S.B. 1300
+(Reference to APPROPRIATIONS S/E Committee amendment)
+Amendment instruction key:
+[GREEN UNDERLINING IN BRACKETS] indicates text added to statute or
+previously enacted session law.
+[Green underlining in brackets] indicates text added to new session law
+or text restoring existing law.
+[GREEN STRIKEOUT IN BRACKETS] indicates new text removed from statute
+or previously enacted session law.
+[Green strikeout in brackets] indicates text removed from existing statute,
+previously enacted session law or new session law.
+<<Green carets>> indicate a section added to the bill.
+<<Green strikeout in carets>> indicates a section removed from the bill.
+1 The bill as proposed to be amended is reprinted as follows:
+2 Strike everything after the enacting clause and insert:
+3 <<Section 1. Section 45-437, Arizona Revised Statutes, is amended
+4 to read:
+5 45-437. Irrigated acreage; water measuring device; annual
+6 report of groundwater pumping; limitation on
+7 groundwater use; penalty; transportation; exemption
+8 A. In an initial irrigation non-expansion area established pursuant
+9 to section 45-431, except as provided in subsection [E ] [F] of this
+10 section [AND SECTION 45-437.04], only acres of land [which] [THAT] were
+11 legally irrigated at any time between January 1, 1975 and January 1, 1980
+12 may be irrigated with groundwater, effluent, diffused water on the surface
+13 or surface water, except as provided in sections 45-172, 45-437.01,
+14 45-437.02 and 45-437.03, and except that this does not prohibit irrigation
+15 with surface water used pursuant to decreed or appropriative rights
+16 established before June 12, 1980. Land [which] [THAT] was not irrigated
+17 at any time from January 1, 1975 through January 1, 1980 is deemed to have
+18 been in irrigation if the director finds that substantial capital
+19 investment has been made in the twelve months before June 12, 1980 for the
+20 improvement of the land and on-site irrigation distribution facilities,
+21 including the drilling of wells, for an irrigation use. This subsection
+22 does not allow irrigation of land [which] [THAT] could not have been
+23 legally irrigated under prior statutory law.
+24 B. In a subsequent irrigation non-expansion area [established
+25 pursuant to section 45-432], except as provided in subsection [E ] [F] of
+26 this section, only acres of land [which] [THAT] were irrigated [WITH
+27 GROUNDWATER] at any time during the five years preceding the date of the
+28 notice of the initiation of designation procedures may be irrigated with
+29 groundwater[, effluent, diffused water on the surface or surface water,
+30 except as provided in sections 45-172, 45-437.01, 45-437.02 and 45-437.03,
+31 and except that this does not prohibit irrigation with surface water used
+32 pursuant to decreed or appropriative rights established before the date of
+
+House Amendments to S.B. 1300
+1 the notice]. Land [which] [THAT] was not irrigated at any time during
+2 this [five year] [FIVE-YEAR] period is deemed to have been in irrigation
+3 if the director finds that substantial capital investment has been made
+4 for the subjugation of such land for an irrigation use including on-site
+5 irrigation distribution facilities and a well or wells the drilling and
+6 construction of which were substantially commenced before the date of the
+7 notice of the initiation of designation procedures.
+8 C. Except as provided in subsection [F ] [G] of this section, in an
+9 [INITIAL] irrigation non-expansion area:
+10 1. Each person withdrawing groundwater from a non-exempt well for
+11 an irrigation use and each person withdrawing more than ten acre-feet of
+12 groundwater per year from a non-exempt well for a non-irrigation use shall
+13 use a water measuring device approved by the director. Each person
+14 withdrawing groundwater from a non-exempt well shall file a report on a
+15 calendar year basis with the director on a form provided by the director
+16 [no] [NOT] later than March 31 of the following year. In filing a report,
+17 each person withdrawing ten or fewer acre-feet of groundwater per year
+18 from a non-exempt well for a non-irrigation use shall estimate the
+19 quantity of groundwater withdrawn.
+20 2. Transportations of groundwater are subject to the provisions of
+21 articles 8 and 8.1 of this chapter.
+22 [D. EXCEPT AS PROVIDED IN SUBSECTION H OF THIS SECTION, IN A
+23 SUBSEQUENT IRRIGATION NON-EXPANSION AREA:
+24 1. EACH PERSON WITHDRAWING GROUNDWATER FROM A NON-EXEMPT WELL FOR
+25 AN IRRIGATION USE AND EACH PERSON WITHDRAWING MORE THAN TEN ACRE-FEET OF
+26 GROUNDWATER PER YEAR FROM A NON-EXEMPT WELL FOR A NON-IRRIGATION USE SHALL
+27 USE A WATER MEASURING DEVICE APPROVED BY THE DIRECTOR. EACH PERSON
+28 WITHDRAWING GROUNDWATER FROM A NON-EXEMPT WELL SHALL FILE A REPORT ON A
+29 CALENDAR YEAR BASIS WITH THE DIRECTOR ON A FORM PROVIDED BY THE DIRECTOR
+30 NOT LATER THAN MARCH 31 OF THE FOLLOWING YEAR. IN FILING A REPORT, IF A
+31 PERSON WITHDRAWS TEN OR FEWER ACRE-FEET OF GROUNDWATER PER YEAR FROM A
+32 NON-EXEMPT WELL, THE PERSON MAY PROVIDE AN ESTIMATE OF THE PERSON'S
+33 WITHDRAWALS.
+34 2. A PERSON WITHDRAWING GROUNDWATER FROM A NON-EXEMPT WELL FOR AN
+35 IRRIGATI ON USE MAY NOT WITHDRAW MORE THAN FIVE ACRE-FEET OF GROUNDWATER
+36 PER ACRE OF LAND THAT THE PERSON IRRIGATES PER YEAR.]
+37 [D.] [E.] If a person, who is required under subsection C,
+38 paragraph 1 [OR SUBSECTION D, PARAGRAPH 1] of this section to file an
+39 annual report for calendar year 1986 or any subsequent calendar year,
+40 fails to file a report for the calendar year in question on or before
+41 March 31 of the following year, the director may assess and collect a
+42 penalty of [twenty-five dollars] [$25] for each month or portion of a
+43 month that the annual report is delinquent. [IN A SUBSEQUENT IRRIGATION
+44 NON-EXPANSION AREA, IF A PERSON THAT WITHDRAWS GROUNDWATER FROM A
+45 NON-EXEMPT WELL FOR AN IRRIGATION USE WITHDRAWS MORE THAN FIVE ACRE-FEET
+46 OF GROUNDWATER PER ACRE OF LAND THAT THE PERSON IRRIGATED IN THE CALENDAR
+47 YEAR, THE DIRECTOR MAY ASSESS AND COLLECT A PENALTY OF $150.] The total
+-2-
+
+House Amendments to S.B. 1300
+1 penalty assessed under this subsection shall not exceed [one hundred fifty
+2 dollars] [$150]. The director shall deposit, pursuant to sections 35-146
+3 and 35-147, all penalties collected under this subsection in the state
+4 general fund.
+5 [E.] [F.] In an irrigation non-expansion area, a correctional
+6 facility under the jurisdiction of the state department of corrections may
+7 irrigate with groundwater, effluent, diffused water on the surface or
+8 surface water up to a total of ten acres of land that otherwise may not be
+9 irrigated pursuant to subsection A or B of this section if the irrigation
+10 is for the purpose of producing plants or parts of plants for consumption
+11 by inmates at the correctional facility as part of a prisoner work program
+12 and if the correctional facility notifies the director of water resources
+13 in writing of the location of the acres of land to be irrigated [prior to]
+14 [BEFORE] their irrigation. The actual number of acres of land that a
+15 correctional facility may irrigate pursuant to this subsection shall be
+16 calculated by subtracting the number of acres of land the correctional
+17 facility may already irrigate under subsection A or B of this section from
+18 ten.
+19 [F.] [G.] [IN AN INITIAL IRRIGATION NON-EXPANSION AREA,] a person
+20 [who withdraws] [WITHDRAWING] groundwater from a non-exempt well for an
+21 irrigation use is exempt from subsection C, paragraph 1 of this section
+22 for those withdrawals if both of the following apply:
+23 1. Groundwater withdrawn from the well for an irrigation use is
+24 used only on land that is owned by a person who has the right under
+25 subsection A or B of this section to irrigate ten or fewer contiguous
+26 acres of land at the place of the use.
+27 2. Groundwater withdrawn from the well is not used on land that is
+28 part of an integrated farming operation.
+29 [H. IN A SUBSEQUENT IRRIGATION NON-EXPANSION AREA, A PERSON
+30 WITHDRAWING GROUNDWATER FROM A NON-EXEMPT WELL FOR AN IRRIGATION USE IS
+31 EXEMPT FROM THE MEASURING AND REPORTING REQUIREMENTS PRESCRIBED IN
+32 SUBSECTION D, PARAGRAPH 1 OF THIS SECTION FOR THOSE WITHDRAWALS IF ALL OF
+33 THE FOLLOWING APPLY:
+34 1. GROUNDWATER WITHDRAWN FROM THE WELL FOR AN IRRIGATION USE IS
+35 USED ONLY ON LAND THAT IS OWNED BY A PERSON THAT HAS THE RIGHT UNDER
+36 SUBSECTION A OR B OF THIS SECTION TO IRRIGATE TEN OR FEWER CONTIGUOUS
+37 ACRES OF LAND AT THE PLACE OF THE USE.
+38 2. GROUNDWATER WITHDRAWN FROM THE WELL IS NOT USED ON LAND THAT IS
+39 PART OF AN INTEGRATED FARMING OPERATION.
+40 3. THE PERSON WITHDRAWS TWO AND ONE-HALF OR FEWER ACRE-FEET OF
+41 GROUNDWATER PER ACRE OF LAND THAT THE PERSON IRRIGATES IN THE CALENDAR
+42 YEAR.
+43 4. NOT LATER THAN MARCH 31, THE PERSON PROVIDES AN ESTIMATE OF THE
+44 QUANTITY OF GROUNDWATER WITHDRAWN IN THE PREVIOUS CALENDAR YEAR AND FILES
+45 A REPORT ON A FORM PROVIDED BY THE DIRECTOR.]>>
+-3-
+
+House Amendments to S.B. 1300
+1 <<Sec. 2. Title 45, chapter 2, article 3, Arizona Revised Statutes,
+2 is amended by adding section 45-437.04, to read:
+3 45-437.04. Substitution of acres; new wells and replacement
+4 wells in new locations; net increase in
+5 withdrawals disallowed
+6 [A. IN A SUBSEQUENT IRRIGATION NON-EXPANSION AREA, A PERSON THAT
+7 OWNS ACRES OF LAND THAT MAY BE LEGALLY IRRIGATED PURSUANT TO SECTION
+8 45-437 MAY:
+9 1. PERMANENTLY RETIRE THOSE ACRES FROM IRRIGATION AND SUBSTITUTE
+10 FOR THOSE ACRES THE SAME NUMBER OF ACRES IN THE SAME IRRIGATION
+11 NON-EXPANSION AREA IF THE PERSON DEMONSTRATES TO THE DIRECTOR'S
+12 SATISFACTION THAT THE SUBSTITUTION OF ACRES WILL NOT LEAD TO A NET
+13 INCREASE IN GROUNDWATER WITHDRAWALS IN THE IRRIGATION NON-EXPANSION AREA.
+14 2. CONSTRUCT A NEW NON-EXEMPT WELL FOR AN IRRIGATION USE OR A
+15 REPLACEMENT NON-EXEMPT WELL IN A NEW LOCATION FOR AN IRRIGATION USE IN THE
+16 SAME IRRIGATION NON-EXPANSION AREA IF BOTH OF THE FOLLOWING APPLY:
+17 (a) THE LOCATION OF THE NEW NON-EXEMPT WELL OR THE REPLACEMENT
+18 NON-EXEMPT WELL COMPLIES WITH THE RULES ADOPTED BY THE DIRECTOR PURSUANT
+19 TO SECTION 45-598.
+20 (b) THE CONSTRUCTION OF THE NEW NON-EXEMPT WELL OR REPLACEMENT
+21 NON-EXEMPT WELL IN A NEW LOCATION WILL NOT LEAD TO A NET INCREASE IN
+22 GROUNDWATER WITHDRAWALS IN THE IRRIGATION NON-EXPANSION AREA.
+23 B. TO PREVENT UNREASONABLY INCREASING DAMAGE TO SURROUNDING LAND OR
+24 OTHER WATER USERS FROM THE CONCENTRATION OF NON-EXEMPT WELLS IN SUBSEQUENT
+25 IRRIGATION NON-EXPANSION AREAS, THE RULES THE DIRECTOR ADOPTS PURSUANT TO
+26 SECTION 45-598 GOVERNING THE LOCATION OF NEW WELLS AND REPLACEMENT WELLS
+27 IN NEW LOCATIONS IN ACTIVE MANAGEMENT AREAS SHALL APPLY TO NEW NON-EXEMPT
+28 WELLS AND REPLACEMENT NON-EXEMPT WELLS IN NEW LOCATIONS IN SUBSEQUENT
+29 IRRIGATION NON-EXPANSION AREAS IF THE NEW NON-EXEMPT WELL OR THE
+30 REPLACEMENT NON-EXEMPT WELL IN A NEW LOCATION IS FOR AN IRRIGATION USE.]>>
+31 "Sec. 3. San Simon Valley groundwater subbasin; Cochise
+32 county; irrigation non-expansion area; county
+33 board of supervisors; election
+34 A. [Within ninety days after the effective date of this section,]
+35 [Before July 2, 2026,] the Cochise county board of supervisors may [call a
+36 special election] [vote to place on the 2026 general election ballot] for
+37 the residents of Cochise county that reside in the San Simon Valley
+38 groundwater subbasin [to vote on the] [a] question of whether to designate
+39 the portion of the San Simon Valley groundwater subbasin that is located
+40 in Cochise county as an irrigation non-expansion area.
+41 B. All qualified electors who reside within the portion of the
+42 boundaries of the San Simon Valley groundwater subbasin that is located in
+43 Cochise county are eligible to vote on the question prescribed by this
+44 section. All election expenses incurred pursuant to this section are the
+45 responsibility of the county. The director of the department of water
+46 resources shall transmit to the county recorder any factual data
+47 concerning the boundaries of the portion of the San Simon Valley
+-4-
+
+House Amendments to S.B. 1300
+1 groundwater subbasin that is located in Cochise county that may aid the
+2 county recorder in determining which registered voters of the county are
+3 residents and, for the purposes of this section, are eligible voters of
+4 the portion of the San Simon Valley groundwater subbasin that is located
+5 in Cochise county. The transmitted data shall include a map of the
+6 residences in the portion of the San Simon Valley groundwater subbasin
+7 that is located in Cochise county.
+8 C. Any registered voter of the county whose residency in the
+9 portion of the San Simon Valley groundwater subbasin that is located in
+10 Cochise county is in question shall be allowed to vote. The ballot shall
+11 be placed in a separate envelope, the outside of which shall contain the
+12 precinct name and number, the signature of the voter, the residence
+13 address of the voter and the voter's registration number, if available.
+14 The voter receipt card shall be attached to the envelope. The county
+15 recorder shall verify the ballot for proper residency of the voter before
+16 counting. The verification shall be made within five business days
+17 following the election, and the voter receipt card shall be returned to
+18 the voter. Verified ballots shall be counted using the procedure outlined
+19 for counting early ballots. If residency in the portion of the San Simon
+20 Valley groundwater subbasin that is located in Cochise county is not
+21 verified, the ballot shall remain unopened and shall be destroyed.
+22 D. The ballot shall state "Should the portion of the San Simon
+23 Valley groundwater subbasin that is located in Cochise county be
+24 designated as an irrigation non-expansion area?" followed by the words
+25 "Yes" and "No".
+26 E. Within thirty days after the general election results are
+27 certified, if a majority of eligible voters voted in favor of the
+28 designation of the San Simon irrigation non-expansion area, the director
+29 shall make and file an order designating the portion of the San Simon
+30 Valley groundwater subbasin that is located in Cochise county as an
+31 irrigation non-expansion area and file a true map of the irrigation
+32 non-expansion area in the Cochise county recorder's office.
+33 [F. If the Cochise county board of supervisors votes affirmatively
+34 on the question prescribed in subsection A of this section, from and after
+35 the date of the vote until the date on which the general election results
+36 are certified, an irrigation user in the San Simon groundwater subbasin
+37 that is located in Cochise county may only irrigate with groundwater from
+38 a non-exempt well if both of the following conditions are met:
+39 1. The acres of land that are irrigated were irrigated with
+40 groundwater from a non-exempt well at any time during the five years
+41 immediately preceding the date of the vote.
+42 2. The person irrigates with five or fewer acre-feet of groundwater
+43 per acre of land the person irrigates per year.]
+-5-
+
+House Amendments to S.B. 1300
+1 <<Sec. 4. San Simon Valley groundwater subbasin; Graham
+2 county; irrigation non-expansion area; county
+3 board of supervisors; election
+4 [A. Before July 2, 2026, the Graham county board of supervisors may
+5 vote to place on the 2026 general election ballot for the residents of
+6 Graham county that reside in the San Simon Valley groundwater subbasin a
+7 question of whether to designate the portion of the San Simon Valley
+8 groundwater subbasin that is located in Graham county as an irrigation
+9 non-expansion area.
+10 B. All qualified electors who reside within the portion of the
+11 boundaries of the San Simon Valley groundwater subbasin that is located in
+12 Graham county are eligible to vote on the question prescribed by this
+13 section. All election expenses incurred pursuant to this section are the
+14 responsibility of the county. The director of the department of water
+15 resources shall transmit to the county recorder any factual data
+16 concerning the boundaries of the portion of the San Simon Valley
+17 groundwater subbasin that is located in Graham county that may aid the
+18 county recorder in determining which registered voters of the county are
+19 residents and, for the purposes of this section, are eligible voters of
+20 the portion of the San Simon Valley groundwater subbasin that is located
+21 in Graham county. The transmitted data shall include a map of the
+22 residences in the portion of the San Simon Valley groundwater subbasin
+23 that is located in Graham county.
+24 C. Any registered voter of the county whose residency in the
+25 portion of the San Simon Valley groundwater subbasin that is located in
+26 Graham county is in question shall be allowed to vote. The ballot shall
+27 be placed in a separate envelope, the outside of which shall contain the
+28 precinct name and number, the signature of the voter, the residence
+29 address of the voter and the voter's registration number, if available.
+30 The voter receipt card shall be attached to the envelope. The county
+31 recorder shall verify the ballot for proper residency of the voter before
+32 counting. The verification shall be made within five business days
+33 following the election, and the voter receipt card shall be returned to
+34 the voter. Verified ballots shall be counted using the procedure outlined
+35 for counting early ballots. If residency in the portion of the San Simon
+36 Valley groundwater subbasin that is located in Graham county is not
+37 verified, the ballot shall remain unopened and shall be destroyed.
+38 D. The ballot shall state "Should the portion of the San Simon
+39 Valley groundwater subbasin that is located in Graham county be designated
+40 as an irrigation non-expansion area?" followed by the words "Yes" and
+41 "No".
+42 E. Within thirty days after the general election results are
+43 certified, if a majority of eligible voters voted in favor of the
+44 designation of the San Simon irrigation non-expansion area, the director
+45 shall make and file an order designating the portion of the San Simon
+46 Valley groundwater subbasin that is located in Graham county as an
+-6-
+
+House Amendments to S.B. 1300
+1 irrigation non-expansion area and file a true map of the irrigation
+2 non-expansion area in the Graham county recorder's office.
+3 F. If the Graham county board of supervisors votes affirmatively on
+4 the question prescribed in subsection A of this section, from and after
+5 the date of the vote until the date on which the general election results
+6 are certified, an irrigation user in the San Simon groundwater subbasin
+7 that is located in Graham county may only irrigate with groundwater from a
+8 non-exempt well if both of the following conditions are met:
+9 1. The acres of land that are irrigated were irrigated with
+10 groundwater from a non-exempt well at any time during the five years
+11 immediately preceding the date of the vote.
+12 2. The person irrigates with five or fewer acre-feet of groundwater
+13 per acre of land the person irrigates per year.]>>
+14 Sec. 5. Emergency
+15 This act is an emergency measure that is necessary to preserve the
+16 public peace, health or safety and is operative immediately as provided by
+17 law."
+18 Enroll and engross to conform
+19 Amend title to conform
+GAIL GRIFFIN
+1300FloorGRIFFIN.docx
+4/9/2025
+3:58 PM
+C: CT
+-7-

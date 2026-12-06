@@ -1,0 +1,366 @@
+Title: 
+Official Title: 
+Source: versions - HOUSE - Floor Amend to APPROP - Livingston - passed
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HOUSE FLOOR AMENDMENT EXPLANATION
+Bill Number: HB 2268
+Floor Amendment
+Livingston
+1. Transfers the Wildfire Prevention Authority (Authority) and the Wildfire
+Prevention Authority Fund (Fund) from Arizona Department of Insurance and
+Financial Institutions to the Arizona Department of Forestry and Fire
+Management.
+2. Modifies the Authority's membership, powers and duties.
+3. Requires that $20 million, in FY 2026 and each FY thereafter, of the tax paid by
+an insurer on account of premiums to be separately specified in the report and
+distributed to the Fund.
+4. Makes technical and conforming changes.
+Amendment explanation prepared by B. Santillan Ramos
+Phone Number 6-3046
+ls
+2/26/2025
+
+Fifty-seventh Legislature Livingston
+First Regular Session H.B. 2268
+LIVINGSTON FLOOR AMENDMENT
+HOUSE OF REPRESENTATIVES AMENDMENTS TO H.B. 2268
+(Reference to APPROPRIATIONS S/E Committee amendment)
+Amendment instruction key:
+[GREEN UNDERLINING IN BRACKETS] indicates text added to statute or
+previously enacted session law.
+[Green underlining in brackets] indicates text added to new session law
+or text restoring existing law.
+[GREEN STRIKEOUT IN BRACKETS] indicates new text removed from statute
+or previously enacted session law.
+[Green strikeout in brackets] indicates text removed from existing statute,
+previously enacted session law or new session law.
+<<Green carets>> indicate a section added to the bill.
+<<Green strikeout in carets>> indicates a section removed from the bill.
+1 The bill as proposed to be amended is reprinted as follows:
+2 Strike everything after the enacting clause and insert:
+3 "Section 1. Title [20][37], chapter [1][9], article 1, Arizona
+4 Revised Statutes, is amended by adding section [20-123][37-1311], to read:
+5 [20-123.][37-1311.] Wildfire prevention authority;
+6 membership; terms; wildfire prevention authority
+7 fund; audit
+8 A. THE WILDFIRE PREVENTION AUTHORITY IS ESTABLISHED IN THE
+9 DEPARTMENT OF [INSURANCE AND FINANCIAL INSTITUTIONS] [FORESTRY AND FIRE
+10 MANAGEMENT] CONSISTING OF THE FOLLOWING MEMBERS:
+11 [3.] [1.] THREE MEMBERS WHO ARE [INSURANCE PRODUCERS OR EMPLOYEES
+12 OF] [APPOINTED BY THE GOVERNOR AND WHO ARE EMPLOYED BY AN] INSURANCE
+13 [COMPANIES] [COMPANY] THAT [WRITE] [WRITES] HOMEOWNER'S OR COMMERCIAL
+14 [PROPERTY] INSURANCE POLICIES, [WITH] AT LEAST ONE OF WHOM SELLS
+15 HOMEOWNER'S OR COMMERCIAL INSURANCE POLICIES IN [WILDFIRE] [WILDLAND]
+16 URBAN INTERFACE AREAS.
+17 [1.] [2.] THE DIRECTOR OF THE DEPARTMENT OF INSURANCE AND
+18 FINANCIAL INSTITUTIONS OR THE DIRECTOR'S DESIGNEE.
+19 [2.] [3.] THE DIRECTOR OF THE ARIZONA DEPARTMENT OF FORESTRY AND
+20 FIRE MANAGEMENT OR THE DIRECTOR'S DESIGNEE.
+21 4. ONE MEMBER [WHO IS APPOINTED BY THE GOVERNOR AND] WHO REPRESENTS
+22 A [RURAL] COUNTY [THAT HAS A POPULATION OF TWO HUNDRED THOUSAND PERSONS OR
+23 MORE AND] THAT EXPERIENCES HIGH FIRE [RISK] [RISKS].
+24 [5. ONE MEMBER WHO REPRESENTS A CITY OR TOWN THAT EXPERIENCES HIGH
+25 FIRE RISK.
+26 6. ONE MEMBER WHO REPRESENTS A RURAL FIRE DISTRICT.]
+27 [5. ONE MEMBER WHO IS APPOINTED BY THE GOVERNOR AND WHO REPRESENTS
+28 A COUNTY THAT HAS A POPULATION OF LESS THAN TWO HUNDRED THOUSAND PERSONS
+29 AND THAT EXPERIENCES HIGH WILDFIRE RISKS.
+
+House Amendments to H.B. 2268
+1 6. ONE MEMBER WHO IS APPOINTED BY THE GOVERNOR AND WHO REPRESENTS A
+2 CITY OR TOWN THAT HAS A POPULATION OF FIFTY THOUSAND PERSONS OR MORE AND
+3 THAT EXPERIENCES HIGH WILDFIRE RISKS.
+4 7. ONE MEMBER WHO IS APPOINTED BY THE GOVERNOR AND WHO REPRESENTS A
+5 CITY OR TOWN THAT HAS A POPULATION OF LESS THAN FIFTY THOUSAND PERSONS AND
+6 THAT EXPERIENCES HIGH WILDFIRE RISK.
+7 8. ONE FIRE CHIEF WHO IS APPOINTED BY THE GOVERNOR AND WHO
+8 REPRESENTS A FIRE DISTRICT THAT PRIMARILY SERVES RESIDENTS OF A COUNTY
+9 THAT HAS A POPULATION OF TWO HUNDRED THOUSAND PERSONS OR MORE AND THAT
+10 EXPERIENCES HIGH WILDFIRE RISKS.
+11 9. ONE FIRE CHIEF WHO IS APPOINTED BY THE GOVERNOR AND WHO
+12 REPRESENTS A FIRE DISTRICT THAT PRIMARILY SERVES RESIDENTS OF A COUNTY
+13 THAT HAS A POPULATION OF LESS THAN TWO HUNDRED THOUSAND PERSONS AND THAT
+14 EXPERIENCES HIGH WILDFIRE RISKS.
+15 10. TWO MEMBERS OF THE GENERAL PUBLIC WHO ARE APPOINTED BY THE
+16 GOVERNOR.]
+17 B. MEMBERS SHALL SERVE STAGGERED THREE-YEAR TERMS BEGINNING AND
+18 ENDING ON THE THIRD MONDAY IN JANUARY. AT THE FIRST MEETING EACH YEAR, THE
+19 MEMBERS SHALL SELECT A CHAIRPERSON FROM AMONG THE MEMBERS. THE AUTHORITY
+20 SHALL MEET AT THE CALL OF THE CHAIRPERSON OR ON REQUEST OF [FIVE] [SEVEN]
+21 MEMBERS OF THE AUTHORITY.
+22 C. THE AUTHORITY MAY:
+23 [1. SUBJECT TO TITLE 41, CHAPTER 4, ARTICLE 4, HIRE STAFF MEMBERS
+24 AS NECESSARY.
+25 2. PROVIDE WORK FACILITIES AND EQUIPMENT AS NECESSARY.]
+26 [1. DEVELOP AND IMPLEMENT A PLAN OF OPERATION.
+27 2. DEVELOP AND IMPLEMENT A FINANCIAL PLAN.
+28 3. SOLICIT AND ACCEPT GIFTS, GRANTS AND DONATIONS.]
+29 D. THE AUTHORITY SHALL:
+30 1. REVIEW FIRE RISK DATA AND TOOLS TO [HELP] IDENTIFY [COMMUNITIES
+31 AT THE GREATEST RISK OF WILDFIRE DAMAGE] [THE AREAS IN THIS STATE THAT ARE
+32 AT THE GREATEST RISK OF DAMAGE TO OR LOSS OF REAL AND PERSONAL PROPERTY
+33 FROM WILDFIRES].
+34 2. PRIORITIZE FUNDING TO [COUNTIES,] CITIES, TOWNS AND FIRE
+35 DISTRICTS THAT HAVE ADOPTED BUILDING [OR LAND USE] CODES THAT ARE
+36 [REASONABLY] DEMONSTRATED TO REDUCE [WILDFIRE RISKS] [THE RISK OF DAMAGE
+37 TO OR LOSS OF REAL AND PERSONAL PROPERTY FROM WILDFIRES].
+38 3. REVIEW PUBLICLY AVAILABLE INSURANCE DATA TO IDENTIFY
+39 [COMMUNITIES] [AREAS OF THIS STATE] THAT MAY BE EXPERIENCING HIGH LEVELS
+40 OF INSURANCE [POLICY] NONRENEWALS OR PREMIUM INCREASES DUE TO ENHANCED
+41 WILDFIRE RISK [OR DAMAGE TO OR LOSS OF REAL AND PERSONAL PROPERTY FROM
+42 WILDFIRES].
+43 4. TO THE EXTENT THAT THE AUTHORITY HAS AVAILABLE FUNDING,
+44 [PROVIDE] [MAKE] GRANTS TO [RURAL] CITIES, TOWNS, COUNTIES[,] [AND] FIRE
+45 DISTRICTS [AND NONGOVERNMENTAL ORGANIZATIONS] THAT ARE [LOCATED IN THE
+46 AREAS OF THIS STATE IDENTIFIED PURSUANT TO PARAGRAPH 1 OR 3 OF THIS
+47 SUBSECTION OR THAT ARE] IMPACTED BY ELEVATED [FIRE] [WILDFIRE] RISKS FOR
+48 THE FOLLOWING PURPOSES:
+-2-
+
+House Amendments to H.B. 2268
+1 (a) TO ASSIST WITH [FOREST THINNING] [VEGETATION MANAGEMENT] AND
+2 COMMUNITY HARDENING [PROJECTS, INCLUDING RETROFITTING EXISTING
+3 STRUCTURES].
+4 (b) TO AID IN [THE REMOVAL OF] BRUSH [REMOVAL] [AND OTHER FIRE
+5 FUEL] FOR PROPERTY OWNERS WHO ARE UNABLE TO CREATE DEFENSIBLE SPACES,
+6 INCLUDING LOW-INCOME AND ELDERLY RESIDENTS. [FOR THE PURPOSES OF THIS
+7 SUBDIVISION, "DEFENSIBLE SPACES" MEANS THE AREA SURROUNDING A BUILDING OR
+8 STRUCTURE THAT HAS BEEN CLEARED OF COMBUSTIBLE MATERIALS TO SLOW THE
+9 SPREAD OF FIRE.]
+10 (c) TO HELP MODIFY THE INFRASTRUCTURE TO IMPROVE THE RESPONSE
+11 CAPACITY OF THE [COMMUNITY] [CITY, TOWN, COUNTY OR FIRE DISTRICT] TO
+12 RESPOND TO WILDFIRES, INCLUDING TO HELP DECREASE WILDFIRE RISK AND IMPROVE
+13 [THE INSURABILITY OF THE COMMUNITY] [THE AVAILABILITY OF PROPERTY
+14 INSURANCE TO RESIDENTS OF THE CITY, TOWN, COUNTY OR FIRE DISTRICT].
+15 (d) TO PROVIDE TECHNICAL ASSISTANCE TO DEVELOP ORDINANCES AND LOCAL
+16 POLICIES TO IMPROVE WILDFIRE RESILIENCE.
+17 (e) TO PROVIDE TECHNICAL ASSISTANCE TO [COMMUNITY MEMBERS TO HELP
+18 THE COMMUNITY MEMBERS'] [RESIDENTS OF A CITY, TOWN, COUNTY OR FIRE
+19 DISTRICT TO RENOVATE OR IMPROVE THEIR] PROPERTY [TO] BECOME MORE FIRE
+20 RESISTANT.
+21 E. THE WILDFIRE PREVENTION AUTHORITY FUND IS ESTABLISHED CONSISTING
+22 OF $20,000,000 PER YEAR FROM PREMIUM TAX FROM FIRE INSURERS COLLECTED
+23 PURSUANT TO SECTION 20-224[, SUBSECTION E] AND ANY PRIVATE AND PUBLIC
+24 MONIES RECEIVED BY THE AUTHORITY. THE AUTHORITY SHALL ADMINISTER THE
+25 FUND. MONIES IN THE FUND SHALL BE USED ONLY TO PAY THE ADMINISTRATIVE
+26 EXPENSES OF THE AUTHORITY [AND] TO MAKE GRANT AWARDS TO CARRY OUT THE
+27 PURPOSES OF THIS SECTION. MONIES IN THE FUND ARE SUBJECT TO LEGISLATIVE
+28 APPROPRIATION AND ARE EXEMPT FROM THE PROVISIONS OF SECTION 35-190
+29 RELATING TO LAPSING OF APPROPRIATIONS. ON NOTICE FROM THE AUTHORITY, THE
+30 STATE TREASURER SHALL INVEST AND DIVEST MONIES IN THE FUND AS PROVIDED BY
+31 SECTION 35-313, AND MONIES EARNED FROM THE INVESTMENT SHALL BE CREDITED TO
+32 THE FUND. ALL MONIES APPROPRIATED TO THE DEPARTMENT FOR THE WILDFIRE
+33 PREVENTION AUTHORITY SHALL BE USED BY THE DEPARTMENT EXCLUSIVELY FOR THE
+34 OPERATION OF THE WILDFIRE PREVENTION AUTHORITY. MONIES APPROPRIATED FROM
+35 THE FUND THAT ARE INCLUDED IN THE GENERAL APPROPRIATIONS ACT SHALL BE
+36 INCLUDED WITHIN THE FOLLOWING SEPARATE LINE ITEMS:
+37 1. THE WILDFIRE PREVENTION AUTHORITY OPERATING LUMP SUM
+38 APPROPRIATION.
+39 2. ANY LOCAL GRANTS.
+40 F. THE AUTHORITY MAY ACCEPT NONMONETARY CONTRIBUTIONS, INCLUDING
+41 THE SERVICES OF INDIVIDUALS, OFFICE AND SECRETARIAL ASSISTANCE, MAILINGS,
+42 PRINTING, OFFICE EQUIPMENT, FACILITIES AND SUPPLIES THAT ARE NECESSARY TO
+43 CARRY OUT THE AUTHORITY'S FUNCTIONS.
+44 G. MONIES FROM THE WILDFIRE PREVENTION AUTHORITY FUND SHALL BE USED
+45 TO SUPPLEMENT, NOT SUPPLANT, OTHER MONIES THAT ARE AVAILABLE FOR WILDFIRE
+46 PREVENTION AND MITIGATION.
+47 H. THE WILDFIRE PREVENTION AUTHORITY SHALL CAUSE AN AUDIT TO BE
+48 MADE OF THE WILDFIRE PREVENTION AUTHORITY FUND. THE AUDIT SHALL BE
+-3-
+
+House Amendments to H.B. 2268
+1 CONDUCTED BY A CERTIFIED PUBLIC ACCOUNTANT EVERY TWO YEARS. THE AUTHORITY
+2 SHALL FILE A CERTIFIED COPY OF THE AUDIT WITH THE AUDITOR GENERAL WITHIN
+3 FIVE DAYS AFTER COMPLETION OF THE AUDIT. THE AUDITOR GENERAL MAY MAKE
+4 FURTHER AUDITS AND EXAMINATIONS AS THE AUDITOR GENERAL DEEMS NECESSARY AND
+5 MAY TAKE APPROPRIATE ACTION RELATING TO THE AUDIT PURSUANT TO TITLE 41,
+6 CHAPTER 7, ARTICLE 10.1."
+7 <<Sec. 2. Section 20-224, Arizona Revised Statutes, is amended to
+8 read:
+9 20-224. Premium tax; reports
+10 A. On or before March 1 of each year, each authorized domestic
+11 insurer, each other insurer and each formerly authorized insurer referred
+12 to in section 20-206, subsection B shall file with the director a report
+13 in a form prescribed by the director showing total direct premium income
+14 including policy membership and other fees and all other considerations
+15 for insurance from all classes of business whether designated as a premium
+16 or otherwise received by it during the preceding calendar year on account
+17 of policies and contracts covering property, subjects or risks located,
+18 resident or to be performed in this state, after deducting from such total
+19 direct premium income applicable cancellations, returned premiums, the
+20 amount of reduction in or refund of premiums allowed to industrial life
+21 policyholders for payment of premiums direct to an office of the insurer
+22 and all policy dividends, refunds, savings coupons and other similar
+23 returns paid or credited to policyholders within this state and not
+24 reapplied as premiums for new, additional or extended insurance. [No] [A]
+25 deduction shall [NOT] be made of the cash surrender values of policies or
+26 contracts. Considerations received on annuity contracts, as well as the
+27 unabsorbed portion of any premium deposit, shall not be included in total
+28 direct premium income, and neither shall be subject to tax. The report
+29 shall separately indicate the total direct fire insurance premium income
+30 received from property located in the incorporated cities and towns
+31 certified by the office of the state fire marshal pursuant to section
+32 9-951, subsection B, as procuring the services of a private fire company.
+33 B. Coincident with the filing of the tax report, each insurer shall
+34 pay to the director for deposit, pursuant to sections 35-146 and 35-147, a
+35 tax on such net premiums at the following rates:
+36 1. For fire insurance:
+37 (a) On property located in a city or town certified by the office
+38 of the state fire marshal pursuant to section 9-951, subsection B, as
+39 procuring the services of a private fire company, .66 percent.
+40 (b) On all other property, 2.2 percent.
+41 2. For disability insurance, 2.0 percent.
+42 3. For health care service plans, the rates prescribed under
+43 sections 20-837, 20-1010 and 20-1060.
+44 4. For other insurance:
+45 (a) For premiums received in calendar year 2016, 1.95 percent.
+46 (b) For premiums received in calendar year 2017, 1.90 percent.
+47 (c) For premiums received in calendar year 2018, 1.85 percent.
+48 (d) For premiums received in calendar year 2019, 1.80 percent.
+-4-
+
+House Amendments to H.B. 2268
+1 (e) For premiums received in calendar year 2020, 1.75 percent.
+2 (f) For premiums received in calendar year 2021 and for each
+3 subsequent calendar year, 1.70 percent.
+4 C. Any payments of tax pursuant to subsection [F ] [G] of this
+5 section shall be deducted from the tax payable pursuant to subsection B of
+6 this section. Each insurer shall reflect the cost savings attributable to
+7 the lower tax in fire insurance premiums charged on property located in an
+8 incorporated city or town certified by the office of the state fire
+9 marshal pursuant to section 9-951, subsection B, as procuring the services
+10 of a private fire company. [No] [AN] insurer [shall be] [IS NOT] liable
+11 to the state or to any other person [, or shall be] [AND IS NOT] subject
+12 to regulatory action[, ] relating to the calculation or submittal of fire
+13 insurance premium taxes based in good faith on the office of the state
+14 fire marshal's certification.
+15 D. Eighty-five percent of the tax paid under this section by an
+16 insurer on account of premiums received for fire insurance shall be
+17 separately specified in the report and shall be apportioned in the manner
+18 provided by sections 9-951, 9-952 and 9-972, except that all of the tax so
+19 allocated to a fund of a municipality or fire district that has no
+20 volunteer firefighters or pension obligations to volunteer firefighters
+21 shall be appropriated to the account of the municipality or fire district
+22 in the public safety personnel retirement system and all of the tax so
+23 allocated to a fund of a municipality or fire district that has both
+24 full-time paid firefighters and volunteer firefighters or pension
+25 obligations to full-time paid firefighters or volunteer firefighters shall
+26 be appropriated to the account of the municipality or fire district in the
+27 public safety personnel retirement system where it shall be reallocated by
+28 actuarial procedures proportionately to the municipality or fire district
+29 for the account of the full-time paid firefighters and to the municipality
+30 or fire district for the account of the volunteer firefighters. A
+31 municipality or fire district shall provide to the public safety personnel
+32 retirement system all information that the system deems necessary to
+33 perform the reallocation prescribed by this section. A full accounting of
+34 the reallocation shall be forwarded to the municipality or fire district
+35 and its local boards.
+36 [E. BEGINNING IN FISCAL YEAR 2025-2026 AND EACH FISCAL YEAR
+37 THEREAFTER, $20,000,000 OF THE TAX PAID UNDER THIS SECTION BY AN INSURER
+38 ON ACCOUNT OF PREMIUMS RECEIVED SHALL BE SEPARATELY SPECIFIED IN THE
+39 REPORT AND SHALL BE DISTRIBUTED TO THE WILDFIRE PREVENTION AUTHORITY FUND
+40 ESTABLISHED BY SECTION 37-1311.]
+41 [E.] [F.] This section does not apply to title insurance. Title
+42 insurers shall be taxed as provided in section 20-1566.
+43 [F.] [G.] Any insurer that paid or is required to pay a tax of
+44 $50,000 or more on net premiums received during the preceding calendar
+45 year, pursuant to subsection B of this section and sections 20-224.01,
+46 20-837, 20-1010, 20-1060 and 20-1097.07, shall file on or before the
+47 fifteenth day of each month from March through August a report for that
+48 month, on a form prescribed by the director, accompanied by a payment in
+-5-
+
+House Amendments to H.B. 2268
+1 an amount equal to fifteen percent of the amount paid or required to be
+2 paid during the preceding calendar year pursuant to subsection B of this
+3 section and sections 20-224.01, 20-837, 20-1010, 20-1060 and 20-1097.07.
+4 The payments are due and payable on or before the fifteenth day of each
+5 month and shall be made to the director for deposit, pursuant to sections
+6 35-146 and 35-147.
+7 [G.] [H.] Except for the tax paid on fire insurance premiums
+8 pursuant to subsections B and D of this section, an insurer may claim a
+9 premium tax credit if the insurer qualifies for a credit pursuant to
+10 section 20-224.03, 20-224.04, 20-224.06 or 20-224.07.
+11 [H.] [I.] On receipt of a properly documented claim, a refund
+12 shall be provided to an insurer from available [funds] [MONIES] for the
+13 excess amount of any fire insurance premium improperly paid by the
+14 insurer. The insurer shall reflect the refund in the fire insurance
+15 premiums charged on the property that was charged the excessive amount.
+16 [I.] [J.] On or before September 30 of each year, the director of
+17 the department of insurance and financial institutions shall report to the
+18 directors of the joint legislative budget committee and the governor's
+19 office of strategic planning and budgeting on the amount of insurance
+20 premium tax credits established by sections 20-224.03, 20-224.04,
+21 20-224.05, 20-224.06 and 20-224.07 that were used during the previous
+22 fiscal year.
+23 [J.] [K.] For the purposes of:
+24 1. Subsection B of this section, fire insurance is one hundred
+25 percent of fire lines, forty percent of commercial multiple peril
+26 nonliability lines, thirty-five percent of homeowners' multiple peril
+27 lines, twenty-five percent of farm owners' multiple peril lines and twenty
+28 percent of allied lines.
+29 2. Section 20-416, fire insurance is eighty-five percent of fire
+30 and allied lines.
+31 [K.] [L.] [From and after December 31, 2017,] The director may
+32 require that reports and payments under this section be submitted
+33 electronically. If the director requires electronic submission, the
+34 director shall include on the department's official website a list of one
+35 or more acceptable third-party services through which an insurer must
+36 submit reports and payments.>>
+37 <<Sec. 3. Section 20-224.02, Arizona Revised Statutes, is amended
+38 to read:
+39 20-224.02. Credit for overpayment of tax
+40 If an overpayment of the taxes imposed by sections 20-224,
+41 20-224.01, 20-837, 20-1010, 20-1060 and 20-1097.07 results from payments
+42 made pursuant to the method prescribed in section 20-224, subsection [F ]
+43 [G], the director shall within three months after the due date refund the
+44 overpayment without interest.>>
+45 <<Sec. 4. Section 20-225, Arizona Revised Statutes, is amended to
+46 read:
+47 20-225. Failure to pay tax; penalty; exception
+-6-
+
+House Amendments to H.B. 2268
+1 A. Any insurer failing to pay the tax prescribed by sections
+2 20-224, 20-224.01, 20-837, 20-1010, 20-1060 and 20-1097.07 is subject to a
+3 civil penalty not to exceed the greater of [twenty-five dollars] [$25] or
+4 five percent of the amount due plus interest at the rate of one percent
+5 per month from the date the tax was due.
+6 B. The director may refuse to renew the certificate of authority of
+7 any insurer failing to pay the tax on or before the date it is due. The
+8 director shall revoke the certificate of authority of any insurer failing
+9 to pay the tax for more than thirty days after it was due.
+10 C. If the director requires the tax to be paid electronically
+11 through a designated third-party service pursuant to section 20-224,
+12 subsection [K ] [L], no penalty accrues with respect to any payment of tax
+13 or interest that is late due to delays caused by the third-party
+14 service.>>
+15 <<Sec. 5. Section 20-227, Arizona Revised Statutes, is amended to
+16 read:
+17 20-227. Disposition of tax proceeds
+18 The purpose of the taxes provided by this title is to assist in
+19 defraying the cost of state government and to lessen the tax burden [upon]
+20 [ON] tangible property. All taxes collected under this title shall be
+21 deposited, pursuant to sections 35-146 and 35-147, in the state general
+22 fund and shall be used, together with the revenue from other sources, to
+23 pay appropriations for the maintenance of state government, except as
+24 provided in [subsection C of] section 20-224[,] [(firemen's relief and
+25 pension fund)] [SUBSECTIONS D AND E] and [in] section 20-224.01 [(highway
+26 patrol account of the public safety personnel retirement system)] and
+27 other applicable statutes.>>
+28 Enroll and engross to conform
+29 Amend title to conform
+DAVID LIVINGSTON
+2268FloorLIVINGSTON.docx
+02/26/2025
+11:31 AM
+C: NS
+2268FloorLIVINGSTON.docx
+02/26/2025
+03:40 PM
+H: JB/ls
+-7-

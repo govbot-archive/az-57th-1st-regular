@@ -1,0 +1,1599 @@
+Title: 
+Official Title: 
+Source: versions - SENATE - Mesnard flr amend (ref FIN) adopted
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+Bill Number: H.B. 2054
+Mesnard Floor Amendment
+Reference to: FINANCE Committee amendment
+Amendment drafted by: Leg. Council
+FLOOR AMENDMENT EXPLANATION
+1. Removes the requirement for homeowners insurers in Arizona to file with the
+Director of the Department of Insurance and Financial Institutions (DIFI) the
+insurer's fire loss risk underwriting guidelines and removes the associated criteria
+and requirements.
+2. Removes the authorization for a property and casualty insurer that issues
+homeowners insurance or motor vehicle insurance policies in Arizona to file for
+approval with the Director of DIFI a service contract to be marketed, offered or
+issued as a rider or endorsement to the insurer's homeowners or motor vehicle
+insurance policies.
+3. Removes the requirement for the medical director who made the direct denial of a
+prior authorization for a service requested by a health care provider on the basis
+of medical necessity to sign the written denial.
+4. Modifies the information that must be included in an insurer’s homeowners
+insurance policy annual report submitted to DIFI.
+5. Requires the Director of DIFI, if a subpoena is issued by the Attorney General, a
+county attorney or any other law enforcement agency for homeowners insurance
+policy information that was reported to the Director, to provide notice to the insurer
+of the subpoena, unless otherwise prohibited by law.
+6. Requires, for motor vehicle insurance claims communications, an insurer that
+conducts business in Arizona to accept electronic content submissions and
+communications through a method designated by the insurer as an acceptable
+form of communication between the insurer and the claimant or the claimant's
+authorized representative.
+7. Requires an insurer to respond with an acknowledgement of receipt within 10
+business days to an electronic content submission or communication from the
+insured or the insured’s authorized representative.
+8. Allows electronic content submissions and communications to include
+time-sensitive documents and demands.
+Amendment explanation prepared by Molly Graver
+05/27/2025
+
+9. Allows a motor vehicle insurer to accept a fax as a form of communication if
+another form of electronic communication is also available.
+10. Modifies the Director-appointed membership of the Fire Insurance Review Task
+Force (Task Force) by removing the requirement that the insurance company
+employee member must be employed by an insurance company that represents
+the commercial property insurance industry.
+11. Requires DIFI to provide the Task Force with:
+a) the annual aggregated and deidentified insurance premium and policy coverage
+data reported by homeowners insurers; and
+b) the total number of consumer complaints for the calendar year that is related to
+nonrenewal or cancellation of homeowners policies due to risk of fire loss and
+related to increases in homeowners insurance premiums.
+12. Modifies the duties of the Task Force by requiring the Task Force to:
+a) review the data received from DIFI as outlined, rather than review the
+homeowners and commercial property insurance premium and policy
+coverages in every zip code in Arizona and designated wildfire and wildland
+urban interface areas within the state;
+b) identify possible current and historic trends in homeowners coverage
+availability, insurance rates, nonrenewal and cancellation, rather than identify
+consumer complaints that relate to an insurance company's nonrenewal of a
+homeowners of commercial property insurance and increased homeowners or
+commercial property insurance premiums; and
+c) review data related to fire risk mitigation science and make recommendations
+to building codes, defensible space requirements and ordinances that reduce
+the risk of wildfire, rather than identify current and historic data that relates to
+trends in homeowners and commercial property insurance rates by geographic
+area.
+13. Adds DIFI as a recipient of the Task Force’s annual report.
+14. Repeals the Task Force and the requirement for insurers to submit an annual
+homeowners insurance policy information report on January 1, 2028.
+15. Makes technical and conforming changes.
+- 2 -
+
+Fifty-seventh Legislature Mesnard
+First Regular Session H.B. 2054
+MESNARD FLOOR AMENDMENT
+SENATE AMENDMENTS TO H.B. 2054
+(Reference to FINANCE Committee amendment)
+Amendment instruction key:
+[GREEN UPPERCASE UNDERLINING IN BRACKETS] indicates that the amendment is adding text to
+statute
+or previously enacted session law.
+[Green lowercase underlining in brackets] indicates that the amendment is adding text to new
+session law or is restoring previously stricken text to existing statute.
+[GREEN UPPERCASE STRIKEOUT IN BRACKETS] indicates that the amendment is removing new text from
+statute or previously enacted session law.
+[Green lowercase strikeout in brackets] indicates that the amendment is removing text from
+existing statute, previously enacted session law or new session law.
+<<Double green carets enclosing an entire section>> indicates that the amendment is adding the
+section to the bill.
+<<Green strikeout with double green carets enclosing an entire section>> indicates that the
+amendment is removing the section to the bill.
+{{ORANGE UPPERCASE UNDERLINING IN DOUBLE CURLY BRACKETS}} indicates that the amendment to an
+amendment is adding text to statute or previously enacted session law.
+{{Orange lowercase underlining in double curly brackets}} indicates that the amendment to an
+amendment is adding text to new session law or is restoring previously stricken text to
+existing statute.
+{{ORANGE UPPERCASE STRIKEOUT IN DOUBLE CURLY BRACKETS}} indicates that the amendment to an
+amendment is removing new text from statute or previously enacted session law.
+{{Orange lowercase strikeout in double curly brackets}} indicates that the amendment to an
+amendment is removing text from existing statute, previously enacted session law or new
+session law.
+≤≤Double orange underlined carets enclosing an entire section≥≥ indicate that the amendment to
+an amendment is adding the section to the bill.
+≤≤Orange strikeout with double orange underlined carets enclosing an entire section≥≥
+indicates that the amendment to an amendment is removing the section from the bill.
+1 The bill as proposed to be amended is reprinted as follows:
+2 Section 1. Section 6-604, Arizona Revised Statutes, is amended to
+3 read:
+4 6-604. Issuance of license; license year; renewal;
+5 expiration; requirements
+6 A. If the deputy director finds no grounds for denial of a license,
+7 within one hundred twenty days after receiving a complete application, the
+8 deputy director shall grant the application and issue a license to the
+9 applicant.
+10 B. The license year for a licensee begins on July JANUARY 1 and
+11 ends on June 30 DECEMBER 31 of each year. A license that is issued
+12 pursuant to this chapter remains active until the license expires or the
+13 director suspends, revokes or terminates the license.
+14 C. A licensee shall apply for renewal as prescribed by the deputy
+15 director and pay the renewal fee prescribed in section 6-126 not later
+16 than June 30 DECEMBER 31 of each year. For each day after June 30
+17 DECEMBER 31 that the renewal application is not received by the deputy
+
+Senate Amendments to H.B. 2054
+1 director, the applicant shall pay a $25 late fee in addition to the fee
+2 prescribed in section 6-126. If the deputy director does not receive the
+3 licensee's renewal application and fee on or before June 30 DECEMBER 31,
+4 the licensee may not act as a consumer lender until the license is renewed
+5 or a new license is issued pursuant to this article. If the deputy
+6 director does not receive the licensee's renewal application and fee on or
+7 before July JANUARY 31, the license automatically expires. The holder of
+8 an expired license may not be issued a renewal license but may be issued a
+9 new license as provided in this article.
+10 D. A license remains the property of this state. On termination at
+11 the request of the licensee or revocation by the deputy director, the
+12 licensee shall immediately deliver the license to the deputy director.
+13 Termination of the license does not affect any other liability of the
+14 licensee.
+15 E. The licensee shall designate the principal location of the
+16 licensed office within or outside this state. If a licensee wishes to
+17 maintain more than one office location the licensee shall first obtain a
+18 branch office license for each branch office from the deputy director.
+19 The licensee shall submit an application in the form prescribed by the
+20 deputy director and pay the fee prescribed in section 6-126 for each
+21 branch office license. If the deputy director determines that the
+22 applicant is qualified, the deputy director shall issue a branch office
+23 license indicating the address of the branch office.
+24 F. A licensee shall prominently display the consumer lender license
+25 in the office of the consumer lender and any branch office license in that
+26 branch office.
+27 Sec. 2. Section 6-707, Arizona Revised Statutes, is amended to
+28 read:
+29 6-707. Issuance of license; display; renewal
+30 A. On the filing of the application and the payment of the fees and
+31 the approval of the bond, or bonds, the deputy director shall investigate
+32 the facts, and if the deputy director finds that the financial
+33 responsibility and experience of the applicant are such as to command the
+34 confidence of the community to warrant belief that the business will be
+35 operated fairly and honestly and within the purposes of this article, the
+36 deputy director shall issue the applicant a license to do business as a
+37 debt management company.
+38 B. The license shall be kept conspicuously posted in the business
+39 office of the licensee. The license is not transferable or assignable.
+40 C. Licenses expire on June 30 DECEMBER 31 following the date of the
+41 issuance unless sooner surrendered, revoked or suspended but may be
+42 renewed by filing an application with the deputy director on or before
+43 June 30 DECEMBER 31 each year. The application for renewal shall be in
+44 the form prescribed by the deputy director and shall be accompanied by the
+45 fee prescribed in section 6-126. A separate application shall be made for
+46 each initial license of a principal place of business, agency or branch
+47 office.
+-2-
+
+Senate Amendments to H.B. 2054
+1 Sec. 3. Section 6-815, Arizona Revised Statutes, is amended to
+2 read:
+3 6-815. Renewal of license
+4 A licensee shall make application for renewal as prescribed by the
+5 deputy director and pay the renewal fee prescribed in section 6-126 not
+6 later than September 30 DECEMBER 31 of each year. For each day after
+7 September 30 DECEMBER 31 that the renewal application is not received by
+8 the deputy director the applicant shall pay $25 in addition to the fee
+9 prescribed by section 6-126. Licenses for which renewal applications are
+10 not received by the deputy director by September 30 DECEMBER 31 are
+11 suspended, and the licensee shall not act as an escrow agent until the
+12 license is renewed or a new license is issued pursuant to this article. A
+13 license of a licensee that has not filed its renewal application and paid
+14 the renewal fee by October JANUARY 31 expires. A license shall not be
+15 granted to the holder of an expired license except as provided in this
+16 article for the issuance of an original license.
+17 Sec. 4. Section 6-1203, Arizona Revised Statutes, is amended to
+18 read:
+19 6-1203. Implementation; fees
+20 A. To implement this article, the director may:
+21 1. Enter into agreements or relationships with other government
+22 officials or federal and state regulatory agencies and regulatory
+23 associations in order to improve efficiencies and reduce regulatory burden
+24 by standardizing methods or procedures, providing for licensure by
+25 reciprocity and sharing resources, records or related information obtained
+26 under this article.
+27 2. Use, hire, contract FOR or employ analytical systems, methods or
+28 software to examine or investigate any person subject to this article.
+29 3. Accept the following from other state or federal government
+30 agencies or officials:
+31 (a) Licensing, examination or investigation reports made by other
+32 state or federal government agencies or officials.
+33 (b) Audit reports made by an independent certified public
+34 accountant or other qualified third-party auditor for an applicant or
+35 licensee and incorporate the audit report in any report of examination or
+36 investigation.
+37 B. The director shall administer, interpret and enforce this
+38 article and MAY adopt rules to implement this article. The director may
+39 impose fees to administer and enforce this article.
+40 Sec. 5. Section 6-1305, Arizona Revised Statutes, is amended to
+41 read:
+42 6-1305. Registration; renewal; reporting requirements
+43 A. The deputy director shall register the applicant as an advance
+44 fee loan broker when an applicant has fully complied with this chapter and
+45 the rules prescribed by the deputy director.
+-3-
+
+Senate Amendments to H.B. 2054
+1 B. The deputy director shall immediately notify the applicant on
+2 registering the applicant as an advance fee loan broker.
+3 C. A registered advance fee loan broker shall apply for renewal as
+4 prescribed by the deputy director not later than June 30 DECEMBER 31 of
+5 each year. A registration for which a renewal application is not received
+6 by the deputy director by June 30 DECEMBER 31 is suspended and the
+7 registered advance fee loan broker may not act as an advance fee loan
+8 broker until the registration is renewed or a new registration is issued
+9 pursuant to this article. The registration of an advance fee loan broker
+10 that has not filed a renewal application and paid the renewal fee by July
+11 JANUARY 31 expires. A registration may not be granted to the holder of an
+12 expired registration except as provided in this article for the issuance
+13 of an original registration.
+14 D. An advance fee loan broker may annually renew the broker's
+15 registration by filing a supplemental statement showing any changes in the
+16 facts set forth in the original application for registration or any
+17 previously filed supplemental statement made at the time of annual
+18 renewal.
+19 E. An advance fee loan broker shall file a supplemental statement
+20 showing any changes in the facts set forth in the original application or
+21 in any supplemental statement made at the time of annual renewal within
+22 thirty days after a change in any material fact.
+23 Sec. 6. Section 20-108.01, Arizona Revised Statutes, is amended to
+24 read:
+25 20-108.01. Extended warranty insurers; deposit with state
+26 treasurer; powers and duties; definition
+27 A. Every extended warranty insurer shall deposit with the state
+28 treasurer and maintain on deposit for the benefit and protection of any
+29 person purchasing such extended warranty or guaranty in the event of
+30 insolvency of the extended warranty insurer under its contract with any
+31 such person either of the following:
+32 1. A bond in the amount of $25,000 issued by an insurance company
+33 holding a current certificate of authority issued by the director.
+34 2. Eligible securities as defined in section 20-583 having the
+35 lesser of par or market value of not less than $25,000.
+36 B. The director shall MAY adopt rules and regulations to enforce
+37 this section.
+38 C. For the purposes of this section, "extended warranty insurer"
+39 has the same meaning prescribed in section 20-108.
+40 <<Sec. 7. Title 20, chapter 1, article 1, Arizona Revised Statutes,
+41 is amended by adding sections 20-123 and 20-127, to read:
+42 20-123. Homeowners insurers; data compilation; annual report;
+43 public posting
+44 [A. NOT LATER THAN APRIL 1 OF EACH YEAR {{AND EXCEPT AS PROVIDED IN
+45 SUBSECTION C OF THIS SECTION}}, EACH INSURER THAT WRITES HOMEOWNERS
+46 INSURANCE IN THIS STATE SHALL REPORT TO THE {{DEPARTMENT}} {{DIRECTOR OF
+47 THE DEPARTMENT OF INSURANCE AND FINANCIAL INSTITUTIONS}} IN A MANNER AND
+48 FORM AS PRESCRIBED BY THE DIRECTOR {{OF THE DEPARTMENT OF INSURANCE AND
+-4-
+
+Senate Amendments to H.B. 2054
+1 FINANCIAL INSTITUTIONS}} THE FOLLOWING INFORMATION ON EACH HOMEOWNERS
+2 INSURANCE POLICY THE INSURER HAD IN FORCE {{DURING THE PRIOR CALENDAR
+3 YEAR}} IN THE GEOGRAPHIC AREAS OF THIS STATE DESIGNATED {{AS HEIGHTENED
+4 FIRE RISK AREAS}} BY THE DIRECTOR {{OF THE ARIZONA DEPARTMENT OF FORESTRY
+5 AND FIRE MANAGEMENT}} FOR THE PRIOR CALENDAR YEAR:
+6 1. IF THE POLICY WAS NEWLY ISSUED OR RENEWED, THE DATE THE POLICY
+7 WAS ISSUED OR RENEWED.
+8 2. IF THE POLICY WAS NONRENEWED OR CANCELED BY THE INSURER {{, THE
+9 INSURER IS NOT REQUIRED TO PROVIDE THE REASON FOR THE NONRENEWAL OR
+10 CANCELLATION BUT SHALL PROVIDE}}:
+11 (a) THE DATE THE POLICY ENDED.
+12 (b) IF THE POLICY WAS NONRENEWED, WHETHER THE POLICY WAS NONRENEWED
+13 DUE TO:
+14 (i) FIRE LOSS RISK.
+15 (ii) CONDITION OF THE PREMISES.
+16 {{(iii) ANY OTHER REASON OTHER THAN FIRE LOSS RISK OR CONDITION OF
+17 THE PREMISES. THIS ITEM DOES NOT REQUIRE THE INSURER TO PROVIDE AN
+18 EXPLANATION FOR THE NONRENEWAL.}}
+19 (c) IF THE POLICY WAS CANCELED, WHETHER THE POLICY WAS CANCELED DUE
+20 TO:
+21 (i) NONPAYMENT OF THE PREMIUM.
+22 (ii) {{REASONS OTHER THAN NONPAYMENT OF THE PREMIUM. THIS ITEM
+23 DOES NOT REQUIRE THE INSURER TO PROVIDE AN EXPLANATION FOR THE
+24 CANCELLATION}} {{FIRE RISK LOSS}}.
+25 3. {{THE PHYSICAL ADDRESS OR LOCATION OF THE INSURED PROPERTY}}
+26 {{THE ZIP CODE IN WHICH THE INSURED PROPERTY IS LOCATED, AND THE DIRECTOR
+27 OF THE DEPARTMENT OF INSURANCE AND FINANCIAL INSTITUTIONS MAY REQUEST
+28 ADDITIONAL GEOGRAPHIC INFORMATION TO CLARIFY THE LOCATION WITHIN A
+29 SPECIFIC ZIP CODE}}.
+30 4. THE TOTAL WRITTEN {{AND EARNED}} PREMIUM FOR THE POLICY.
+31 {{5. THE TYPE OF POLICY FORM.
+32 6. THE POLICY'S DEDUCTIBLE.}}
+33 {{5.}} {{7.}} THE {{TOTAL}} NUMBER OF {{ALL OF THE}} PAID CLAIMS
+34 {{FOR ALL OF THE INSURER'S HOMEOWNERS POLICIES}}:
+35 (a) DUE TO FIRE LOSS.
+36 (b) {{FOR}} {{DUE TO}}REASONS OTHER THAN FIRE LOSS.
+37 {{6.}} {{8.}} THE TOTAL OF ALL LOSSES PAID {{FOR ALL OF THE
+38 INSURER'S HOMEOWNERS POLICIES}}:
+39 (a) DUE TO FIRE LOSS.
+40 (b) {{FOR}} {{DUE TO}} REASONS OTHER THAN FIRE LOSS.
+41 {{7. THE TYPE OF POLICY FORM.
+42 8. THE POLICY'S DEDUCTIBLE.}}
+43 9. THE POLICY'S COVERAGE LIMITS.
+44 10. ANY OTHER INFORMATION PRESCRIBED BY THE DIRECTOR {{OF THE
+45 DEPARTMENT}} IN RULE, EXCEPT THAT IN ANY YEAR THE DIRECTOR {{OF THE
+46 DEPARTMENT}} MAY REQUIRE THE REPORTING OF ANY {{CLARIFYING}} INFORMATION
+47 THAT IS CONSISTENT WITH THE INFORMATION REQUESTED IN A DATA CALL ISSUED BY
+-5-
+
+Senate Amendments to H.B. 2054
+1 THE NATIONAL ASSOCIATION OF INSURANCE COMMISSIONERS ON THE {{HOMEOWNERS}}
+2 {{RESIDENTIAL PROPERTY}} INSURANCE MARKET.
+3 B. EXCEPT AS PROVIDED IN SUBSECTION D OF THIS SECTION, THE
+4 INFORMATION REPORTED PURSUANT TO SUBSECTION A OF THIS SECTION IS
+5 CONFIDENTIAL AND IS NOT SUBJECT TO {{DISCLOSURE PURSUANT TO}} TITLE 39,
+6 CHAPTER 1, ARTICLE 2, DISCOVERY OR SUBPOENA, UNLESS THE SUBPOENA IS ISSUED
+7 BY THE ATTORNEY GENERAL, A COUNTY ATTORNEY OR A COURT AT THE REQUEST OF
+8 THE ATTORNEY GENERAL, A COUNTY ATTORNEY OR A LAW ENFORCEMENT AGENCY, AND
+9 THE SUBPOENA IS NOT ADMISSIBLE IN EVIDENCE IN A PRIVATE CIVIL ACTION.
+10 {{IF A SUBPOENA IS ISSUED BY THE ATTORNEY GENERAL, A COUNTY ATTORNEY OR
+11 ANY OTHER LAW ENFORCEMENT AGENCY TO THE DIRECTOR FOR INFORMATION REPORTED
+12 TO THE DIRECTOR, THE DIRECTOR SHALL PROVIDE NOTICE TO THE INSURER OF THE
+13 SUBPOENA UNLESS OTHERWISE PROHIBITED BY LAW.}}
+14 C. NOTWITHSTANDING SUBSECTION A OF THIS SECTION AND IN ANY YEAR IN
+15 WHICH THE NATIONAL ASSOCIATION OF INSURANCE COMMISSIONERS ISSUES A DATA
+16 CALL ON THE {{HOMEOWNERS}} {{RESIDENTIAL PROPERTY}} INSURANCE MARKET, THE
+17 DIRECTOR MAY PRESCRIBE A DUE DATE OTHER THAN APRIL 1 {{FOR THE REPORT
+18 REQUIRED IN SUBSECTION A OF THIS SECTION}} THAT COINCIDES WITH THE DUE
+19 DATE FOR THE DATA CALL.
+20 D. ON OR BEFORE DECEMBER 31 OF EACH YEAR, THE DIRECTOR SHALL
+21 PREPARE A REPORT THAT COMPILES IN AN AGGREGATED AND ANONYMIZED MANNER THE
+22 INFORMATION SUBMITTED BY INSURERS PURSUANT TO SUBSECTION A OF THIS SECTION
+23 AND SHALL SUBMIT THE ANNUAL REPORT TO THE GOVERNOR, THE SPEAKER OF THE
+24 HOUSE OF REPRESENTATIVES AND THE PRESIDENT OF THE SENATE AND SHALL PROVIDE
+25 A COPY OF THIS REPORT TO THE SECRETARY OF STATE. THE DIRECTOR SHALL
+26 {{POST}} {{MAKE A COPY OF}} THE REPORT {{AVAILABLE}} ON THE DEPARTMENT'S
+27 {{PUBLICLY ACCESSIBLE}} WEBSITE.]>>
+28 <<20-127. Fire insurance review task force; membership;
+29 duties; annual report; public posting
+30 [A. THE FIRE INSURANCE REVIEW TASK FORCE IS ESTABLISHED IN THE
+31 DEPARTMENT AND CONSISTS OF THE FOLLOWING MEMBERS:
+32 1. THE DIRECTOR OF THE DEPARTMENT OR THE DIRECTOR'S DESIGNEE, WHO
+33 SHALL SERVE AS CHAIRPERSON OF THE TASK FORCE.
+34 2. TWO MEMBERS WHO ARE APPOINTED BY THE DIRECTOR, ONE OF WHOM IS AN
+35 EMPLOYEE OF AN INSURANCE COMPANY THAT REPRESENTS THE HOMEOWNERS {{AND
+36 COMMERCIAL PROPERTY}} INSURANCE INDUSTRY.
+37 3. ONE MEMBER WHO IS APPOINTED BY THE DIRECTOR OF THE DEPARTMENT
+38 AND WHO REPRESENTS A WILDFIRE RISK REDUCTION ORGANIZATION THAT IS INFORMED
+39 ON WILDFIRE RISK.
+40 4. THE STATE FORESTER OR THE STATE FORESTER'S DESIGNEE, WHO SHALL
+41 SERVE AS VICE CHAIRPERSON OF THE TASK FORCE.
+42 5. FOUR MEMBERS WHO ARE APPOINTED BY THE STATE FORESTER AND WHO
+43 HAVE EXPERTISE IN WILDFIRE AREAS AND WILDFIRE PREVENTION AND MITIGATION.
+44 B. APPOINTED MEMBERS SERVE TWO-YEAR TERMS BEGINNING AND ENDING ON
+45 THE THIRD MONDAY IN JANUARY AND MAY BE REAPPOINTED FOR NOT MORE THAN TWO
+46 CONSECUTIVE TERMS. ON THE EXPIRATION OF A MEMBER'S TERM, THE MEMBER MAY
+47 CONTINUE TO SERVE UNTIL THAT MEMBER IS REAPPOINTED TO ANOTHER TERM OR A
+48 NEW MEMBER IS APPOINTED.
+-6-
+
+Senate Amendments to H.B. 2054
+1 C. ANY VACANCY IN THE MEMBERSHIP SHALL BE FILLED IN THE SAME MANNER
+2 AS THE ORIGINAL APPOINTMENT.
+3 D. THE {{DEPARTMENT SHALL PROVIDE THE}} TASK FORCE {{SHALL}} {{WITH
+4 BOTH OF THE FOLLOWING}}:
+5 {{1. REVIEW HOMEOWNERS AND COMMERCIAL PROPERTY INSURANCE PREMIUM
+6 AND POLICY COVERAGES IN EVERY ZIP CODE IN THIS STATE AND DESIGNATED
+7 WILDFIRE AND WILDLAND URBAN INTERFACE AREAS WITHIN THIS STATE.
+8 2. REVIEW CONSUMER COMPLAINTS THAT RELATE TO AN INSURANCE
+9 COMPANY'S:
+10 (a) NONRENEWAL OF A HOMEOWNERS OR COMMERCIAL PROPERTY INSURANCE
+11 POLICY.
+12 (b) INCREASED HOMEOWNERS OR COMMERCIAL PROPERTY INSURANCE PREMIUMS.
+13 3. IDENTIFY CURRENT AND HISTORIC DATA, AS AVAILABLE, THAT RELATE TO
+14 TRENDS IN HOMEOWNERS AND COMMERCIAL PROPERTY INSURANCE RATES BY GEOGRAPHIC
+15 AREA, INCLUDING DESIGNATED WILDFIRE OR WILDLAND URBAN INTERFACE AREAS,
+16 RURAL AND METROPOLITAN AREAS OR ZIP CODES.}}
+17 {{1. THE ANNUAL AGGREGATED AND DEIDENTIFIED INSURANCE PREMIUM AND
+18 POLICY COVERAGE DATA REPORTED BY INSURERS PURSUANT TO SECTION 20-123.
+19 2. THE TOTAL NUMBER OF CONSUMER COMPLAINTS FOR THE CALENDAR YEAR
+20 THAT IS RELATED TO NONRENEWAL OR CANCELLATION OF HOMEOWNERS POLICIES DUE
+21 TO RISK OF FIRE LOSS AND RELATED TO INCREASES IN HOMEOWNERS INSURANCE
+22 PREMIUMS.
+23 E. THE TASK FORCE SHALL:
+24 1. REVIEW THE DATA RECEIVED FROM THE DEPARTMENT.
+25 2. IDENTIFY POSSIBLE CURRENT AND HISTORIC TRENDS IN HOMEOWNERS
+26 COVERAGE AVAILABILITY, INSURANCE RATES, NONRENEWAL AND CANCELLATION.
+27 3. REVIEW DATA RELATED TO FIRE RISK MITIGATION SCIENCE AND MAKE
+28 RECOMMENDATIONS RELATED TO BUILDING CODES, DEFENSIBLE SPACE REQUIREMENTS
+29 AND ORDINANCES THAT REDUCE THE RISK OF WILDFIRE.}}
+30 {{E.}} {{F.}} THE TASK FORCE MAY ESTABLISH AD HOC WORK GROUPS TO
+31 CARRY OUT THE PURPOSES OF THIS SECTION AND CONSULT WITH EXPERTS IN THE
+32 FIELD OF WILDFIRE RISKS AND THE IMPACT {{OF WILDFIRES AND WILDFIRE RISK}}
+33 ON HOMEOWNERS {{AND COMMERCIAL PROPERTY}} INSURANCE PREMIUMS {{AND POLICY
+34 COVERAGES}}.
+35 {{F.}} {{G.}} THE TASK FORCE SHALL HOLD AT LEAST FOUR MEETINGS PER
+36 CALENDAR YEAR.
+37 {{G.}} {{H.}} TASK FORCE MEMBERS ARE ELIGIBLE TO RECEIVE
+38 REIMBURSEMENT OF EXPENSES UNDER TITLE 38, CHAPTER 4, ARTICLE 2.
+39 {{H.}} {{I.}} ON OR BEFORE DECEMBER 31 OF EACH YEAR, THE TASK
+40 FORCE SHALL SUBMIT A REPORT OF ITS FINDINGS AND RECOMMENDATIONS TO THE
+41 GOVERNOR, THE SPEAKER OF THE HOUSE OF REPRESENTATIVES, THE PRESIDENT OF
+42 THE SENATE, THE MINORITY LEADER OF THE HOUSE OF REPRESENTATIVES AND THE
+43 MINORITY LEADER OF THE SENATE AND SHALL PROVIDE A COPY OF THIS REPORT TO
+44 THE SECRETARY OF STATE {{AND THE DEPARTMENT}}. THE DIRECTOR SHALL POST
+45 THE REPORT ON THE DEPARTMENT'S WEBSITE.]>>
+-7-
+
+Senate Amendments to H.B. 2054
+1 ≤≤Sec. 8. Delayed repeal
+2 {{Sections 20-123 and 20-127, Arizona Revised Statutes, as added by
+3 this act, are repealed from and after December 31, 2027.}}≥≥
+4 Sec. 9. Section 20-211, Arizona Revised Statutes, is amended to
+5 read:
+6 20-211. Surplus required
+7 A. In addition to the minimum required capital stock, if a stock
+8 insurer, or minimum required basic surplus, if mutual or reciprocal
+9 insurers, as required by sections 20-210 and 20-212 as to all stock
+10 insurers and foreign and alien mutual and reciprocal insurers, by sections
+11 20-768 and 20-212 as to domestic reciprocal insurers, and section 20-711,
+12 subsection B and section 20-212 as to domestic mutual insurers, except as
+13 stated in subsection C of this section, any foreign or alien insurer, any
+14 title insurer, and any domestic insurer shall possess at the time of
+15 original authorization in this state initial free surplus as stated in
+16 section 20-210, and shall maintain free surplus funds in an amount of not
+17 less than one-half such initial free surplus. No other insurer shall be
+18 so initially authorized in this state unless it then possesses surplus of
+19 not less than initial free surplus as stated in section 20-210, in
+20 addition to the minimum required capital stock, if a stock insurer, or
+21 minimum required basic surplus, if mutual or reciprocal insurers,
+22 otherwise required.
+23 B. In addition to the minimum required capital stock if the insurer
+24 is a stock insurer or in addition to the minimum required basic surplus if
+25 the insurer is a mutual or reciprocal insurer under this article and
+26 chapter 4, article 1 of this title, a domestic, foreign or alien insurer
+27 shall possess and maintain any additional free surplus that the director
+28 may require based on the type, volume or nature of its business as a
+29 necessary condition to avoid rendering its transaction of insurance
+30 hazardous to its policyholders or the people of this state. The director
+31 shall MAY adopt rules to implement the provisions of this subsection.
+32 C. Subsection A of this section shall DOES not apply to a domestic
+33 mutual insurer which THAT qualifies upon ON the basis of applications for
+34 insurance as provided in section 20-711, nor OR to reinsurers which THAT
+35 qualify pursuant to chapter 4, article 10 of this title and which THAT do
+36 not within such five year period transact any kind of insurance in
+37 addition to that for which initially authorized.
+38 Sec. 10. Section 20-235, Arizona Revised Statutes, is amended to
+39 read:
+40 20-235. Insurers; financial disclosure; requirements
+41 A. The director shall MAY adopt rules which require each insurer
+42 licensed to write property or casualty insurance in this state to report
+43 its loss and expense experience, investment income, administrative
+44 expenses and other data, as he may require, for classes of risks which he
+45 may designate. Such reports shall be in addition to the annual statement
+46 required by section 20-223.
+-8-
+
+Senate Amendments to H.B. 2054
+1 B. The department may designate one or more rate service
+2 organizations or advisory organizations to gather and compile the
+3 experience and data.
+4 C. The director by order may require an insurer authorized to
+5 transact insurance in this state to submit statistical and other financial
+6 data including the information prescribed in subsection A of this section
+7 in a form and content consistent with rules adopted pursuant to subsection
+8 A, with any model guideline, regulation, rule or act adopted by the
+9 national association of insurance commissioners or with the classification
+10 basis used by the insurer. The director shall prescribe the time period
+11 and form in which the data shall be submitted.
+12 D. An insurer who fails to provide the information required under
+13 subsection C of this section is subject to payment of a late fee of not
+14 more than one hundred dollars for each day of delinquency. The director
+15 shall notify an insurer of late fees that it will incur as a result of
+16 noncompliance with this section at least ten days prior to the date any
+17 such late fees become due.
+18 {{<<Sec. 11. Title 20, chapter 2, article 4.1, Arizona Revised
+19 Statutes, is amended by adding section 20-391.01, to read:
+20 20-391.01. Underwriting guidelines; homeowners insurance;
+21 filing; annual report; public posting;
+22 definition
+23 [A. EACH INSURER WRITING HOMEOWNERS INSURANCE IN THIS STATE SHALL
+24 FILE WITH THE DIRECTOR THE INSURER'S UNDERWRITING GUIDELINES RELATING TO
+25 FIRE LOSS RISK, INCLUDING WILDFIRE RISK AND ALL CHANGES AND AMENDMENTS TO
+26 THE GUIDELINES, WITHIN THIRTY DAYS AFTER THE GUIDELINES BECOME EFFECTIVE.
+27 IF A GROUP OF INSURERS FILES ONE SET OF UNDERWRITING GUIDELINES FOR THE
+28 GROUP, THAT GROUP SHALL IDENTIFY WHICH UNDERWRITING GUIDELINES APPLY TO
+29 EACH INSURER WITHIN THE GROUP.
+30 B. THE UNDERWRITING GUIDELINES:
+31 1. SHALL BE ACTUARILY JUSTIFIED, REASONABLE AND SUBSTANTIALLY
+32 COMMENSURATE WITH A CONTEMPLATED RISK.
+33 2. MAY NOT BE UNFAIRLY DISCRIMINATORY.
+34 C. ON OR BEFORE DECEMBER 31 EACH YEAR, THE DEPARTMENT SHALL PREPARE
+35 A REPORT THAT SUMMARIZES AND ANALYZES UNDERWRITING GUIDELINES THAT IMPACT
+36 FIRE COVERAGE FOR HOMEOWNER'S INSURANCE AND COMMERCIAL PROPERTY INSURANCE.
+37 THE DEPARTMENT SHALL SUBMIT THE REPORT TO THE GOVERNOR, THE SPEAKER OF THE
+38 HOUSE OF REPRESENTATIVES, THE PRESIDENT OF THE SENATE, THE MINORITY LEADER
+39 OF THE HOUSE OF REPRESENTATIVES AND THE MINORITY LEADER OF THE SENATE AND
+40 SHALL PROVIDE A COPY OF THE REPORT TO THE SECRETARY OF STATE. THE
+41 DIRECTOR SHALL POST THE REPORT ON THE DEPARTMENT'S WEBSITE. THE REPORT
+42 SHALL INCLUDE:
+43 1. ANY UNDERWRITING GUIDELINES IN FORESTED OR WILDLAND URBAN
+44 INTERFACE AREAS OF THE STATE.
+45 2. ANY OTHER INFORMATION RELATED TO FIRE COVERAGE AS DETERMINED BY
+46 THE FIRE INSURANCE REVIEW TASK FORCE ESTABLISHED BY SECTION 20-127.
+47 D. EXCEPT AS PROVIDED IN SUBSECTION C OF THIS SECTION, UNDERWRITING
+48 GUIDELINES THAT ARE FILED WITH THE DIRECTOR PURSUANT TO SUBSECTION A OF
+-9-
+
+Senate Amendments to H.B. 2054
+1 THIS SECTION ARE CONFIDENTIAL AND ARE NOT SUBJECT TO TITLE 39, CHAPTER 1,
+2 ARTICLE 2, DISCOVERY OR SUBPOENA, UNLESS THE SUBPOENA IS ISSUED BY THE
+3 ATTORNEY GENERAL, A COUNTY ATTORNEY OR A COURT AT THE REQUEST OF THE
+4 ATTORNEY GENERAL, A COUNTY ATTORNEY OR A LAW ENFORCEMENT AGENCY, AND THE
+5 SUBPOENA IS NOT ADMISSIBLE IN EVIDENCE IN A PRIVATE CIVIL ACTION.
+6 E. FOR THE PURPOSES OF THIS SECTION, "UNDERWRITING GUIDELINES":
+7 1. MEANS A RULE, STANDARD, GUIDELINE OR PRACTICE, WHETHER WRITTEN,
+8 ORAL OR ELECTRONIC, THAT AN INSURER OR AN AGENT OF THE INSURER USES TO
+9 DECIDE WHETHER TO ACCEPT OR REJECT AN APPLICATION FOR COVERAGE UNDER A
+10 HOMEOWNERS INSURANCE POLICY.
+11 2. DOES NOT INCLUDE SUPPLEMENTARY RATE INFORMATION AS DEFINED IN
+12 SECTION 20-381.]>>}}
+13 ≤≤Sec. 11. Title 20, chapter 2, article 2, Arizona Revised
+14 Statutes, is amended by adding section 20-269, to read:
+15 20-269. Motor vehicle insurer; claims process; electronic
+16 communications; acknowledgment of receipt;
+17 definition
+18 {{A. FOR COMMUNICATIONS RELATED TO A MOTOR VEHICLE INSURANCE
+19 POLICY'S CLAIMS PROCESS AND IN ADDITION TO OTHER FORMS OF COMMUNICATION,
+20 AN INSURER THAT CONDUCTS BUSINESS IN THIS STATE SHALL ACCEPT ELECTRONIC
+21 CONTENT SUBMISSIONS AND COMMUNICATIONS THROUGH A METHOD THAT IS DESIGNATED
+22 BY THE INSURER AS AN ACCEPTABLE FORM OF COMMUNICATION BETWEEN THE INSURER
+23 AND THE CLAIMANT OR THE CLAIMANT'S AUTHORIZED REPRESENTATIVE. ELECTRONIC
+24 CONTENT SUBMISSIONS AND COMMUNICATIONS MAY INCLUDE TIME-SENSITIVE
+25 DOCUMENTS AND DEMANDS. THE INSURER SHALL RESPOND WITH AN ACKNOWLEDGMENT
+26 OF RECEIPT WITHIN TEN BUSINESS DAYS.
+27 B. A MOTOR VEHICLE INSURER MAY ACCEPT A FAX AS A FORM OF
+28 COMMUNICATION IF ANOTHER FORM OF ELECTRONIC COMMUNICATION IS ALSO
+29 AVAILABLE.
+30 C. FOR THE PURPOSES OF THIS SECTION, "CLAIMANT" INCLUDES A
+31 THIRD-PARTY CLAIMANT.}}≥≥
+32 Sec. 12. Section 20-2414, Arizona Revised Statutes, is amended to
+33 read:
+34 20-2414. Annual report
+35 A. Beginning on or before December 31, 2017, The director shall
+36 annually report the following information to the president of the senate
+37 and the speaker of the house of representatives:
+38 1. The number of risk retention groups licensed in this state since
+39 August 6, 2016.
+40 2. Any regulatory action taken by the director against a risk
+41 retention group licensed in this state for noncompliance with section
+42 20-2402.
+43 3. The total number of private passenger automobile insurance
+44 policies:
+45 (a) That were nonrenewed during the previous calendar year pursuant
+46 to sections 20-1631 and 20-1632.
+47 (b) In force in this state as of the end of the previous calendar
+48 year.
+-10-
+
+Senate Amendments to H.B. 2054
+1 (c) In force within this state's automobile assigned risk plan as
+2 of the end of the previous calendar year.
+3 B. The director may provide the report required by subsection A of
+4 this section in an electronic format.
+5 ≤≤Sec. 13. Section 20-2510, Arizona Revised Statutes, is amended to
+6 read:
+7 20-2510. Health care insurers requirements; medical directors
+8 A. A health care insurer that proposes to provide coverage of
+9 inpatient hospital and medical benefits, outpatient surgical benefits or
+10 any medical, surgical or health care service for residents of this state
+11 with utilization review of those benefits shall meet at least one of the
+12 following requirements:
+13 1. Have a certificate issued pursuant to this chapter.
+14 2. Be accredited by the utilization review accreditation
+15 commission, the national committee for quality assurance or any other
+16 nationally recognized accreditation process recognized by the director.
+17 3. Contract with a utilization review agent that has a certificate
+18 issued pursuant to this chapter.
+19 4. Contract with a utilization review agent that is accredited by
+20 the utilization review accreditation commission, the national committee
+21 for quality assurance or any other nationally recognized accreditation
+22 process recognized by the director.
+23 5. Provide to the director a signed and notarized statement that
+24 the health care insurer has submitted an application for accreditation to
+25 the utilization review accreditation commission or the national committee
+26 for quality assurance and is awaiting completion of the accreditation
+27 review process. On completion of the accreditation review process, the
+28 insurer shall provide to the director adequate proof that the insurer has
+29 been accredited. If the insurer is denied accreditation, within sixty
+30 days after the denial the insurer shall meet at least one of the
+31 requirements set forth in paragraph 1, 2, 3 or 4 of this subsection.
+32 B. Except as provided in subsections C, D and E of this section,
+33 any direct denial of prior authorization of a service requested by a
+34 health care provider on the basis of medical necessity by a health care
+35 insurer shall be made in writing by a medical director who holds an active
+36 unrestricted license to practice medicine in this state pursuant to title
+37 32, chapter 13 or 17. The written denial shall include an explanation of
+38 why the treatment was denied{{, and the medical director who made the
+39 denial shall sign the written denial}}. The health care insurer shall
+40 send a copy of the written denial to the health care provider who
+41 requested the treatment. Health care insurers shall maintain copies of
+42 all written denials and shall make the copies available to the department
+43 for inspection during regular business hours. The medical director is
+44 responsible for all direct denials that are made on the basis of medical
+45 necessity. Nothing in this section prohibits a health care insurer from
+46 consulting with a licensed physician whose scope of practice may provide
+47 the health care insurer with a more thorough review of the medical
+48 necessity.
+-11-
+
+Senate Amendments to H.B. 2054
+1 C. For determinations made pursuant to subsection B of this
+2 section, a dental service corporation as defined in section 20-822 or a
+3 prepaid dental plan organization as defined in section 20-1001 may use as
+4 a medical director either:
+5 1. An individual who holds an active unrestricted license to
+6 practice dentistry in this state pursuant to title 32, chapter 11.
+7 2. A physician who holds an active unrestricted license to practice
+8 medicine in this state pursuant to title 32, chapter 13 or 17.
+9 D. For determinations made pursuant to subsection B of this
+10 section, an optometric service corporation may use as a medical director
+11 either:
+12 1. An individual who holds an active unrestricted license to
+13 practice optometry in this state pursuant to title 32, chapter 16.
+14 2. A physician who holds an active unrestricted license to practice
+15 medicine in this state pursuant to title 32, chapter 13 or 17.
+16 E. For determinations made pursuant to subsection B of this
+17 section, a health care insurer shall use a chiropractor licensed in this
+18 state pursuant to title 32, chapter 8 or by any regulatory board in
+19 another state to review any direct denial of prior authorization of a
+20 chiropractic service requested by a chiropractor on the basis of medical
+21 necessity.≥≥
+22 Sec. 14. Section 20-2904, Arizona Revised Statutes, is amended to
+23 read:
+24 20-2904. Continuing education; contractor requirements;
+25 automatic approval
+26 A. Pursuant to title 41, chapter 23, the director shall enter into
+27 a contract with a person for the approval of approved providers and
+28 courses and administration of the continuing education program. The
+29 director shall include in any request for proposals the minimum
+30 performance standards established by the continuing education review
+31 committee.
+32 B. The contractor shall:
+33 1. After a complete review and investigation based on the minimum
+34 standards established by the continuing education review committee:
+35 (a) 1. Accept or reject provider organizations as approved
+36 providers.
+37 (b) 2. Except as provided in subsection C of this section, review
+38 course content for approval or disapproval as an approved continuing
+39 education course.
+40 2. 3. Charge an applicant an application fee for acceptance as an
+41 approved provider and a fee for approval of a continuing education course.
+42 C. A continuing education course is automatically approved if
+43 either:
+44 1. Thirty days after the contractor receives an application, the
+45 contractor does not disapprove the course described in the application or
+46 does not request supplemental information from the applicant.
+-12-
+
+Senate Amendments to H.B. 2054
+1 2. The course is approved by the insurance regulatory authority in
+2 at least five other states and the approved provider provides the
+3 contractor with a certificate or letter from the regulatory authority in
+4 the five other states that confirms the approval of the course.
+5 D. The contractor's decision pursuant to subsection B, paragraph 1,
+6 subdivision (b) 2 of this section is an appealable agency action as
+7 defined in section 41-1092 and the approved provider is entitled to a
+8 hearing pursuant to title 41, chapter 6, article 10 and, except as
+9 provided in section 41-1092.08, subsection H, is entitled to judicial
+10 review pursuant to title 12, chapter 7, article 6.
+11 E. Except as provided in section 20-2903, the acceptance of an
+12 approved provider is valid for five years. At the end of the five years,
+13 the approved provider may submit an application for renewal to the
+14 contractor and the contractor shall charge the approved provider the fee
+15 prescribed in subsection B of this section. The approval of a continuing
+16 education course is valid for two years or until the course content or
+17 outline changes. At the end of the two years or when the course content
+18 or outline changes, the approved provider may submit an application for
+19 renewal to the contractor and the contractor shall charge the approved
+20 provider the fee prescribed in subsection B of this section.
+21 Sec. 15. Section 20-3251, Arizona Revised Statutes, is amended to
+22 read:
+23 20-3251. Interstate insurance product regulation compact
+24 The interstate insurance product regulation compact is enacted into
+25 law as follows:
+26 Article I
+27 Purpose
+28 Under the terms and conditions of this compact, this state seeks to
+29 join with other states and establish the interstate insurance product
+30 regulation compact and thus become a member of the interstate insurance
+31 product regulation commission. The director is hereby designated to serve
+32 as the representative of this state to the commission. The purposes of
+33 the compact are, through means of joint and cooperative action among the
+34 compacting states:
+35 1. To promote and protect the interest of consumers of individual
+36 and group annuity, life insurance, disability income and long-term care
+37 insurance products.
+38 2. To develop uniform standards for insurance products covered
+39 under the compact.
+40 3. To establish a central clearinghouse to receive and provide
+41 prompt review of insurance products covered under the compact and, in
+42 certain cases, related advertisements, submitted by insurers authorized to
+43 do business in one or more compacting states.
+44 4. To give appropriate regulatory approval to those product filings
+45 and advertisements satisfying the applicable uniform standard.
+46 5. To improve coordination of regulatory resources and expertise
+47 between state insurance departments regarding the setting of uniform
+48 standards and review of insurance products covered under the compact.
+-13-
+
+Senate Amendments to H.B. 2054
+1 6. To create the interstate insurance product regulation
+2 commission.
+3 7. To perform these and other related functions as may be
+4 consistent with the state regulation of the business of insurance.
+5 Article II
+6 Definitions
+7 In this compact, unless the context otherwise requires:
+8 1. "Advertisement" means any material designed to create public
+9 interest in a product or induce the public to purchase, increase, modify,
+10 reinstate, borrow on, surrender, replace or retain a policy, as more
+11 specifically defined in the rules and operating procedures of the
+12 commission.
+13 2. "Bylaws" means those bylaws established by the commission for
+14 its governance or for directing or controlling the commission's actions or
+15 conduct.
+16 3. "Commission" means the interstate insurance product regulation
+17 commission established by this compact.
+18 4. "Commissioner" means the insurance director or the chief
+19 insurance regulatory official of a state including commissioner, deputy
+20 director, director or administrator.
+21 5. "Compact" means the interstate insurance product regulation
+22 compact.
+23 6. "Compacting state" means any state that has enacted the compact
+24 and that has not withdrawn or been terminated under article XIV of this
+25 compact.
+26 7. "Insurer" means any entity licensed by a state to issue
+27 contracts of insurance for any of the lines of insurance covered by the
+28 compact.
+29 8. "Member" means the person chosen by a compacting state as its
+30 representative to the commission or the person's designee.
+31 9. "Noncompacting state" means any state that is not at the time a
+32 compacting state.
+33 10. "Operating procedures" means procedures adopted by the
+34 commission implementing a rule, uniform standard or compact provision.
+35 11. "Product" means the form of a policy or contract, including any
+36 application, endorsement or related form that is attached to and made a
+37 part of the policy or contract, and any evidence of coverage or
+38 certificate, for an individual or group annuity, life insurance,
+39 disability income or long-term care insurance product that an insurer is
+40 authorized to issue.
+41 12. "Rule" means a statement of general or particular applicability
+42 and future effect that is adopted by the commission, including a uniform
+43 standard developed pursuant to article VII of this compact, and that is
+44 designed to implement, interpret or prescribe law or policy or describes
+45 the organization, procedure or practice requirements of the commission,
+46 which shall have the force and effect of law in the compacting states.
+47 13. "State" means any state, district or territory of the United
+48 States.
+-14-
+
+Senate Amendments to H.B. 2054
+1 14. "Third-party filer" means an entity that submits a product
+2 filing to the commission on behalf of an insurer.
+3 15. "Uniform standard" means a standard adopted by the commission
+4 for a product line pursuant to article VII of this compact and includes
+5 all of the product requirements in aggregate. Each uniform standard shall
+6 be construed, whether express or implied, to prohibit the use of any
+7 inconsistent, misleading or ambiguous provisions in a product and the form
+8 of the product made available to the public shall not be unfair,
+9 inequitable or against public policy as determined by the commission.
+10 Article III
+11 Commission Establishment and Venue
+12 A. The compacting states hereby create and establish a joint public
+13 agency known as the interstate insurance product regulation commission.
+14 Under article IV of this compact, the commission has the power to develop
+15 uniform standards for product lines, receive and provide prompt review of
+16 products filed with the commission and give approval to those product
+17 filings satisfying applicable uniform standards. It is not intended for
+18 the commission to be the exclusive entity for receipt and review of
+19 insurance product filings. This section does not prohibit any insurer
+20 from filing its product in any state wherein the insurer is licensed to
+21 conduct the business of insurance. Any filing is subject to the laws of
+22 the state where filed.
+23 B. The commission is a body corporate and politic, and an
+24 instrumentality of the compacting states.
+25 C. The commission is solely responsible for its liabilities except
+26 as otherwise specifically provided in this compact.
+27 D. Venue is proper and judicial proceedings by or against the
+28 commission shall be brought solely and exclusively in a court of competent
+29 jurisdiction where the principal office of the commission is located.
+30 Article IV
+31 Commission Powers
+32 The commission has the following powers:
+33 1. To adopt rules pursuant to article VII of this compact that
+34 shall have the force and effect of law and shall be binding in the
+35 compacting states to the extent and in the manner provided in the compact.
+36 2. To exercise its rulemaking authority and establish reasonable
+37 uniform standards for products covered under the compact, and
+38 advertisement related thereto, which shall have the force and effect of
+39 law and shall be binding in the compacting states, but only for those
+40 products filed with the commission. A compacting state shall have the
+41 right to opt out of the uniform standard pursuant to article VII of this
+42 compact, to the extent and in the manner provided in this compact. Any
+43 uniform standard established by the commission for long-term care
+44 insurance products may provide the same or greater protections for
+45 consumers as, but shall not provide less than, those protections set forth
+46 in the national association of insurance commissioners' long-term care
+47 insurance model act and long-term care insurance model regulation,
+48 respectively, adopted as of 2001. The commission shall consider whether
+-15-
+
+Senate Amendments to H.B. 2054
+1 any subsequent amendments to the long-term care insurance model act or
+2 long-term care insurance model regulation adopted by the national
+3 association of insurance commissioners require amending of the uniform
+4 standards established by the commission for long-term care insurance
+5 products.
+6 3. To receive and review in an expeditious manner products filed
+7 with the commission, and rate filings for disability income and long-term
+8 care insurance products, and give approval of those products and rate
+9 filings that satisfy the applicable uniform standard, where such approval
+10 shall have the force and effect of law and be binding on the compacting
+11 states to the extent and in the manner provided in the compact.
+12 4. To receive and review in an expeditious manner advertisement
+13 relating to long-term care insurance products for which uniform standards
+14 have been adopted by the commission, and give approval to all
+15 advertisement that satisfies the applicable uniform standard. For any
+16 product covered under this compact, other than long-term care insurance
+17 products, the commission shall have the authority to require an insurer to
+18 submit all or any part of its advertisement with respect to that product
+19 for review or approval before use if the commission determines that the
+20 nature of the product is such that an advertisement of the product could
+21 have the capacity or tendency to mislead the public. The actions of the
+22 commission as provided in this section shall have the force and effect of
+23 law and shall be binding in the compacting states to the extent and in the
+24 manner provided in the compact.
+25 5. To exercise its rulemaking authority and designate products and
+26 advertisement that may be subject to a self-certification process without
+27 the need for prior approval by the commission.
+28 6. To adopt operating procedures pursuant to article VII of this
+29 compact that shall be binding in the compacting states to the extent and
+30 in the manner provided in the compact.
+31 7. To bring and prosecute legal proceedings or actions in its name
+32 as the commission. The standing of any state insurance department to sue
+33 or be sued under applicable law shall not be affected.
+34 8. To issue subpoenas requiring the attendance and testimony of
+35 witnesses and the production of evidence.
+36 9. To establish and maintain offices.
+37 10. To purchase and maintain insurance and bonds.
+38 11. To borrow, accept or contract for services of personnel,
+39 including employees of a compacting state.
+40 12. To hire employees, professionals or specialists, and elect or
+41 appoint officers, and to fix their compensation, define their duties and
+42 give them appropriate authority to carry out the purposes of the compact,
+43 and determine their qualifications and to establish the commission's
+44 personnel policies and programs relating to, among other things, conflicts
+45 of interest, rates of compensation and qualifications of personnel.
+46 13. To accept any and all appropriate donations and grants of
+47 money, equipment, supplies, materials and services, and to receive, use
+-16-
+
+Senate Amendments to H.B. 2054
+1 and dispose of the same. The commission shall strive to avoid any
+2 appearance of impropriety.
+3 14. To lease, purchase, accept appropriate gifts or donations of,
+4 or otherwise to own, hold, improve or use, any property, real, personal or
+5 mixed. The commission shall strive to avoid any appearance of
+6 impropriety.
+7 15. To sell, convey, mortgage, pledge, lease, exchange, abandon or
+8 otherwise dispose of any property, real, personal or mixed.
+9 16. To remit filing fees to compacting states as may be set forth
+10 in the bylaws, rules or operating procedures.
+11 17. To enforce compliance by compacting states with rules, uniform
+12 standards, operating procedures and bylaws.
+13 18. To provide for dispute resolution among compacting states.
+14 19. To advise compacting states on issues relating to insurers
+15 domiciled or doing business in noncompacting jurisdictions, consistent
+16 with the purposes of the compact.
+17 20. To provide advice and training to those personnel in state
+18 insurance departments responsible for product review, and to be a resource
+19 for state insurance departments.
+20 21. To establish a budget and make expenditures.
+21 22. To borrow money.
+22 23. To appoint committees, including advisory committees comprising
+23 members, state insurance regulators, state legislators or their
+24 representatives, insurance industry and consumer representatives and other
+25 interested persons as may be designated in the bylaws.
+26 24. To provide and receive information from, and to cooperate with,
+27 law enforcement agencies.
+28 25. To adopt and use a corporate seal.
+29 26. To perform other functions as may be necessary or appropriate
+30 to achieve the purposes of the compact consistent with the state
+31 regulation of the business of insurance.
+32 Article V
+33 Commission Organization
+34 A. Each compacting state shall have and be limited to one member.
+35 Each member shall be qualified to serve in that capacity pursuant to
+36 applicable law of the compacting state. Any member may be removed or
+37 suspended from office as provided by the law of the state from which the
+38 member shall be appointed. Any vacancy occurring in the commission shall
+39 be filled in accordance with the laws of the compacting state wherein the
+40 vacancy exists. This section does not affect the manner in which a
+41 compacting state determines the election or appointment and qualification
+42 of its own commissioner.
+43 B. Each member shall be entitled to one vote and shall have an
+44 opportunity to participate in the governance of the commission in
+45 accordance with the bylaws. Notwithstanding any provision in this compact
+46 to the contrary, no action of the commission with respect to the adoption
+47 of a uniform standard shall be effective unless two-thirds of the members
+48 vote in favor of the uniform standard.
+-17-
+
+Senate Amendments to H.B. 2054
+1 C. The commission, by a majority of the members, shall prescribe
+2 bylaws to govern its conduct as may be necessary or appropriate to carry
+3 out the purposes, and exercise the powers, of the compact, including:
+4 1. Establishing the fiscal year of the commission.
+5 2. Providing reasonable procedures for appointing and electing
+6 members, as well as holding meetings, of the management committee.
+7 3. Providing reasonable standards and procedures for:
+8 (a) The establishment and meetings of other committees.
+9 (b) Governing any general or specific delegation of any authority
+10 or function of the commission.
+11 4. Providing reasonable procedures for calling and conducting
+12 meetings of the commission that consist of a majority of commission
+13 members, ensuring reasonable advance notice of each such meeting and
+14 providing for the right of citizens to attend each such meeting with
+15 enumerated exceptions designed to protect the public's interest, the
+16 privacy of individuals and insurers' proprietary information, including
+17 trade secrets. The commission may meet in camera only after a majority of
+18 the entire membership votes to close a meeting. As soon as practicable,
+19 the commission must make public a copy of the vote to close the meeting
+20 revealing the vote of each member with no proxy votes allowed and the
+21 votes taken during the meeting.
+22 5. Establishing the titles, duties, authority and reasonable
+23 procedures for the election of the officers of the commission.
+24 6. Providing reasonable standards and procedures for the
+25 establishment of the personnel policies and programs of the commission.
+26 Notwithstanding any civil service or other similar laws of any compacting
+27 state, the bylaws shall exclusively govern the personnel policies and
+28 programs of the commission.
+29 7. Adopting a code of ethics to address permissible and prohibited
+30 activities of commission members and employees.
+31 8. Providing a mechanism for winding up the operations of the
+32 commission and the equitable disposition of any surplus funds that may
+33 exist after the termination of the compact and after the payment or
+34 reserving of all of its debts and obligations.
+35 D. The commission shall publish its bylaws in a convenient form and
+36 file a copy of the bylaws and any amendment to the bylaws with the
+37 appropriate agency or officer in each of the compacting states.
+38 E. A management committee comprising no more than fourteen members
+39 shall be established as follows:
+40 1. One member from each of the six compacting states with the
+41 largest premium volume for individual and group annuities, life,
+42 disability income, and long-term care insurance products, determined from
+43 the records of the national association of insurance commissioners for the
+44 prior year.
+-18-
+
+Senate Amendments to H.B. 2054
+1 2. Four members from those compacting states with at least two
+2 percent of the market based on the premium volume described in paragraph 1
+3 of this subsection, other than the six compacting states with the largest
+4 premium volume, selected on a rotating basis as provided in the bylaws.
+5 3. Four members from those compacting states with less than two
+6 percent of the market, based on the premium volume described in paragraph
+7 1 of this subsection, with one selected from each of the four zone regions
+8 of the national association of insurance commissioners as provided in the
+9 bylaws.
+10 F. The management committee shall have such authority and duties as
+11 may be set forth in the bylaws, including:
+12 1. Managing the affairs of the commission in a manner consistent
+13 with the bylaws and purposes of the commission.
+14 2. Establishing and overseeing an organizational structure within,
+15 and appropriate procedures for, the commission to provide for the creation
+16 of uniform standards and other rules, the receipt and review of product
+17 filings, administrative and technical support functions, the review of
+18 decisions regarding the disapproval of a product filing and the review of
+19 elections made by a compacting state to opt out of a uniform standard.
+20 However, a uniform standard shall not be submitted to the compacting
+21 states for adoption unless approved by two-thirds of the members of the
+22 management committee.
+23 3. Overseeing the offices of the commission.
+24 4. Planning, implementing and coordinating communications and
+25 activities with other state, federal and local government organizations in
+26 order to advance the goals of the commission.
+27 G. The commission shall elect annually officers from the management
+28 committee, with each having such authority and duties, as may be specified
+29 in the bylaws.
+30 H. The management committee, subject to the approval of the
+31 commission, may appoint or retain an executive director for such period,
+32 on such terms and conditions and for such compensation as the commission
+33 may deem appropriate. The executive director shall serve as secretary to
+34 the commission, but shall not be a member of the commission. The
+35 executive director shall hire and supervise other staff as may be
+36 authorized by the commission.
+37 I. A legislative committee comprising state legislators or their
+38 designees shall be established to monitor the operations of, and make
+39 recommendations to, the commission, including the management committee.
+40 However, the manner of selection and term of any legislative committee
+41 member shall be as set forth in the bylaws. Before the adoption by the
+42 commission of any uniform standard, revision to the bylaws, annual budget
+43 or other significant matter as may be provided in the bylaws, the
+44 management committee shall consult with and report to the legislative
+45 committee.
+-19-
+
+Senate Amendments to H.B. 2054
+1 J. The commission shall establish two advisory committees, one of
+2 which shall comprise consumer representatives independent of the insurance
+3 industry, and the other comprising insurance industry representatives.
+4 K. The commission may establish additional advisory committees as
+5 its bylaws may provide for the carrying out of its functions.
+6 L. The commission shall maintain its corporate books and records in
+7 accordance with the bylaws.
+8 M. The members, officers, executive director, employees and
+9 representatives of the commission shall be immune from suit and liability,
+10 either personally or in their official capacity, for any claim for damage
+11 to or loss of property or personal injury or other civil liability caused
+12 by or arising out of any actual or alleged act, error or omission that
+13 occurred, or that the person against whom the claim is made had a
+14 reasonable basis for believing occurred within the scope of commission
+15 employment, duties or responsibilities. This subsection does not protect
+16 any such person from suit or liability for any damage, loss, injury or
+17 liability caused by the intentional or wilful and wanton misconduct of
+18 that person.
+19 N. The commission shall defend any member, officer, executive
+20 director, employee or representative of the commission in any civil action
+21 seeking to impose liability arising out of any actual or alleged act,
+22 error or omission that occurred within the scope of commission employment,
+23 duties or responsibilities, or that the person against whom the claim is
+24 made had a reasonable basis for believing occurred within the scope of
+25 commission employment, duties or responsibilities. This subsection does
+26 not prohibit that person from retaining the person's own counsel. Also,
+27 the actual or alleged act, error or omission may not have resulted from
+28 that person's intentional or wilful and wanton misconduct.
+29 O. The commission shall indemnify and hold harmless any member,
+30 officer, executive director, employee or representative of the commission
+31 for the amount of any settlement or judgment obtained against that person
+32 arising out of any actual or alleged act, error or omission that occurred
+33 within the scope of commission employment, duties or responsibilities, or
+34 that such person had a reasonable basis for believing occurred within the
+35 scope of commission employment, duties or responsibilities. However, the
+36 actual or alleged act, error or omission may not have resulted from the
+37 intentional or wilful and wanton misconduct of that person.
+38 Article VI
+39 Commission Meeting and Acts
+40 A. The commission shall meet and take such actions as are
+41 consistent with the provisions of this compact and the bylaws.
+42 B. Each member of the commission shall have the right and power to
+43 cast a vote to which that compacting state is entitled and to participate
+44 in the business and affairs of the commission. A member shall vote in
+45 person or by such other means as provided in the bylaws. The bylaws may
+46 provide for members' participation in meetings by telephone or other means
+47 of communication.
+-20-
+
+Senate Amendments to H.B. 2054
+1 C. The commission shall meet at least once during each calendar
+2 year. Additional meetings shall be held as set forth in the bylaws.
+3 Article VII
+4 Rules and Operating Procedures, Rulemaking Functions
+5 and Opting Out of Uniform Standards
+6 A. The commission shall adopt reasonable rules, including uniform
+7 standards, and operating procedures in order to effectively and
+8 efficiently achieve the purposes of this compact. If the commission
+9 exercises its rulemaking authority in a manner that is beyond the scope of
+10 the purposes of this compact, the action by the commission shall be
+11 invalid and have no force and effect.
+12 B. Rules and operating procedures shall be made pursuant to a
+13 rulemaking process that conforms to the model state administrative
+14 procedure act of 1981 as amended, as may be appropriate to the operations
+15 of the commission. Before the commission adopts a uniform standard, the
+16 commission shall give written notice to the relevant state legislative
+17 committees in each compacting state responsible for insurance issues of
+18 its intention to adopt the uniform standard. The commission in adopting a
+19 uniform standard shall consider fully all submitted materials and issue a
+20 concise explanation of its decision.
+21 C. A uniform standard shall become effective ninety days after its
+22 adoption by the commission or such later date as the commission may
+23 determine. A compacting state may opt out of a uniform standard as
+24 provided in this article. "Opt out" means any action by a compacting
+25 state to decline to adopt or participate in an adopted uniform standard.
+26 All other rules and operating procedures, and amendments thereto, shall
+27 become effective as of the date specified in each rule, operating
+28 procedure or amendment.
+29 D. A compacting state may opt out of a uniform standard, either by
+30 legislation or rule adopted by the insurance department under the
+31 compacting state's administrative procedure act. If a compacting state
+32 elects to opt out of a uniform standard by rule, it must:
+33 1. Give written notice to the commission no later than ten business
+34 days after the uniform standard is adopted, or at the time the state
+35 becomes a compacting state.
+36 2. Find that the uniform standard does not provide reasonable
+37 protections to the citizens of the state, given the conditions in the
+38 state.
+39 E. The commissioner shall make specific findings of fact and
+40 conclusions of law, based on a preponderance of the evidence, detailing
+41 the conditions in the state that warrant a departure from the uniform
+42 standard and determining that the uniform standard would not reasonably
+43 protect the citizens of the state. The commissioner must consider and
+44 balance the following factors and find that the conditions in the state
+45 and needs of the citizens of the state outweigh both:
+-21-
+
+Senate Amendments to H.B. 2054
+1 1. The intent of the legislature to participate in, and the
+2 benefits of, an interstate agreement to establish national uniform
+3 consumer protections for the products subject to this compact.
+4 2. The presumption that a uniform standard adopted by the
+5 commission provides reasonable protections to consumers of the relevant
+6 product.
+7 F. A compacting state, at the time of its enactment of the compact,
+8 may prospectively opt out of all uniform standards involving long-term
+9 care insurance products by expressly providing for such opt out in the
+10 enacted compact, and such an opt out shall not be treated as a material
+11 variance in the offer or acceptance of any state to participate in the
+12 compact. Such an opt out shall be effective at the time of enactment of
+13 the compact by the compacting state and shall apply to all existing
+14 uniform standards involving long-term care insurance products and those
+15 subsequently adopted. Pursuant to this subsection, this state opts out of
+16 all uniform standards involving long-term care insurance products.
+17 G. If a compacting state elects to opt out of a uniform standard,
+18 the uniform standard shall remain applicable in the compacting state
+19 electing to opt out until the opt out legislation is enacted into law or
+20 the regulation opting out becomes effective. Once the opt out of a
+21 uniform standard by a compacting state becomes effective as provided under
+22 the laws of that state, the uniform standard shall have no further force
+23 and effect in that state unless and until the legislation or regulation
+24 implementing the opt out is repealed or otherwise becomes ineffective
+25 under the laws of that state. If a compacting state opts out of a uniform
+26 standard after the uniform standard has been made effective in that state,
+27 the opt out shall have the same prospective effect as provided under
+28 article XIV of this compact for withdrawals.
+29 H. If a compacting state has formally initiated the process of
+30 opting out of a uniform standard by regulation, and while the regulatory
+31 opt out is pending, the compacting state may petition the commission, at
+32 least fifteen days before the effective date of the uniform standard, to
+33 stay the effectiveness of the uniform standard in that state. The
+34 commission may grant a stay if it determines the regulatory opt out is
+35 being pursued in a reasonable manner and there is a likelihood of success.
+36 If a stay is granted or extended by the commission, the stay or extension
+37 thereof may postpone the effective date by up to ninety days, unless
+38 affirmatively extended by the commission. However, a stay may not be
+39 permitted to remain in effect for more than one year unless the compacting
+40 state can show extraordinary circumstances that warrant a continuance of
+41 the stay, including, the existence of a legal challenge that prevents the
+42 compacting state from opting out. A stay may be terminated by the
+43 commission on notice that the rulemaking process has been terminated.
+44 I. Not later than thirty days after a rule or operating procedure
+45 is adopted, any person may file a petition for judicial review of the rule
+46 or operating procedure. However, the filing of such a petition shall not
+47 stay or otherwise prevent the rule or operating procedure from becoming
+48 effective unless the court finds that the petitioner has a substantial
+-22-
+
+Senate Amendments to H.B. 2054
+1 likelihood of success. The court shall give deference to the actions of
+2 the commission consistent with applicable law and shall not find the rule
+3 or operating procedure to be unlawful if the rule or operating procedure
+4 represents a reasonable exercise of the commission's authority.
+5 Article VIII
+6 Commission Records and Enforcement
+7 A. The commission shall adopt rules establishing conditions and
+8 procedures for public inspection and copying of its information and
+9 official records, except information and records involving the privacy of
+10 individuals and insurers' trade secrets. The commission may adopt
+11 additional rules under which it may make available to federal and state
+12 agencies, including law enforcement agencies, records and information
+13 otherwise exempt from disclosure, and may enter into agreements with such
+14 agencies to receive or exchange information or records subject to
+15 nondisclosure and confidentiality provisions.
+16 B. Except as to privileged records, data and information, the laws
+17 of any compacting state pertaining to confidentiality or nondisclosure
+18 shall not relieve any compacting state commissioner of the duty to
+19 disclose any relevant records, data or information to the commission.
+20 Disclosure to the commission does not waive or otherwise affect any
+21 confidentiality requirement. Except as otherwise expressly provided in
+22 this compact, the commission shall not be subject to the compacting
+23 state's laws pertaining to confidentiality and nondisclosure with respect
+24 to records, data and information in its possession. Confidential
+25 information of the commission shall remain confidential after the
+26 information is provided to any commissioner.
+27 C. The commission shall monitor compacting states for compliance
+28 with duly adopted bylaws, rules, including uniform standards, and
+29 operating procedures. The commission shall notify any noncomplying
+30 compacting state in writing of its noncompliance with commission bylaws,
+31 rules or operating procedures. If a noncomplying compacting state fails
+32 to remedy its noncompliance within the time specified in the notice of
+33 noncompliance, the compacting state shall be deemed to be in default as
+34 set forth in article XIV of this compact.
+35 D. The commissioner of any state in which an insurer is authorized
+36 to do business, or is conducting the business of insurance, shall continue
+37 to exercise the commissioner's authority to oversee the market regulation
+38 of the activities of the insurer in accordance with the provisions of the
+39 state's law. The commissioner's enforcement of compliance with the
+40 compact is governed by the following provisions:
+41 1. With respect to the commissioner's market regulation of a
+42 product or advertisement that is approved or certified to the commission,
+43 the content of the product or advertisement shall not constitute a
+44 violation of the provisions, standards or requirements of the compact
+45 except on a final order of the commission, issued at the request of a
+46 commissioner after prior notice to the insurer and an opportunity for
+47 hearing before the commission.
+-23-
+
+Senate Amendments to H.B. 2054
+1 2. Before a commissioner may bring an action for violation of any
+2 provision, standard or requirement of the compact relating to the content
+3 of an advertisement not approved or certified to the commission, the
+4 commission, or an authorized commission officer or employee, must
+5 authorize the action. Authorization under this paragraph does not require
+6 notice to the insurer, opportunity for hearing or disclosure of requests
+7 for authorization or records of the commission's action on such requests.
+8 Article IX
+9 Dispute Resolution
+10 On the request of a member, the commission shall attempt to resolve
+11 any disputes or other issues that are subject to this compact and that may
+12 arise between two or more compacting states, or between compacting states
+13 and noncompacting states, and the commission shall adopt an operating
+14 procedure providing for resolution of such disputes.
+15 Article X
+16 Product Filing and Approval
+17 A. Insurers and third-party filers seeking to have a product
+18 approved by the commission shall file the product with, and pay applicable
+19 filing fees to, the commission. This compact does not restrict or
+20 otherwise prevent an insurer from filing its product with the insurance
+21 department in any state wherein the insurer is licensed to conduct the
+22 business of insurance, and such filing shall be subject to the laws of the
+23 states where filed.
+24 B. The commission shall establish appropriate filing and review
+25 processes and procedures pursuant to commission rules and operating
+26 procedures. The commission shall adopt rules to establish conditions and
+27 procedures under which the commission will provide public access to
+28 product filing information. In establishing such rules, the commission
+29 shall consider the interests of the public in having access to such
+30 information, as well as protection of personal medical and financial
+31 information and trade secrets, that may be contained in a product filing
+32 or supporting information.
+33 C. Any product approved by the commission may be sold or otherwise
+34 issued in those compacting states for which the insurer is legally
+35 authorized to do business.
+36 Article XI
+37 Review of Commission Decisions Regarding Filings
+38 A. Not later than thirty days after the commission has given notice
+39 of a disapproved product or advertisement filed with the commission, the
+40 insurer or third-party filer whose filing was disapproved may appeal the
+41 determination to a review panel appointed by the commission. The
+42 commission shall adopt rules to establish procedures for appointing the
+43 review panels and provide for notice and hearing. An allegation that the
+44 commission, in disapproving a product or advertisement filed with the
+45 commission, acted arbitrarily, capriciously or in a manner that is an
+46 abuse of discretion or otherwise not in accordance with the law, is
+47 subject to judicial review in accordance with article III, subsection D of
+48 this compact.
+-24-
+
+Senate Amendments to H.B. 2054
+1 B. The commission shall have authority to monitor, review and
+2 reconsider products and advertisement subsequent to their filing or
+3 approval on a finding that the product does not meet the relevant uniform
+4 standard. Where appropriate, the commission may withdraw or modify its
+5 approval after proper notice and hearing, subject to the appeal process in
+6 subsection A of this article.
+7 Article XII
+8 Finance
+9 A. The commission shall pay or provide for the payment of the
+10 reasonable expenses of its establishment and organization. To fund the
+11 cost of its initial operations, the commission may accept contributions
+12 and other forms of funding from the national association of insurance
+13 commissioners, compacting states and other sources. Contributions and
+14 other forms of funding from other sources shall be of such a nature that
+15 the independence of the commission concerning the performance of its
+16 duties shall not be compromised.
+17 B. The commission shall collect a filing fee from each insurer and
+18 third-party filer filing a product with the commission to cover the cost
+19 of the operations and activities of the commission and its staff in a
+20 total amount sufficient to cover the commission's annual budget.
+21 C. The commission's budget for a fiscal year shall not be approved
+22 until it has been subject to notice and comment as set forth in article
+23 VII of this compact.
+24 D. The commission shall be exempt from all taxation in and by the
+25 compacting states.
+26 E. The commission shall not pledge the credit of any compacting
+27 state, except by and with the appropriate legal authority of that
+28 compacting state.
+29 F. The commission shall keep complete and accurate accounts of all
+30 its internal receipts, including grants and donations, and disbursements
+31 of all funds under its control. The internal financial accounts of the
+32 commission shall be subject to the accounting procedures established under
+33 its bylaws. The financial accounts and reports including the system of
+34 internal controls and procedures of the commission shall be audited
+35 annually by an independent certified public accountant. On the
+36 determination of the commission, but no less frequently than every three
+37 years, the review of the independent auditor shall include a management
+38 and performance audit of the commission. The commission shall make an
+39 annual report to the governor and legislature of the compacting states,
+40 which shall include a report of the independent audit. The commission's
+41 internal accounts shall not be confidential and such materials may be
+42 shared with the commissioner of any compacting state on request. Any work
+43 papers related to any internal or independent audit and any information
+44 regarding the privacy of individuals and insurers' proprietary
+45 information, including trade secrets, shall remain confidential.
+46 G. A compacting state does not have any claim to or ownership of
+47 any property held by or vested in the commission or to any commission
+48 funds held under this compact.
+-25-
+
+Senate Amendments to H.B. 2054
+1 Article XIII
+2 Compacting States, Effective Date and Amendment
+3 A. Any state is eligible to become a compacting state.
+4 B. The compact shall become effective and binding on legislative
+5 enactment of the compact into law by two compacting states. The
+6 commission shall become effective for purposes of adopting uniform
+7 standards for, reviewing and giving approval or disapproval of products
+8 filed with the commission that satisfy applicable uniform standards only
+9 after twenty-six states are compacting states or, alternatively, by states
+10 representing greater than forty percent of the premium volume for life
+11 insurance, annuity, disability income and long-term care insurance
+12 products, based on records of the national association of insurance
+13 commissioners for the prior year. Thereafter, it shall become effective
+14 and binding as to any other compacting state on enactment of the compact
+15 into law by that state.
+16 C. Amendments to the compact may be proposed by the commission for
+17 enactment by the compacting states. An amendment does not become
+18 effective and binding on the commission and the compacting states unless
+19 and until all compacting states enact the amendment into law.
+20 Article XIV
+21 Withdrawal, Default and Termination
+22 A. Once effective, the compact shall continue in force and remain
+23 binding on each and every compacting state. A compacting state may
+24 withdraw from the compact by enacting a statute specifically repealing the
+25 statute that enacted the compact into law.
+26 B. The effective date of withdrawal is the effective date of the
+27 repealing statute. The withdrawal shall not apply to any product filings
+28 approved or self-certified, or any advertisement of such products, on the
+29 date the repealing statute becomes effective, except by mutual agreement
+30 of the commission and the withdrawing state unless the approval is
+31 rescinded by the withdrawing state as provided in subsection E of this
+32 article.
+33 C. The commissioner of the withdrawing state shall immediately
+34 notify the management committee in writing on the introduction of
+35 legislation repealing the compact in the withdrawing state.
+36 D. The commission shall notify the other compacting states of the
+37 introduction of such legislation within ten days after its receipt of
+38 notice thereof.
+39 E. The withdrawing state is responsible for all obligations, duties
+40 and liabilities incurred through the effective date of withdrawal,
+41 including any obligations, the performance of which extend beyond the
+42 effective date of withdrawal, except to the extent those obligations may
+43 have been released or relinquished by mutual agreement of the commission
+44 and the withdrawing state. The commission's approval of products and
+45 advertisement before the effective date of withdrawal shall continue to be
+46 effective and be given full force and effect in the withdrawing state,
+47 unless formally rescinded by the withdrawing state in the same manner as
+48 provided by the laws of the withdrawing state for the prospective
+-26-
+
+Senate Amendments to H.B. 2054
+1 disapproval of products or advertisement previously approved under state
+2 law.
+3 F. Reinstatement following withdrawal of any compacting state shall
+4 occur on the effective date of the withdrawing state reenacting the
+5 compact.
+6 G. If the commission determines that any compacting state has at
+7 any time defaulted in the performance of any of its obligations or
+8 responsibilities under the compact, the bylaws or adopted rules or
+9 operating procedures, after notice and hearing as set forth in the bylaws,
+10 all rights, privileges and benefits conferred by the compact on the
+11 defaulting state shall be suspended from the effective date of default as
+12 fixed by the commission. The grounds for default include failure of a
+13 compacting state to perform its obligations or responsibilities and any
+14 other grounds designated in commission rules. The commission shall
+15 immediately notify the defaulting state in writing of the defaulting
+16 state's suspension pending a cure of the default. The commission shall
+17 stipulate the conditions and the time period within which the defaulting
+18 state must cure its default. If the defaulting state fails to cure the
+19 default within the time period specified by the commission, the defaulting
+20 state shall be terminated from the compact and all rights, privileges and
+21 benefits conferred by the compact shall be terminated from the effective
+22 date of termination.
+23 H. Product approvals by the commission or product
+24 self-certifications, or any advertisement in connection with such product,
+25 that are in force on the effective date of termination shall remain in
+26 force in the defaulting state in the same manner as if the defaulting
+27 state had withdrawn voluntarily under this article.
+28 I. Reinstatement following termination of any compacting state
+29 requires a reenactment of the compact.
+30 J. The compact dissolves effective on the date of the withdrawal or
+31 default of the compacting state that reduces membership in the compact to
+32 one compacting state. On the dissolution of the compact, the compact
+33 becomes null and void and shall be of no further force or effect, and the
+34 business and affairs of the commission shall be wound up and any surplus
+35 funds shall be distributed in accordance with the bylaws.
+36 Article XV
+37 Binding Effect of Compact and Other Laws
+38 A. The compact does not prevent the enforcement of any other law of
+39 a compacting state, except as provided in subsection B of this article.
+40 B. For any product approved or certified to the commission, the
+41 rules, uniform standards and any other requirements of the commission
+42 shall constitute the exclusive provisions applicable to the content,
+43 approval and certification of such products. For advertisement that is
+44 subject to the commission's authority, any rule, uniform standard or other
+45 requirement of the commission that governs the content of the
+46 advertisement shall constitute the exclusive provision that a commissioner
+47 may apply to the content of the advertisement. No action taken by the
+48 commission shall abrogate or restrict any of the following:
+-27-
+
+Senate Amendments to H.B. 2054
+1 1. The access of any person to state courts.
+2 2. Remedies available under state law related to breach of
+3 contract, tort or other laws not specifically directed to the content of
+4 the product.
+5 3. State law relating to the construction of insurance contracts.
+6 4. The authority of the attorney general of the state, including
+7 maintaining any actions or proceedings, as authorized by law.
+8 C. All insurance products filed with individual states shall be
+9 subject to the laws of those states.
+10 D. All lawful actions of the commission, including all rules and
+11 operating procedures adopted by the commission, are binding on the
+12 compacting states.
+13 E. All agreements between the commission and the compacting states
+14 are binding in accordance with their terms.
+15 F. On the request of a party to a conflict over the meaning or
+16 interpretation of commission actions, and on a majority vote of the
+17 compacting states, the commission may issue advisory opinions regarding
+18 the meaning or interpretation in dispute.
+19 G. If any provision of the compact exceeds the constitutional
+20 limits imposed on the legislature of any compacting state, the
+21 obligations, duties, powers or jurisdiction sought to be conferred by that
+22 provision on the commission shall be ineffective as to that compacting
+23 state, and those obligations, duties, powers or jurisdiction shall remain
+24 in the compacting state and shall be exercised by the agency thereof to
+25 which those obligations, duties, powers or jurisdiction are delegated by
+26 law in effect at the time the compact becomes effective.
+27 Article XVI
+28 Severability and Construction
+29 A. If any provision of this compact or its application to any
+30 person or circumstance is held invalid, the remainder of the compact or
+31 the application of the provision to other persons or circumstances is not
+32 affected.
+33 B. This compact shall be liberally construed to effectuate its
+34 purposes.
+35 Sec. 16. Section 44-282, Arizona Revised Statutes, is amended to
+36 read:
+37 44-282. Licensing of sales finance companies required;
+38 penalty
+39 A. A person shall not engage in the business of a sales finance
+40 company in this state without a sales finance company license as provided
+41 in this article. A motor vehicle dealer shall not sell or transfer any
+42 contract to a person in this state not licensed under the terms of this
+43 chapter.
+44 B. The application for a license shall be in writing, under oath
+45 and in the form prescribed by the administrator. The application shall
+46 contain the name of the applicant, the date of incorporation if
+47 incorporated, the address where the business is or is to be conducted and
+48 similar information as to any branch office of the applicant, the name and
+-28-
+
+Senate Amendments to H.B. 2054
+1 resident address of the owners or partners or, if a corporation or
+2 association, of the directors, trustees and principal officers, and such
+3 other pertinent information the administrator may require.
+4 C. The license fee for a sales finance company is the fee
+5 prescribed in section 6-126.
+6 D. To coincide with the licensing of motor vehicle dealers pursuant
+7 to title 28, chapter 10, the administrator may issue a sales finance
+8 company license pursuant to this article with staggered continuation
+9 RENEWAL dates to distribute the continuation RENEWAL workload as uniformly
+10 as practicable throughout the twelve months of the calendar year. In
+11 order to initiate a staggered license continuation RENEWAL system, the
+12 administrator may issue a license for more or less than a twelve-month
+13 period, but not more than eighteen months, and may prorate the license
+14 fee.
+15 E. A licensee shall submit its renewal application and applicable
+16 renewal fees to the department of insurance and financial institutions on
+17 or before the license continuation date DECEMBER 31 OF EACH YEAR. For the
+18 purposes of renewal, the license continuation date is as follows:
+19 1. If the licensee is also a licensed motor vehicle dealer pursuant
+20 to title 28, chapter 10, the date prescribed by the initial licensing
+21 department, either the department of transportation or the department of
+22 insurance and financial institutions.
+23 2. If the licensee is not also a licensed motor vehicle dealer
+24 pursuant to title 28, chapter 10, the date prescribed by the department of
+25 insurance and financial institutions.
+26 F. A penalty of $25 per day shall be assessed against any licensee
+27 for each day after the license continuation RENEWAL date that the
+28 licensee's renewal application and fee are not received by the department
+29 of insurance and financial institutions. Licenses not renewed within
+30 thirty days after their license continuation RENEWAL date expire.
+31 G. A license shall be obtained for each separate place of business
+32 at or from which a licensee transacts business. Each license shall
+33 specify the location of the office or branch and must be conspicuously
+34 displayed there. If such location is changed, the administrator shall
+35 endorse the change of location on the license on the payment of the fee
+36 prescribed in section 6-126, subsection A.
+37 H. On the filing of the application and the payment of the required
+38 fee, the administrator shall issue a license to the applicant to engage in
+39 the business of a sales finance company under and in accordance with this
+40 article. All licenses issued under this article shall remain in full
+41 force and effect until surrendered, revoked, suspended or canceled by
+42 failure to renew under this article. A licensee shall not transact any
+43 business provided for by this article without using the license name or
+44 other assumed name or trade name that is submitted to the department
+45 pursuant to section 6-117.
+-29-
+
+Senate Amendments to H.B. 2054
+1 I. A license is not transferable or assignable and control of a
+2 licensee may not be acquired through a stock purchase or any other device
+3 without the prior written consent of the administrator. Written consent
+4 shall not be given if the administrator finds that any of the grounds for
+5 denial, revocation or suspension of a license as set forth in section
+6 44-283 are applicable to the acquiring person. For the purposes of this
+7 subsection, "control" means the power to vote more than twenty percent of
+8 the outstanding voting shares of a licensed corporation, partnership,
+9 association or trust.
+10 J. A person doing business under the laws of this state or the
+11 United States as a bank, savings bank, savings and loan association or
+12 credit union is exempt from the licensing requirements of this section but
+13 shall comply with all other requirements of this chapter, except that
+14 affiliates of banks, savings banks, savings and loan associations or
+15 credit unions shall comply with this section. For the purposes of this
+16 subsection, "affiliate" means an entity that directly or indirectly,
+17 through one or more intermediaries, controls, is controlled by or is under
+18 common control with the entity specified.
+19 {{<<Sec. 17. Property and casualty insurers; homeowners
+20 insurance; motor vehicle insurance; riders or
+21 endorsements; applicability; delayed repeal;
+22 definition
+23 [A. Notwithstanding section 20-1095.01, Arizona Revised Statutes, a
+24 property and casualty insurer that issues homeowners insurance or motor
+25 vehicle insurance policies in this state may file with the director of the
+26 department of insurance and financial institutions for approval pursuant
+27 to sections 20-398 and 20-1111, Arizona Revised Statutes, a service
+28 contract to be marketed, offered or issued as a rider or endorsement to
+29 the insurer's homeowners insurance or motor vehicle insurance policies. A
+30 service contract rider or endorsement that is marketed, offered or issued
+31 pursuant to this subsection shall:
+32 1. Be marketed, offered or issued only as a rider or endorsement
+33 for a separately stated consideration from the policy.
+34 2. Otherwise comply with any provision of title 20, Arizona Revised
+35 Statutes, that is applicable to riders or endorsements to any homeowners
+36 insurance or motor vehicle insurance policy.
+37 B. A service contract rider or endorsement that is marketed,
+38 offered or issued pursuant to subsection A of this section is not subject
+39 to title 20, chapter 4, article 11, Arizona Revised Statutes.
+40 C. Except as provided in subsection A of this section, this section
+41 does not alter or expand any right, privilege or authority granted to a
+42 property and casualty insurer under title 20, Arizona Revised Statutes.
+43 D. This section is repealed from and after December 31, 2026.
+44 E. For the purposes of this section, "service contract" has the
+45 same meaning prescribed in section 20-1095, Arizona Revised Statutes.]>>}}
+-30-
+
+Senate Amendments to H.B. 2054
+1 Sec. 17. License renewal date December 31, 2025; retroactivity
+2 A. A holder of a current, active license that was issued by the
+3 department of insurance and financial institutions pursuant to sections
+4 6-604, 6-707, 6-815 and 6-1305, Arizona Revised Statutes, as amended by
+5 this act, and that is subject to renewal by either June 30, 2025 or
+6 September 30, 2025 does not have to renew that license until December 31,
+7 2025.
+8 B. A holder of a current, active sales finance company license
+9 pursuant to section 44-282, Arizona Revised Statutes, as amended by this
+10 act, does not have to renew the sales finance company license until
+11 December 31, 2025.
+12 C. Sections 6-604, 6-707, 6-815, 6-1305 and 44-282, Arizona Revised
+13 Statutes, as amended by this act, apply retroactively to from and after
+14 December 31, 2024.
+15 Enroll and engross to conform
+16 Amend title to conform
+J.D. MESNARD
+2054FloorMESNARD2.docx
+05/21/2025
+4:32 PM
+C: SK
+-31-

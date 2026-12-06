@@ -1,0 +1,226 @@
+Title: 
+Official Title: 
+Source: versions - HOUSE - Floor Amend to APPROP - Livingston - passed
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HOUSE FLOOR AMENDMENT EXPLANATION
+Bill Number: SB 1082
+Floor Amendment
+Livingston
+• Changes foreign principle to foreign adversary nations
+• Prohibits a foreign adversary nation, or foreign adversary agent from
+purchasing, owning, acquiring by grant or devise or otherwise obtain a
+substantial interest in real property in the state.
+• Allows the Attorney General (AG) to commence an action in a Superior Court
+where the real property is located, report the matter to the Federal Bureau of
+Investigation (FBI) or local law enforcement and submit a report to The
+Committee on Foreign Investment in the United States (CFIUS)
+• Removes exceptions for foreign principle to own, purchase, or have interest in
+land in the state of Arizona.
+• Decreases the amount of time a foreign adversary nation or agent has to sell,
+transfer or divest the real property from 1 year to 120 days.
+• Provides penalty for false, unfounded or fraudulent reports.
+• Removes the definition of critical infrastructure.
+• Defines:
+foreign adversary nation; and
+o
+foreign adversary agent.
+o
+• Removes the definition of military installation.
+• Exempts acquisitions before the general effective date.
+• Contains legislative findings section.
+Amendment explanation prepared by TM
+Phone Number 63476
+ls
+6/19/2025
+
+Fifty-seventh Legislature Livingston
+First Regular Session S.B. 1082
+LIVINGSTON FLOOR AMENDMENT
+HOUSE OF REPRESENTATIVES AMENDMENTS TO S.B. 1082
+(Reference to APPROPRIATIONS S/E Committee amendment)
+Amendment instruction key:
+[GREEN UNDERLINING IN BRACKETS] indicates text added to statute or
+previously enacted session law.
+[Green underlining in brackets] indicates text added to new session law
+or text restoring existing law.
+[GREEN STRIKEOUT IN BRACKETS] indicates new text removed from statute
+or previously enacted session law.
+[Green strikeout in brackets] indicates text removed from existing statute,
+previously enacted session law or new session law.
+<<Green carets>> indicate a section added to the bill.
+<<Green strikeout in carets>> indicates a section removed from the bill.
+1 The bill as proposed to be amended is reprinted as follows:
+2 Strike everything after the enacting clause and insert:
+3 "Section 1. Title 33, chapter 4, article 3, Arizona Revised
+4 Statutes, is amended by adding section 33-443, to read:
+5 33-443. Prohibition against land ownership; foreign adversary
+6 nation or agent; enforcement; violation;
+7 classification; definitions
+8 A. NOTWITHSTANDING ANY OTHER LAW AND EXCEPT AS PROVIDED IN
+9 SUBSECTION F [AND G] OF THIS SECTION, A FOREIGN [PRINCIPAL FROM A
+10 DESIGNATED COUNTRY] [ADVERSARY NATION OR A FOREIGN ADVERSARY AGENT] MAY
+11 NOT, DIRECTLY OR INDIRECTLY, PURCHASE, OWN, ACQUIRE BY GRANT OR DEVISE OR
+12 [HAVE] [OTHERWISE OBTAIN] A SUBSTANTIAL INTEREST IN REAL PROPERTY IN THIS
+13 STATE.
+14 B. THE ATTORNEY GENERAL SHALL ENFORCE THIS SECTION. [THE
+15 ENFORCEMENT OF THIS SECTION MAY NOT BE BASED ON A PERSON'S RACE OR
+16 NATIONAL ORIGIN.] IF THE ATTORNEY GENERAL REASONABLY SUSPECTS A VIOLATION
+17 OF THIS SECTION OCCURRED, THE ATTORNEY GENERAL [SHALL] [:
+18 1. MAY] COMMENCE AN ACTION IN SUPERIOR COURT IN THE COUNTY IN WHICH
+19 THE REAL PROPERTY IS LOCATED[.] [AND]
+20 [2.] SHALL REPORT THE MATTER TO THE FEDERAL BUREAU OF INVESTIGATION
+21 FOR SUSPECTED ESPIONAGE ACTIVITY OR TO OTHER LOCAL, STATE OR FEDERAL LAW
+22 ENFORCEMENT AGENCIES WITH THE STATUTORY AUTHORITY TO INVESTIGATE THOSE
+23 CASES.
+24 [3. SHALL REPORT THE MATTER TO THE COMMITTEE ON FOREIGN INVESTMENTS
+25 IN THE UNITED STATES (50 UNITED STATES CODE SECTION 4565).]
+26 C. IF [PURSUANT TO AN ACTION FILED UNDER SUBSECTION B, PARAGRAPH 1
+27 OF THIS SECTION] THE SUPERIOR COURT FINDS THAT TITLE OR A SUBSTANTIAL
+
+House Amendments to S.B. 1082
+1 INTEREST IN REAL PROPERTY WAS OBTAINED IN VIOLATION OF SUBSECTION A OF
+2 THIS SECTION, THE COURT SHALL ENTER AN ORDER:
+3 1. STATING THE COURT'S FINDINGS.
+4 2. DIVESTING THE PERSON'S INTEREST.
+5 3. DIRECTING THE BOARD OF SUPERVISORS TO SELL THE REAL PROPERTY IN
+6 A MANNER THAT IS CONSISTENT WITH TITLE 42, CHAPTER 18, ARTICLE 7, EXCEPT
+7 THAT THE BOARD OF SUPERVISORS SHALL DISTRIBUTE THE REMAINING PROCEEDS
+8 AFTER PAYING TAXES, INTEREST, PENALTIES, FEES AND COSTS IN THE FOLLOWING
+9 ORDER OF PRIORITY:
+10 (a) TO ANY VALID LIENHOLDER FOR THE VALUE OF THE LIENHOLDER'S
+11 OUTSTANDING LIEN THAT IS ATTACHED TO THE REAL PROPERTY.
+12 (b) TO THE APPROPRIATE COUNTY TREASURER AND THE ATTORNEY GENERAL TO
+13 REIMBURSE THE APPROPRIATE BOARD OF SUPERVISORS AND THE ATTORNEY GENERAL
+14 FOR EXPENSES INCURRED IN THE PROSECUTION OF A VIOLATION OF THIS SECTION.
+15 (c) TO THE PROPERTY OWNER IN AN AMOUNT EQUAL TO THE REMAINING
+16 PROCEEDS OF THE SALE, IF ANY.
+17 D. A TITLE INSURER, TITLE AGENT, ESCROW AGENT OR REAL ESTATE
+18 LICENSEE MAY NOT BE HELD LIABLE FOR ANY VIOLATION OF THIS SECTION.
+19 E. A VIOLATION OF THIS SECTION MAY NOT BE THE BASIS FOR A TITLE
+20 INSURANCE CLAIM FOR ANY TITLE INSURANCE POLICY ISSUED FOR PROPERTY IN THIS
+21 STATE.
+22 [F. A FOREIGN PRINCIPAL MAY PURCHASE, OWN, ACQUIRE BY GRANT OR
+23 DEVISE OR HAVE AN INTEREST IN LAND IN THIS STATE IF ALL OF THE FOLLOWING
+24 CONDITIONS APPLY:
+25 1. THE PARCEL IS RESIDENTIAL REAL PROPERTY.
+26 2. THE PARCEL IS TWO ACRES OR LESS.
+27 3. THE FOREIGN PRINCIPAL IS A NATURAL PERSON.
+28 4. THE PARCEL THE FOREIGN PRINCIPAL OWNS OR IS PURCHASING OR
+29 ACQUIRING AN INTEREST IN IS THE FOREIGN PRINCIPAL'S SOLE REAL PROPERTY
+30 INTEREST IN THIS STATE.
+31 5. THE PARCEL IS LOCATED FIFTY MILES OR MORE FROM ANY MILITARY
+32 INSTALLATION, CRITICAL INFRASTRUCTURE OR KNOWN VECTOR ROUTE IN THIS STATE.
+33 6. THE PARCEL IS LOCATED TWENTY-FIVE MILES OR MORE FROM AN AIR
+34 FORCE RANGE WITH A TOTAL LAND AREA OF BETWEEN ONE-HALF AND TWO AND
+35 ONE-HALF MILLION ACRES.
+36 7. THE FOREIGN PRINCIPAL POSSESSES A CURRENT VERIFIED UNITED STATES
+37 VISA THAT IS NOT LIMITED TO TOURIST-BASED TRAVEL OR POSSESSES OFFICIAL
+38 DOCUMENTATION THAT THE UNITED STATES GOVERNMENT HAS GRANTED THE FOREIGN
+39 PRINCIPAL ASYLUM IN THE UNITED STATES. FOR THE PURPOSES OF THIS
+40 PARAGRAPH, ANY DOCUMENTATION SHALL BE IN THE NAME OF THE NATURAL PERSON.]
+41 [G.] [F.] A FOREIGN [PRINCIPAL] [ADVERSARY NATION OR FOREIGN
+42 ADVERSARY AGENT] MAY ACQUIRE REAL PROPERTY OR ANY INTEREST IN REAL
+43 PROPERTY IN THIS STATE BY DEVISE OR DESCENT, THE ENFORCEMENT OF SECURITY
+44 INTERESTS OR THE COLLECTION OF DEBT, IF THE FOREIGN [PRINCIPAL] [ADVERSARY
+45 NATION OR FOREIGN ADVERSARY AGENT] SELLS, TRANSFERS OR OTHERWISE DIVESTS
+46 FROM THE REAL PROPERTY WITHIN ONE [YEAR] [HUNDRED TWENTY DAYS] AFTER
+47 ACQUIRING THE REAL PROPERTY.
+-2-
+
+House Amendments to S.B. 1082
+1 [G. IT IS UNLAWFUL FOR A PERSON TO KNOWINGLY MAKE TO A LAW
+2 ENFORCEMENT AGENCY OF THIS STATE OR A POLITICAL SUBDIVISION OF THIS STATE
+3 A FALSE, FRAUDULENT OR UNFOUNDED REPORT OR STATEMENT REGARDING AN ALLEGED
+4 VIOLATION OF THIS SECTION. A VIOLATION OF THIS SUBSECTION IS A CLASS 1
+5 MISDEMEANOR.]
+6 H. FOR THE PURPOSES OF THIS SECTION:
+7 [1. "CRITICAL INFRASTRUCTURE" HAS THE SAME MEANING PRESCRIBED IN
+8 SECTION 41-1801.]
+9 [3.] [1.] "FOREIGN [PRINCIPAL] [ADVERSARY AGENT]" MEANS ANY OF THE
+10 FOLLOWING:
+11 [(a) THE GOVERNMENT OR ANY OFFICIAL OF THE GOVERNMENT OF A
+12 DESIGNATED COUNTRY.
+13 (b) A POLITICAL PARTY OR MEMBER OF A POLITICAL PARTY FROM A
+14 DESIGNATED COUNTRY.
+15 (c) ANY PERSON WHO IS DOMICILED IN A DESIGNATED COUNTRY AND WHO IS
+16 NOT A CITIZEN OR LAWFUL PERMANENT RESIDENT OF THE UNITED STATES.]
+17 [(a) AN AGENT OF A FOREIGN ADVERSARY NATION INVOLVED IN ESPIONAGE.
+18 (b) A STATE-OWNED ENTERPRISE OF A FOREIGN ADVERSARY NATION.
+19 (c) AN ENTITY THAT IS DIRECTED OR CONTROLLED BY A FOREIGN ADVERSARY
+20 NATION OR THE PROXIES OF THAT FOREIGN ADVERSARY NATION.
+21 (d) A LEADER OF A CONTROLLING POLITICAL PARTY OR GOVERNMENT OR ANY
+22 ADMINISTRATIVE SUBDIVISION OF A FOREIGN ADVERSARY NATION.]
+23 [(d)] [(e)] ANY BUSINESS OR OTHER ENTITY THAT IS [HEADQUARTERED
+24 OR] DOMICILED IN A [DESIGNATED COUNTRY] [FOREIGN ADVERSARY NATION AND
+25 DIRECTLY OR INDIRECTLY HELD OR CONTROLLED BY A FOREIGN ADVERSARY NATION].
+26 [(e) ANY BUSINESS OR OTHER ENTITY IN WHICH MORE THAN THE MAJORITY
+27 OF THE BUSINESS'S OR ENTITY'S OWNERSHIP BELONGS TO AN ENTITY DOMICILED IN
+28 A DESIGNATED COUNTRY.
+29 (f) ANY BUSINESS OR OTHER ENTITY IN WHICH THE MAJORITY OF THE BOARD
+30 OF DIRECTORS IS CONTROLLED BY AN ENTITY DOMICILED IN A DESIGNATED
+31 COUNTRY.]
+32 2. ["DESIGNATED COUNTRY"] ["FOREIGN ADVERSARY NATION"] MEANS A
+33 COUNTRY THAT IS [EITHER OF THE FOLLOWING:
+34 (a)] IDENTIFIED BY THE UNITED STATES DIRECTOR OF NATIONAL
+35 INTELLIGENCE AS A COUNTRY THAT POSES A RISK TO THE NATIONAL SECURITY OF
+36 THE UNITED STATES IN EACH OF THE THREE MOST RECENT ANNUAL THREAT
+37 ASSESSMENTS OF THE UNITED STATES INTELLIGENCE COMMUNITY ISSUED PURSUANT TO
+38 SECTION 108B OF THE NATIONAL SECURITY ACT OF 1947 (50 UNITED STATES CODE
+39 SECTION 3043b).
+40 [4. "MILITARY INSTALLATION" HAS THE SAME MEANING PRESCRIBED IN
+41 SECTION 26-261.]
+42 [(b) DETERMINED BY THE UNITED STATES DEPARTMENT OF COMMERCE
+43 PURSUANT TO 15 CODE OF FEDERAL REGULATIONS SECTION 791.4.]
+44 [5.] [3.] "SUBSTANTIAL INTEREST" MEANS AN INTEREST OF THIRTY
+45 PERCENT OR MORE.
+-3-
+
+House Amendments to S.B. 1082
+1 Sec. 2. Applicability
+2 [A. A foreign principal that directly or indirectly owns or
+3 acquires any interest in real property in this state on or before the
+4 effective date of this act may continue to own or hold such real property.
+5 B. A foreign principal that directly or indirectly owns or acquires
+6 any interest in real property in this state on or before the effective
+7 date of this act may not purchase or acquire any additional real property
+8 in this state except as provided in section 33-443, subsections F and G,
+9 Arizona Revised Statutes, as added by this act.]
+10 [This act does not apply to acquisitions that occurred before the
+11 effective date of this act.]
+12 Sec. 3. Legislative findings
+13 The legislature finds:
+14 1. This act is necessary to protect this state from global security
+15 threats and halt or reverse the influence operation of [the Chinese
+16 Communist Party or other adverse nations or entities] [any foreign
+17 adversary nation] that [pose] [poses] a risk to the national security of
+18 the United States [and to this state].
+19 2. This act is necessary to protect the critical infrastructure of
+20 this state.
+21 3. This act's protection of this state's military, commercial and
+22 agricultural assets from foreign espionage and sabotage will place this
+23 state in a significantly stronger position to withstand national security
+24 threats.
+25 4. This act is necessary to protect [this state's F-35 equipment
+26 and technology and the F-35 squadron's critical mission to protect our
+27 national security] [all of this state's significant Department of Defense
+28 installations and assets that are essential to the defense of the United
+29 States and this state].
+30 [5. This act demonstrates this state's commitment to supporting the
+31 collective defense of the United States and protecting our way of life
+32 from all foreign adversary nations who wish to do Arizonans harm.
+33 6. This act does not otherwise prohibit citizens from foreign
+34 adversary nations who do not qualify as foreign adversary agents as
+35 defined in section 33-443, Arizona Revised Statutes, as added by this act,
+36 from owning land in this state.]"
+37 Enroll and engross to conform
+38 Amend title to conform
+DAVID LIVINGSTON
+1082FloorLIVINGSTON.docx
+06/19/2025
+11:47 AM
+C: SP
+-4-

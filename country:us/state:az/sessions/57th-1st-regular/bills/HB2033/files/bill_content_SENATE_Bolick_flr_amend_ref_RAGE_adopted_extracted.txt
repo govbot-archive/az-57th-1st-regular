@@ -1,0 +1,524 @@
+Title: 
+Official Title: 
+Source: versions - SENATE - Bolick flr amend (ref RAGE) adopted
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+Bill Number: H.B. 2033
+Bolick Floor Amendment
+Reference to: Regulatory Affairs and Government
+Efficiency Committee Amendment
+Amendment drafted by: Jason Theodorou
+FLOOR AMENDMENT EXPLANATION
+1. Modifies the date for when a municipality or county must adopt an instant
+permitting process for home power installations to January 1, 2027.
+2. Modifies the date for when a municipality or county must adopt remote building
+inspections for home power installations to July 1, 2027.
+3. States that the adopted instant permitting process does not require a municipality
+or county to provide instant permitting for any of the following:
+a) unpermitted structures;
+b) structures that are built before the municipality or county adopts building codes
+where the structure is located;
+c) a mobile home;
+d) structures that do not require a permit; or
+e) structures that are developed through a contractor self-issued permitting
+process.
+4. Allows a municipality or county to adopt a resolution that creates a procedure to
+suspend a contractor or engineer from using the established instant permitting
+process if the contractor or engineer is found by any municipality or county to have
+provided materially false information more than one time as part of a home power
+application.
+5. Requires the resolution for suspending a contractor or engineer from using the
+instant permitting process to include a process for a suspended contractor or
+engineer to appeal the suspension.
+6. Allows a municipality or county to adopt a resolution that establishes a procedure
+for conducting in-person audits of remote field reports.
+7. Allows a municipality or county to adopt a resolution that establishes a procedure
+for suspending a contractor or engineer from requesting a remote field report if
+any municipality or county finds that the contractor or engineer has provided
+materially false or misleading information as part of the remote field report
+process.
+Amendment explanation prepared by Jason Theodorou
+04/22/2025
+
+8. Requires the resolution adopted for suspending a contractor or engineer from
+using the remote field report to include a process for a suspended contractor or
+engineer to appeal the suspension.
+9. Prohibits a municipality or county from charging a contractor or engineer for an in-
+person audit that is performed by the municipality or county.
+10. Requires the municipality or county to track the percentage of remote field reports
+that the municipality or county audits.
+11. States that a municipal or county employee or entity is not liable for an inspection
+or issuance of a permit or any other approval, or failure to revoke or suspend a
+permit or any other approval, unless the employee's or entity's inspection,
+issuance, approval or failure to revoke or suspend was grossly negligent.
+12. Specifies that the immunity also applies to a municipal or county employee or
+entity if an injury or damage was caused by a contractor of the municipality or
+county.
+13. Requires a county to provide a copy of any home power installation permit
+approved and issued through the instant permitting process to the fire agency that
+has jurisdiction over the area of the building that is the subject of the home power
+application.
+14. Removes the authorization for a municipality or county to adopt a resolution that
+allows for a delay in adopting an online instant permitting process for residential
+energy storage systems.
+15. Makes technical and conforming changes.
+- 2 -
+
+Fifty-seventh Legislature Bolick
+First Regular Session H.B. 2033
+BOLICK FLOOR AMENDMENT
+SENATE AMENDMENTS TO H.B. 2033
+(Reference to REGULATORY AFFAIRS AND GOVERNMENT EFFICIENCY S/E Committee amendment)
+Amendment instruction key:
+[GREEN UNDERLINING IN BRACKETS] indicates text added to statute or
+previously enacted session law.
+[Green underlining in brackets] indicates text added to new session law
+or text restoring existing law.
+[GREEN STRIKEOUT IN BRACKETS] indicates new text removed from statute
+or previously enacted session law.
+[Green strikeout in brackets] indicates text removed from existing statute,
+previously enacted session law or new session law.
+<<Green carets>> indicate a section added to the bill.
+<<Green strikeout in carets>> indicates a section removed from the bill.
+1 The bill as proposed to be amended is reprinted as follows:
+2 Strike everything after the enacting clause and insert:
+3 "Section 1. Section 9-468, Arizona Revised Statutes, is amended to
+4 read:
+5 9-468. Solar construction permits; standards; online instant
+6 permitting process; suspension; remote field
+7 reports; municipal report; applicability; immunity;
+8 definitions
+9 A. Municipalities shall adopt the following standards for issuing
+10 permits for the use of certain solar energy devices:
+11 1. For construction with solar photovoltaic systems that are
+12 intended to connect to a utility system, the following apply:
+13 (a) The location of the photovoltaic system installation shall be
+14 indicated on the construction plans, including the roof plan and
+15 elevation.
+16 (b) Photovoltaic panel mounting details shall be included in the
+17 installation plans.
+18 (c) The electrical diagrams shall include one-line or three-line
+19 diagrams. A one-line or three-line electrical diagram is not required if
+20 a qualified online automated permitting platform is used to verify code
+21 compliance.
+22 (d) For direct current to alternating current conversions, the cut
+23 sheet and listings for inverters shall be included in the plans.
+24 (e) A municipality shall not require a stamp from a professional
+25 engineer for a solar photovoltaic system unless an engineering stamp is
+26 deemed necessary. If an engineering stamp is deemed necessary, the
+27 municipality shall provide the permittee a written explanation of why the
+28 engineering stamp is necessary.
+29 (f) A municipality may use a qualified online automated permitting
+30 platform to verify code compliance in order to satisfy the requirements of
+31 subdivisions (a), (b), and (c) of this paragraph.
+32 2. For solar water heating systems, the following apply:
+
+Senate Amendments to H.B. 2033
+1 (a) The location of the solar panel system shall be indicated on
+2 the construction plans, including the roof plan and elevation, and shall
+3 include mounting details for panel installation.
+4 (b) Construction plan notes shall include a requirement that solar
+5 water heating equipment be installed in compliance with applicable
+6 plumbing codes and as prescribed by a solar rating and certification
+7 corporation and any guidelines adopted by this state.
+8 (c) A municipality shall not require a stamp from a professional
+9 engineer for a single-family solar water heating system unless an
+10 engineering stamp is deemed necessary. If an engineering stamp is deemed
+11 necessary, the municipality shall provide the permittee a written
+12 explanation of why the engineering stamp is necessary.
+13 B. ON OR BEFORE JANUARY 1, [2026] [2027], A MUNICIPALITY SHALL
+14 ADOPT AN INSTANT PERMITTING PROCESS FOR HOME POWER INSTALLATIONS. THE
+15 ONLINE INSTANT PERMITTING PROCESS MUST BE CAPABLE OF PROCESSING HOME POWER
+16 APPLICATIONS FOR AT LEAST THE MAJORITY OF THE TYPES OF HOME POWER
+17 INSTALLATIONS INSTALLED IN THIS STATE, INCLUDING APPLICATIONS FOR ENERGY
+18 STORAGE INSTALLATIONS AND ASSOCIATED INFRASTRUCTURE AND EQUIPMENT,
+19 INCLUDING MAIN PANEL UPGRADES AND MAIN BREAKER DERATES. A MUNICIPALITY
+20 SHALL ALLOW ALL HOME POWER INSTALLATIONS FOR SINGLE-FAMILY OR TWO-FAMILY
+21 DWELLINGS ON ALLOWED STRUCTURES THAT CAN BE PROCESSED BY THE
+22 MUNICIPALITY'S ONLINE INSTANT PERMITTING PROCESS TO BE PROCESSED BY THE
+23 MUNICIPALITY'S INSTANT PERMITTING PROCESS. [THE INSTANT PERMITTING
+24 PROCESS ADOPTED PURSUANT TO THIS SUBSECTION DOES NOT REQUIRE A
+25 MUNICIPALITY TO PROVIDE INSTANT PERMITTING FOR ANY OF THE FOLLOWING:
+26 1. UNPERMITTED STRUCTURES.
+27 2. STRUCTURES THAT ARE BUILT BEFORE THE MUNICIPALITY ADOPTS
+28 BUILDING CODES WHERE THE STRUCTURE IS LOCATED.
+29 3. A MOBILE HOME AS DEFINED IN SECTION 33-1409.
+30 4. STRUCTURES THAT DO NOT REQUIRE A PERMIT.
+31 5. STRUCTURES THAT ARE DEVELOPED THROUGH A CONTRACTOR SELF-ISSUED
+32 PERMITTING PROCESS.
+33 C. THE GOVERNING BODY OF A MUNICIPALITY MAY ADOPT A RESOLUTION THAT
+34 CREATES A PROCEDURE TO SUSPEND A CONTRACTOR OR AN ENGINEER FROM USING THE
+35 INSTANT PERMITTING PROCESS THAT IS ESTABLISHED PURSUANT TO SUBSECTION B OF
+36 THIS SECTION IF THE MUNICIPALITY FINDS THAT THE CONTRACTOR OR ENGINEER HAS
+37 PROVIDED MATERIALLY FALSE INFORMATION MORE THAN ONE TIME AS PART OF A HOME
+38 POWER APPLICATION OR HAS BEEN FOUND BY ANY MUNICIPALITY OR COUNTY TO HAVE
+39 PROVIDED MATERIALLY FALSE INFORMATION MORE THAN ONE TIME AS PART OF A HOME
+40 POWER APPLICATION. A RESOLUTION ADOPTED PURSUANT TO THIS SUBSECTION MUST
+41 INCLUDE A PROCESS FOR A SUSPENDED CONTRACTOR OR ENGINEER TO APPEAL THE
+42 SUSPENSION.]
+43 [C.] [D.] ON OR BEFORE JULY 1, [2026] [2027], A MUNICIPALITY SHALL
+44 PROVIDE AN OPTION FOR HOME POWER BUILDING INSPECTIONS FOR A SINGLE-FAMILY
+45 OR TWO-FAMILY DWELLING TO BE PERFORMED THROUGH A SINGLE REMOTE FIELD
+46 REPORT. A SINGLE REMOTE FIELD REPORT SHALL BE OFFERED AT THE SAME COST AS
+47 OR A LOWER COST THAN A MUNICIPAL IN-PERSON BUILDING INSPECTION. A SINGLE
+48 REMOTE FIELD REPORT SHALL BE AVAILABLE WITHIN THE SAME TIME FRAME AS OR A
+-2-
+
+Senate Amendments to H.B. 2033
+1 SHORTER TIME FRAME THAN THE TIME FRAME FOR AN IN-PERSON BUILDING
+2 INSPECTION.
+3 [D.] [E.] IF BY JULY 1, [2026] [2027], THE GOVERNING BODY OF A
+4 MUNICIPALITY ADOPTS A RESOLUTION THAT FINDS THAT AN EXEMPTION IS NECESSARY
+5 TO PROTECT THE PUBLIC'S HEALTH AND SAFETY, THE MUNICIPALITY MAY EXEMPT
+6 CERTAIN CATEGORIES OF HOME POWER BUILDING INSPECTIONS FROM BEING PERFORMED
+7 THROUGH A SINGLE REMOTE FIELD REPORT PURSUANT TO SUBSECTION [C ] [D] OF
+8 THIS SECTION. FOR THE EXEMPTION OF CERTAIN CATEGORIES OF HOME POWER
+9 BUILDING INSPECTIONS TO CONTINUE, THE GOVERNING BODY OF THE MUNICIPALITY
+10 SHALL READOPT THE RESOLUTION EVERY TWO YEARS.
+11 [F. THE GOVERNING BODY OF A MUNICIPALITY MAY ADOPT A RESOLUTION
+12 THAT ESTABLISHES A PROCEDURE FOR BOTH OF THE FOLLOWING:
+13 1. CONDUCTING IN-PERSON AUDITS OF REMOTE FIELD REPORTS.
+14 2. SUSPENDING A CONTRACTOR OR AN ENGINEER FROM REQUESTING A REMOTE
+15 FIELD REPORT PURSUANT TO SUBSECTION D OF THIS SECTION IF THE MUNICIPALITY
+16 FINDS THAT THE CONTRACTOR OR ENGINEER HAS PROVIDED MATERIALLY FALSE OR
+17 MISLEADING INFORMATION AS PART OF THE REMOTE FIELD REPORT PROCESS OR HAS
+18 BEEN FOUND BY ANY MUNICIPALITY OR COUNTY TO HAVE PROVIDED MATERIALLY FALSE
+19 OR MISLEADING INFORMATION AS PART OF THE REMOTE FIELD REPORT PROCESS. A
+20 RESOLUTION ADOPTED PURSUANT TO THIS PARAGRAPH MUST INCLUDE A PROCESS FOR A
+21 SUSPENDED CONTRACTOR OR ENGINEER TO APPEAL THE SUSPENSION.
+22 G. A MUNICIPALITY MAY NOT CHARGE A CONTRACTOR OR ENGINEER FOR AN
+23 IN-PERSON AUDIT THAT IS PERFORMED PURSUANT TO SUBSECTION F, PARAGRAPH 1 OF
+24 THIS SECTION. THE MUNICIPALITY SHALL TRACK THE PERCENTAGE OF REMOTE FIELD
+25 REPORTS THAT THE MUNICIPALITY AUDITS.]
+26 [E.] [H.] A MUNICIPALITY SHALL POST A COMPLIANCE REPORT ON THE
+27 MUNICIPAL WEBSITE AND SEND THE REPORT TO THE SECRETARY OF STATE WITHIN
+28 THIRTY DAYS AFTER ACHIEVING COMPLIANCE WITH SUBSECTIONS B AND [C ] [D] OF
+29 THIS SECTION. THE REPORT SHALL INCLUDE:
+30 1. THE DATE OF COMPLIANCE.
+31 2. A DESCRIPTION OF THE SOFTWARE OR COMBINATION OF SOFTWARE USED
+32 FOR COMPLIANCE.
+33 3. CONFIRMATION THAT THE MUNICIPALITY IS BOTH:
+34 (a) USING AN INSTANT PERMITTING PROCESS FOR HOME POWER
+35 INSTALLATIONS AND NOT REQUIRING MANUAL REVIEW AT ANY TIME BEFORE THE
+36 ISSUANCE OF A HOME POWER BUILDING PERMIT FOR HOME POWER INSTALLATIONS THAT
+37 GO THROUGH THE INSTANT PERMITTING PROCESS.
+38 (b) ALLOWING HOME POWER BUILDING INSPECTIONS TO BE PERFORMED
+39 THROUGH A SINGLE REMOTE FIELD REPORT OR HAS ADOPTED AN ORDINANCE THAT
+40 EXEMPTS CERTAIN HOME POWER BUILDING INSPECTIONS PURSUANT TO SUBSECTION
+41 [D ] [E] OF THIS SECTION.
+42 4. AN EXPLANATION OF WHY THE MUNICIPALITY ANTICIPATES THE INSTANT
+43 PERMITTING PROCESS HAS THE CAPABILITY TO PROCESS HOME POWER APPLICATIONS
+44 SUBMITTED FOR AT LEAST THE MAJORITY OF THE TYPES OF HOME POWER
+45 INSTALLATIONS INSTALLED IN THIS STATE AND IS CAPABLE OF PROCESSING ENERGY
+46 STORAGE INSTALLATIONS AND ASSOCIATED INFRASTRUCTURE AND EQUIPMENT,
+47 INCLUDING MAIN PANEL UPGRADES AND MAIN BREAKER DERATES. THIS EXPLANATION
+-3-
+
+Senate Amendments to H.B. 2033
+1 MAY BE BASED ON ESTIMATES MADE BY THE SOFTWARE PROVIDER OF THE INSTANT
+2 PERMITTING PROCESS.
+3 B. [F.] [I.] Any building or permit fee or charge assessed by a
+4 city or town MUNICIPALITY for a building permit for solar construction
+5 must be attributable to and defray or cover the expense of the service for
+6 which the fee or charge is assessed. A fee or charge shall not exceed the
+7 actual cost of issuing a permit, and a written, itemized list of the
+8 individual costs associated with the permit fee shall be provided at the
+9 request of the permittee.
+10 C. [G.] [J.] Before adoption of a fee for service or an additional
+11 or separate charge pursuant to this section, a city or town MUNICIPALITY
+12 shall hold a public hearing on the issue with at least fifteen days'
+13 published notice.
+14 D. [H.] [K.] The method by which a city or town MUNICIPALITY
+15 arrives at an assessed permit or plan fee must be published and made
+16 available to the public.
+17 [L. A MUNICIPAL EMPLOYEE OR MUNICIPAL ENTITY IS NOT LIABLE FOR AN
+18 INSPECTION OR ISSUANCE OF A PERMIT OR ANY OTHER APPROVAL ISSUED PURSUANT
+19 TO THIS SECTION OR FAILURE TO REVOKE OR SUSPEND A PERMIT OR ANY OTHER
+20 APPROVAL ISSUED PURSUANT TO THIS SECTION UNLESS THE EMPLOYEE'S OR ENTITY'S
+21 INSPECTION, ISSUANCE, APPROVAL OR FAILURE TO REVOKE OR SUSPEND WAS GROSSLY
+22 NEGLIGENT. THIS IMMUNITY ALSO APPLIES TO A MUNICIPAL EMPLOYEE OR
+23 MUNICIPAL ENTITY IF AN INJURY OR DAMAGE WAS CAUSED BY A CONTRACTOR OF THE
+24 MUNICIPALITY.]
+25 [I.] [M.] SUBSECTIONS B THROUGH [E ] [L] OF THIS SECTION ARE
+26 APPLICABLE TO A MUNICIPALITY WITH A POPULATION OF FIVE THOUSAND PERSONS OR
+27 MORE.
+28 E. [J.] [N.] For the purposes of this section: ,
+29 1. "HOME POWER APPLICATION" MEANS THE APPLICATION FOR A HOME POWER
+30 BUILDING PERMIT THAT CONTAINS THE INFORMATION NECESSARY TO DETERMINE
+31 WHETHER A HOME POWER INSTALLATION IS COMPLIANT WITH THE RELEVANT CODES,
+32 STANDARDS AND RULES.
+33 2. "HOME POWER BUILDING INSPECTION" MEANS THE INSPECTION BY A
+34 MUNICIPALITY OF A HOME POWER INSTALLATION AS PART OF THE HOME POWER
+35 INSTALLATION.
+36 3. "HOME POWER BUILDING PERMIT" MEANS A PERMIT REQUIRED BY A
+37 MUNICIPALITY TO CONSTRUCT, IMPROVE, COMPLETE OR OPERATE A HOME POWER
+38 INSTALLATION, INCLUDING A FIRE PERMIT.
+39 4. "HOME POWER INSTALLATION" INCLUDES A SOLAR PHOTOVOLTAIC
+40 INSTALLATION, AN ENERGY STORAGE INSTALLATION OR A COMBINATION OF A SOLAR
+41 PHOTOVOLTAIC INSTALLATION AND ENERGY STORAGE INSTALLATION THAT PROVIDES
+42 ELECTRICAL POWER TO A SINGLE-FAMILY OR TWO-FAMILY DWELLING, ALONG WITH ANY
+43 ASSOCIATED INFRASTRUCTURE AND EQUIPMENT, INCLUDING MAIN PANEL UPGRADES AND
+44 MAIN BREAKER DERATES.
+45 5. "INSTANT PERMITTING PROCESS":
+46 (a) MEANS A PERMITTING PROCESS THAT USES AN EXISTING COMMERCIALLY
+47 AVAILABLE QUALIFIED ONLINE AUTOMATED PERMITTING PLATFORM THAT ISSUES HOME
+48 POWER BUILDING PERMITS AND HOME POWER BUILDING PERMIT REVISIONS INSTANTLY
+-4-
+
+Senate Amendments to H.B. 2033
+1 ON SUBMISSION OF A CODE-COMPLIANT APPLICATION FOR A HOME POWER BUILDING
+2 PERMIT AND THE PAYMENT OF ANY REQUIRED FEES.
+3 (b) INCLUDES ONLINE PAYMENT OF HOME POWER BUILDING PERMITTING FEES,
+4 IF APPLICABLE.
+5 (c) DOES NOT INCLUDE MANUAL REVIEW AT ANY TIME DURING OR AFTER THE
+6 APPLICATION, REVIEW OR ISSUANCE OF A HOME POWER BUILDING PERMIT.
+7 6. "Qualified online automated permitting platform" means a
+8 web-based portal that automates plan review, produces code-compliant
+9 approvals and issues permits for residential solar energy systems,
+10 RESIDENTIAL ENERGY STORAGE SYSTEMS and residential energy storage systems
+11 paired with residential solar energy systems, ALONG WITH ANY ASSOCIATED
+12 INFRASTRUCTURE AND EQUIPMENT, AND MAIN PANEL UPGRADES AND MAIN BREAKER
+13 DERATES, in real time.
+14 7. "REMOTE FIELD REPORT" MEANS A HOME POWER BUILDING INSPECTION
+15 PERFORMED BY THE MUNICIPALITY BASED ON EITHER OF THE FOLLOWING METHODS:
+16 (a) PHOTOS AND VIDEOS TAKEN ON-SITE AND SENT TO THE MUNICIPALITY TO
+17 REVIEW REMOTELY AND ASYNCHRONOUSLY.
+18 (b) A VIDEO CONFERENCE WITH THE HOME POWER BUILDING INSTALLER OR
+19 THE HOMEOWNER.
+20 Sec. 2. Section 11-323, Arizona Revised Statutes, is amended to
+21 read:
+22 11-323. Solar construction permits; standards; online instant
+23 permitting process; suspension; single remote field
+24 reports; county report; immunity; definitions
+25 A. Counties shall adopt the following standards for issuing permits
+26 for the use of certain solar energy devices:
+27 1. For construction with solar photovoltaic systems that are
+28 intended to connect to a utility system, the following apply:
+29 (a) The location of the photovoltaic system installation shall be
+30 indicated on the construction plans, including the roof plan and
+31 elevation.
+32 (b) Photovoltaic panel mounting details shall be included in the
+33 installation plans.
+34 (c) The electrical diagrams shall include one-line or three-line
+35 diagrams. A one-line or three-line electrical diagram is not required if
+36 a qualified online automated permitting platform is used to verify code
+37 compliance.
+38 (d) For direct current to alternating current conversions, the cut
+39 sheet and listings for inverters shall be included in the plans.
+40 (e) A county shall not require a stamp from a professional engineer
+41 for a solar photovoltaic system unless an engineering stamp is deemed
+42 necessary. If an engineering stamp is deemed necessary, the county shall
+43 provide the permittee a written explanation of why the engineering stamp
+44 is necessary.
+45 (f) A county may use a qualified online automated permitting
+46 platform to verify code compliance in order to satisfy the requirements of
+47 subdivisions (a), (b), and (c) of this paragraph.
+48 2. For solar water heating systems, the following apply:
+-5-
+
+Senate Amendments to H.B. 2033
+1 (a) The location of the solar panel system shall be indicated on
+2 the construction plans, including the roof plan and elevation, and shall
+3 include mounting details for panel installation.
+4 (b) Construction plan notes shall include a requirement that solar
+5 water heating equipment be installed in compliance with applicable
+6 plumbing codes and as prescribed by a solar rating and certification
+7 corporation and any guidelines adopted by this state.
+8 (c) A county shall not require a stamp from a professional engineer
+9 for a single-family solar water heating system unless an engineering stamp
+10 is deemed necessary. If an engineering stamp is deemed necessary, the
+11 county shall provide the permittee a written explanation of why the
+12 engineering stamp is necessary.
+13 B. ON OR BEFORE JANUARY 1, [2026] [2027], A COUNTY SHALL ADOPT AN
+14 INSTANT PERMITTING PROCESS FOR HOME POWER INSTALLATIONS. THE ONLINE
+15 INSTANT PERMITTING PROCESS MUST BE CAPABLE OF PROCESSING HOME POWER
+16 APPLICATIONS FOR AT LEAST THE MAJORITY OF THE TYPES OF HOME POWER
+17 INSTALLATIONS INSTALLED IN THIS STATE, INCLUDING APPLICATIONS FOR ENERGY
+18 STORAGE INSTALLATIONS AND ASSOCIATED INFRASTRUCTURE AND EQUIPMENT,
+19 INCLUDING MAIN PANEL UPGRADES AND MAIN BREAKER DERATES. A COUNTY SHALL
+20 ALLOW ALL HOME POWER INSTALLATIONS FOR SINGLE-FAMILY OR TWO-FAMILY
+21 DWELLINGS ON ALLOWED STRUCTURES THAT CAN BE PROCESSED BY THE COUNTY'S
+22 ONLINE INSTANT PERMITTING PROCESS TO BE PROCESSED BY THE [MUNICIPALITY'S]
+23 [COUNTY'S] INSTANT PERMITTING PROCESS. [THE INSTANT PERMITTING PROCESS
+24 ADOPTED PURSUANT TO THIS SUBSECTION DOES NOT REQUIRE A COUNTY TO PROVIDE
+25 INSTANT PERMITTING FOR ANY OF THE FOLLOWING:
+26 1. UNPERMITTED STRUCTURES.
+27 2. STRUCTURES THAT ARE BUILT BEFORE THE COUNTY ADOPTS BUILDING
+28 CODES WHERE THE STRUCTURE IS LOCATED.
+29 3. A MOBILE HOME AS DEFINED IN SECTION 33-1409.
+30 4. STRUCTURES THAT DO NOT REQUIRE A PERMIT.
+31 5. STRUCTURES THAT ARE DEVELOPED THROUGH A CONTRACTOR SELF-ISSUED
+32 PERMITTING PROCESS.
+33 C. THE BOARD OF SUPERVISORS OF A COUNTY MAY ADOPT A RESOLUTION THAT
+34 CREATES A PROCEDURE TO SUSPEND A CONTRACTOR OR AN ENGINEER FROM USING THE
+35 INSTANT PERMITTING PROCESS THAT IS ESTABLISHED PURSUANT TO SUBSECTION B OF
+36 THIS SECTION IF THE COUNTY FINDS THAT THE CONTRACTOR OR ENGINEER HAS
+37 PROVIDED MATERIALLY FALSE INFORMATION MORE THAN ONE TIME AS PART OF A HOME
+38 POWER APPLICATION OR HAS BEEN FOUND BY ANY MUNICIPALITY OR COUNTY TO HAVE
+39 PROVIDED MATERIALLY FALSE INFORMATION MORE THAN ONE TIME AS PART OF A HOME
+40 POWER APPLICATION. A RESOLUTION ADOPTED PURSUANT TO THIS SUBSECTION MUST
+41 INCLUDE A PROCESS FOR A SUSPENDED CONTRACTOR OR ENGINEER TO APPEAL THE
+42 SUSPENSION.]
+43 [C.] [D.] ON OR BEFORE JULY 1, [2026] [2027], A COUNTY SHALL
+44 PROVIDE AN OPTION FOR HOME POWER BUILDING INSPECTIONS FOR A SINGLE-FAMILY
+45 OR TWO-FAMILY DWELLING TO BE PERFORMED THROUGH A SINGLE REMOTE FIELD
+46 REPORT. A SINGLE REMOTE FIELD REPORT SHALL BE OFFERED AT THE SAME COST AS
+47 OR A LOWER COST THAN A COUNTY IN-PERSON BUILDING INSPECTION. A SINGLE
+48 REMOTE FIELD REPORT SHALL BE AVAILABLE WITHIN THE SAME TIME FRAME AS OR A
+-6-
+
+Senate Amendments to H.B. 2033
+1 SHORTER TIME FRAME THAN THE TIME FRAME FOR AN IN-PERSON BUILDING
+2 INSPECTION.
+3 [D.] [E.] IF BY JULY 1, [2026] [2027], THE BOARD OF SUPERVISORS OF
+4 THE COUNTY ADOPTS A RESOLUTION THAT FINDS THAT AN EXEMPTION IS NECESSARY
+5 TO PROTECT THE PUBLIC'S HEALTH AND SAFETY, THE COUNTY MAY EXEMPT CERTAIN
+6 CATEGORIES OF HOME POWER BUILDING INSPECTIONS FROM BEING PERFORMED THROUGH
+7 A SINGLE REMOTE FIELD REPORT PURSUANT TO SUBSECTION [C ] [D] OF THIS
+8 SECTION. FOR THE EXEMPTION OF CERTAIN CATEGORIES OF HOME POWER BUILDING
+9 INSPECTIONS TO CONTINUE, THE BOARD OF SUPERVISORS SHALL READOPT THE
+10 RESOLUTION EVERY TWO YEARS.
+11 [F. THE BOARD OF SUPERVISORS OF A COUNTY MAY ADOPT A RESOLUTION
+12 THAT ESTABLISHES PROCEDURES FOR BOTH OF THE FOLLOWING:
+13 1. CONDUCTING IN-PERSON AUDITS OF REMOTE FIELD REPORTS.
+14 2. SUSPENDING A CONTRACTOR OR AN ENGINEER FROM REQUESTING A REMOTE
+15 FIELD REPORT PURSUANT TO SUBSECTION D OF THIS SECTION IF THE COUNTY FINDS
+16 THAT THE CONTRACTOR OR ENGINEER HAS PROVIDED MATERIALLY FALSE OR
+17 MISLEADING INFORMATION AS PART OF THE REMOTE FIELD REPORT PROCESS OR HAS
+18 BEEN FOUND BY ANY MUNICIPALITY OR COUNTY TO HAVE PROVIDED MATERIALLY FALSE
+19 OR MISLEADING INFORMATION AS PART OF THE REMOTE FIELD REPORT PROCESS. A
+20 RESOLUTION ADOPTED PURSUANT TO THIS SUBSECTION MUST INCLUDE A PROCESS FOR
+21 A SUSPENDED CONTRACTOR OR ENGINEER TO APPEAL THE SUSPENSION.
+22 G. A COUNTY MAY NOT CHARGE A CONTRACTOR OR ENGINEER FOR AN
+23 IN-PERSON AUDIT PERFORMED PURSUANT TO SUBSECTION F, PARAGRAPH 1 OF THIS
+24 SECTION. A COUNTY SHALL TRACK THE PERCENTAGE OF REMOTE FIELD REPORTS THAT
+25 THE COUNTY AUDITS.]
+26 [E.] [H.] A COUNTY SHALL POST A COMPLIANCE REPORT ON THE COUNTY
+27 WEBSITE AND SEND THE REPORT TO THE SECRETARY OF STATE WITHIN THIRTY DAYS
+28 AFTER ACHIEVING COMPLIANCE WITH SUBSECTIONS B AND [C ] [D] OF THIS
+29 SECTION. THE REPORT SHALL INCLUDE:
+30 1. THE DATE OF COMPLIANCE.
+31 2. A DESCRIPTION OF THE SOFTWARE OR COMBINATION OF SOFTWARE USED
+32 FOR COMPLIANCE.
+33 3. CONFIRMATION THAT THE COUNTY IS BOTH:
+34 (a) USING AN INSTANT PERMITTING PROCESS FOR HOME POWER
+35 INSTALLATIONS AND NOT REQUIRING MANUAL REVIEW AT ANY TIME BEFORE THE
+36 ISSUANCE OF A HOME POWER BUILDING PERMIT FOR HOME POWER INSTALLATIONS THAT
+37 GO THROUGH THE INSTANT PERMITTING PROCESS.
+38 (b) ALLOWING HOME POWER BUILDING INSPECTIONS TO BE PERFORMED
+39 THROUGH A SINGLE REMOTE FIELD REPORT OR HAS ADOPTED AN ORDINANCE THAT
+40 EXEMPTS CERTAIN HOME POWER BUILDING INSPECTIONS PURSUANT TO SUBSECTION
+41 [D ] [E] OF THIS SECTION.
+42 4. AN EXPLANATION OF WHY THE COUNTY ANTICIPATES THE INSTANT
+43 PERMITTING PROCESS HAS THE CAPABILITY TO PROCESS HOME POWER APPLICATIONS
+44 SUBMITTED FOR AT LEAST THE MAJORITY OF THE TYPES OF HOME POWER
+45 INSTALLATIONS INSTALLED IN THIS STATE AND IS CAPABLE OF PROCESSING ENERGY
+46 STORAGE INSTALLATIONS AND ASSOCIATED INFRASTRUCTURE AND EQUIPMENT,
+47 INCLUDING MAIN PANEL UPGRADES AND MAIN BREAKER DERATES. THIS EXPLANATION
+-7-
+
+Senate Amendments to H.B. 2033
+1 MAY BE BASED ON ESTIMATES MADE BY THE SOFTWARE PROVIDER OF THE INSTANT
+2 PERMITTING PROCESS.
+3 B. [F.] [I.] Any building or permit fee or charge assessed by a
+4 county for a building permit for solar construction must be attributable
+5 to and defray or cover the expense of the service for which the fee or
+6 charge is assessed. A fee or charge shall not exceed the actual cost of
+7 issuing a permit, and a written, itemized list of the individual costs
+8 associated with the permit fee shall be provided at the request of the
+9 permittee.
+10 C. [G.] [J.] Before adoption of a fee for service or an additional
+11 or separate charge pursuant to this section, a county shall hold a public
+12 hearing on the issue with at least fifteen days' published notice.
+13 D. [H.] [K.] The method by which a county arrives at an assessed
+14 permit or plan fee must be published and made available to the public.
+15 [L. A COUNTY SHALL PROVIDE A COPY OF ANY HOME POWER INSTALLATION
+16 PERMIT APPROVED AND ISSUED THROUGH THE INSTANT PERMITTING PROCESS PROVIDED
+17 BY SUBSECTION B OF THIS SECTION TO THE FIRE AGENCY THAT HAS JURISDICTION
+18 OVER THE AREA OF THE BUILDING THAT IS THE SUBJECT OF THE HOME POWER
+19 APPLICATION.
+20 M. A COUNTY EMPLOYEE OR COUNTY ENTITY IS NOT LIABLE FOR AN
+21 INSPECTION OR ISSUANCE OF A PERMIT OR ANY OTHER APPROVAL ISSUED PURSUANT
+22 TO THIS SECTION OR FAILURE TO REVOKE OR SUSPEND A PERMIT OR ANY OTHER
+23 APPROVAL ISSUED PURSUANT TO THIS SECTION UNLESS THE EMPLOYEE'S OR ENTITY'S
+24 INSPECTION, APPROVAL OR FAILURE TO REVOKE OR SUSPEND WAS GROSSLY
+25 NEGLIGENT. THIS IMMUNITY ALSO APPLIES TO A COUNTY EMPLOYEE OR COUNTY
+26 ENTITY IF AN INJURY OR DAMAGE WAS CAUSED BY A CONTRACTOR OF THE COUNTY.]
+27 E. [I.] [N.] For the purposes of this section: ,
+28 1. "HOME POWER APPLICATION" MEANS THE APPLICATION FOR A HOME POWER
+29 BUILDING PERMIT THAT CONTAINS THE INFORMATION NECESSARY TO DETERMINE
+30 WHETHER A HOME POWER INSTALLATION IS COMPLIANT WITH THE RELEVANT CODES,
+31 STANDARDS AND RULES.
+32 2. "HOME POWER BUILDING INSPECTION" MEANS THE INSPECTION BY A
+33 COUNTY OF A HOME POWER INSTALLATION AS PART OF THE HOME POWER
+34 INSTALLATION.
+35 3. "HOME POWER BUILDING PERMIT" MEANS A PERMIT REQUIRED BY A COUNTY
+36 TO CONSTRUCT, IMPROVE, COMPLETE OR OPERATE A HOME POWER INSTALLATION,
+37 INCLUDING A FIRE PERMIT.
+38 4. "HOME POWER INSTALLATION" INCLUDES A SOLAR PHOTOVOLTAIC
+39 INSTALLATION, AN ENERGY STORAGE INSTALLATION OR A COMBINATION OF A SOLAR
+40 PHOTOVOLTAIC INSTALLATION AND ENERGY STORAGE INSTALLATION THAT PROVIDES
+41 ELECTRICAL POWER TO A SINGLE-FAMILY OR TWO-FAMILY DWELLING, ALONG WITH ANY
+42 ASSOCIATED INFRASTRUCTURE AND EQUIPMENT, INCLUDING MAIN PANEL UPGRADES AND
+43 MAIN BREAKER DERATES.
+44 5. "INSTANT PERMITTING PROCESS":
+45 (a) MEANS A PERMITTING PROCESS THAT USES AN EXISTING COMMERCIALLY
+46 AVAILABLE QUALIFIED ONLINE AUTOMATED PERMITTING PLATFORM THAT ISSUES HOME
+47 POWER BUILDING PERMITS AND HOME POWER BUILDING PERMIT REVISIONS INSTANTLY
+-8-
+
+Senate Amendments to H.B. 2033
+1 ON SUBMISSION OF A CODE COMPLIANT APPLICATION FOR A HOME POWER BUILDING
+2 PERMIT AND THE PAYMENT OF ANY REQUIRED FEES.
+3 (b) INCLUDES ONLINE PAYMENT OF HOME POWER BUILDING PERMITTING FEES,
+4 IF APPLICABLE.
+5 (c) DOES NOT INCLUDE MANUAL REVIEW AT ANY TIME DURING OR AFTER THE
+6 APPLICATION, REVIEW OR ISSUANCE OF A HOME POWER BUILDING PERMIT.
+7 6. "Qualified online automated permitting platform" means a
+8 web-based portal that automates plan review, produces code-compliant
+9 approvals and issues permits for residential solar energy systems,
+10 RESIDENTIAL ENERGY STORAGE SYSTEMS and residential energy storage systems
+11 paired with residential solar energy systems, ALONG WITH ANY ASSOCIATED
+12 INFRASTRUCTURE AND EQUIPMENT, AND MAIN PANEL UPGRADES AND MAIN BREAKER
+13 DERATES, in real time.
+14 7. "REMOTE FIELD REPORT" MEANS A HOME POWER BUILDING INSPECTION
+15 PERFORMED BY THE COUNTY BASED ON EITHER OF THE FOLLOWING METHODS:
+16 (a) PHOTOS AND VIDEOS TAKEN ON-SITE AND SENT TO THE COUNTY TO
+17 REVIEW REMOTELY AND ASYNCHRONOUSLY.
+18 (b) A VIDEO CONFERENCE WITH THE HOME POWER BUILDING INSTALLER OR
+19 THE HOMEOWNER.
+20 Sec. 3. Delayed adoption of instant permitting process
+21 [A. If by July 1, 2026, the governing body of a municipality or the
+22 board of supervisors of a county adopts a resolution that allows for a
+23 delay in adopting an online instant permitting process for residential
+24 energy storage systems as established in sections 9-468 and 11-323,
+25 Arizona Revised Statutes, as amended by this act, the municipality or the
+26 county may delay adopting an instant permitting process for residential
+27 energy storage systems until December 31, 2026.
+28 B.] If by July 1, [2026] [2027], the governing body of a
+29 municipality or the board of supervisors of a county adopts a resolution
+30 that shows the municipality or county is in the process of establishing an
+31 online instant permitting process for home power installations and that
+32 allows for a delay in adopting an online instant permitting process for
+33 home power installations as established by sections 9-468 and 11-323,
+34 Arizona Revised Statutes, as amended by this act, the municipality or
+35 county may delay adopting an instant permitting process for home power
+36 installations for an additional six months until [no] [not] later than
+37 June 30, [2027] [2028].
+38 Enroll and engross to conform
+39 Amend title to conform
+SHAWNNA BOLICK
+-9-
+
+2033FloorBOLICK.docx
+04/22/2025
+3:11 PM
+C: LAT
+2033FloorBOLICK.docx
+04/23/2025
+7:19 AM
+S: JT/ci
+- 10 -

@@ -1,0 +1,941 @@
+Title: 
+Official Title: 
+Source: versions - HOUSE - Floor Amend to Bill - Marshall - passed
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HOUSE FLOOR AMENDMENT EXPLANATION
+Bill Number: SB 1287
+Floor Amendment
+Marshall
+1. Exempts a retired Public Safety Personnel Retirement System (PSPRS)
+member from provisions relating to not receiving pension payments and not
+getting credited service from PSPRS when reemployed as a school resource
+officer.
+Amendment explanation prepared by M. Torres
+Phone Number 63219
+ls
+4/21/2025
+
+Fifty-seventh Legislature Marshall
+First Regular Session S.B. 1287
+MARSHALL FLOOR AMENDMENT
+HOUSE OF REPRESENTATIVES AMENDMENTS TO S.B. 1287
+(Reference to Senate engrossed bill)
+Amendment instruction key:
+[GREEN UNDERLINING IN BRACKETS] indicates text added to statute or
+previously enacted session law.
+[Green underlining in brackets] indicates text added to new session law
+or text restoring existing law.
+[GREEN STRIKEOUT IN BRACKETS] indicates new text removed from statute
+or previously enacted session law.
+[Green strikeout in brackets] indicates text removed from existing statute,
+previously enacted session law or new session law.
+<<Green carets>> indicate a section added to the bill.
+<<Green strikeout in carets>> indicates a section removed from the bill.
+1 The bill as proposed to be amended is reprinted as follows:
+2 Section 1. Section 38-842, Arizona Revised Statutes, is amended to
+3 read:
+4 38-842. Definitions
+5 In this article, unless the context otherwise requires:
+6 1. "Accidental disability" means a physical or mental condition
+7 that the local board finds totally and permanently prevents an employee
+8 from performing a reasonable range of duties within the employee's job
+9 classification and that was incurred in the performance of the employee's
+10 duty.
+11 2. "Accumulated contributions" means, for each member, the sum of
+12 the amount of the member's aggregate contributions made to the fund and
+13 the amount, if any, attributable to the employee's contributions before
+14 the member's effective date under another public retirement system, other
+15 than the federal social security act, and transferred to the fund minus
+16 the benefits paid to or on behalf of the member.
+17 3. "Actuarial equivalent" means equality in present value of the
+18 aggregate amounts expected to be received under two different forms of
+19 payment, based on mortality and interest assumptions adopted by the board.
+20 4. "Alternate payee" means the spouse or former spouse of a
+21 participant as designated in a domestic relations order.
+22 5. "Alternate payee's portion" means benefits that are payable to
+23 an alternate payee pursuant to a plan approved domestic relations order.
+24 6. "Annuitant" means a person who is receiving a benefit pursuant
+25 to section 38-846.01.
+26 7. "Average monthly benefit compensation" means the result obtained
+27 by dividing the total compensation paid to an employee during a considered
+28 period by the number of months, including fractional months, in which such
+
+House Amendments to S.B. 1287
+1 compensation was received. For an employee who becomes a member of the
+2 system:
+3 (a) Before January 1, 2012, the considered period shall be the
+4 three consecutive years within the last twenty completed years of credited
+5 service that yield the highest average. In the computation under this
+6 subdivision, a period of nonpaid or partially paid industrial leave shall
+7 be considered based on the compensation the employee would have received
+8 in the employee's job classification if the employee was not on industrial
+9 leave.
+10 (b) On or after January 1, 2012 and before July 1, 2017, the
+11 considered period is the five consecutive years within the last twenty
+12 completed years of credited service that yield the highest average. In
+13 the computation under this subdivision, a period of nonpaid or partially
+14 paid industrial leave shall be considered based on the compensation the
+15 employee would have received in the employee's job classification if the
+16 employee was not on industrial leave.
+17 (c) On or after July 1, 2017, the considered period is the five
+18 consecutive years within the last fifteen completed years of credited
+19 service that yield the highest average. In the computation under this
+20 subdivision, a period of nonpaid or partially paid industrial leave shall
+21 be considered based on the compensation the employee would have received
+22 in the employee's job classification if the employee was not on industrial
+23 leave.
+24 8. "Board" means the board of trustees of the system, who are the
+25 persons appointed to invest and operate the fund.
+26 9. "Catastrophic disability" means a physical and not a
+27 psychological condition that the local board determines prevents the
+28 employee from totally and permanently engaging in any gainful employment
+29 and that results from a physical injury incurred in the performance of the
+30 employee's duty.
+31 10. "Certified peace officer" means a peace officer certified by
+32 the Arizona peace officer standards and training board.
+33 11. "Claimant" means any member or beneficiary who files an
+34 application for benefits pursuant to this article.
+35 12. "Compensation" means, for the purpose of computing retirement
+36 benefits, base salary, overtime pay, shift differential pay, military
+37 differential wage pay, compensatory time used by an employee in lieu of
+38 overtime not otherwise paid by an employer and holiday pay paid to an
+39 employee by the employer for the employee's performance of services in an
+40 eligible group on a regular monthly, semimonthly or biweekly payroll basis
+41 and longevity pay paid to an employee at least every six months for which
+42 contributions are made to the system pursuant to section 38-843,
+43 subsection D. Compensation does not include, for the purpose of computing
+44 retirement benefits, payment for unused sick leave, payment in lieu of
+45 vacation, payment for unused compensatory time or payment for any fringe
+- 2 -
+
+House Amendments to S.B. 1287
+1 benefits. In addition, compensation does not include, for the purpose of
+2 computing retirement benefits, payments made directly or indirectly by the
+3 employer to the employee for work performed for a third party on a
+4 contracted basis or any other type of agreement under which the third
+5 party pays or reimburses the employer for the work performed by the
+6 employee for that third party, except for third-party contracts between
+7 public agencies for law enforcement, criminal, traffic and crime
+8 suppression activities training or fire, wildfire, emergency medical or
+9 emergency management activities or where the employer supervises the
+10 employee's performance of law enforcement, criminal, traffic and crime
+11 suppression activities training or fire, wildfire, emergency medical or
+12 emergency management activities. For the purposes of this paragraph,
+13 "base salary" means the amount of compensation each employee is regularly
+14 paid for personal services rendered to an employer before the addition of
+15 any extra monies, including overtime pay, shift differential pay, holiday
+16 pay, longevity pay, fringe benefit pay and similar extra payments.
+17 13. "Credited service":
+18 (a) Means the member's total period of service before the member's
+19 effective date of participation, plus those compensated periods of the
+20 member's service thereafter for which the member made contributions to the
+21 fund.
+22 (b) INCLUDES THOSE COMPENSATED PERIODS OF THE MEMBER'S PART TIME
+23 SERVICE, CALCULATED ON A PRO RATA BASIS, DURING WHICH THE MEMBER MADE
+24 CONTRIBUTIONS TO THE FUND.
+25 14. "Cure period" means the ninety-day period in which a
+26 participant or alternate payee may submit an amended domestic relations
+27 order and request a determination, calculated from the time the system
+28 issues a determination finding that a previously submitted domestic
+29 relations order did not qualify as a plan approved domestic relations
+30 order.
+31 15. "Depository" means a bank in which all monies of the system are
+32 deposited and held and from which all expenditures for benefits, expenses
+33 and investments are disbursed.
+34 16. "Determination" means a written document that indicates to a
+35 participant and alternate payee whether a domestic relations order
+36 qualifies as a plan approved domestic relations order.
+37 17. "Determination period" means the ninety-day period in which the
+38 system must review a domestic relations order that is submitted by a
+39 participant or alternate payee to determine whether the domestic relations
+40 order qualifies as a plan approved domestic relations order, calculated
+41 from the time the system mails a notice of receipt to the participant and
+42 alternate payee.
+43 18. "Direct rollover" means a payment by the system to an eligible
+44 retirement plan that is specified by the distributee.
+- 3 -
+
+House Amendments to S.B. 1287
+1 19. "Distributee" means a member, a member's surviving spouse or a
+2 member's spouse or former spouse who is the alternate payee under a plan
+3 approved domestic relations order.
+4 20. "Domestic relations order" means an order of a court of this
+5 state that is made pursuant to the domestic relations laws of this state
+6 and that creates or recognizes the existence of an alternate payee's right
+7 to, or assigns to an alternate payee the right to, receive a portion of
+8 the benefits payable to a participant.
+9 21. "Effective date of participation" means July 1, 1968, except
+10 with respect to employers and their covered employees whose contributions
+11 to the fund commence thereafter, the effective date of their participation
+12 in the system is as specified in the applicable joinder agreement.
+13 22. "Effective date of vesting" means the date a member's rights to
+14 benefits vest pursuant to section 38-844.01.
+15 23. "Eligible child" means an unmarried child of a deceased member
+16 or retired member who meets one of the following qualifications:
+17 (a) Is under eighteen years of age.
+18 (b) Is at least eighteen years of age and under twenty-three years
+19 of age only during any period that the child is a full-time student.
+20 (c) Is under a disability that began before the child attained
+21 twenty-three years of age and remains a dependent of the surviving spouse
+22 or guardian.
+23 24. "Eligible groups" means only the following who are regularly
+24 assigned to hazardous duty:
+25 (a) Municipal police officers who are certified peace officers.
+26 (b) Municipal firefighters.
+27 (c) Paid full-time firefighters employed directly by a fire
+28 district organized pursuant to section 48-803 or 48-804 or a joint powers
+29 authority pursuant to section 48-805.01 with three or more full-time
+30 firefighters, but not including firefighters employed by a fire district
+31 pursuant to a contract with a corporation.
+32 (d) State highway patrol officers who are certified peace officers.
+33 (e) State firefighters.
+34 (f) County sheriffs and deputies who are certified peace officers.
+35 (g) Game and fish wardens who are certified peace officers.
+36 (h) Police officers who are certified peace officers and
+37 firefighters of a nonprofit corporation operating a public airport
+38 pursuant to sections 28-8423 and 28-8424. A police officer shall be
+39 designated pursuant to section 28-8426 to aid and supplement state and
+40 local law enforcement agencies and a firefighter's sole duty shall be to
+41 perform firefighting services, including services required by federal
+42 regulations.
+43 (i) Police officers who are certified peace officers and who are
+44 appointed by the Arizona board of regents.
+- 4 -
+
+House Amendments to S.B. 1287
+1 (j) Police officers who are certified peace officers and who are
+2 appointed by a community college district governing board.
+3 (k) State attorney general investigators who are certified peace
+4 officers.
+5 (l) County attorney investigators who are certified peace officers.
+6 (m) Police officers who are certified peace officers and who are
+7 employed by an Indian reservation police agency.
+8 (n) Firefighters who are employed by an Indian reservation
+9 firefighting agency.
+10 (o) Department of liquor licenses and control investigators who are
+11 certified peace officers.
+12 (p) Arizona department of agriculture officers who are certified
+13 peace officers.
+14 (q) Arizona state parks board rangers and managers who are
+15 certified peace officers.
+16 (r) County park rangers who are certified peace officers.
+17 (s) Game rangers who are certified peace officers and who are
+18 employed by an Indian reservation.
+19 25. "Eligible retirement plan" means any of the following that
+20 accepts a distributee's eligible rollover distribution:
+21 (a) An individual retirement account described in section 408(a) of
+22 the internal revenue code.
+23 (b) An individual retirement annuity described in section 408(b) of
+24 the internal revenue code.
+25 (c) An annuity plan described in section 403(a) of the internal
+26 revenue code.
+27 (d) A qualified trust described in section 401(a) of the internal
+28 revenue code.
+29 (e) An annuity contract described in section 403(b) of the internal
+30 revenue code.
+31 (f) An eligible deferred compensation plan described in section
+32 457(b) of the internal revenue code that is maintained by a state, a
+33 political subdivision of a state or any agency or instrumentality of a
+34 state or a political subdivision of a state and that agrees to separately
+35 account for amounts transferred into the eligible deferred compensation
+36 plan from this plan.
+37 (g) A Roth individual retirement account that satisfies the
+38 requirements of section 408A of the internal revenue code.
+39 (h) For distributions made after December 18, 2015, a simple
+40 retirement account as defined in section 408(p) of the internal revenue
+41 code.
+42 26. "Eligible rollover distribution" means a payment to a
+43 distributee, but does not include any of the following:
+44 (a) Any distribution that is one of a series of substantially equal
+45 periodic payments made not less frequently than annually for the life or
+- 5 -
+
+House Amendments to S.B. 1287
+1 life expectancy of the member or the joint lives or joint life
+2 expectancies of the member and the member's beneficiary or for a specified
+3 period of ten years or more.
+4 (b) Any distribution to the extent the distribution is required
+5 under section 401(a)(9) of the internal revenue code.
+6 (c) The portion of any distribution that may not be included in
+7 gross income.
+8 (d) Any distribution made to satisfy the requirements of section
+9 415 of the internal revenue code.
+10 (e) Hardship distributions.
+11 (f) Similar items designated by the commissioner of the United
+12 States internal revenue service in revenue rulings, notices and other
+13 guidance published in the internal revenue bulletin.
+14 27. "Employee" means any person who is employed by a participating
+15 employer and who is a member of an eligible group but does not include any
+16 persons compensated on a contractual or fee basis. If an eligible group
+17 requires certified peace officer status or firefighter certification and
+18 at the option of the local board, employee may include a person who is
+19 training to become a certified peace officer or firefighter.
+20 28. "Employers" means:
+21 (a) Cities contributing to the fire fighters' relief and pension
+22 fund as provided in sections 9-951 through 9-973 or statutes amended
+23 thereby and antecedent thereto, as of June 30, 1968 on behalf of their
+24 full-time paid firefighters.
+25 (b) Cities contributing under the state police pension laws as
+26 provided in sections 9-911 through 9-934 or statutes amended thereby and
+27 antecedent thereto, as of June 30, 1968 on behalf of their municipal
+28 policemen.
+29 (c) The state highway patrol covered under the state highway patrol
+30 retirement system.
+31 (d) The state, or any political subdivision of this state,
+32 including towns, cities, fire districts, joint powers authorities,
+33 counties and nonprofit corporations operating public airports pursuant to
+34 sections 28-8423 and 28-8424, that has elected to participate in the
+35 system on behalf of an eligible group of public safety personnel pursuant
+36 to a joinder agreement entered into after July 1, 1968.
+37 (e) Indian tribes that have elected to participate in the system on
+38 behalf of an eligible group of public safety personnel pursuant to a
+39 joinder agreement entered into after July 1, 1968.
+40 29. "Fund" means the public safety personnel retirement fund, which
+41 is the fund established to receive and invest contributions accumulated
+42 under the system and from which benefits are paid.
+43 30. "Local board" means the retirement board of the employer, who
+44 are the persons appointed to administer the system as it applies to their
+45 members in the system.
+- 6 -
+
+House Amendments to S.B. 1287
+1 31. "Member":
+2 (a) Means any full-time employee who meets all of the following
+3 qualifications:
+4 (i) Who is either a paid municipal police officer, a paid
+5 firefighter, a law enforcement officer who is employed by this state
+6 including the director thereof, a state firefighter who is primarily
+7 assigned to firefighting duties, a firefighter or police officer of a
+8 nonprofit corporation operating a public airport pursuant to sections
+9 28-8423 and 28-8424, all ranks designated by the Arizona law enforcement
+10 merit system council, a state attorney general investigator who is a
+11 certified peace officer, a county attorney investigator who is a certified
+12 peace officer, a department of liquor licenses and control investigator
+13 who is a certified peace officer, an Arizona department of agriculture
+14 officer who is a certified peace officer, an Arizona state parks board
+15 ranger or manager who is a certified peace officer, a county park ranger
+16 who is a certified peace officer, a person who is a certified peace
+17 officer and who is employed by an Indian reservation police agency, a game
+18 ranger who is a certified peace officer and who is employed by an Indian
+19 reservation, a firefighter who is employed by an Indian reservation
+20 firefighting agency or an employee included in a group designated as
+21 eligible employees under a joinder agreement entered into by their
+22 employer after July 1, 1968 and who is or was regularly assigned to
+23 hazardous duty or, beginning retroactively to January 1, 2009, who is a
+24 police chief or a fire chief.
+25 (ii) Who, on or after the employee's effective date of
+26 participation, is receiving compensation for personal services rendered to
+27 an employer or would be receiving compensation except for an authorized
+28 leave of absence.
+29 (iii) Whose customary employment is at least forty hours per week
+30 or, for those employees who customarily work fluctuating workweeks, whose
+31 customary employment averages at least forty hours per week.
+32 (iv) Who is engaged to work for more than six months in a calendar
+33 year.
+34 (v) Who, if economic conditions exist, is required to take furlough
+35 days or reduce the hours of the employee's normal workweek below forty
+36 hours but not less than thirty hours per pay cycle, and maintain the
+37 employee's active member status within the system as long as the hour
+38 change does not extend beyond twelve consecutive months.
+39 (vi) Who has not attained age sixty-five before the employee's
+40 effective date of participation or who was over age sixty-five with
+41 twenty-five years or more of service prior to the employee's effective
+42 date of participation.
+43 (b) BEGINNING FROM AND AFTER JUNE 30, 2026, INCLUDES ANY PART-TIME
+44 EMPLOYEE WHOSE EMPLOYER HAS CHOSEN TO ALLOW PART-TIME EMPLOYEES TO
+45 PARTICIPATE IN THE SYSTEM AND TO WHOM ALL OF THE FOLLOWING APPLY:
+- 7 -
+
+House Amendments to S.B. 1287
+1 (i) IS HIRED IN AN ELIGIBLE GROUP AS DEFINED IN PARAGRAPH 24,
+2 SUBDIVISION (a), (d) OR (f) OF THIS SECTION.
+3 (ii) HAS AT LEAST THREE YEARS OF CREDITED SERVICE IN EITHER THE
+4 SYSTEM OR THE PUBLIC SAFETY PERSONNEL DEFINED CONTRIBUTION RETIREMENT PLAN
+5 ESTABLISHED PURSUANT TO ARTICLE 4.1 OF THIS CHAPTER BEFORE THE EMPLOYEE IS
+6 HIRED AS A PART-TIME EMPLOYEE FOR THE PURPOSES OF THIS SUBDIVISION.
+7 (iii) IS ENGAGED TO WORK AS A PATROL OFFICER AND IS SCHEDULED TO
+8 WORK FOR AT LEAST TWENTY HOURS PER WEEK BUT NOT MORE THAN THIRTY HOURS PER
+9 WEEK FOLLOWING A CONSISTENT SCHEDULE, AS DETERMINED BY THE EMPLOYER.
+10 (iv) MEETS THE REQUIREMENTS OF SECTION 38-842.03.
+11 (b) (c) Does not include an employee who is hired on or after July
+12 1, 2017, who makes the irrevocable election to participate solely in the
+13 public safety personnel defined contribution retirement plan established
+14 pursuant to article 4.1 of this chapter and who was not an active, an
+15 inactive or a retired member of the system or a member of the system with
+16 a disability on June 30, 2017.
+17 32. "Normal retirement date" means:
+18 (a) For an employee who becomes a member of the system before
+19 January 1, 2012, the first day of the calendar month immediately following
+20 the employee's completion of twenty years of service or the employee's
+21 sixty-second birthday and the employee's completion of fifteen years of
+22 service.
+23 (b) For an employee who becomes a member of the system on or after
+24 January 1, 2012 and before July 1, 2017, the first day of the calendar
+25 month immediately following the employee's completion of either
+26 twenty-five years of service or fifteen years of credited service if the
+27 employee is at least fifty-two and one-half years of age.
+28 (c) For an employee who becomes a member of the system on or after
+29 July 1, 2017, the first day of the calendar month immediately following
+30 the employee's completion of fifteen years of credited service if the
+31 employee is at least fifty-five years of age.
+32 33. "Notice of receipt" means a written document that is issued by
+33 the system to a participant and alternate payee and that states that the
+34 system has received a domestic relations order and a request for a
+35 determination that the domestic relations order is a plan approved
+36 domestic relations order.
+37 34. "Ordinary disability" means a physical condition that the local
+38 board determines will prevent an employee totally and permanently from
+39 performing a reasonable range of duties within the employee's department
+40 or a mental condition that the local board determines will prevent an
+41 employee totally and permanently from engaging in any substantial gainful
+42 activity.
+43 35. "Participant" means a member who is subject to a domestic
+44 relations order.
+- 8 -
+
+House Amendments to S.B. 1287
+1 36. "Participant's portion" means benefits that are payable to a
+2 participant pursuant to a plan approved domestic relations order.
+3 37. "Pension" means a series of monthly amounts that are payable to
+4 a person who is entitled to receive benefits under the plan but does not
+5 include an annuity that is payable pursuant to section 38-846.01.
+6 38. "Personal representative" means the personal representative of
+7 a deceased alternate payee.
+8 39. "Physician" means a physician who is licensed pursuant to title
+9 32, chapter 13 or 17.
+10 40. "Plan approved domestic relations order" means a domestic
+11 relations order that the system approves as meeting all the requirements
+12 for a plan approved domestic relations order as otherwise prescribed in
+13 this article.
+14 41. "Plan year" or "fiscal year" means the period beginning on
+15 July 1 of any year and ending on June 30 of the next succeeding year.
+16 42. "Regularly assigned to hazardous duty" means regularly assigned
+17 to duties of the type normally expected of municipal police officers,
+18 municipal or state firefighters, eligible fire district firefighters,
+19 state highway patrol officers, county sheriffs and deputies, fish and game
+20 wardens, firefighters and police officers of a nonprofit corporation
+21 operating a public airport pursuant to sections 28-8423 and 28-8424,
+22 police officers who are appointed by the Arizona board of regents or a
+23 community college district governing board, state attorney general
+24 investigators who are certified peace officers, county attorney
+25 investigators who are certified peace officers, department of liquor
+26 licenses and control investigators who are certified peace officers,
+27 Arizona department of agriculture officers who are certified peace
+28 officers, Arizona state parks board rangers and managers who are certified
+29 peace officers, county park rangers who are certified peace officers,
+30 police officers who are certified peace officers and who are employed by
+31 an Indian reservation police agency, firefighters who are employed by an
+32 Indian reservation firefighting agency or game rangers who are certified
+33 peace officers and who are employed by an Indian reservation. Those
+34 individuals who are assigned solely to support duties such as secretaries,
+35 stenographers, clerical personnel, clerks, cooks, maintenance personnel,
+36 mechanics and dispatchers are not assigned to hazardous duty regardless of
+37 their position classification title. Since the normal duties of those
+38 jobs described in this paragraph are constantly changing, questions as to
+39 whether a person is or was previously regularly assigned to hazardous duty
+40 shall be resolved by the local board on a case-by-case basis. Resolutions
+41 by local boards are subject to rehearing and appeal.
+42 43. "Retirement" or "retired" means termination of employment after
+43 a member has fulfilled all requirements for a pension, for an employee who
+44 becomes a member of the system on or after January 1, 2012 and before
+45 July 1, 2017, attains the age and service requirements for a normal
+- 9 -
+
+House Amendments to S.B. 1287
+1 retirement date or for an employee who becomes a member of the system on
+2 or after July 1, 2017 attains the age and credited service requirements
+3 for a normal retirement date. Retirement shall be considered as
+4 commencing on the first day of the month immediately following a member's
+5 last day of employment or authorized leave of absence, if later.
+6 44. "Segregated funds" means the amount of benefits that would
+7 currently be payable to an alternate payee pursuant to a domestic
+8 relations order under review by the system, or a domestic relations order
+9 submitted to the system that failed to qualify as a plan approved domestic
+10 relations order, if the domestic relations order were determined to be a
+11 plan approved domestic relations order.
+12 45. "Service" means the last period of continuous employment of an
+13 employee by the employers before the employee's retirement, except that if
+14 such period includes employment during which the employee would not have
+15 qualified as a member had the system then been effective, such as
+16 employment as a volunteer firefighter, then only twenty-five percent of
+17 such noncovered employment shall be considered as service. Any absence
+18 that is authorized by an employer shall not be considered as interrupting
+19 continuity of employment if the employee returns within the period of
+20 authorized absence. Transfers between employers also shall not be
+21 considered as interrupting continuity of employment. Any period during
+22 which a member is receiving sick leave payments or a temporary disability
+23 pension shall be considered as service. Notwithstanding any other
+24 provision of this paragraph, any period during which a person was employed
+25 as a full-time paid firefighter for a corporation that contracted with an
+26 employer to provide firefighting services on behalf of the employer shall
+27 be considered as service if the employer has elected at its option to
+28 treat part or all of the period the firefighter worked for the company as
+29 service in its applicable joinder agreement. Any reference in this system
+30 to the number of years of service of an employee shall be deemed to
+31 include fractional portions of a year.
+32 46. "State" means the state of Arizona, including any department,
+33 office, board, commission, agency or other instrumentality of this state.
+34 47. "System" means the public safety personnel retirement system
+35 established by this article.
+36 48. "Temporary disability" means a physical or mental condition
+37 that the local board finds totally and temporarily prevents an employee
+38 from performing a reasonable range of duties within the employee's
+39 department and that was incurred in the performance of the employee's
+40 duty.
+41 Sec. 2. Title 38, chapter 5, article 4, Arizona Revised Statutes,
+42 is amended by adding section 38-842.03, to read:
+43 38-842.03. Part-time employees; requirements; prohibition;
+44 definitions
+- 10 -
+
+House Amendments to S.B. 1287
+1 A. TO QUALIFY AS A MEMBER AS DEFINED IN SECTION 38-842, PARAGRAPH
+2 31, SUBDIVISION (b), A PART-TIME EMPLOYEE SHALL MEET BOTH OF THE
+3 FOLLOWING:
+4 1. HAS ENTERED INTO A WRITTEN AGREEMENT WITH THE EMPLOYEE'S
+5 EMPLOYER BEFORE JULY 1, 2031 TO WORK PART TIME FOR A PERIOD OF NOT MORE
+6 THAN THREE YEARS DUE TO A SPECIFIED QUALIFYING EVENT.
+7 2. HAS NOT WORKED AS A PART-TIME EMPLOYEE FOR THE PURPOSES OF THIS
+8 SECTION FOR MORE THAN SIX YEARS.
+9 B. A PART-TIME EMPLOYEE MAY NOT PERFORM OFF-DUTY WORK.
+10 C. FOR THE PURPOSES OF THIS SECTION:
+11 1. "IMMEDIATE FAMILY MEMBER" MEANS A CHILD, SPOUSE, PARENT,
+12 GRANDCHILD OR GRANDPARENT.
+13 2. "OFF-DUTY WORK" MEANS BEING EMPLOYED AS A POLICE OFFICER, STATE
+14 HIGHWAY PATROL OFFICER OR COUNTY SHERIFF OR DEPUTY BY AN EMPLOYER OTHER
+15 THAN THE PART-TIME EMPLOYEE'S EMPLOYER PURSUANT TO THIS ARTICLE.
+16 3. "QUALIFYING EVENT" MEANS THE BIRTH OR ADOPTION OF A CHILD OR
+17 PROVIDING CARE FOR A SERIOUS HEALTH CONDITION OF AN IMMEDIATE FAMILY
+18 MEMBER.
+19 4. "SERIOUS HEALTH CONDITION" HAS THE SAME MEANING PRESCRIBED IN 29
+20 CODE OF FEDERAL REGULATIONS SECTION 825.113.
+21 Sec. 3. Section 38-845, Arizona Revised Statutes, is amended to
+22 read:
+23 38-845. Amount of retirement benefit
+24 A. A member who meets the requirements for a normal pension, who
+25 becomes a member of the system before January 1, 2012 and who has twenty
+26 years of credited service shall receive a monthly amount that equals fifty
+27 percent of the member's average monthly benefit compensation. If the
+28 member retires with other than twenty years of credited service, the
+29 foregoing amount shall be:
+30 1. Reduced by four percent for each year of credited service under
+31 twenty years, with pro rata reduction for any fractional year.
+32 2. Increased by a monthly amount equal to two percent of the
+33 member's average monthly benefit compensation multiplied by the number of
+34 the member's years of credited service in excess of twenty years, with pro
+35 rata increase for any fractional year, except that if a member retires
+36 with twenty-five or more years of credited service the amount shall be
+37 increased by a monthly amount equal to two and one-half percent of the
+38 member's average monthly benefit compensation multiplied by the number of
+39 the member's years of credited service in excess of twenty years, with pro
+40 rata increase for any fractional year.
+41 B. A member who meets the requirements for an accidental disability
+42 pension shall receive a monthly amount, which shall be computed in the
+43 same manner as a normal pension, using the member's average monthly
+44 benefit compensation before termination of employment and the member's
+45 actual credited service or twenty years of credited service, whichever is
+- 11 -
+
+House Amendments to S.B. 1287
+1 greater. Notwithstanding any other provision of this section, the
+2 accidental disability pension for a member shall be a monthly amount that
+3 equals not less than fifty percent of the member's average monthly benefit
+4 compensation.
+5 C. A member who meets the requirements for an ordinary disability
+6 pension shall receive a monthly amount that is equal to a fraction times
+7 the member's normal pension that is computed according to subsection A,
+8 G or H OR I of this section if the member had twenty years of credited
+9 service. The fraction is the result obtained by dividing the member's
+10 actual years of credited service, not to exceed twenty years of credited
+11 service, by the member's required credited service for the applicable
+12 normal retirement date.
+13 D. A member who meets the requirements for a temporary disability
+14 pension shall receive a monthly amount that is equal to one-twelfth of
+15 fifty percent of the member's annual compensation received immediately
+16 prior to the date on which the member's disability was incurred.
+17 E. A member who meets the requirements for a catastrophic
+18 disability pension is entitled to receive a monthly amount computed as
+19 follows:
+20 1. For the first sixty months, ninety percent of the member's
+21 average monthly benefit compensation before termination of employment.
+22 2. After sixty months, sixty-two and one-half percent of the
+23 member's average monthly benefit compensation before termination of
+24 employment or computed in the same manner as a normal pension using the
+25 member's average monthly benefit compensation before termination of
+26 employment and the member's actual credited service, whichever is greater.
+27 F. FOR THE PURPOSES OF CALCULATING AN ACCIDENTAL, ORDINARY OR
+28 CATASTROPHIC DISABILITY PENSION PURSUANT TO THIS SECTION FOR A MEMBER AS
+29 DEFINED IN SECTION 38-842, PARAGRAPH 31, SUBDIVISION (b), THE AVERAGE
+30 MONTHLY BENEFIT COMPENSATION SHALL EXCLUDE ANY PART-TIME EARNINGS.
+31 F. G. A member who was employed before September 15, 1989 by an
+32 employer participating in the system and who retires on or after November
+33 1, 2001 is entitled to receive a tax equity benefit allowance consisting
+34 of a permanent increase of two percent of the member's base benefit
+35 retroactive to the day of retirement.
+36 G. H. A member who meets the requirements for a normal pension,
+37 who becomes a member of the system on or after January 1, 2012 and before
+38 July 1, 2017 and who has twenty-five years of credited service shall
+39 receive a monthly amount that equals sixty-two and one-half percent of the
+40 member's average monthly benefit compensation. If the member has at least
+41 fifteen years of credited service, but less than twenty-five years of
+42 service, the monthly amount shall be equal to the member's average monthly
+43 benefit compensation multiplied by the number of whole and fractional
+44 years of credited service multiplied by the appropriate percentage
+45 specified in subsection H I of this section. If the member has
+- 12 -
+
+House Amendments to S.B. 1287
+1 twenty-five years of service and retires with other than twenty-five years
+2 of credited service, the foregoing amount shall be:
+3 1. Reduced by four percent for each year of credited service under
+4 twenty-five years, with pro rata reduction for any fractional year.
+5 2. Increased by a monthly amount equal to two and one-half percent
+6 of the member's average monthly benefit compensation multiplied by the
+7 number of the member's years of credited service in excess of twenty-five
+8 years, with pro rata increase for any fractional year.
+9 H. I. A member who becomes a member of the system on or after July
+10 1, 2017 and who retires on or after the member's normal retirement date
+11 shall receive a monthly amount equal to the member's average monthly
+12 benefit compensation multiplied by the number of whole and fractional
+13 years of credited service multiplied by the following:
+14 1. 1.50 percent if the member has at least fifteen years of
+15 credited service but less than seventeen years of credited service.
+16 2. 1.75 percent if the member has at least seventeen years of
+17 credited service but less than nineteen years of credited service.
+18 3. 2.00 percent if the member has at least nineteen years of
+19 credited service but less than twenty-two years of credited service.
+20 4. 2.25 percent if the member has at least twenty-two years of
+21 credited service but less than twenty-five years of credited service.
+22 5. 2.50 percent if the member has at least twenty-five years of
+23 credited service.
+24 I. J. Notwithstanding subsections A, G and H AND I of this
+25 section, the maximum amount payable as a normal pension is eighty percent
+26 of the average monthly benefit compensation.
+27 Sec. 4. Section 38-845.03, Arizona Revised Statutes, is amended to
+28 read:
+29 38-845.03. Early retirement
+30 Members who are hired on or after July 1, 2017 and who have earned
+31 at least fifteen years of credited service may retire at fifty-two and
+32 one-half years of age and will receive an actuarially equivalent
+33 retirement benefit to the benefit amount prescribed in section 38-845,
+34 subsection H I.
+35 Sec. 5. Section 38-846.01, Arizona Revised Statutes, is amended to
+36 read:
+37 38-846.01. Deferred annuity; exception
+38 A. If any member who has at least ten years of credited service
+39 terminates employment for reasons other than retirement or disability, the
+40 member may elect to receive a deferred annuity, except that if the
+41 annuitant withdraws all or part of the annuitant's accumulated
+42 contributions in the system all rights in and to a deferred annuity shall
+43 be forfeited by the annuitant. A deferred annuity is a lifetime monthly
+44 payment actuarially equivalent to the annuitant's accumulated
+45 contributions in the system plus an equal amount paid by the employer and
+- 13 -
+
+House Amendments to S.B. 1287
+1 shall commence on application on or after the sixty-second birthday of the
+2 annuitant. The annuity is not a retirement benefit and annuitants are not
+3 entitled to receive any amount prescribed by section 38-845, subsection
+4 F G or section 38-846, 38-856.05 or 38-857.
+5 B. This section does not apply to a member who becomes a member of
+6 the system on or after January 1, 2012. For a member who is hired on or
+7 after January 1, 2012 and before July 1, 2017, a member who attains a
+8 normal retirement date is eligible for retirement and a retirement benefit
+9 even if the member terminates employment with an employer before the age
+10 requirement for normal retirement if the member attains the service
+11 requirement for normal retirement. For a member who is hired on or after
+12 July 1, 2017, a member who attains a normal retirement date is eligible
+13 for retirement and a retirement benefit even if the member terminates
+14 employment with an employer before the age requirement for normal
+15 retirement if the member attains the credited service requirement for
+16 normal retirement. Once a member described in this subsection reaches the
+17 normal retirement age, the member may receive payments made under section
+18 38-845.
+19 <<Sec. 6. Section 38-849, Arizona Revised Statutes, is amended to
+20 read:
+21 38-849. Limitations on receiving pension; violation;
+22 classification; reemployment after severance;
+23 reinstatement of service credits; reemployment of
+24 retired member or member with a disability;
+25 definition
+26 A. If a member is convicted of, or discharged because of, theft,
+27 embezzlement, fraud or misappropriation of an employer's property or
+28 property under the control of the employer, the member shall be subject to
+29 restitution and fines imposed by a court of competent jurisdiction. The
+30 court may order the restitution or fines to be paid from any payments
+31 otherwise payable to the member from the retirement system.
+32 B. A person who knowingly makes any false statement or who
+33 falsifies or allows to be falsified any record of the system with an
+34 intent to defraud the system is guilty of a class 5 felony. If any change
+35 or error in the records results in any member or beneficiary receiving
+36 from the system more or less than the member or beneficiary would have
+37 been entitled to receive had the records been correct, the local board
+38 shall correct such error, and as far as practicable shall adjust the
+39 payments in such manner that the actuarial equivalent of the benefit to
+40 which such member or beneficiary was correctly entitled shall be paid. If
+41 a member is convicted of a crime specified in this subsection, section
+42 13-713 applies.
+43 C. If a member who received a severance refund on termination of
+44 employment pursuant to section 38-846.02 becomes reemployed with the same
+45 employer within two years after the former member's termination date, the
+- 14 -
+
+House Amendments to S.B. 1287
+1 member may have forfeited credited service attributable to service
+2 rendered during a prior period of service as an employee restored on
+3 satisfaction of each of the following conditions:
+4 1. The member files with the system a written application for
+5 reinstatement of forfeited credited service within ninety days after again
+6 becoming an employee.
+7 2. The retirement fund is paid the total amount previously
+8 withdrawn pursuant to section 38-846.02 plus compound interest from the
+9 date of withdrawal to the date of repayment. Interest shall be computed
+10 at the rate of nine percent for each year compounded each year from the
+11 date of withdrawal to the date of repayment. Forfeited credited service
+12 shall not be restored until complete payment is received by the fund.
+13 3. The required payment is completed within one year after
+14 returning to employee status.
+15 D. If a member who received a severance refund on termination of
+16 employment, as provided in section 38-846.02, is subsequently reemployed
+17 by an employer, the member's prior service credits shall be cancelled and
+18 service shall be credited only from the date the member's most recent
+19 reemployment period commenced. However, a present active member of the
+20 system who forfeited credited service, received a severance refund
+21 pursuant to section 38-846.02 and becomes reemployed with the same
+22 employer two years or more after the member's termination date or becomes
+23 reemployed with another employer may elect to redeem any part of that
+24 forfeited credited service by paying into the system any amounts required
+25 pursuant to this subsection. A present active member who elects to redeem
+26 any part of forfeited credited service for which the member is deemed
+27 eligible by the board shall pay into the system the amounts previously
+28 paid or transferred to the member as a severance refund plus an amount
+29 that is computed by the system's actuary that is necessary to equal the
+30 increase in the actuarial present value of projected benefits resulting
+31 from the redemption calculated using the actuarial methods and assumptions
+32 prescribed by the system's actuary. On satisfaction of this obligation,
+33 the member's prior service credits shall be reinstated.
+34 E. If a retired member becomes reemployed in any capacity by the
+35 employer from which the member retired before six months after the date of
+36 retirement or in the same position at any time following retirement:
+37 1. The following apply:
+38 (a) Within ten days after the retired member is reemployed, the
+39 local board shall advise the system in writing of the retired member's
+40 reemployment.
+41 (b) The system shall not make pension payments to the retired
+42 member during the period of reemployment.
+43 (c) Employee contributions shall not be made on the retired
+44 member's account, nor shall any service be credited during the period of
+45 reemployment. On subsequent termination of employment by the retired
+- 15 -
+
+House Amendments to S.B. 1287
+1 member, the retired member is entitled to receive a pension based on the
+2 member's service and compensation before the date of the member's
+3 reemployment. The employer shall pay the alternate contribution rate
+4 pursuant to section 38-843.05.
+5 (d) Any pension payments received by the retired member, who
+6 retired on or after July 1, 2009, during the period of reemployment are
+7 considered overpayments pursuant to section 38-850, unless subsection B of
+8 this section applies. If the board determines in the board's sole
+9 discretion, for a member who retired on or after July 1, 2009, that the
+10 retired member's reemployment during the six-month period and the failure
+11 of the employer or the local board to suspend the member's pension were
+12 not intentional to circumvent the requirements of this subsection, the
+13 pension payments received by the retired member after the retired member's
+14 reemployment are subject to repayment up to only the amount received
+15 between the date of the member's reemployment and the expiration of the
+16 six-month period.
+17 2. The retired member, who retired on or after July 1, 2009 and who
+18 is reemployed terminates employment, may be subsequently reemployed with
+19 the employer from which the member retired and resume receiving pension
+20 payments after a period of six months, less the period of time the retired
+21 member was not reemployed after retirement with the employer from which
+22 the member retired, if at least sixty days of the six months are
+23 consecutive.
+24 3. Paragraph 1, subdivisions (a), (b) and (d) of this subsection do
+25 not apply if any of the following occurs:
+26 (a) The retired member becomes reemployed after sixty consecutive
+27 days from the member's retirement date as a result of participating in an
+28 open competitive new hire process except if the retired member is hired
+29 for the same position or if the retired member has a prearranged
+30 reemployment agreement with the employer.
+31 (b) The retired member is hired as a fire inspector[,] [or] arson
+32 investigator [OR SCHOOL RESOURCE OFFICER].
+33 (c) The retired member who is receiving an accidental disability,
+34 ordinary disability, catastrophic disability or temporary disability
+35 pension accepts a job reassignment as an accommodation in accordance with
+36 the Americans with disabilities act of 1990 due to a disability that is
+37 directly related to the retired member being awarded an accidental
+38 disability, ordinary disability, catastrophic disability or temporary
+39 disability benefit.
+40 F. If a retired member is assigned voluntary duties acting as a
+41 limited authority peace officer, pursuant to the Arizona peace officer
+42 standards and training board rules, employee contributions shall not be
+43 made on the retired member's account, and any service shall not be
+44 credited during the period of reemployment. The employer shall not pay
+45 the alternate contribution rate pursuant to section 38-843.05.
+- 16 -
+
+House Amendments to S.B. 1287
+1 G. If after six months after the date of retirement a retired
+2 member becomes reemployed by the employer from which the member retired in
+3 a position other than the same position from which the member retired,
+4 employee contributions shall not be made on the retired member's account,
+5 and any service shall not be credited during the period of reemployment.
+6 The employer shall pay the alternate contribution rate pursuant to section
+7 38-843.05.
+8 H. At any time following retirement, if the retired member becomes
+9 employed by an employer, other than the employer from which the member
+10 retired, in a position ordinarily filled by an employee of an eligible
+11 group, employee contributions shall not be made on the retired member's
+12 account, and any service shall not be credited during the period of
+13 reemployment. The employer shall pay the alternate contribution rate
+14 pursuant to section 38-843.05.
+15 I. If a member who retired under an accidental or ordinary
+16 disability becomes reemployed as an employee of an eligible group, section
+17 38-844 applies and a determination shall be made by the local board as to
+18 whether subsection E, F, G or H of this section applies.
+19 J. The local board shall review all reemployment determinations and
+20 voluntary assignments as described in subsection F of this section. If
+21 the local board or the system is not provided the necessary information
+22 required by the system to make a reemployment determination, the local
+23 board and the system shall suspend pension payments until information is
+24 received and a determination is made regarding whether the reemployment
+25 meets the requirements of subsection E, F, G, H or I of this section.
+26 K. A person who defrauds the system or who takes, converts, steals
+27 or embezzles monies owned by or from the system and who fails or refuses
+28 to return the monies to the system on the board's written request is
+29 subject to civil suit by the system in the superior court in Maricopa
+30 county. On entry of an order finding the person has defrauded the system
+31 or taken, converted, stolen or embezzled monies owned by or from the
+32 system, the court shall enter an order against that person and for the
+33 system awarding the system all of its costs and expenses of any kind,
+34 including attorney fees, that were necessary to successfully prosecute the
+35 action. The court shall also grant the system a judicial lien on all of
+36 the nonexempt property of the person against whom judgment is entered
+37 pursuant to this subsection in an amount equal to all amounts awarded to
+38 the system, plus interest at the rate prescribed by section 44-1201, until
+39 all amounts owed are paid to the system.
+40 L. Notwithstanding any other provision of this article, the board
+41 may offset against any benefits otherwise payable by the system to an
+42 active or retired member or survivor any court ordered amounts awarded to
+43 the board and system and assessed against the member or survivor.
+44 M. Notwithstanding any other provision of this article, a member
+45 who retires having met all of the qualifications for retirement and who
+- 17 -
+
+House Amendments to S.B. 1287
+1 subsequently becomes an elected official, by election or appointment, is
+2 not considered reemployed by the same employer.
+3 N. For the purposes of this section, "same position" means a
+4 position in which the member performs substantially similar duties that
+5 were performed and exercises substantially similar authority that was
+6 exercised by the retired member before retirement. >>
+7 Sec. 7. Section 38-865, Arizona Revised Statutes, is amended to
+8 read:
+9 38-865. Definitions
+10 In this article, unless the context otherwise requires:
+11 1. "Annuity account" means an account that is established for each
+12 participant to record the deposit of participant contributions, employer
+13 contributions and interest, dividends or other accumulations credited on
+14 behalf of the participant.
+15 2. "Board" means the board of trustees of the public safety
+16 personnel retirement system established by section 38-848.
+17 3. "Compensation":
+18 (a) For participants as defined in paragraph 7, subdivision (a) of
+19 this section and section 38-865.01, has the same meaning prescribed in
+20 section 38-842.
+21 (b) For participants as defined in paragraph 7, subdivision (b) of
+22 this section, means salary as defined in section 38-881.
+23 4. "Defined contribution plan" means the public safety personnel
+24 defined contribution retirement plan established pursuant to this article.
+25 5. "Employer" has the same meaning prescribed in section 38-842 or
+26 38-881, as applicable.
+27 6. "Employer contribution" means an amount deposited by an
+28 employer, from the employer's own monies, in the participant's annuity
+29 account on a periodic basis coinciding with the participant's regular pay
+30 period.
+31 7. "Participant" means:
+32 (a) A member as defined in section 38-842, paragraph 31,
+33 subdivision (a) OR (b), excluding subdivision (a), item (vi), who is one
+34 of the following:
+35 (i) An employee who is hired on or after July 1, 2017, who makes
+36 the irrevocable election to participate solely in the defined contribution
+37 plan established pursuant to this article and who was not an active, an
+38 inactive or a retired member of the system or a member of the system with
+39 a disability on June 30, 2017.
+40 (ii) An employee who is hired on or after July 1, 2017, who is not
+41 covered by the federal old age and survivors insurance system and who
+42 makes the irrevocable election to participate in the system or is enrolled
+43 in the system pursuant to section 38-842.01, subsection A.
+44 (b) A member as defined in section 38-881, paragraph 27,
+45 subdivision (a) who is one of the following:
+- 18 -
+
+House Amendments to S.B. 1287
+1 (i) An employee who is hired on or after July 1, 2018, who is not
+2 in a designated position as defined in section 38-881, paragraph 13,
+3 subdivision (g) and who was not an active, an inactive or a retired member
+4 of the corrections officer retirement plan or a member of the corrections
+5 officer retirement plan with a disability on June 30, 2018.
+6 (ii) An employee who is hired on or after July 1, 2018, who is in a
+7 designated position as defined in section 38-881, paragraph 13,
+8 subdivision (g), who makes the irrevocable election pursuant to section
+9 38-881.01 to participate solely in the defined contribution plan
+10 established pursuant to this article and who was not an active, an
+11 inactive or a retired member of the corrections officer retirement plan or
+12 a member of the corrections officer retirement plan with a disability on
+13 June 30, 2018.
+14 8. "Pensionable compensation" means the amount of the participant's
+15 annual compensation that does not exceed the limitation specified in
+16 section 38-843.04 or 38-895.01, as applicable.
+17 9. "System" means the public safety personnel retirement system
+18 established by article 4 of this chapter.
+19 Sec. 8. Section 38-865.01, Arizona Revised Statutes, is amended to
+20 read:
+21 38-865.01. Definition of participant
+22 For the purposes of this article, "participant" includes a member as
+23 defined in section 38-842, paragraph 31, subdivision (a) OR (b), excluding
+24 subdivision (a), item (vi), who is hired on or after January 1, 2012 and
+25 before July 1, 2017, who is not covered by the federal old age and
+26 survivors insurance system and who is a member of the system.
+27 Sec. 9. Section 38-867.02, Arizona Revised Statutes, is amended to
+28 read:
+29 38-867.02. Trustee-to-trustee transfers from system;
+30 definitions
+31 A. A trustee-to-trustee transfer made pursuant to section
+32 38-844.06, subsection C shall be deposited in a separate transfer account
+33 established on behalf of the participant and made immediately available
+34 for the participant's beneficiary to either withdraw all or any portion of
+35 the deposited monies or directly transfer all or any portion of the monies
+36 to an eligible retirement plan in accordance with section 401(a)(31) of
+37 the internal revenue code.
+38 B. For the purposes of this section:
+39 1. "Beneficiary" means the person designated as the beneficiary of
+40 a participant's deferred retirement option plan participation account
+41 pursuant to section 38-844.07.
+- 19 -
+
+House Amendments to S.B. 1287
+1 2. "Participant" means a member as defined in section 38-842,
+2 paragraph 31, subdivision (a), item (vi) OR (b), who has both:
+3 (a) Elected to enter into the deferred retirement option plan
+4 established by section 38-844.02.
+5 (b) Died while a participant in the deferred retirement option
+6 plan.
+7 3. "Separate transfer account" means a fully vested and
+8 nonforfeitable separate account under the defined contribution plan
+9 established by the trustee in accordance with subsection A of this
+10 section.
+11 Enroll and engross to conform
+12 Amend title to conform
+DAVID MARSHALL, SR.
+1287FloorMARSHALL.docx
+04/21/2025
+03:16 PM
+H: MT/ls
+- 20 -

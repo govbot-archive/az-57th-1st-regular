@@ -1,0 +1,822 @@
+Title: 
+Official Title: 
+Source: versions - HOUSE - Floor Amend to Bill - Marshall - passed
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HOUSE FLOOR AMENDMENT EXPLANATION
+Bill Number: HB 2223
+Floor Amendment
+Marshall
+- Removes the US Bureau of Land Management and replaces it with the State
+Land Department as the entity that a wind farm owner must provide financial
+surety to if the wind farm is on public land.
+- Requires the owner of a proposed wind farm to obtain approval from each
+municipality within 25 miles of the proposed wind farm
+- Prohibits a windfarm from being located within 25 miles of a municipality that
+opposes the development of a wind farm.
+- Expands the Game and Fish Departments review of the impacts of the
+proposed wind farm to include direct, indirect and cumulative impacts.
+- Prohibits the State Land Department, through action or Gubernatorial
+direction, from approving the lease of state land for a proposed wind farm if
+other provided prohibitions exist for the construction of that proposed wind
+farm.
+- Places a moratorium on the approval of construction or conditional use permits
+for six months after the effective date of this act to allow counties to develop
+rules, regulations and ordinances that conform with this act.
+Amendment explanation prepared by Corbin W
+Phone Number 63458
+ls
+2/19/2025
+
+*corrected*
+Fifty-seventh Legislature Marshall
+First Regular Session H.B. 2223
+MARSHALL FLOOR AMENDMENT
+HOUSE OF REPRESENTATIVES AMENDMENTS TO H.B. 2223
+(Reference to printed bill)
+Amendment instruction key:
+[GREEN UNDERLINING IN BRACKETS] indicates text added to statute or
+previously enacted session law.
+[Green underlining in brackets] indicates text added to new session law
+or text restoring existing law.
+[GREEN STRIKEOUT IN BRACKETS] indicates new text removed from statute
+or previously enacted session law.
+[Green strikeout in brackets] indicates text removed from existing statute,
+previously enacted session law or new session law.
+<<Green carets>> indicate a section added to the bill.
+<<Green strikeout in carets>> indicates a section removed from the bill.
+1 The bill as proposed to be amended is reprinted as follows:
+2 Section 1. Section 11-254.07, Arizona Revised Statutes, is amended
+3 to read:
+4 11-254.07. Renewable energy incentive districts; definition
+5 A. The board of supervisors may designate a renewable energy
+6 incentive district in any unincorporated area of the county if all of the
+7 following apply:
+8 1. The proposed district consists of a vacant or underused parcel
+9 or parcels of property, or any other parcel or parcels of property the
+10 board of supervisors deems suitable for renewable energy and storage
+11 equipment, that are appropriate sizes for the construction and operation
+12 of renewable energy and storage equipment. The board of supervisors may
+13 designate large portions of unincorporated county land or noncontiguous
+14 portions of land as a renewable energy incentive district or districts.
+15 2. The proposed district is located within an area of the county so
+16 that the construction and operation of renewable energy and storage
+17 equipment would not be incompatible with other uses of property in the
+18 area considering factors relating to the construction and operation of
+19 renewable energy and storage equipment, including:
+20 (a) The ability to adequately buffer the district from surrounding
+21 incompatible uses.
+22 (b) The noise level emanating from the district alone and in
+23 relation to ambient noise levels at the perimeter of the property falling
+24 within the proposed district and relative to other adjacent lands.
+25 (c) The extent to which the district would be located in proximity
+26 to existing transportation and electrical transmission corridors.
+27 (d) Compatibility with commercial and military air space
+28 requirements.
+
+House Amendments to H.B. 2223
+1 3. The board of supervisors has evaluated the extent to which the
+2 proposed district is consistent with the existing county comprehensive
+3 plan and has determined that the proposed district does not conflict with
+4 the plan. The board of supervisors may determine that the district is not
+5 a major amendment to the county comprehensive plan pursuant to section
+6 11-805.
+7 B. Before establishing a renewable energy incentive district, the
+8 board of supervisors shall:
+9 1. Identify the boundaries of the proposed district.
+10 2. Notify the owners of private property in the proposed district,
+11 property managers of federal and state land in the proposed district and
+12 adjacent property owners by first class mail sent to the addresses on the
+13 most recent tax roll. The notice shall be mailed at least fifteen days
+14 before the hearing held to adopt the energy incentive plan.
+15 C. If the board of supervisors establishes a renewable energy
+16 incentive district, it shall adopt a renewable energy incentive plan to
+17 encourage the construction and operation of renewable energy and storage
+18 equipment in the district. The plan may include:
+19 1. Expedited zoning or rezoning procedures.
+20 2. Expedited processing of plans, proposals and permits.
+21 3. Waivers or abatement of county zoning fees, processing fees, and
+22 county improvement district fees and assessments for development
+23 activities.
+24 4. Waiver or abatement of development standards and procedural
+25 requirements.
+26 D. A WIND FARM AS DEFINED IN SECTION 30-301 THAT IS DEVELOPED
+27 WITHIN A RENEWABLE ENERGY INCENTIVE DISTRICT SHALL COMPLY WITH THE
+28 REQUIREMENTS OF TITLE 30, CHAPTER 2.
+29 D. E. For the purposes of this section, "renewable energy and
+30 storage equipment" has the same meaning prescribed in section 42-14155.
+31 Sec. 2. Title 11, chapter 6, Arizona Revised Statutes, is amended
+32 by adding article 7, to read:
+33 ARTICLE 7. WIND FARMS
+34 11-881. Definitions
+35 IN THIS ARTICLE, UNLESS THE CONTEXT OTHERWISE REQUIRES:
+36 1. "OWNER" HAS THE SAME MEANING PRESCRIBED IN SECTION 30-301.
+37 2. "WIND FARM" HAS THE SAME MEANING PRESCRIBED IN SECTION 30-301.
+38 11-882. Wind farms; construction and conditional use permits;
+39 hearing; notice; costs
+40 A. THE COUNTY PLANNING AND ZONING COMMISSION SHALL HOLD A PUBLIC
+41 HEARING TO CONSIDER AND ACT ON AN APPLICATION FOR A PERMIT FOR
+42 CONSTRUCTION AND CONDITIONAL USE OF A WIND FARM WITHIN NINETY DAYS AFTER
+43 THE COUNTY PLANNING AND ZONING COMMISSION DEEMS THE APPLICATION COMPLETE.
+44 B. THE COUNTY PLANNING AND ZONING COMMISSION SHALL PROVIDE NOTICE
+45 OF THE TIME, LOCATION AND PURPOSE OF THE PUBLIC HEARING TO CONSIDER THE
+46 APPLICATION FOR A PERMIT FOR CONSTRUCTION AND CONDITIONAL USE OF A WIND
+47 FARM BY DOING ALL OF THE FOLLOWING:
+-2-
+
+House Amendments to H.B. 2223
+1 1. PUBLISHING THE NOTICE AT LEAST THIRTY DAYS BEFORE THE HEARING IN
+2 A NEWSPAPER OF GENERAL CIRCULATION IN THE COUNTY WHERE THE PROPOSED WIND
+3 FARM IS LOCATED.
+4 2. POSTING THE NOTICE AT LEAST THIRTY DAYS BEFORE THE PUBLIC
+5 HEARING AT ONE-HALF MILE INTERVALS ALONG THE PERIMETER OF THE PROPOSED
+6 WIND FARM LOCATION AND AT ONE-HALF MILE INTERVALS ALONG ANY PUBLIC ROAD
+7 LOCATED ALONG THE PERIMETER OF THE PROPOSED WIND FARM LOCATION.
+8 3. MAILING THE NOTICE BY CERTIFIED MAIL, RETURN RECEIPT REQUESTED,
+9 TO ALL ADJOINING LANDOWNERS AND ALL PROPERTY OWNERS WITHIN SIX MILES OF
+10 THE BOUNDARY OF THE PROPOSED WIND FARM. THE CERTIFIED MAIL SHALL BE
+11 POSTMARKED AT LEAST THIRTY CALENDAR DAYS BEFORE THE DATE OF THE PUBLIC
+12 HEARING.
+13 4. BY REGULAR FIRST-CLASS MAILING THE NOTICE TO ALL INTERESTED
+14 PERSONS WHO HAVE REQUESTED NOTICE OF A PUBLIC HEARING BEFORE THE COUNTY
+15 PLANNING AND ZONING COMMISSION. THE REGULAR FIRST-CLASS MAIL SHALL BE
+16 POSTMARKED AT LEAST THIRTY CALENDAR DAYS BEFORE THE DATE OF THE PUBLIC
+17 HEARING.
+18 C. THE COUNTY SHALL REQUIRE THE WIND FARM OWNER TO PAY THE COSTS OF
+19 PROVIDING THE NOTICE AS REQUIRED BY THIS SECTION.
+20 11-883. Indemnification; financial surety; decommissioning;
+21 cleanup
+22 A. A COUNTY SHALL ADOPT THE FOLLOWING REQUIREMENTS IN ISSUING A
+23 PERMIT FOR THE CONSTRUCTION AND CONDITIONAL USE OF A WIND FARM ON PUBLIC
+24 OR PRIVATE LAND:
+25 1. THE WIND FARM OWNER MUST SUBMIT TO THE COUNTY AN INDEMNITY BOND
+26 OR OTHER ASSURANCE APPROVED BY THE COUNTY THAT DOES ALL OF THE FOLLOWING:
+27 (a) INDEMNIFIES AND HOLDS HARMLESS THE COUNTY AND ITS ELECTED AND
+28 APPOINTED OFFICERS, AGENTS AND EMPLOYEES FROM AND AGAINST ALL CLAIMS,
+29 DEMANDS OR CAUSES OF ACTION AND THE RESULTING LOSSES, COSTS, EXPENSES,
+30 ATTORNEY FEES, LIABILITIES, DAMAGES, ORDERS, JUDGMENTS OR DECREES
+31 SUSTAINED BY THE COUNTY OR ANY THIRD PARTY ARISING OUT OF OR RESULTING
+32 FROM THE OWNER'S OPERATION OF THE WIND FARM THAT RESULTS IN ANY CLAIM FOR
+33 DAMAGES, INCLUDING BODILY INJURY, DEATH OR ANY INJURY TO OR DESTRUCTION OF
+34 PROPERTY, INCLUDING ANY LOSS OF USE OF THE PROPERTY THAT IS CAUSED IN
+35 WHOLE OR IN PART BY THE OWNER OR ANYONE DIRECTLY EMPLOYED BY THE OWNER.
+36 (b) DEFENDS, INDEMNIFIES AND HOLDS THE COUNTY HARMLESS FROM AND
+37 AGAINST ALL CLAIMS, CAUSES OF ACTION, DEMANDS AND LIABILITY, INCLUDING
+38 DAMAGES, COSTS, EXPENSES, ASSESSMENTS, PENALTIES, FINES, LOSSES, JUDGMENTS
+39 AND ATTORNEY FEES THAT THE COUNTY MAY INCUR DUE TO THE EXISTENCE OR
+40 DISCOVERY OF ANY HAZARDOUS SUBSTANCES ON THE PROPERTY WHERE THE WIND FARM
+41 IS LOCATED OR THE MIGRATION OF ANY HAZARDOUS SUBSTANCES TO OTHER
+42 PROPERTIES OR RELEASED INTO THE ENVIRONMENT, TO THE EXTENT THE CLAIMS OR
+43 DAMAGES ARE DIRECTLY ATTRIBUTABLE TO THE OWNER'S ACTIVITIES ON THE WIND
+44 FARM.
+-3-
+
+House Amendments to H.B. 2223
+1 (c) PROVIDES THAT THE ASSURANCES, COVENANTS AND REPRESENTATIONS
+2 RELATING TO THE INDEMNIFICATION SHALL BE KEPT IN FULL FORCE AND EFFECT
+3 DURING THE TERM OF THE AGREEMENT WITH THE COUNTY FOR THE CONSTRUCTION AND
+4 CONDITIONAL USE OF THE WIND FARM AND THAT THE INDEMNIFICATION WILL BE
+5 BINDING ON ALL SUCCESSORS AND ASSIGNS OF THE OWNER.
+6 2. THE OWNER OF THE WIND FARM MUST PROVIDE FINANCIAL SURETY IN A
+7 FORM AND AMOUNT SATISFACTORY TO THE COUNTY AND [THE UNITED STATES BUREAU
+8 OF LAND MANAGEMENT] [THE STATE LAND DEPARTMENT] IF THE WIND FARM IS ON
+9 PUBLIC LAND. THE FINANCIAL SURETY SHALL BE SUFFICIENT TO COVER THE COSTS
+10 OF CLEANUP AND MITIGATION IN THE EVENT OF A CASUALTY EVENT, PLUS A TEN
+11 PERCENT CONTINGENCY. THE FINANCIAL SURETY AMOUNT SHALL BE BASED ON A
+12 MAXIMUM WORST-CASE SCENARIO OF EXTREME DAMAGE OF ONE WIND TURBINE BY A
+13 CASUALTY EVENT ON THE PROJECT SITE AND ADJACENT LAND OR WATERWAYS, DEATH
+14 AND OTHER ADVERSE HEALTH CONSEQUENCES TO PERSONS.
+15 3. THAT ANY INDEMNITY BOND, FINANCIAL SURETY OR OTHER ASSURANCE
+16 REQUIRED PURSUANT TO PARAGRAPHS 1 AND 2 OF THIS SUBSECTION INCLUDE A
+17 PROVISION FOR RELEASING THE MONIES TO THE COUNTY IN THE EVENT CLEANUP AND
+18 MITIGATION ARE NOT COMPLETED IN A TIMELY MANNER.
+19 4. THAT ANY INDEMNITY BOND, FINANCIAL SURETY OR OTHER ASSURANCE
+20 REQUIRED PURSUANT TO PARAGRAPHS 1 AND 2 OF THIS SUBSECTION BE MAINTAINED
+21 FOR THE LIFE OF THE PROJECT. PROOF OF RECERTIFICATION OF THE INDEMNITY
+22 BOND, FINANCIAL SURETY OR OTHER ASSURANCE INSTRUMENT MUST BE SUBMITTED TO
+23 THE COUNTY ANNUALLY.
+24 5. DECOMMISSIONING OF A WIND FARM MUST INCLUDE AT A MINIMUM ALL OF
+25 THE FOLLOWING:
+26 (a) REMOVAL OF ALL PROJECT MATERIALS, REGARDLESS OF THEIR DEPTH
+27 BELOW THE SURFACE, INCLUDING TURBINES, SUBSTATIONS, TOWER FOUNDATIONS,
+28 BURIED CABLES, TRANSMISSION LINES, ROADWAY PAVING AND ANY OTHER NONNATIVE
+29 MATERIALS, AND THE REMOVAL OR REMEDIATION OF CONTAMINATED SOIL, REGARDLESS
+30 OF ITS DEPTH BELOW THE SURFACE.
+31 (b) PROHIBIT DURING THE REMOVAL AND REMEDIATION OF THE WIND FARM
+32 THE DISPOSAL, INCINERATION OR BURIAL ON-SITE OR ON ANY LAND WITHIN THE
+33 COUNTY ALL PROJECT MATERIALS.
+34 (c) THE OWNER OF THE WIND FARM TO PROVIDE FINANCIAL SURETY IN A
+35 FORM AND AMOUNT SATISFACTORY TO COVER THE COST OF CLEANUP, DECOMMISSIONING
+36 AND RESTORING THE SITE TO ITS ORIGINAL CONDITION ON TERMINATION OF THE
+37 PROJECT OR DECOMMISSIONING AFTER THE LIFE OF THE PROJECT. DECOMMISSIONING
+38 MONIES SHALL BE AN AMOUNT EQUAL TO THE TOTAL COSTS FOR DECOMMISSIONING THE
+39 SITE, PLUS A TEN PERCENT CONTINGENCY. DECOMMISSIONING MONIES SHALL BE
+40 MAINTAINED IN THE FORM OF A PERFORMANCE BOND, SURETY BOND, BANK LETTER OF
+41 CREDIT, STABLE PARENT COMPANY GUARANTEE OR OTHER FORM OF FINANCIAL
+42 ASSURANCE AS APPROVED BY THE COUNTY. FINANCIAL SURETY SHALL BE MAINTAINED
+43 FOR THE LIFE OF THE PROJECT. PROOF OF RECERTIFICATION OF THE FINANCIAL
+44 SURETY INSTRUMENT SHALL BE SUBMITTED TO THE COUNTY ANNUALLY.
+-4-
+
+House Amendments to H.B. 2223
+1 (d) THE FINANCIAL SURETY REQUIRED PURSUANT TO SUBDIVISION (c) OF
+2 THIS PARAGRAPH SHALL ENSURE THAT THE CLEANUP, MITIGATION, REMOVAL AND
+3 DECOMMISSIONING WILL BE UNDERTAKEN AND COMPLETED WITHOUT REGARD TO THE
+4 THEN EXISTING OWNERSHIP OF OR TITLE TO THE WIND FARM FACILITY AND THE
+5 PROPERTY WHERE THE WIND FARM IS LOCATED. THE FINANCIAL SURETY SHALL BE
+6 BINDING ON ALL SUCCESSORS AND ASSIGNS OF THE OWNER OF THE WIND FARM
+7 PROJECT. THE FINANCIAL SURETY SHALL BE STRUCTURED TO SURVIVE ANY
+8 BANKRUPTCY, DISSOLUTION, INSOLVENCY OR OTHER TERMINATION OF THE WIND FARM
+9 OWNERSHIP AS A LEGAL ENTITY.
+10 (e) THE AMOUNT OF THE FINANCIAL SURETY REQUIRED PURSUANT TO
+11 SUBDIVISION (c) OF THIS PARAGRAPH BE ADJUSTED ANNUALLY FOR INFLATION BASED
+12 ON THE CONSUMER PRICE INDEX OF THE UNITED STATES DEPARTMENT OF LABOR,
+13 BUREAU OF LABOR STATISTICS.
+14 (f) ANY FINANCIAL DOCUMENT EVIDENCING THE MAINTENANCE OF THE
+15 CLEANUP, DECOMMISSIONING AND RESTORING MONIES REQUIRED PURSUANT TO
+16 SUBDIVISION (c) OF THIS PARAGRAPH SHALL INCLUDE PROVISIONS FOR RELEASING
+17 THE MONIES TO THE COUNTY IN THE EVENT DECOMMISSIONING, RESTORING AND
+18 CLEANUP ARE NOT COMPLETED IN A TIMELY MANNER.
+19 B. EVERY THREE YEARS, THE OWNER OF THE WIND FARM SHALL RETAIN AN
+20 INDEPENDENT ENGINEER REGISTERED PURSUANT TO TITLE 32, CHAPTER 1 AND
+21 APPROVED BY THE COUNTY TO REESTIMATE THE TOTAL COST OF CLEANUP,
+22 DECOMMISSIONING AND RESTORING THE WIND FARM AND PROPERTY. THE ENGINEER
+23 SHALL ATTEST THAT THE VALUE OF THE FINANCIAL SURETY INSTRUMENT REQUIRED
+24 PURSUANT TO SUBSECTION A, PARAGRAPH 5, SUBDIVISION (c) OF THIS SECTION IS
+25 APPROPRIATE. THE ENGINEER'S REPORT SHALL BE FILED WITH THE COUNTY AND
+26 SHALL INCORPORATE ANY NEW INDUSTRY INFORMATION THE WIND FARM OWNER HAS
+27 OBTAINED SINCE THE LAST COST DETERMINATION.
+28 11-884. Ownership change; county approval; notification
+29 A. THE COUNTY BOARD OF SUPERVISORS SHALL APPROVE ANY CONVEYANCE,
+30 TRANSFER, ASSIGNMENT OR OTHER DIVESTITURE OF OWNERSHIP OF A WIND FARM
+31 BEFORE THE TRANSFER OF OWNERSHIP. THE BOARD'S APPROVAL SHALL BE
+32 CONTINGENT ON AN ASSESSMENT OF THE POTENTIAL BUYER'S FINANCIAL, TECHNICAL,
+33 LEGAL AND CHARACTER QUALIFICATIONS.
+34 B. THE OWNER OF A WIND FARM SHALL PROVIDE WRITTEN NOTICE TO THE
+35 COUNTY BOARD OF SUPERVISORS IMMEDIATELY OF A PLANNED CONVEYANCE, TRANSFER,
+36 ASSIGNMENT OR OTHER DIVESTITURE OF THE OWNERSHIP OF THE WIND FARM. THE
+37 NOTICE SHALL BE PROVIDED TO THE COUNTY NOT LATER THAN TWENTY DAYS BEFORE
+38 THE PROPOSED EFFECTIVE DATE OF THE CONVEYANCE, TRANSFER, ASSIGNMENT OR
+39 OTHER DIVESTITURE.
+40 11-885. Impact on private property; diminution in value;
+41 compensation
+42 A. IF THE ISSUANCE OF A CONSTRUCTION OR CONDITIONAL USE PERMIT FOR
+43 A WIND FARM REDUCES ANY EXISTING RIGHTS TO USE, DIVIDE, SELL OR POSSESS
+44 PRIVATE REAL PROPERTY OR IF THE CONSTRUCTION OR CONDITIONAL USE OF THE
+45 WIND FARM REDUCES THE FAIR MARKET VALUE OF THE REAL PROPERTY, THE PROPERTY
+46 OWNER IS ENTITLED TO JUST COMPENSATION FROM THE COUNTY.
+-5-
+
+House Amendments to H.B. 2223
+1 B. IF THE COUNTY CLAIMS THE CONSTRUCTION OR CONDITIONAL USE PERMIT
+2 ISSUED IS EXEMPT PURSUANT TO SECTION 12-1134, SUBSECTION B, THE BURDEN IS
+3 ON THE COUNTY TO DEMONSTRATE THE BASIS OF THE EXEMPTION.
+4 C. ON THE ISSUANCE OF A CONSTRUCTION OR CONDITIONAL USE PERMIT FOR
+5 A WIND FARM, A REAL PROPERTY OWNER WHOSE EXISTING RIGHTS ARE REDUCED OR
+6 WHOSE FAIR MARKET VALUE OF THE REAL PROPERTY IS REDUCED HAS A CAUSE OF
+7 ACTION FOR JUST COMPENSATION IN A COURT IN THE COUNTY IN WHICH THE REAL
+8 PROPERTY IS LOCATED. AN ACTION FOR JUST COMPENSATION BASED ON DIMINUTION
+9 IN VALUE OR USE SHALL BE ASSERTED WITHIN THREE YEARS AFTER THE EFFECTIVE
+10 DATE OF ISSUANCE OF THE CONSTRUCTION OR CONDITIONAL USE PERMIT OR AFTER
+11 THE FIRST DATE THAT THE REDUCTION OF THE EXISTING RIGHTS TO USE, DIVIDE,
+12 SELL OR POSSESS THE REAL PROPERTY APPLIES TO THE REAL PROPERTY, WHICHEVER
+13 IS LATER. THE COUNTY AND PROPERTY OWNER MAY REACH AN AGREEMENT ON THE
+14 AMOUNT OF JUST COMPENSATION TO BE PAID BEFORE COMMENCEMENT OF A FORMAL
+15 CAUSE OF ACTION.
+16 D. THE CLAIM FOR JUST COMPENSATION SHALL BE BASED ON A
+17 DETERMINATION OF LOSS IN VALUE OR USE ISSUED BY AN APPRAISER LICENSED
+18 PURSUANT TO TITLE 32, CHAPTER 36, ARTICLE 2.
+19 E. THE REMEDY CREATED BY THIS SECTION IS IN ADDITION TO ANY OTHER
+20 REMEDY THAT IS PROVIDED BY THE LAWS AND CONSTITUTION OF THIS STATE OR THE
+21 UNITED STATES AND IS NOT INTENDED TO MODIFY OR REPLACE ANY OTHER REMEDY.
+22 F. THIS SECTION DOES NOT PROHIBIT THE COUNTY FROM REACHING AN
+23 AGREEMENT WITH A REAL PROPERTY OWNER TO WAIVE A CLAIM FOR DIMINUTION IN
+24 VALUE OR USE BASED ON THE ISSUANCE OF A WIND FARM CONSTRUCTION OR
+25 CONDITIONAL USE PERMIT.
+26 Sec. 3. Title 19, chapter 1, article 4, Arizona Revised Statutes,
+27 is amended by adding section 19-144, to read:
+28 19-144. Wind farms; referendum petition against county action
+29 A. ON THE APPROVAL BY THE BOARD OF SUPERVISORS OF THE ISSUANCE OF A
+30 CONSTRUCTION OR CONDITIONAL USE PERMIT FOR A WIND FARM, A PERSON OR
+31 ORGANIZATION MAY FILE A REFERENDUM PETITION AGAINST THE ISSUANCE OF THE
+32 WIND FARM CONSTRUCTION OR CONDITIONAL USE PERMIT.
+33 B. A REFERENDUM PETITION AND ELECTION AGAINST A CONSTRUCTION OR
+34 CONDITIONAL USE PERMIT MAY BE LIMITED TO THE SUPERVISORY DISTRICT IN WHICH
+35 THE PROPOSED WIND FARM IS LOCATED.
+36 C. THE WHOLE NUMBER OF VOTES CAST AT THE ELECTION AT WHICH A COUNTY
+37 SUPERVISOR WAS CHOSEN LAST PRECEDING THE SUBMISSION OF THE APPLICATION FOR
+38 A PETITION AGAINST A WIND FARM CONSTRUCTION OR CONDITIONAL USE PERMIT
+39 SHALL BE THE BASIS ON WHICH THE NUMBER OF ELECTORS OF THE DISTRICT
+40 REQUIRED TO FILE A REFERENDUM PETITION SHALL BE COMPUTED.
+41 D. THE REFERENDUM PETITION SHALL BE FILED WITH THE COUNTY CLERK
+42 WITHIN SIXTY DAYS AFTER THE BOARD OF SUPERVISORS APPROVES THE WIND FARM
+43 CONSTRUCTION OR CONDITIONAL USE PERMIT.
+-6-
+
+House Amendments to H.B. 2223
+1 Sec. 4. Title 30, Arizona Revised Statutes, is amended by adding
+2 chapter 2, to read:
+3 CHAPTER 2
+4 WIND FARMS
+5 ARTICLE 1. GENERAL PROVISIONS
+6 30-301. Definitions
+7 IN THIS CHAPTER, UNLESS THE CONTEXT OTHERWISE REQUIRES:
+8 1. "OWNER" MEANS THE PERSON, CORPORATION, ASSOCIATION OR OTHER FIRM
+9 THAT OWNS A MAJORITY INTEREST IN THE WIND FARM PROJECT OR WIND FARM
+10 PROJECT SITE AND HAS AUTHORITY TO DO BOTH OF THE FOLLOWING:
+11 (a) MAKE DECISIONS AFFECTING THE PROJECT OR PROJECT SITE.
+12 (b) BIND THE WIND FARM PROJECT TO THE REQUIREMENTS OF ANY CONTRACT,
+13 LEASE, STATUTE, ORDINANCE, PERMIT OR OTHER AGREEMENT RELATED TO THE WIND
+14 FARM PROJECT OR PROJECT SITE.
+15 2. "WIND FARM":
+16 (a) INCLUDES UTILITY-SCALE WIND TURBINES AND ASSOCIATED FACILITIES
+17 THAT HAVE AN INTERCONNECTION TO THE ELECTRICAL GRID AND THAT ARE DESIGNED
+18 FOR OR CAPABLE OF OPERATION AT AN AGGREGATE CAPACITY OF FIVE OR MORE
+19 MEGAWATTS.
+20 (b) DOES NOT INCLUDE ONE OR MORE WIND TURBINES AND ASSOCIATED
+21 FACILITIES THAT ARE PRIMARILY DEDICATED TO PROVIDING ELECTRICITY TO A
+22 SINGLE CUSTOMER AT A SINGLE LOCATION.
+23 30-302. Location; consent; prohibition
+24 A. NOTWITHSTANDING ANY OTHER LAW AND EXCEPT AS PROVIDED IN
+25 SUBSECTION B OF THIS SECTION, A WIND FARM MAY NOT BE LOCATED WITHIN SIX
+26 MILES OF ANY PROPERTY OWNED BY ANOTHER PERSON UNLESS THE PROPERTY OWNER
+27 CONSENTS TO THE LOCATION OF THE WIND FARM IN WRITING.
+28 B. A WIND FARM MAY NOT BE LOCATED WITHIN TWELVE MILES OF ANY
+29 PROPERTY THAT IS ZONED FOR RESIDENTIAL USE.
+30 [C. THE OWNER OF A PROPOSED WIND FARM SHALL OBTAIN APPROVAL FROM
+31 THE GOVERNING BODY OF EACH MUNICIPALITY THAT IS LOCATED WITHIN TWENTY-FIVE
+32 MILES OF THE PROPOSED WIND FARM BEFORE SUBMITTING AN APPLICATION FOR A
+33 PERMIT FOR CONSTRUCTION AND CONDITIONAL USE OF THE WIND FARM PURSUANT TO
+34 SECTION 11-882. A WIND FARM MAY NOT BE LOCATED WITHIN TWENTY-FIVE MILES
+35 OF A MUNICIPALITY THAT, BY RESOLUTION OF THE GOVERNING BODY OF THE
+36 MUNICIPALITY, OPPOSES THE DEVELOPMENT OF THE WIND FARM. THIS SUBSECTION
+37 APPLIES WHETHER THE WIND FARM IS LOCATED ON STATE, FEDERAL OR PRIVATELY
+38 OWNED LAND.]
+39 30-303. Public notice
+40 A. WITHIN TEN DAYS AFTER THE OCCURRENCE, THE OWNER OF A WIND FARM
+41 SHALL NOTIFY THE GOVERNING BODY OF ANY POLITICAL SUBDIVISION OF THIS STATE
+42 WITHIN A TWENTY-FIVE MILE RADIUS OF THE OUTER PERIMETER OF A PROPOSED WIND
+43 FARM WHEN EITHER OF THE FOLLOWING OCCURS:
+44 1. A PERMIT OR OTHER AUTHORIZATION TO INSTALL WIND OR OTHER
+45 METEOROLOGICAL MONITORING DEVICES OR TO BEGIN NATURAL RESOURCE SURVEYS,
+46 WHICHEVER OCCURS FIRST, HAS BEEN GRANTED BY A FEDERAL AGENCY, THIS STATE
+47 OR ANY POLITICAL SUBDIVISION OF THIS STATE.
+-7-
+
+House Amendments to H.B. 2223
+1 2. A PRIVATE LANDOWNER HAS GRANTED ACCESS TO THE LANDOWNER'S
+2 PROPERTY TO INSTALL WIND OR OTHER METEOROLOGICAL MONITORING DEVICES OR TO
+3 BEGIN NATURAL RESOURCE SURVEYS.
+4 B. WITHIN SIXTY DAYS AFTER RECEIPT OF NOTICE MADE PURSUANT TO
+5 SUBSECTION A OF THIS SECTION, THE GOVERNING BODY OF THE POLITICAL
+6 SUBDIVISION OF THIS STATE SHALL NOTIFY RESIDENTS OF RECEIPT OF THE NOTICE
+7 BY PROMINENTLY POSTING THE NOTICE ON THE OFFICIAL WEBSITE OF THE POLITICAL
+8 SUBDIVISION OF THIS STATE AND BY PLACING THE ITEM FOR DISCUSSION ON THE
+9 AGENDA OF THE POLITICAL SUBDIVISION'S GOVERNING BODY'S NEXT PUBLIC
+10 MEETING.
+11 30-304. Approvals; state agencies; annual consultation
+12 A. [UNLESS PROHIBITED BY FEDERAL LAW,] BEFORE [THE APPLICATION]
+13 [APPLYING] FOR ANY LEASE OR CONDITIONAL USE PERMIT TO A FEDERAL AGENCY,
+14 THIS STATE OR POLITICAL SUBDIVISION OF THIS STATE, OR THE EXECUTION OF A
+15 LEASE WITH A PRIVATE LANDOWNER, THE OWNER OF A WIND FARM SHALL OBTAIN THE
+16 APPROVAL OF ALL OF THE FOLLOWING:
+17 1. THE STATE HISTORIC PRESERVATION OFFICE. THE STATE HISTORIC
+18 PRESERVATION OFFICE SHALL ISSUE AN APPROVAL AFTER REVIEW OF ALL POTENTIAL
+19 GROUND DISTURBANCES AND PROPOSED MITIGATIONS, INCLUDING AN ASSESSMENT OF
+20 ANY ADVERSE EFFECT OR IMPACT TO CULTURAL PROPERTIES, NATIONAL REGISTERED
+21 HISTORIC DISTRICTS, ARCHAEOLOGICAL SITES AND UNMARKED BURIAL SITES
+22 ASSOCIATED WITH THE PROPOSED WIND FARM PROJECT.
+23 2. THE ARIZONA GAME AND FISH DEPARTMENT. THE ARIZONA GAME AND FISH
+24 DEPARTMENT SHALL ISSUE AN APPROVAL AFTER REVIEW AND ASSESSMENT OF THE
+25 [DIRECT, INDIRECT OR CUMULATIVE] IMPACTS OF THE PROPOSED WIND FARM PROJECT
+26 ON WILDLIFE. THE WILDLIFE IMPACT REVIEW AND ASSESSMENT SHALL INCLUDE A
+27 DETERMINATION OF WHETHER THE WIND FARM PROJECT WILL IMPACT ANY OF THE
+28 FOLLOWING:
+29 (a) ANY ENDANGERED, THREATENED OR OTHER SPECIAL STATUS SPECIES
+30 POPULATION OR THEIR HABITATS, INCLUDING RIPARIAN AREAS AND SIGNIFICANT
+31 TOPOGRAPHIC FEATURES.
+32 (b) MIGRATORY BIRD AND MAMMALIAN SPECIES WHOSE MIGRATORY ROUTES
+33 TRAVERSE THE PROJECT AREA, INCLUDING ANY ADVERSE IMPACTS ON IMPORTANT BIRD
+34 AREAS.
+35 (c) NATIVE RESIDENT SPECIES OF VERTEBRATES AND INVERTEBRATES AND
+36 THEIR HABITATS.
+37 (d) HUNTING, FISHING AND WILDLIFE VIEWING OPPORTUNITIES, INCLUDING
+38 THE HABITAT, LIFE CYCLES, PREY AND FOOD CHAIN OF THE WILDLIFE, FISH AND
+39 BIRDS COMMONLY HUNTED IN THE AREAS WITHIN AND ADJACENT TO THE WIND FARM.
+40 3. THE ARIZONA GEOLOGICAL SURVEY. THE ARIZONA GEOLOGICAL SURVEY
+41 APPROVAL OF THE PROPOSED WIND FARM PROJECT SHALL BE BASED ON AN ASSESSMENT
+42 OF KNOWN AND POTENTIAL GEOLOGIC HAZARDS, KNOWN AREAS OF EARTH FISSURES,
+43 BEDROCK INSTABILITY AND ANY LIMIT TO LAND USE, DISTURBANCE AND MANAGEMENT
+44 OF THE WIND FARM PROJECT.
+-8-
+
+House Amendments to H.B. 2223
+1 4. THE FEDERAL AVIATION ADMINISTRATION. THE FEDERAL AVIATION
+2 ADMINISTRATION'S APPROVAL SHALL BE BASED ON A REVIEW AND DETERMINE IF THE
+3 PROPOSED WIND FARM PROJECT IS WITHIN A FEDERAL AVIATION
+4 ADMINISTRATION-DESIGNATED CIVILIAN AIRPORT RUNWAY CLEAR ZONE OR RUNWAY
+5 PROTECTION ZONE OR A MILITARY AIRFIELD CLEAR ZONE OR ACCIDENT POTENTIAL
+6 ZONE.
+7 B. THE OWNER OF A WIND FARM SHALL ANNUALLY CONSULT WITH A
+8 SUPERVISOR OF THE NATURAL RESOURCE CONSERVATION DISTRICT IN WHICH THE WIND
+9 FARM IS LOCATED. THE CONSULTATION SHALL INCLUDE ALL OF THE FOLLOWING:
+10 1. PREVENTION AND CONTROL OF SOIL EROSION BY WATER AND WIND.
+11 2. ERADICATION OF NOXIOUS GROWTHS AND INVASIVE VEGETATION.
+12 3. RESEEDING OF ERADICATED AREAS.
+13 4. IMPLEMENTATION OF SOIL HEALTH PRACTICES TO IMPROVE SOIL ORGANIC
+14 MATTER, SOIL STRUCTURE AND ITS WATER-HOLDING AND NUTRIENT-HOLDING
+15 CAPACITY.
+16 5. REVIEW OF THE LAND, SOIL, WATER, PLANT COVER AND OTHER NATURAL
+17 RESOURCES WITHIN THE PERIMETER OF THE WIND FARM FOR THE PURPOSES OF
+18 MAINTAINING THE LAND IN A HEALTHY STATUS FOR EVENTUAL RESTORATION TO ITS
+19 ORIGINAL CONDITION.
+20 [C. THE STATE LAND DEPARTMENT MAY NOT APPROVE THE LEASE OF STATE
+21 LAND FOR A PROPOSED WIND FARM AND THE GOVERNOR MAY NOT DIRECT THE STATE
+22 LAND DEPARTMENT TO APPROVE THE LEASE OF STATE LAND FOR A PROPOSED WIND
+23 FARM IF A COUNTY BOARD OF SUPERVISORS DENIES THE ISSUANCE OF A
+24 CONSTRUCTION OR CONDITIONAL USE PERMIT PURSUANT TO SECTION 11-882 OR IF
+25 THE VOTERS PASS A REFERENDUM AGAINST THE BOARD OF SUPERVISOR'S APPROVAL OF
+26 A CONSTRUCTION OR CONDITIONAL USE PERMIT FILED PURSUANT TO SECTION 19-144.
+27 A FEDERAL LAND MANAGER MAY NOT ALLOW THE CONSTRUCTION OF A WIND FARM ON
+28 FEDERAL LAND WITHOUT THE APPROVAL OF THE COUNTY BOARD OF SUPERVISORS OF
+29 THE COUNTY WHERE THE FEDERAL LAND IS LOCATED OR IF THE VOTERS PASS A
+30 REFERENDUM AGAINST THE BOARD OF SUPERVISOR'S APPROVAL OF A CONSTRUCTION OR
+31 CONDITIONAL USE PERMIT FILED PURSUANT TO SECTION 19-144.]
+32 Sec. 5. Section 37-281.02, Arizona Revised Statutes, is amended to
+33 read:
+34 37-281.02. Leasing state lands for commercial purposes for
+35 more than ten years
+36 A. All state lands are subject to lease as provided in this article
+37 for a term in excess of ten years, but not more than ninety-nine years,
+38 for commercial purposes to the highest and best bidder at public
+39 auction. The auction shall be conducted at the place, in the manner, and
+40 after the notice by publication provided for sales of such lands except as
+41 otherwise provided in this section. For commercial leases of state land
+42 more than three miles outside the boundaries of incorporated cities and
+43 towns having a population of ten thousand persons or less or more than
+44 five miles outside the boundaries of incorporated cities and towns having
+45 a population in excess of ten thousand persons, the department shall
+46 cooperate with the county or counties in which the land to be leased is
+47 located in considering the intended uses. IF THE PROPOSED LEASE IS FOR
+-9-
+
+House Amendments to H.B. 2223
+1 THE CONSTRUCTION AND CONDITIONAL USE OF A WIND FARM AS DEFINED IN SECTION
+2 30-301, THE DEPARTMENT SHALL COOPERATE WITH THE CITIES AND TOWNS THAT ARE
+3 WITHIN TWENTY-FIVE MILES OF THE OUTER PERIMETER OF THE LAND TO BE LEASED
+4 IN CONSIDERING THE INTENDED USES. The leases shall be granted in
+5 accordance with the Constitution of Arizona, state laws and the rules of
+6 the department.
+7 B. If the department determines that leasing of the land is in the
+8 best interest of the state, the tract or tracts shall be offered for lease
+9 to the highest and best bidder.
+10 C. Each offer for lease shall reserve the right in the department
+11 to reject any and all bids and to again offer the tract or tracts for
+12 lease if the bids received are not acceptable to the department.
+13 D. Upon ON announcement of the successful bidder, the first year's
+14 annual rental shall be paid by cashier's check. The successful bidder
+15 shall also pay the cost of the publication and reasonable expenses of the
+16 sale, and such funds MONIES shall be subject to the provisions of section
+17 37-107. If there are bids exceeding the minimum bid accepted at the
+18 auction, the successful bidder has until 5:00 p.m. of the fifth business
+19 day following the date of the auction to deposit a cashier's check with
+20 the department for the amount exceeding the minimum bid for the first
+21 year's rent. The failure to pay the first year's rent at the time of the
+22 auction or to pay the amount exceeding the minimum bid by 5:00 p.m. on the
+23 fifth business day after the auction results in forfeiture of the lease
+24 and all monies paid. In the event of forfeiture, the commissioner may
+25 declare that the bid placed before the final bid accepted is the highest
+26 bid, and that bidder has five business days after notification by the
+27 department to pay by cashier's check all amounts due under this section
+28 and section 37-107.
+29 E. Before acceptance of any bid for a lease under this section, the
+30 department shall establish to its satisfaction the responsibility of the
+31 bidder.
+32 F. Each lease shall be for a term in excess of ten years, but not
+33 more than ninety-nine years, as determined by the department, and shall
+34 provide for an annual rental of not less than the appraised fair market
+35 rental value of the land. The department shall establish a rental
+36 adjustment formula by which the rental provided for in the lease is
+37 subject to adjustment after periods of time specified in the lease. A
+38 period of time shall not exceed five years. The department shall include
+39 a rental adjustment formula in each lease. The rental for the first
+40 five-year period and the rental adjustment formula for that lease shall be
+41 established by the department prior to BEFORE the call for bids. The
+42 department shall publish in the call for bids the rental for the first
+43 period and the rental adjustment formula for that lease.
+44 G. A lease issued under this section may include an amortization
+45 schedule to be used to determine the value of improvements when the lease
+46 is terminated.
+-10-
+
+House Amendments to H.B. 2223
+1 H. All provisions of this title applicable to state lands and the
+2 lease thereof, not in conflict with the provisions of this section, shall
+3 apply to leasing and leases issued under this section.
+4 I. The department shall require an applicant to pay a deposit
+5 before beginning to process an application to lease state trust lands if
+6 the applicant did not bid at an auction where the applicant initiated the
+7 process. The deposit shall be based on the approximate first year rental
+8 plus administrative expenses and shall be deposited in a noninterest
+9 bearing account. Monies must be deposited at the time of filing an
+10 application or at a time determined by the commissioner. If the applicant
+11 is not the successful bidder at public auction, the department shall
+12 refund the deposit to the applicant. If the applicant is the successful
+13 bidder, the department shall apply the deposit to the rental price at
+14 auction. If there are no bids at the time of the auction, the department
+15 shall transfer the deposit made by the applicant to the appropriate trust
+16 beneficiary.
+17 Sec. 6. Section 37-286, Arizona Revised Statutes, is amended to
+18 read:
+19 37-286. Execution of leases by department; covenants;
+20 assignment of lease by lessee
+21 A. Leases shall be signed by the commissioner and sealed with the
+22 seal of the state land department, and shall contain covenants that the
+23 lessee will not permit ALLOW any loss, cause any waste in or upon ON the
+24 land, or cut, waste or allow to be cut or wasted, any timber or standing
+25 trees thereon without written consent of the department, except for fuel
+26 for domestic uses, or for necessary improvements on the land, and that the
+27 lessee will surrender peaceable possession of the lands at the expiration
+28 of the lease. Nothing in This section shall be construed to permit DOES
+29 NOT ALLOW the cutting of saw timber for any purpose without the written
+30 consent of the department.
+31 B. IF THE LESSEE IS THE OWNER OF A WIND FARM AS DEFINED IN SECTION
+32 30-301, BOTH OF THE FOLLOWING APPLY:
+33 1. THE STATE LAND LEASE OR RIGHT-OF-WAY LEASE SHALL INCORPORATE BY
+34 REFERENCE ALL REQUIREMENTS SET FORTH IN THE CONSTRUCTION AND CONDITIONAL
+35 USE PERMITS ISSUED BY THE COUNTY IN WHICH THE WIND FARM IS LOCATED.
+36 2. IN ADDITION TO THE REQUIREMENTS OF SECTION 11-882, THE LEASE
+37 SHALL INCLUDE A RESTORATION SECURITY INSTRUMENT APPROVED BY THE DEPARTMENT
+38 SUFFICIENT TO COVER THE COSTS OF REGRADING, REVEGETATION AND LABOR TO
+39 FULLY RESTORE THE LEASED LAND TO ITS ORIGINAL CONDITION, INCLUDING
+40 MEASURES NECESSARY TO ADDRESS ECOLOGICAL AND VISUAL IMPACTS. THE
+41 RESTORATION SECURITY INSTRUMENT SHALL SPECIFY HOW STATE LANDS WILL BE
+42 RESTORED AND REVEGETATED. PROOF OF RECERTIFICATION OF THE SECURITY
+43 INSTRUMENT REQUIRED BY THIS PARAGRAPH SHALL BE SUBMITTED TO THE DEPARTMENT
+44 ANNUALLY FOR THE LIFE OF THE WIND FARM.
+-11-
+
+House Amendments to H.B. 2223
+1 B. C. A lessee of state lands who is not in default in rent, and
+2 who has kept and performed all the conditions of his THE LESSEE'S lease,
+3 may, with the written consent of the department, MAY assign the lease, but
+4 a lessee who assigns a holding lease shall pay to the department one-half
+5 of the consideration received for the assignment.
+6 Sec. 7. Section 37-301, Arizona Revised Statutes, is amended to
+7 read:
+8 37-301. Procedure for protesting auctions
+9 A. Any person who desires to protest any of the terms of a proposed
+10 auction for the sale of state land, the lease of state land, or the sale
+11 of natural products of state land shall file a written protest with the
+12 department within thirty days after the first day of publication of the
+13 terms of the proposed auction. All protests shall state specifically the
+14 term or terms of the auction to which objection is made and state
+15 specifically the reasons for each objection. An objection not
+16 specifically stated or timely made is deemed to be waived.
+17 B. At his THE COMMISSIONER'S discretion, the commissioner, on ten
+18 days' notice, may order a hearing on any protest. Whether or not a
+19 hearing is held, the commissioner, not less than seven days before the
+20 auction date, shall enter a final order determining the validity of the
+21 protests. If the commissioner determines that a protest is correct, the
+22 pending auction shall be cancelled. If the commissioner determines that
+23 the grounds of protest are incorrect, the auction shall proceed at the
+24 time and place for which it was noticed.
+25 C. Notwithstanding section 37-133, the commissioner's order
+26 granting or denying a protest is subject to review only through a special
+27 action to the court of appeals or supreme court, served on the department
+28 within twenty days after the commissioner's order is entered.
+29 Notwithstanding any law or rule applicable to other orders of the
+30 commissioner, no A motion for rehearing is NOT required before seeking
+31 review of an order of the commissioner rejecting a protest to the terms of
+32 an auction. Any rehearing motion shall be filed within ten days of AFTER
+33 the entry of the commissioner's order. Unless otherwise ordered by the
+34 commissioner, the filing of a motion for rehearing does not extend the
+35 time for seeking review of the commissioner's order granting or denying a
+36 protest. Unless the commissioner orders a rehearing within five days
+37 after the rehearing motion is filed, the rehearing motion is deemed
+38 denied. If a special action review is not sought within twenty days after
+39 the commissioner enters his THE COMMISSIONER'S order granting or denying a
+40 protest, or if the commissioner's order is sustained on special action
+41 review and the decision becomes final, no further action contesting the
+42 legality of the terms of the auction may NOT be brought.
+43 D. ANY PERSON WHO RESIDES WITHIN TWELVE MILES OF A PROPOSED AUCTION
+44 OF STATE LAND FOR THE CONSTRUCTION AND CONDITIONAL USE OF A WIND FARM AS
+45 DEFINED IN SECTION 30-301 HAS STANDING TO PROTEST THE PROPOSED AUCTION.
+-12-
+
+House Amendments to H.B. 2223
+1 Sec. 8. Heading change
+2 The article heading of title 37, chapter 2, article 10, Arizona
+3 Revised Statutes, is changed from "RIGHTS OF WAY AND SITES FOR PUBLIC
+4 USES" to "RIGHTS-OF-WAY AND SITES FOR PUBLIC USES".
+5 Sec. 9. Section 37-461, Arizona Revised Statutes, is amended to
+6 read:
+7 37-461. Grants of rights-of-way and sites for public uses
+8 A. The department may grant rights-of-way for any purpose it deems
+9 necessary, and sites for reservoirs, dams and power or irrigation plants,
+10 or other purposes, on and over state lands, subject to terms and
+11 conditions the department imposes. The department may make rules
+12 respecting the granting and maintenance of such rights-of-way and sites.
+13 B. The department may grant rights-of-way for transportation
+14 purposes to federal agencies, state agencies or political subdivisions of
+15 this state for nonexclusive uses for a term exceeding ten years without a
+16 public auction. If a grant of a right-of-way or site to any other entity
+17 amounts to the disposition of or conveys a perpetual right to use the
+18 surface of the land, the department shall grant the right-of-way or site
+19 at public auction to the highest and best bidder. IF THE GRANT OF A
+20 RIGHT-OF-WAY OR SITE IS FOR THE CONSTRUCTION AND CONDITIONAL USE OF A WIND
+21 FARM AS DEFINED IN SECTION 30-301, THE DEPARTMENT SHALL GRANT THE
+22 RIGHTS-OF-WAY OR SITE AT PUBLIC AUCTION TO THE HIGHEST AND BEST BIDDER.
+23 C. The department may grant rights-of-way to any person for
+24 nonexclusive uses for a term of not more than fifty years without a public
+25 auction.
+26 Sec. 10. Section 40-360.06, Arizona Revised Statutes, is amended to
+27 read:
+28 40-360.06. Factors to be considered in issuing a certificate
+29 of environmental compatibility
+30 A. The committee may approve or deny an application and may impose
+31 reasonable conditions on the issuance of a certificate of environmental
+32 compatibility. and In so, THE COMMITTEE doing shall consider the
+33 following factors as a basis for its action with respect to the
+34 suitability of either plant or transmission line siting plans:
+35 1. Existing plans of this state, A local government and private
+36 entities for other developments at or in the vicinity of the proposed
+37 site.
+38 2. Fish, wildlife and plant life and associated forms of life on
+39 which they are dependent.
+40 3. Noise emission levels and interference with communication
+41 signals.
+42 4. The proposed availability of the site to the public for
+43 recreational purposes, consistent with safety considerations and
+44 regulations.
+45 5. Existing scenic areas, historic sites and structures or
+46 archaeological sites at or in the vicinity of the proposed site.
+47 6. The total environment of the area.
+-13-
+
+House Amendments to H.B. 2223
+1 7. The technical practicability of achieving a proposed objective
+2 and the previous experience with equipment and methods available for
+3 achieving a proposed objective.
+4 8. The estimated cost of the facilities and site as proposed by the
+5 applicant and the estimated cost of the facilities and site as recommended
+6 by the committee, recognizing that any significant increase in costs
+7 represents a potential increase in the cost of electric energy to the
+8 customers or the applicant.
+9 9. Any additional factors that require consideration under
+10 applicable federal and state laws pertaining to any such site.
+11 B. The committee shall give special consideration to the protection
+12 of areas THAT ARE unique because of biological wealth or because they are
+13 habitats for rare and endangered species.
+14 C. IF THE APPLICATION IS FOR THE CONSTRUCTION AND CONDITIONAL USE
+15 OF A WIND FARM AS DEFINED IN SECTION 30-301, THE COMMITTEE SHALL CONSIDER
+16 THE IMPACT OF THE WIND FARM ON THE VISUAL AND AESTHETIC CHARACTER OF THE
+17 AREA. THE COMMITTEE SHALL HAVE THE OBJECTIVE OF PRESERVING AND PROTECTING
+18 THE NATURAL QUALITIES OF THE EXISTING SCENIC AREAS, HISTORIC SITES AND
+19 DISTRICTS OF HISTORICAL SIGNIFICANCE AND STRUCTURES AND UNIQUE GEOLOGIC
+20 FEATURES.
+21 C. D. Notwithstanding any other provision of this article, the
+22 committee shall require in all certificates OF ENVIRONMENTAL COMPATIBILITY
+23 for facilities that the applicant comply with all applicable nuclear
+24 radiation standards and air and water pollution control standards and
+25 regulations, but shall not require either of the following:
+26 1. Compliance with performance standards other than those
+27 established by the agency having primary jurisdiction over a particular
+28 pollution source.
+29 2. That a contractor, subcontractor, material supplier or other
+30 person THAT IS engaged in the construction, maintenance, repair or
+31 improvement of any project subject to approval of the commission
+32 negotiate, execute or otherwise become a party to any project labor
+33 agreement, neutrality agreement as defined in section 34-321,
+34 apprenticeship program participation or contribution agreement or other
+35 agreement with employees, employees' representatives or any labor
+36 organization as a condition of or a factor in the commission's approval of
+37 the project. This paragraph does not:
+38 (a) Prohibit private parties from entering into individual
+39 collective bargaining relationships.
+40 (b) Regulate or interfere with activity THAT IS protected by law,
+41 including the national labor relations act.
+42 D. E. Any certificate OF ENVIRONMENTAL COMPATIBILITY THAT IS
+43 granted by the committee shall be conditioned on compliance by the
+44 applicant with all applicable ordinances, master plans and regulations of
+45 the THIS state, a county or an incorporated city or town, except that the
+46 committee may grant a certificate OF ENVIRONMENTAL COMPATIBILITY
+47 notwithstanding any such ordinance, master plan or regulation, exclusive
+-14-
+
+House Amendments to H.B. 2223
+1 of franchises, if the committee finds as a fact that compliance with such
+2 AN ordinance, master plan or regulation is unreasonably restrictive and
+3 compliance therewith is not feasible in view of technology
+4 available. When IF it becomes apparent to the chairman of the committee
+5 or to the hearing officer that an issue exists with respect to whether
+6 such an ordinance, master plan or regulation is unreasonably restrictive
+7 and compliance therewith is not feasible in view of technology available,
+8 the chairman or hearing officer shall promptly serve notice of such THAT
+9 fact by certified mail on the chief executive officer of the area of
+10 jurisdiction affected and, notwithstanding any provision of this article
+11 to the contrary, shall make such THAT area of jurisdiction a party to the
+12 proceedings on its request and shall give it an opportunity to respond on
+13 such THAT issue.
+14 Sec. 11. Wind farm health impacts study committee;
+15 membership; duties; report; delayed repeal
+16 A. The wind farm health impacts study committee is established
+17 consisting of the following members:
+18 1. Three members of the senate who are appointed by the president
+19 of the senate. Not more than two of the senate members may be members of
+20 the same political party. The president of the senate shall designate one
+21 of these members to serve as cochairperson of the committee.
+22 2. Three members of the house of representatives who are appointed
+23 by the speaker of the house of representatives. Not more than two of the
+24 house of representatives members may be members of the same political
+25 party. The speaker of the house of representatives shall designate one of
+26 these members to serve as cochairperson of the committee.
+27 3. The director of the department of health services or the
+28 director's designee.
+29 4. The director of the department of environmental quality or the
+30 director's designee.
+31 5. One faculty member from a medical research center of a
+32 university under the jurisdiction of the Arizona board of regents who is
+33 appointed by the president of the senate.
+34 6. One licensed audiologist, physician or researcher who has
+35 experience or knowledge in infrasound and who is appointed by the speaker
+36 of the house of representatives.
+37 7. One licensed physician, neurologist or mental health
+38 professional who has experience or knowledge in disorders of the brain and
+39 nervous system and who is appointed by the president of the senate.
+40 8. One licensed endocrinologist, medical professional or researcher
+41 who has experience or knowledge in the health impacts of hormone
+42 imbalances and who is appointed by the speaker of the house of
+43 representatives.
+44 9. One licensed cardiologist who is appointed by the president of
+45 the senate.
+-15-
+
+House Amendments to H.B. 2223
+1 10. One engineer, scientist, acoustician or researcher who has
+2 experience or knowledge in sound waves, radio frequencies, vibrations and
+3 other impacts on human health that is caused by the transmission of sound
+4 and who is appointed by the speaker of the house of representatives.
+5 B. Members of the wind farm health impacts study committee are not
+6 eligible to receive compensation.
+7 C. The wind farm health impacts study committee shall study the
+8 following areas:
+9 1. Reported impacts on the human body and human health from
+10 infrasound vibrations generated by wind turbines and their foundations
+11 through air, bedrock, soils, buildings and furnishings and their impact on
+12 the inner ear, nervous system, circulatory system, sleep patterns and
+13 other adverse health impacts.
+14 2. Reported impacts on the human body and human health from
+15 electromagnetic frequency waves from towers, underground power lines and
+16 overhead transmission lines and other sources of waves, sounds, air
+17 turbulence and ground vibrations.
+18 3. Other reported sources of health impacts, such as pressure wave
+19 effects, shadow flicker phenomenon, blinking tower lights and audible noise
+20 effects of wind turbines.
+21 4. The reported health and environmental impacts of the
+22 deterioration of wind turbine blades and other components, including:
+23 (a) Air, water and soil contamination that can result from epoxies,
+24 fiberglass, glass microfibers and other materials released from
+25 weather-degraded, burning or decomposing or shredded wind turbine blades,
+26 including Bisphenol A and other toxins.
+27 (b) The human health impact of Bisphenol A, petroleum products and
+28 other toxins leaching into the aquifers and groundwater of this state due
+29 to the disposal of wind turbine components, including their burial.
+30 (c) The human health impact of contamination by Bisphenol A and
+31 other toxins to water, soil and plants on lands that provide food sources
+32 for human consumption.
+33 (d) The human health impact of toxins released from burning blades,
+34 oils, greases and other components of wind turbines.
+35 (e) The human health impact of toxins released from construction
+36 blasting residues on the air, soil and water supplies.
+37 [(f) The direct, indirect and cumulative effects of subsection C,
+38 paragraphs 1 through 4 of this section on the human body, human health and
+39 the environment.]
+40 D. On or before November 15, 2025, the wind farm health impacts
+41 study committee shall submit a final report regarding the committee's
+42 activities, findings and recommendations for legislation to the governor,
+43 the president of the senate and the speaker of the house of
+44 representatives and provide a copy of this report to the secretary of
+45 state.
+46 E. This section is repealed from and after September 30, 2026.
+-16-
+
+House Amendments to H.B. 2223
+1 <<Sec. 12. Moratorium
+2 [There is a moratorium on the approval of construction or
+3 conditional use permits for six months after the effective date of this
+4 act to allow counties to develop rules, regulations and ordinances that
+5 conform with this act.]>>
+6 Sec. 13. Retroactivity
+7 This act applies retroactively to from and after December 31, 2024.
+8 Enroll and engross to conform
+9 Amend title to conform
+DAVID MARSHALL, SR.
+2223FloorMARSHALL.docx
+02/18/2025
+5:03 PM
+C: LAT; H: DJ/ra
+-17-

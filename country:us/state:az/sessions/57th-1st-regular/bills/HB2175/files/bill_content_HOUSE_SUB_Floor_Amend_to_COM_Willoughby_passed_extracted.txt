@@ -1,0 +1,82 @@
+Title: 
+Official Title: 
+Source: versions - HOUSE - SUB Floor Amend to COM - Willoughby - passed
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HOUSE FLOOR AMENDMENT EXPLANATION
+Bill Number: HB 2175
+Substitute
+Willoughby Floor Amendment
+• Removes language outlining the conditions in which a health care provider is not
+required to review each claim for health care services.
+• Clarifies artificial intelligence may not be used to deny a claim or a prior
+authorization for medical necessity, experimental status or any other reason that
+involves the use of medical judgment.
+• Restates that a health care provider must individually review each claim or prior
+authorization that involves medical necessity, experimental status or that
+requires the use of medical judgment before a health care insurer may deny a
+claim or a prior authorization.
+• Adds that the requirement to review each claim or prior authorization applies to
+health care providers that hold a similar license in another state.
+Amendment explanation prepared by Paul Benny
+Phone Number 3848
+ls
+2/12/2025
+
+Fifty-seventh Legislature Willoughby
+First Regular Session H.B. 2175
+WILLOUGHBY SUBSTITUTE FLOOR AMENDMENT
+HOUSE OF REPRESENTATIVES AMENDMENTS TO H.B. 2175
+I move the following SUBSTITUTE amendment to the COMMERCE Committee Amendment to
+HOUSE BILL 2175 (Reference to printed bill)
+Amendment instruction key:
+[GREEN UNDERLINING IN BRACKETS] indicates text added to statute or
+previously enacted session law.
+[Green underlining in brackets] indicates text added to new session law
+or text restoring existing law.
+[GREEN STRIKEOUT IN BRACKETS] indicates new text removed from statute
+or previously enacted session law.
+[Green strikeout in brackets] indicates text removed from existing statute,
+previously enacted session law or new session law.
+<<Green carets>> indicate a section added to the bill.
+<<Green strikeout in carets>> indicates a section removed from the bill.
+1 The bill as proposed to be amended is reprinted as follows:
+2 Section 1. Title 20, chapter 20, article 1, Arizona Revised
+3 Statutes, is amended by adding section 20-3103, to read:
+4 20-3103. Denial of claims or prior authorization; health care
+5 provider review; unprofessional conduct;
+6 definition
+7 A. [EXCEPT FOR DENIALS FOR LACK OF ADMINISTRATIVE COMPLETENESS,
+8 MEMBER ENROLLMENT STATUS OR A DETERMINATION THAT A SERVICE OR PROVIDER
+9 TYPE IS CATEGORICALLY EXCLUDED FROM COVERAGE UNDER THE PLAN,][ARTIFICIAL
+10 INTELLIGENCE MAY NOT BE USED TO DENY A CLAIM OR A PRIOR AUTHORIZATION FOR
+11 MEDICAL NECESSITY, EXPERIMENTAL STATUS OR ANY OTHER REASON THAT INVOLVES
+12 THE USE OF MEDICAL JUDGMENT.
+13 B.] A HEALTH CARE PROVIDER SHALL INDIVIDUALLY REVIEW EACH CLAIM
+14 [FOR HEALTH CARE SERVICES] [OR PRIOR AUTHORIZATION THAT INVOLVES MEDICAL
+15 NECESSITY, EXPERIMENTAL STATUS OR THAT REQUIRES THE USE OF MEDICAL
+16 JUDGMENT] BEFORE A HEALTH CARE INSURER [DENIES] [MAY DENY] A CLAIM OR A
+17 PRIOR AUTHORIZATION. [ARTIFICIAL INTELLIGENCE MAY NOT BE USED TO DENY A
+18 CLAIM OR A PRIOR AUTHORIZATION.]
+19 [B.] [C.] A HEALTH CARE PROVIDER THAT DENIES A CLAIM OR A PRIOR
+20 AUTHORIZATION WITHOUT AN INDIVIDUAL REVIEW OF THE CLAIM OR PRIOR
+21 AUTHORIZATION COMMITS AN ACT OF UNPROFESSIONAL CONDUCT.
+22 [C.] [D.] FOR THE PURPOSES OF THIS SECTION, "HEALTH CARE PROVIDER"
+23 MEANS A PERSON WHO IS CERTIFIED OR LICENSED PURSUANT TO TITLE 32, CHAPTER
+24 7, 8, 11, 13, 14, 15, 15.1, 16, 17, 18, 19, 19.1, 21, 25, 28, 29, 33, 34,
+25 35, 39, 41 OR 42, TITLE 36, CHAPTER 4, ARTICLE 6, TITLE 36, CHAPTER 6,
+26 ARTICLE 7 OR TITLE 36, CHAPTER 17 [OR WHO HOLDS A SIMILAR LICENSE IN
+27 ANOTHER STATE].
+
+House Amendments to H.B. 2175
+1 Enroll and engross to conform
+2 Amend title to conform
+JULIE WILLOUGHBY
+2175FloorWILLOUGHBY2.docx
+02/07/2025
+06:42 PM
+H: PB/ls/ra
+-2-

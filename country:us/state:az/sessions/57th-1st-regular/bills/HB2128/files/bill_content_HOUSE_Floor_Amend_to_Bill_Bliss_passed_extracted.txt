@@ -1,0 +1,651 @@
+Title: 
+Official Title: 
+Source: versions - HOUSE - Floor Amend to Bill - Bliss - passed
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HOUSE FLOOR AMENDMENT EXPLANATION
+Bill Number: HB 2128
+Floor Amendment
+Bliss
+- Requires the director to determine, after demonstration, that the prospective
+remediator has the technical and financial capability to perform substantial
+remedial action at the facility.
+Amendment explanation prepared by Corbin W
+Phone Number 63458
+ls
+2/20/2025
+
+Fifty-seventh Legislature Bliss
+First Regular Session H.B. 2128
+BLISS FLOOR AMENDMENT
+HOUSE OF REPRESENTATIVES AMENDMENTS TO H.B. 2128
+(Reference to printed bill)
+Amendment instruction key:
+[GREEN UNDERLINING IN BRACKETS] indicates text added to statute or
+previously enacted session law.
+[Green underlining in brackets] indicates text added to new session law
+or text restoring existing law.
+[GREEN STRIKEOUT IN BRACKETS] indicates new text removed from statute
+or previously enacted session law.
+[Green strikeout in brackets] indicates text removed from existing statute,
+previously enacted session law or new session law.
+<<Green carets>> indicate a section added to the bill.
+<<Green strikeout in carets>> indicates a section removed from the bill.
+1 The bill as proposed to be amended is reprinted as follows:
+2 Section 1. Section 49-281, Arizona Revised Statutes, is amended to
+3 read:
+4 49-281. Definitions
+5 In this article, unless the context otherwise requires:
+6 1. "Applicant" means any individual, employee, officer, managing
+7 body, trust, firm, joint stock company, consortium, public or private
+8 corporation, including a government corporation, partnership or
+9 association, this state, a political subdivision of this state, or a
+10 commission of the United States government or a federal facility, an
+11 interstate body or any other entity that applies for a settlement under
+12 either section 49-292.01 or 49-292.02.
+13 2. "Community" means the broad spectrum of persons determined by
+14 the director to be within an existing or proposed site placed on the
+15 registry pursuant to section 49-287.01.
+16 3. "Community involvement area" means the geographical area that is
+17 within a site placed on the registry pursuant to section 49-287.01 and
+18 additional geographic areas as found appropriate in the director's
+19 discretion.
+20 4. "Dispose" means the deposit, injection, dumping, spilling,
+21 leaking or placing of any pollutant into or on any land or water so that
+22 the pollutant or any constituent of the pollutant may enter the
+23 environment or be discharged into any waters, including aquifers.
+24 5. "Eligible party" means a person who enters into a written
+25 agreement with the director to implement and complete a remedial
+26 investigation and feasibility study with respect to a site or portion of a
+27 site that was on the annual priority list on May 1, 1997 or any other
+
+House Amendments to H.B. 2128
+1 person who incurs costs for a remedial action that is in substantial
+2 compliance with section 49-282.06 as determined by the director.
+3 6. "Facility" means any land, building, installation, structure,
+4 equipment, device, conveyance, area, source, activity or practice.
+5 7. "Fund" means the water quality assurance revolving fund
+6 established by section 49-282.
+7 8. "Hazardous substance":
+8 (a) Has the same meaning prescribed in section 49-201. but
+9 (b) Does not include petroleum as defined in section 49-1001,
+10 except to the extent that a constituent of petroleum is subject to section
+11 49-283.02.
+12 9. "Nonrecoverable costs" means any costs incurred by the director
+13 after June 30, 1997:
+14 (a) That consist of salaries and benefits paid to state employees,
+15 including direct and indirect costs, except as specifically provided in
+16 section 49-282.05, section 49-285, subsection B, section 49-285.01,
+17 section 49-287.01, section 49-287.06, subsection H and section 49-287.07
+18 and for epidemiological studies conducted by the department of health
+19 services.
+20 (b) For activities conducted pursuant to section 49-287.02.
+21 (c) For water monitoring activities conducted pursuant to section
+22 49-225.
+23 (d) For well inspections, but not other remedial actions, to
+24 determine whether vertical cross-contamination is resulting from a well
+25 pursuant to section 45-605 or 49-282.04.
+26 (e) For rulemaking.
+27 10. "Orphan shares" means the shares of the cost of a remedial
+28 action that are allocated to an identified person who is determined to be
+29 a responsible party and that are not paid or otherwise satisfied by that
+30 responsible party due to any of the following:
+31 (a) The party cannot be located or no longer exists.
+32 (b) The party has entered into a qualified business settlement
+33 pursuant to this article.
+34 (c) The party has entered into a settlement pursuant to this
+35 article for an amount that is less than its allocated share.
+36 (d) The director has determined that the share allocated to the
+37 party is uncollectible.
+38 11. "PROSPECTIVE REMEDIATOR" MEANS A PERSON THAT WISHES TO
+39 REMEDIATE A SITE BUT THAT DOES NOT WISH TO PURCHASE THE SITE.
+40 12. "PROSPECTIVE REMEDIATOR AGREEMENT" MEANS AN AGREEMENT ENTERED
+41 INTO BETWEEN THE DEPARTMENT AND A PROSPECTIVE REMEDIATOR THAT MEETS THE
+42 REQUIREMENTS OF SECTION 49-285.01.
+43 11. 13. "Release" means any spilling, leaking, pumping, pouring,
+44 emitting, emptying, discharging, injecting, escaping, leaching, dumping or
+45 disposing into the environment but excludes:
+-2-
+
+House Amendments to H.B. 2128
+1 (a) Any release that results in exposure to persons solely within a
+2 workplace, with respect to a claim that such persons may assert against
+3 the employer of such persons.
+4 (b) Emissions from the engine exhaust of any motor vehicle, rolling
+5 stock, aircraft, vessel or pipeline pumping station engine.
+6 (c) Release of source MATERIAL, by-product MATERIAL or special
+7 nuclear material, as those terms are defined in section 30-651, resulting
+8 from the operation of a production or utilization facility as defined in
+9 the atomic energy act of 1954 (68 Stat. 919; 42 United States Code
+10 sections 2011 through 2297), which is subject to the regulatory authority
+11 of the United States nuclear regulatory commission as specified in that
+12 act, and the agreement, dated March 30, 1967, entered into between the
+13 governor of this state and the United States atomic energy commission
+14 pursuant to section 30-656 and section 274 of the atomic energy act of
+15 1954, as amended.
+16 (d) The normal application of fertilizer.
+17 12. 14. "Remedial actions":
+18 (a) Means those actions that are reasonable, necessary,
+19 cost-effective and technically feasible in the event of the release or
+20 threat of release of hazardous substances into the environment, such
+21 actions as may be necessary to investigate, monitor, assess and evaluate
+22 such release or threat of release, actions of remediation, removal or
+23 disposal of hazardous substances or taking such other actions as may be
+24 necessary to prevent, minimize or mitigate damage to the public health or
+25 welfare or to the environment that may otherwise result from a release or
+26 threat of release of a hazardous substance. Remedial actions include
+27 (b) INCLUDES the use of biostimulation with indigenous microbes and
+28 bioaugmentation using microbes that are nonpathogenic, that are
+29 nonopportunistic and that are naturally occurring. Remedial actions may
+30 include community information and participation costs and providing an
+31 alternative drinking water supply.
+32 13. 15. "Remedy" means a remedial action selected in a record of
+33 decision issued pursuant to section 49-287.04.
+34 14. 16. "Site" means the geographical areal extent of
+35 contamination.
+36 15. 17. "Vertical cross-contamination" means the vertical
+37 migration of released hazardous substances in groundwater through a well
+38 from an aquifer or aquifer layer to another aquifer or aquifer layer.
+39 Sec. 2. Section 49-282, Arizona Revised Statutes, is amended to
+40 read:
+41 49-282. Water quality assurance revolving fund
+42 A. The water quality assurance revolving fund is established to be
+43 administered by the director. The fund consists of monies from the
+44 following sources:
+45 1. Monies appropriated by the legislature.
+46 2. Fertilizer license fees allocated under section 3-272,
+47 subsection B, paragraph 2.
+-3-
+
+House Amendments to H.B. 2128
+1 3. Pesticide registration fees allocated under section 3-351,
+2 subsection D, paragraph 2.
+3 4. The tax on water use pursuant to section 42-5302.
+4 5. Water quality assurance fees collected under section 45-616.
+5 6. Industrial discharge registration fees collected under section
+6 49-209.
+7 7. Hazardous waste facility registration fees collected under
+8 section 49-929.
+9 8. Hazardous waste resource recovery facility registration fees
+10 collected under section 49-930.
+11 9. Monies recovered from responsible parties as remedial action
+12 costs.
+13 10. Monies received as costs for a review of remedial actions at
+14 the request of a person other than this state.
+15 11. Monies received from the collection of corporate income taxes
+16 under title 43, chapter 11, article 2 as prescribed by subsection B of
+17 this section.
+18 12. Prospective purchaser OR PROSPECTIVE REMEDIATOR agreement fees
+19 collected under section 49-285.01.
+20 B. The water quality assurance revolving fund shall be assured of
+21 an annual funding amount of $18,000,000. At the beginning of each fiscal
+22 year, the state treasurer shall transfer the sum of $15,000,000 to the
+23 water quality assurance revolving fund from the corporate income tax as
+24 collected pursuant to title 43, chapter 11, article 2. As custodian of
+25 the fund, the director shall certify to the governor, the state treasurer,
+26 the president of the senate and the speaker of the house of
+27 representatives at the end of that fiscal year the amount of monies
+28 deposited in the water quality assurance revolving fund pursuant to
+29 subsection A, paragraphs 1 through 8 of this section. At the end of the
+30 fiscal year the state treasurer shall adjust the $15,000,000 transfer of
+31 corporate income tax so that, when combined with monies deposited in the
+32 fund during that fiscal year pursuant to subsection A, paragraphs 1
+33 through 8 of this section, the fund receives $18,000,000 each fiscal year.
+34 This adjustment shall occur as part of the year-end book closing process
+35 for that fiscal year. If sufficient monies from the corporate income tax
+36 are not available to make any necessary upward adjustments as part of the
+37 year-end book closing, the state treasurer shall transfer the monies
+38 necessary to achieve the $18,000,000 funding level from the transaction
+39 privilege and severance tax clearing account pursuant to section 42-5029,
+40 subsection D, paragraph 4, to the water quality assurance revolving fund.
+41 Any transfers prescribed by this subsection shall not be deducted from the
+42 net proceeds distributed pursuant to section 43-206.
+43 C. At the beginning of each fiscal year, the director of
+44 environmental quality shall contract with the department of water
+45 resources for the transfer of up to $800,000 from the water quality
+46 assurance revolving fund to the Arizona water quality fund established by
+47 section 45-618 for support services for the water quality assurance
+-4-
+
+House Amendments to H.B. 2128
+1 revolving fund program. The support services provided for the water
+2 quality assurance revolving fund program shall be determined by the
+3 director of water resources in consultation with the director of
+4 environmental quality.
+5 D. Monies in the fund are exempt from lapsing under section 35-190.
+6 Interest earned on monies in the fund shall be credited to the fund.
+7 E. Monies from the water quality assurance revolving fund shall be
+8 used for the following purposes:
+9 1. To provide state matching monies or to meet such other
+10 obligations as are prescribed by section 104 of CERCLA.
+11 2. For all reasonable and necessary costs to implement this
+12 article, including:
+13 (a) Taking remedial actions.
+14 (b) Conducting investigations of an area to determine if a release
+15 or a threatened release of a hazardous substance exists.
+16 (c) Conducting remedial investigations, feasibility studies, health
+17 effect studies and risk assessments.
+18 (d) Identifying and investigating potentially responsible parties
+19 and allocating liability among the responsible parties.
+20 (e) Funding orphan shares.
+21 (f) Participating in the allocation process, administrative appeals
+22 and court actions.
+23 (g) Funding the community advisory boards and other community
+24 involvement activities.
+25 (h) Remediating pollutants if necessary to remediate a hazardous
+26 substance.
+27 3. For the reasonable and necessary costs of monitoring, assessing,
+28 identifying, locating and evaluating the degradation, destruction, loss of
+29 or threat to the waters of the state resulting from a release of a
+30 hazardous substance to the environment.
+31 4. For the reasonable and necessary costs of administering the
+32 fund.
+33 5. For the reasonable and necessary costs of administering the
+34 industrial discharge registration program under section 49-209.
+35 6. For the costs of the water quality monitoring program described
+36 in section 49-225.
+37 7. For compliance monitoring, investigation and enforcement
+38 activities pertaining to generating, transporting, treating, storing and
+39 disposing of hazardous waste. The amount to be used pursuant to chapter 5
+40 of this title is limited to the amount received in the prior fiscal year
+41 from the hazardous waste facility registration fee.
+42 8. For emergency response use as prescribed in section 49-282.02.
+43 9. For all reasonable and necessary costs of the preparation and
+44 execution of prospective purchaser agreements.
+45 10. For all reasonable and necessary costs of the voluntary
+46 remediation program.
+-5-
+
+House Amendments to H.B. 2128
+1 11. To reimburse a political subdivision of this state for its
+2 reasonable, necessary and cost-effective remedial action costs incurred in
+3 response to a release or threat of a release of a hazardous substance or
+4 pollutants that presents an immediate and substantial endangerment to the
+5 public health or the environment. The political subdivision is not
+6 eligible for reimbursement until it has taken all reasonable efforts to
+7 obtain reimbursement from the responsible party and the federal
+8 government. Not more than $250,000 may be spent from the fund for this
+9 purpose in any fiscal year.
+10 12. For all reasonable and necessary costs incurred by the
+11 department pursuant to section 49-282.04 and the department of water
+12 resources pursuant to section 45-605 for well inspections, remedial
+13 actions and review and approval of well construction necessary to prevent
+14 vertical cross-contamination. The director of environmental quality and
+15 the director of water resources shall enter into an agreement for the
+16 transfer of these costs.
+17 13. For actions that are taken pursuant to section 49-282.03 before
+18 the selection of a remedy.
+19 14. For the reasonable and necessary costs of the conveyance, use
+20 or discharge of water remediated as part of a remedy under this article.
+21 15. For the reasonable and necessary costs incurred by the
+22 department of health services at the request of the director of
+23 environmental quality to assess and evaluate the effect of a release or
+24 threatened release of hazardous substances to the public health or welfare
+25 and the environment. The director of environmental quality and the
+26 director of the department of health services shall enter into an
+27 agreement for the transfer of these costs. The assessment and evaluation
+28 by the department of health services may include:
+29 (a) Performing health effect studies and risk assessments.
+30 (b) Evaluating and calculating cleanup standards.
+31 (c) Assisting in communicating health and risk issues to the
+32 public.
+33 16. For the reasonable and necessary costs incurred by the
+34 department of law to provide legal services at the request of the director
+35 of environmental quality.
+36 17. For the reasonable and necessary costs of contracting for the
+37 goods and services to enable the director to implement this article.
+38 18. For remediation demonstration projects that use bioremediation
+39 or other alternative technologies. The department may not use more than
+40 $500,000 in a fiscal year pursuant to this paragraph.
+41 F. Any political subdivision of this state that uses, used or may
+42 use waters of the state for drinking water purposes or any state agency,
+43 regardless of whether the political subdivision or state agency is a
+44 responsible party, may apply to the director for monies from the fund to
+45 be used for remedial action. An application to the fund for remedial
+46 action costs shall not be treated as an admission that a political
+47 subdivision or an agency of this state is a responsible party, but a
+-6-
+
+House Amendments to H.B. 2128
+1 political subdivision or a state agency that is a responsible party is
+2 liable for remedial action costs in the same manner, including
+3 reimbursement of the fund, as any other responsible party. The political
+4 subdivision shall commit a local matching amount at least equal to the
+5 amount sought from the fund.
+6 G. The director of environmental quality shall prepare and submit a
+7 budget for the water quality assurance revolving fund program and the
+8 director of water resources shall prepare and submit a budget for the
+9 Arizona water quality fund with the departments' budgets that are required
+10 pursuant to section 35-111. The committees on appropriations of the house
+11 of representatives and the senate shall review the water quality assurance
+12 revolving fund budget and the Arizona water quality fund budget to ensure
+13 that the departments' expenditures are made in accordance with the
+14 legislature's intent and that the departments are making adequate progress
+15 toward accomplishing that intent.
+16 Sec. 3. Section 49-285.01, Arizona Revised Statutes, is amended to
+17 read:
+18 49-285.01. Prospective purchaser or prospective remediator
+19 agreements; assignment; notice; fees; rules
+20 A. The department may provide, pursuant to section 49-292, to a
+21 prospective purchaser of a facility OR A PROSPECTIVE REMEDIATOR OF A SITE
+22 a written release and a covenant not to sue and may also agree to seek an
+23 order of the court granting approval of a settlement that includes
+24 immunity from contribution claims for any potential liability for existing
+25 contamination under this article or CERCLA if all of the following
+26 conditions are met:
+27 1. The facility is within a site identified on the registry
+28 maintained by the department pursuant to section 49-287.01 or the
+29 department has been provided sufficient information to reasonably identify
+30 the extent of the contamination at the facility.
+31 2. The person is not currently liable for an existing or threatened
+32 release of a hazardous substance at the facility.
+33 3. The proposed redevelopment or reuse of the facility will not
+34 contribute to or exacerbate existing known contamination or unreasonably
+35 interfere with remedial measures necessary at the facility or cause the
+36 contamination to present a substantial health risk to the public.
+37 4. The agreement will provide a substantial public benefit that may
+38 include any of the following:
+39 (a) An agreement by the prospective purchaser OR PROSPECTIVE
+40 REMEDIATOR to provide substantial funding or other resources to perform or
+41 facilitate remedial measures at the facility pursuant to this chapter.
+42 (b) An agreement by the prospective purchaser OR PROSPECTIVE
+43 REMEDIATOR to perform substantial remedial measures at the facility
+44 pursuant to this chapter.
+45 (c) Productive reuse of a vacant or abandoned industrial or
+46 commercial facility.
+-7-
+
+House Amendments to H.B. 2128
+1 (d) Development of a facility by a governmental entity or nonprofit
+2 organization to address an important public purpose.
+3 (e) Creation of conservation or recreation areas.
+4 5. The department consults with local planning and zoning
+5 authorities with jurisdiction over the facility and considers reasonably
+6 anticipated future land uses at the facility and surrounding properties.
+7 [6. THE DIRECTOR DETERMINES THAT THE PROSPECTIVE REMEDIATOR HAS THE
+8 TECHNICAL CAPABILITY, FINANCIAL CAPABILITY AND REQUISITE ACCESS TO THE
+9 FACILITY NECESSARY TO PERFORM SUBSTANTIAL REMEDIAL ACTION AT THE
+10 FACILITY.]
+11 B. If the prospective purchaser OR PROSPECTIVE REMEDIATOR of a
+12 facility is affiliated with any other person who is a party responsible
+13 for the release or threatened release of a hazardous substance under this
+14 chapter, through any familial relationship or any corporate or contractual
+15 relationship other than a contract to protect a security interest, the
+16 director may refuse to provide a written release or covenant not to sue or
+17 may refuse to seek an order of the court granting immunity from
+18 contribution claims under this section.
+19 C. An agreement between the department and a prospective purchaser
+20 OR PROSPECTIVE REMEDIATOR shall include provisions deemed necessary by the
+21 department and may include:
+22 1. A representation by the prospective purchaser OR PROSPECTIVE
+23 REMEDIATOR that the purchaser OR PROSPECTIVE REMEDIATOR did not cause or
+24 contribute to the contamination or otherwise cause or contribute to a
+25 release or threatened release of a hazardous substance at the property
+26 before the purchaser acquired title.
+27 2. If the prospective purchaser OR PROSPECTIVE REMEDIATOR does not
+28 undertake remedial action, a representation that the purchaser OR
+29 PROSPECTIVE REMEDIATOR will not exacerbate or contribute to the existing
+30 contamination.
+31 3. An agreement that any activity that the prospective purchaser OR
+32 PROSPECTIVE REMEDIATOR may conduct or direct on the contaminated property
+33 will not unreasonably interfere with any ongoing remedial actions that are
+34 being performed by a responsible party or the department and that the
+35 purchaser OR PROSPECTIVE REMEDIATOR will cooperate with those activities.
+36 4. An agreement to undertake those measures that constitute a
+37 public benefit as prescribed by subsection A, paragraph 4 of this section.
+38 5. If remedial measures are to be performed under the agreement, an
+39 agreement to perform those measures in compliance with the applicable
+40 statutes and rules, including sections 49-151 and 49-152, and if pursuant
+41 to a consent judgment, under the department's supervision.
+42 6. Unless the contamination was caused by this state, a waiver by
+43 the person of any claim or cause of action against this state that arises
+44 from contamination at the facility that exists as of the date of
+45 acquisition of ownership or operation of the facility OR AS OF THE DATE OF
+46 THE PROSPECTIVE REMEDIATOR AGREEMENT.
+-8-
+
+House Amendments to H.B. 2128
+1 7. A grant of an easement to the department and its authorized
+2 representatives for purposes of ensuring compliance with the agreement or
+3 for remedial measures authorized pursuant to this article in connection
+4 with contamination at the facility as of the date of acquisition of
+5 ownership or operation of the facility OR AS OF THE DATE OF THE
+6 PROSPECTIVE REMEDIATOR AGREEMENT.
+7 8. A reservation of rights as to any person who is not a party to
+8 the agreement.
+9 9. The legal description of the property.
+10 10. In any case in which the state conducts remedial actions and
+11 there are unrecovered response costs at a property for which the
+12 prospective purchaser is not liable, the state as a condition of the
+13 [PROSPECTIVE PURCHASER] agreement may impose a lien upon ON that property
+14 for the unrecovered costs. The priority of the lien is as of the date the
+15 lien is recorded in the county where the property is located. The lien
+16 becomes due on the sale, assignment or transfer of the property by the
+17 prospective purchaser unless the new purchaser, assignee or transferor
+18 accepts and assumes the lien as a personal obligation with the
+19 department's prior written agreement.
+20 [11. A DEMONSTRATION BY THE PROSPECTIVE REMEDIATOR THAT THE
+21 PROSPECTIVE REMEDIATOR HAS THE TECHNICAL CAPABILITY AND FINANCIAL
+22 CAPABILITY TO SUFFICIENTLY CONDUCT THE REMEDIAL MEASURES TO BE PERFORMED
+23 PURSUANT TO THE PROSPECTIVE REMEDIATOR AGREEMENT.]
+24 D. Subject to satisfactory performance of the obligations under the
+25 agreement, the prospective purchaser OR PROSPECTIVE REMEDIATOR is not
+26 liable to this state under this article for any release of a hazardous
+27 substance at the facility that exists on the date of acquisition of
+28 ownership or operation of the facility OR ON THE DATE OF THE PROSPECTIVE
+29 REMEDIATOR AGREEMENT. The person shall bear the burden of proving that
+30 any hazardous substance existed on the facility as a result of releases of
+31 the hazardous substance before the date of acquisition of ownership or
+32 operation of the facility OR BEFORE THE DATE OF THE PROSPECTIVE REMEDIATOR
+33 AGREEMENT. This release from liability may be voided by the director if
+34 the person fails to perform any of the provisions of the prospective
+35 purchaser OR PROSPECTIVE REMEDIATOR agreement.
+36 E. The purchaser OR PROSPECTIVE REMEDIATOR shall provide written
+37 notice to the department of any sale, assignment or other transfer of the
+38 property at least fifteen business days before the date of the transfer.
+39 F. An agreement pursuant to this section is assignable if the
+40 assignee qualifies pursuant to subsections A and B of this section for a
+41 prospective purchaser OR PROSPECTIVE REMEDIATOR agreement under this
+42 section and notice is given to the department as prescribed by subsection
+43 E of this section. On assignment, the assignee assumes the obligations
+44 and the benefits of the agreement. Unless the assignor has breached the
+45 agreement, the assignor retains the benefits of the agreement.
+46 G. The department shall provide notice of a prospective purchaser
+47 OR PROSPECTIVE REMEDIATOR agreement by publication in a newspaper of
+-9-
+
+House Amendments to H.B. 2128
+1 general circulation in the county in which the property is located at
+2 least fifteen business days before the execution of a prospective
+3 purchaser OR PROSPECTIVE REMEDIATOR agreement. The notice shall include a
+4 general description of the contents of the agreement. Any interested
+5 person may comment on the proposed agreement in writing to the director.
+6 H. The department may charge a reasonable fee for the preparation
+7 and execution of a prospective purchaser OR PROSPECTIVE REMEDIATOR
+8 agreement. The director may adopt rules to implement this section.
+9 Sec. 4. Section 49-289.03, Arizona Revised Statutes, is amended to
+10 read:
+11 49-289.03. Community involvement plan; community advisory
+12 boards; rules
+13 A. The public shall receive notice and be provided an opportunity
+14 to comment to the director regarding the following actions taken by the
+15 director:
+16 1. The placement of a site on the registry as provided in section
+17 49-287.01.
+18 2. The selection of a remedy as provided in section 49-287.04.
+19 3. Entering into a prospective purchaser OR PROSPECTIVE REMEDIATOR
+20 agreement with a person pursuant to section 49-285.01.
+21 4. Entering into a settlement with a responsible party pursuant to
+22 section 49-292, 49-292.01 or 49-292.02.
+23 B. The director shall adopt rules to implement this section and to
+24 govern providing information to communities and community involvement
+25 areas that include how to disseminate information, the location of public
+26 information repositories and notice requirements.
+27 C. Before it implements a remedial investigation as provided in
+28 section 49-287.03, subsection D the department shall develop a community
+29 involvement plan for each site that does all of the following:
+30 1. Establishes a community advisory board.
+31 2. Designates a spokesperson to inform the public and to act as a
+32 liaison between the department, the local government and the responsible
+33 party.
+34 3. Provides for newsletters with current information about the
+35 status of remedial action at the site and other pertinent information to
+36 be distributed to residents within the site.
+37 4. Schedules community advisory board meetings.
+38 D. A selection committee shall be established for each site that is
+39 required to have a community involvement plan pursuant to section
+40 49-287.03, subsection D. The selection committee shall consist of the
+41 following members:
+42 1. One representative of the department.
+43 2. One representative of a potentially responsible party, an owner
+44 or operator of a facility within the site or an affected business or
+45 industry.
+46 3. One local elected official.
+-10-
+
+House Amendments to H.B. 2128
+1 4. Two community members who are not employees of any responsible
+2 party, the department or the local government.
+3 E. Each community advisory board shall advise the department, the
+4 public and the responsible parties of issues, concerns and opportunities
+5 related to the expeditious cleanup of the site. Each community advisory
+6 board shall be composed of at least five but not more than twenty members.
+7 The members of the community advisory board shall be chosen to represent a
+8 diversified cross section of the community with an appropriate balance of
+9 interested parties and affected groups. Applications for membership on
+10 the community advisory board and the names of the applicants shall be
+11 publicly available. Community advisory board members may serve on more
+12 than one community advisory board and multiple sites may share a community
+13 advisory board to avoid unnecessary multiple boards.
+14 F. Each community advisory board shall:
+15 1. Within ninety days after appointment of members by the selection
+16 committee, elect cochairpersons and other officers if needed and shall
+17 develop a charter defining at a minimum operating procedures, membership
+18 terms and obligations, goals for developing issues, concerns and
+19 opportunities related to expeditious cleanup of the site, and any other
+20 anticipated activities of the board for identifying and improving the
+21 public's access and understanding of information regarding the remediation
+22 processes at the site.
+23 2. In response to site activities or a request from a community
+24 advisory board member or a city, town or county in which the site is
+25 located, meet with the department and any identified responsible parties
+26 to receive site briefings, progress reports and other pertinent
+27 information.
+28 3. Coordinate with the department to establish local repositories
+29 for the dissemination of information about the site.
+30 G. Each community advisory board may:
+31 1. Make site visits and participate in public meetings related to
+32 cleanup opportunities and remedy selection decisions.
+33 2. Participate in an annual meeting held by the department in each
+34 county that has a site undergoing a remedial investigation and feasibility
+35 study under section 49-287.03 or in the process of selecting or
+36 implementing a remedy for the purpose of facilitating public involvement
+37 and identifying funding priorities for site cleanups.
+38 Sec. 5. Section 49-292, Arizona Revised Statutes, is amended to
+39 read:
+40 49-292. Settlement; authority and effect
+41 A. The director shall consider any offer of settlement by a person
+42 who THAT is potentially liable for remedial action costs under this
+43 article and CERCLA. The director shall consider the factors in section
+44 49-282.06 and section 49-285, subsections E and F in determining whether
+45 to settle any person's liability. In determining the settlement amount,
+46 the director shall take into account any past costs incurred for remedial
+47 actions at the site by the person. Costs of remedial actions that are
+-11-
+
+House Amendments to H.B. 2128
+1 incurred by an eligible party as defined in section 49-281, that are or
+2 have been approved by the director pursuant to section 49-285, subsection
+3 B and that are conducted under the oversight of the director shall be used
+4 as a credit against that eligible party's liability. Nothing in This
+5 section requires DOES NOT REQUIRE the director to reimburse from the fund
+6 the orphan share of costs of approved remedial actions incurred by an
+7 eligible party before June 30, 1997. The director may enter into a
+8 settlement agreement or consent decree with a potentially responsible
+9 party or with a prospective purchaser OR PROSPECTIVE REMEDIATOR pursuant
+10 to section 49-285.01 without making an express finding in the settlement
+11 agreement or consent decree regarding an imminent and substantial
+12 endangerment to the public health or welfare, the waters of this state or
+13 the environment.
+14 B. In any settlement agreement or consent decree entered into
+15 pursuant to subsection A of this section, the director may provide any
+16 potentially responsible party with a covenant not to sue concerning any
+17 liability to the THIS state under this article or under CERCLA, including
+18 future liability that may result from a release or threat of a release of
+19 a hazardous substance addressed by a remedial action, whether that action
+20 is on site or off site. A covenant not to sue takes effect when the
+21 settlement agreement or consent decree becomes final. A covenant not to
+22 sue with respect to future liability shall include an exception that
+23 allows the director to sue the responsible party concerning future
+24 liability from the release or threatened release that is the subject of
+25 the covenant if the liability arises out of conditions that are unknown to
+26 the director at the time the director enters into the covenant. A
+27 covenant not to sue does not preclude the director from suing the
+28 potentially responsible party for failure to comply with the terms of the
+29 settlement agreement or consent decree in which the covenant was included.
+30 C. A potentially responsible party who THAT has resolved its
+31 liability to the THIS state that arises from this article or from CERCLA
+32 in a judicially approved consent decree is not liable for claims for
+33 contribution or cost recovery regarding matters addressed in the consent
+34 decree. Any such judicially approved consent decree does not discharge
+35 other potentially responsible parties unless its terms so provide, but
+36 such a settlement does reduce the potential liability of other potentially
+37 responsible parties by the amount of the settlement. If a potentially
+38 responsible party receives an allocation pursuant to section 49-287.06 or
+39 49-287.07 that is less than the amount the potentially responsible party
+40 agreed to pay the THIS state pursuant to a settlement agreement or consent
+41 decree, the excess amount paid by the potentially responsible party shall
+42 be credited to the fund. Any payment by a potentially responsible party
+43 in excess of the allocation shall not reduce the proportionate liability
+44 of any other potentially responsible party.
+45 D. If the THIS state has obtained less than complete relief from a
+46 potentially responsible party who THAT has resolved its liability to the
+47 THIS state, the THIS state may bring an action against any other
+-12-
+
+House Amendments to H.B. 2128
+1 potentially responsible party pursuant to section 49-287.07 who THAT has
+2 not so resolved its liability.
+3 E. A potentially responsible party who THAT has resolved its
+4 liability to the THIS state may seek contribution for matters addressed in
+5 the settlement from any person who THAT is not a party to a settlement
+6 entered into under this section.
+7 F. In any action under this section, the rights of any potentially
+8 responsible party who THAT has resolved its liability to the THIS state in
+9 a judicially approved consent decree or a settlement agreement are
+10 subordinate to the rights of the THIS state for matters addressed in the
+11 settlement agreement or consent decree, unless otherwise provided in the
+12 settlement agreement or consent decree. If a potentially responsible
+13 party who THAT has resolved its liability to the THIS state in a
+14 settlement agreement or a consent decree provides written notice to the
+15 department that it has initiated a lawsuit to recover some or all of its
+16 remedial action costs from other potentially responsible parties, the
+17 department within thirty days shall provide written notice to the party
+18 filing the lawsuit of the department's intent to assert any superior
+19 claims the department may have against the other potentially responsible
+20 parties. If practicable, the written notice shall include the anticipated
+21 dollar amount of the department's claims against each party.
+22 G. The court shall not approve a consent decree entered into
+23 pursuant to this section for a period of thirty days after the date that
+24 notice of the terms of the consent decree is provided to the public to
+25 allow for public comment. Any comment shall be filed with the court and a
+26 copy shall be sent by mail to the director and to the settling party.
+27 After the expiration of the thirty day THIRTY-DAY public comment period,
+28 the director through the attorney general may petition the court for entry
+29 of the consent order.
+30 H. A person's decision to enter into a settlement agreement
+31 pursuant to this article shall not be construed as IS NOT an admission in
+32 any other judicial proceeding as to the fact or extent of that person's
+33 liability with respect to the releases or threatened releases that are
+34 covered by the settlement.
+Enroll and engross to conform
+Amend title to conform
+SELINA BLISS
+2128BLISS.docx
+02/17/2025
+6:44 PM
+C: CT
+-13-

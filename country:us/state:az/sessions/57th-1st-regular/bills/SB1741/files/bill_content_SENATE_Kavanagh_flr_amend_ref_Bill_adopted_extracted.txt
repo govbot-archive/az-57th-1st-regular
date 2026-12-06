@@ -1,0 +1,1249 @@
+Title: 
+Official Title: 
+Source: versions - SENATE - Kavanagh flr amend (ref Bill) adopted
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+Bill Number: S.B. 1741
+Kavanagh Floor Amendment
+Reference to: printed bill
+Amendment drafted by: Leg. Council
+FLOOR AMENDMENT EXPLANATION
+1. Repeals the requirement that the Department of Health Services annually apply for
+grant monies from the U.S. Department of Health and Human Services to provide
+family planning services.
+2. Continues the Health Care Interoperability Grant Program in FY 2026 through FY
+2028, requiring the Arizona Department of Administration (ADOA) to award a grant
+for an interoperability software technology solution to support the provision of
+acute care services in rural Arizona by December 1, 2025.
+3. Requires the interoperability grant recipient to provide ADOA an annual report
+providing metrics and quantifying the cost and time savings of using an
+interoperable software solution in health care.
+Amendment explanation prepared by Michael Madden
+06/18/2025
+
+Fifty-seventh Legislature Kavanagh
+First Regular Session S.B. 1741
+KAVANAGH FLOOR AMENDMENT
+SENATE AMENDMENTS TO S.B. 1741
+(Reference to printed bill)
+Amendment instruction key:
+[GREEN UNDERLINING IN BRACKETS] indicates text added to statute or
+previously enacted session law.
+[Green underlining in brackets] indicates text added to new session law
+or text restoring existing law.
+[GREEN STRIKEOUT IN BRACKETS] indicates new text removed from statute
+or previously enacted session law.
+[Green strikeout in brackets] indicates text removed from existing statute,
+previously enacted session law or new session law.
+<<Green carets>> indicate a section added to the bill.
+<<Green strikeout in carets>> indicates a section removed from the bill.
+1 The bill as proposed to be amended is reprinted as follows:
+2 <<Section 1. Repeal
+3 [Section 36-145, Arizona Revised Statutes, is repealed.]>>
+4 Sec. 2. Section 36-694, Arizona Revised Statutes, is amended to
+5 read:
+6 36-694. Report of blood tests; newborn screening program;
+7 committee; fee; definitions
+8 A. When a birth or stillbirth is reported, the attending physician
+9 or other person required to report the birth shall state on the
+10 certificate whether a blood test for syphilis was made on a specimen of
+11 blood taken from the woman who bore the child or from the umbilical cord
+12 at delivery, as required by section 36-693, and the approximate date when
+13 the specimen was taken.
+14 B. When a birth is reported, the attending physician or person who
+15 is required to report the birth shall order or cause to be ordered tests
+16 for certain congenital disorders, including hearing disorders. The
+17 results of tests for these disorders must be reported to the department of
+18 health services. The department of health services shall specify in rule
+19 the disorders, the process for collecting and submitting specimens and the
+20 reporting requirements for test results.
+21 C. When a hearing test is performed on a newborn, the initial
+22 hearing test results and any subsequent hearing test results must be
+23 reported to the department of health services as prescribed by department
+24 rules.
+25 D. The director of the department of health services shall
+26 establish a newborn screening program within the department to ensure that
+27 the testing for congenital disorders and the reporting of hearing test
+28 results required by this section are conducted in an effective and
+29 efficient manner. The newborn screening program shall include all
+
+Senate Amendments to S.B. 1741
+1 congenital disorders that are included on the recommended uniform
+2 screening panel adopted by the secretary of the United States department
+3 of health and human services for both core and secondary conditions.
+4 Beginning January 1, 2022, CONGENITAL disorders that are added to the core
+5 and secondary conditions list of the recommended uniform screening panel
+6 shall be added to this state's newborn screening panel within two years
+7 after their addition to the recommended uniform screening panel. The
+8 newborn screening program shall include an education program for the
+9 general public, the medical community, parents and professional groups.
+10 The director shall designate the state laboratory as the only testing
+11 facility for the program, except that the director may designate other
+12 laboratory testing facilities for conditions or tests added to the newborn
+13 screening program on or after July 24, 2014. If the director designates
+14 another laboratory testing facility for any condition or test, the
+15 director shall require the facility to follow all of the privacy and
+16 sample destruction time frames that are required of the state laboratory.
+17 E. IN ADDITION TO THE CONGENITAL DISORDERS ADDED TO THIS STATE'S
+18 NEWBORN SCREENING PANEL PURSUANT TO SUBSECTION D OF THIS SECTION, THE
+19 DEPARTMENT SHALL ADD DUCHENNE MUSCULAR DYSTROPHY TO THIS STATE'S NEWBORN
+20 SCREENING PANEL.
+21 E. F. The newborn screening program shall establish and maintain a
+22 central database of newborns and infants who are tested for hearing loss
+23 and congenital disorders that includes information required in rule. Test
+24 results are confidential subject to the disclosure provisions of sections
+25 12-2801 and 12-2802.
+26 F. G. If tests conducted pursuant to this section indicate that a
+27 newborn or infant may have a hearing loss or a congenital disorder, the
+28 screening program shall provide follow-up services to encourage the
+29 child's family to access evaluation services, specialty care and early
+30 intervention services.
+31 G. H. The director shall establish a committee to provide
+32 recommendations and advice to the department on at least an annual basis
+33 regarding newborn screening best practices and emerging trends.
+34 H. I. The director may establish by rule a fee that the department
+35 may collect for operating the newborn screening program, including
+36 contracting for the testing pursuant to this section. The director shall
+37 present any change to the fee for the newborn screening program to the
+38 joint legislative budget committee for review.
+39 I. J. Not later than sixty days after the department adjusts the
+40 newborn screening program fee established pursuant to subsection H I of
+41 this section:
+42 1. Each health insurer that is subject to title 20 shall update its
+43 hospital rates that include newborn screening to reflect the increase.
+44 2. For the Arizona health care cost containment system and
+45 contractors acting pursuant to chapter 29, article 1 of this title that
+46 are not subject to title 20, the Arizona health care cost containment
+-2-
+
+Senate Amendments to S.B. 1741
+1 system shall update its hospital rates that include newborn screening to
+2 reflect the increase.
+3 J. K. For the purposes of this section:
+4 1. "Infant" means a child who is twenty-nine days of age to two
+5 years of age.
+6 2. "Newborn" means a child who is not more than twenty-eight days
+7 of age.
+8 Sec. 3. Section 36-1802, Arizona Revised Statutes, is amended to
+9 read:
+10 36-1802. Arizona nurse education investment pilot program;
+11 fund; use of monies
+12 A. The Arizona nurse education investment pilot program is
+13 established in the department to increase the capacity of nursing
+14 education programs in this state by fostering collaboration among this
+15 state's education and health care communities and the state and federal
+16 governments. Subject to available monies, the program shall address this
+17 state's nursing shortage by increasing the number of all levels of nurses
+18 graduating from this state's nursing education programs by the end of
+19 fiscal year 2026-2027 from the number graduating in fiscal year
+20 2021-2022. The department may use legislative appropriations, private
+21 donations, grants and federal monies to implement, support, promote and
+22 maintain the program or to supplant monies appropriated from the state
+23 general fund. The department shall use all other funding sources before
+24 using any state general fund monies appropriated for this purpose.
+25 B. The Arizona nurse education investment pilot program fund is
+26 established consisting of legislative appropriations and monies provided
+27 by any federal agency, entity or program for nursing education and
+28 workforce expansion. The department shall administer the fund. Monies in
+29 the fund are continuously appropriated and exempt from the provisions of
+30 section 35-190 relating to lapsing of appropriations. Any monies
+31 remaining in the fund on July 1, 2026 JUNE 30, 2027 revert to the state
+32 general fund.
+33 C. The department shall allocate fund monies to the Arizona board
+34 of regents and community college districts based on the number of nursing
+35 students graduating in fiscal year 2021-2022 from eligible education
+36 programs offered or overseen by the Arizona board of regents and the
+37 community college districts. Eligible education programs include programs
+38 for nursing assistants, licensed practical nurses, registered nurses and
+39 advanced practice nurses.
+40 D. Monies allocated from the Arizona nurse education investment
+41 pilot program fund shall be used by the Arizona board of regents and the
+42 community college districts:
+43 1. To pay for salaries, benefits, training and related expenses and
+44 operational costs necessary to increase the number of qualified nursing
+45 education faculty members teaching in nursing degree and certificate
+46 programs that are operated or overseen by the Arizona board of regents or
+-3-
+
+Senate Amendments to S.B. 1741
+1 the community college districts. The monies may be spent only for
+2 additional nursing education faculty members based on the number of
+3 faculty members who provided this education on June 30, 2021.
+4 2. To supplement and not supplant monies that are appropriated by
+5 the legislature for each of fiscal years 2022-2023 through 2024-2025
+6 2025-2026 based on the number of nursing education faculty members who
+7 provide PROVIDED this education and WHO were funded in fiscal year
+8 2021-2022.
+9 3. For capital expenses that are directly related to additional
+10 faculty and students, including student support services.
+11 E. The Arizona board of regents shall establish a process, which
+12 may include a grant program, to annually distribute fund monies to the
+13 universities under its jurisdiction for use only as prescribed in this
+14 section.
+15 F. The director shall award grants to community college districts
+16 for use only as prescribed in this section based on the recommendations
+17 from a statewide organization that represents community colleges. The
+18 department shall establish an application form, process and procedure by
+19 which monies may be granted. The grants prescribed by this subsection are
+20 subject to the availability of monies and shall be distributed in a manner
+21 designed to increase the number of nurse graduates or students completing
+22 certificate programs by increasing available faculty and teaching
+23 resources in a manner that:
+24 1. Provides for the efficient use of available monies and shared
+25 resources.
+26 2. Distributes monies throughout geographic areas of this state and
+27 to underrepresented populations in the nursing workforce in this state.
+28 Sec. 4. Section 36-2907, Arizona Revised Statutes, is amended to
+29 read:
+30 36-2907. Covered health and medical services; modifications;
+31 related delivery of service requirements; rules;
+32 definitions
+33 A. Subject to the limits and exclusions specified in this section,
+34 contractors shall provide the following medically necessary health and
+35 medical services:
+36 1. Inpatient hospital services that are ordinarily furnished by a
+37 hospital to care FOR and treat inpatients and that are provided under the
+38 direction of a physician or a primary care practitioner. For the purposes
+39 of this section, inpatient hospital services exclude services in an
+40 institution for tuberculosis or mental diseases unless authorized under an
+41 approved section 1115 waiver.
+42 2. Outpatient health services that are ordinarily provided in
+43 hospitals, clinics, offices and other health care facilities by licensed
+44 health care providers. Outpatient health services include services
+45 provided by or under the direction of a physician or a primary care
+46 practitioner, including occupational therapy.
+-4-
+
+Senate Amendments to S.B. 1741
+1 3. Other laboratory and X-ray services ordered by a physician or a
+2 primary care practitioner.
+3 4. Medications that are ordered on prescription by a physician or a
+4 dentist who is licensed pursuant to title 32, chapter 11. Persons who are
+5 dually eligible for title XVIII and title XIX services must obtain
+6 available medications through a medicare licensed or certified medicare
+7 advantage prescription drug plan, a medicare prescription drug plan or any
+8 other entity authorized by medicare to provide a medicare part D
+9 prescription drug benefit.
+10 5. Medical supplies, durable medical equipment, insulin pumps and
+11 prosthetic devices ordered by a physician or a primary care practitioner.
+12 Suppliers of durable medical equipment shall provide the administration
+13 with complete information about the identity of each person who has an
+14 ownership or controlling interest in their business and shall comply with
+15 federal bonding requirements in a manner prescribed by the administration.
+16 6. For persons who are at least twenty-one years of age, treatment
+17 of medical conditions of the eye, excluding eye examinations for
+18 prescriptive lenses and the provision of prescriptive lenses.
+19 7. Early and periodic health screening and diagnostic services as
+20 required by section 1905(r) of title XIX of the social security act for
+21 members who are under twenty-one years of age.
+22 8. Family planning services that do not include abortion or
+23 abortion counseling. If a contractor elects not to provide family
+24 planning services, this election does not disqualify the contractor from
+25 delivering all other covered health and medical services under this
+26 chapter. In that event, the administration may contract directly with
+27 another contractor, including an outpatient surgical center or a
+28 noncontracting provider, to deliver family planning services to a member
+29 who is enrolled with the contractor that elects not to provide family
+30 planning services.
+31 9. Podiatry services that are performed by a podiatrist who is
+32 licensed pursuant to title 32, chapter 7 and ordered by a primary care
+33 physician or primary care practitioner.
+34 10. Nonexperimental transplants approved for title XIX
+35 reimbursement.
+36 11. Dental services as follows:
+37 (a) Except as provided in subdivision (b) of this paragraph, for
+38 persons who are at least twenty-one years of age, emergency dental care
+39 and extractions in an annual amount of not more than $1,000 per member.
+40 (b) Subject to approval by the centers for medicare and medicaid
+41 services, for persons treated at an Indian health service or tribal
+42 facility, adult dental services that are eligible for a federal medical
+43 assistance percentage of one hundred percent and that exceed the limit
+44 prescribed in subdivision (a) of this paragraph.
+45 12. Ambulance and nonambulance transportation, except as provided
+46 in subsection G of this section.
+-5-
+
+Senate Amendments to S.B. 1741
+1 13. Hospice care.
+2 14. Orthotics, if all of the following apply:
+3 (a) The use of the orthotic is medically necessary as the preferred
+4 treatment option consistent with medicare guidelines.
+5 (b) The orthotic is less expensive than all other treatment options
+6 or surgical procedures to treat the same diagnosed condition.
+7 (c) The orthotic is ordered by a physician or primary care
+8 practitioner.
+9 15. Subject to approval by the centers for medicare and medicaid
+10 services, medically necessary chiropractic services that are performed by
+11 a chiropractor who is licensed pursuant to title 32, chapter 8 and that
+12 are ordered by a primary care physician or primary care practitioner
+13 pursuant to rules adopted by the administration. The primary care
+14 physician or primary care practitioner may initially order up to twenty
+15 visits annually that include treatment and may request authorization for
+16 additional chiropractic services in that same year if additional
+17 chiropractic services are medically necessary.
+18 16. For up to ten program hours annually, diabetes outpatient
+19 self-management training services, as defined in 42 United States Code
+20 section 1395x, if prescribed by a primary care practitioner in either of
+21 the following circumstances:
+22 (a) The member is initially diagnosed with diabetes.
+23 (b) For a member who has previously been diagnosed with diabetes,
+24 either:
+25 (i) A change occurs in the member's diagnosis, medical condition or
+26 treatment regimen.
+27 (ii) The member is not meeting appropriate clinical outcomes.
+28 17. PURSUANT TO THE TERMS AND CONDITIONS THAT ARE APPROVED BY THE
+29 CENTERS FOR MEDICARE AND MEDICAID SERVICES AND SUBJECT TO AVAILABLE
+30 FUNDING, TRADITIONAL HEALING SERVICES, IF BOTH OF THE FOLLOWING APPLY:
+31 (a) THE MEMBER QUALIFIES FOR SERVICES THROUGH THE INDIAN HEALTH
+32 SERVICE OR A TRIBAL FACILITY PURSUANT TO THE CONDITIONS OF PARTICIPATION
+33 OUTLINED IN 42 CODE OF FEDERAL REGULATIONS SECTION 136.12.
+34 (b) THE TRADITIONAL HEALING SERVICE IS DELIVERED BY OR THROUGH THE
+35 INDIAN HEALTH SERVICE OR A TRIBAL FACILITY.
+36 B. The limits and exclusions for health and medical services
+37 provided under this section are as follows:
+38 1. Circumcision of newborn males is not a covered health and
+39 medical service.
+40 2. For eligible persons who are at least twenty-one years of age:
+41 (a) Outpatient health services do not include speech therapy.
+42 (b) (a) Prosthetic devices do not include hearing aids,
+43 dentures, OR bone-anchored hearing aids or cochlear implants. Prosthetic
+44 devices, except prosthetic implants, may be limited to $12,500 per
+45 contract year.
+-6-
+
+Senate Amendments to S.B. 1741
+1 (c) (b) Percussive vests are not covered health and medical
+2 services.
+3 (d) (c) Durable medical equipment is limited to items covered by
+4 medicare.
+5 (e) (d) Nonexperimental transplants do not include pancreas-only
+6 transplants.
+7 (f) (e) Bariatric surgery procedures, including laparoscopic and
+8 open gastric bypass and restrictive procedures, are not covered health and
+9 medical services.
+10 C. The system shall pay noncontracting providers only for health
+11 and medical services as prescribed in subsection A of this section and as
+12 prescribed by rule.
+13 D. The director shall adopt rules necessary to limit, to the extent
+14 possible, the scope, duration and amount of services, including maximum
+15 limits for inpatient services that are consistent with federal regulations
+16 under title XIX of the social security act (P.L. 89-97; 79 Stat. 344;
+17 42 United States Code section 1396 (1980)). To the extent possible and
+18 practicable, these rules shall provide for the prior approval of medically
+19 necessary services provided pursuant to this chapter.
+20 E. The director shall make available home health services in lieu
+21 of hospitalization pursuant to contracts awarded under this article. For
+22 the purposes of this subsection, "home health services" means the
+23 provision of nursing services, home health aide services or medical
+24 supplies, equipment and appliances that are provided on a part-time or
+25 intermittent basis by a licensed home health agency within a member's
+26 residence based on the orders of a physician or a primary care
+27 practitioner. Home health agencies shall comply with the federal bonding
+28 requirements in a manner prescribed by the administration.
+29 F. The director shall adopt rules for the coverage of behavioral
+30 health services for persons who are eligible under section 36-2901,
+31 paragraph 6, subdivision (a). The administration acting through the
+32 regional behavioral health authorities shall establish a diagnostic and
+33 evaluation program to which other state agencies shall refer children who
+34 are not already enrolled pursuant to this chapter and who may be in need
+35 of behavioral health services. In addition to an evaluation, the
+36 administration acting through regional behavioral health authorities shall
+37 also identify children who may be eligible under section 36-2901,
+38 paragraph 6, subdivision (a) or section 36-2931, paragraph 5 and shall
+39 refer the children to the appropriate agency responsible for making the
+40 final eligibility determination.
+41 G. The director shall adopt rules providing for transportation
+42 services and rules providing for copayment by members for transportation
+43 for other than emergency purposes. Subject to approval by the centers for
+44 medicare and medicaid services, nonemergency medical transportation shall
+45 not be provided except for stretcher vans and ambulance transportation.
+46 Prior authorization is required for transportation by stretcher van and
+-7-
+
+Senate Amendments to S.B. 1741
+1 for medically necessary ambulance transportation initiated pursuant to a
+2 physician's direction. Prior authorization is not required for medically
+3 necessary ambulance transportation services rendered to members or
+4 eligible persons initiated by dialing telephone number 911 or other
+5 designated emergency response systems.
+6 H. The director may adopt rules to allow the administration, at the
+7 director's discretion, to use a second opinion procedure under which
+8 surgery may not be eligible for coverage pursuant to this chapter without
+9 documentation as to need by at least two physicians or primary care
+10 practitioners.
+11 I. If the director does not receive bids within the amounts
+12 budgeted or if at any time the amount remaining in the Arizona health care
+13 cost containment system fund is insufficient to pay for full contract
+14 services for the remainder of the contract term, the administration, on
+15 notification to system contractors at least thirty days in advance, may
+16 modify the list of services required under subsection A of this section
+17 for persons defined as eligible other than those persons defined pursuant
+18 to section 36-2901, paragraph 6, subdivision (a). The director may also
+19 suspend services or may limit categories of expense for services defined
+20 as optional pursuant to title XIX of the social security act (P.L. 89-97;
+21 79 Stat. 344; 42 United States Code section 1396 (1980)) for persons
+22 defined pursuant to section 36-2901, paragraph 6, subdivision (a). Such
+23 reductions or suspensions do not apply to the continuity of care for
+24 persons already receiving these services.
+25 J. All health and medical services provided under this article
+26 shall be provided in the geographic service area of the member, except:
+27 1. Emergency services and specialty services provided pursuant to
+28 section 36-2908.
+29 2. That the director may allow the delivery of health and medical
+30 services in other than the geographic service area in this state or in an
+31 adjoining state if the director determines that medical practice patterns
+32 justify the delivery of services or a net reduction in transportation
+33 costs can reasonably be expected. Notwithstanding the definition of
+34 physician as prescribed in section 36-2901, if services are procured from
+35 a physician or primary care practitioner in an adjoining state, the
+36 physician or primary care practitioner shall be licensed to practice in
+37 that state pursuant to licensing statutes in that state that are similar
+38 to title 32, chapter 13, 15, 17 or 25 and shall complete a provider
+39 agreement for this state.
+40 K. Covered outpatient services shall be subcontracted by a primary
+41 care physician or primary care practitioner to other licensed health care
+42 providers to the extent practicable for purposes including, but not
+43 limited to, making health care services available to underserved areas,
+44 reducing costs of providing medical care and reducing transportation
+45 costs.
+-8-
+
+Senate Amendments to S.B. 1741
+1 L. The director shall adopt rules that prescribe the coordination
+2 of medical care for persons who are eligible for system services. The
+3 rules shall include provisions for transferring patients and medical
+4 records and initiating medical care.
+5 M. PURSUANT TO THE TERMS AND CONDITIONS THAT ARE APPROVED BY THE
+6 CENTERS FOR MEDICARE AND MEDICAID SERVICES AND SUBJECT TO AVAILABLE
+7 FUNDING, THE DIRECTOR SHALL IMPLEMENT LIMITED BENEFIT COVERAGE PRERELEASE
+8 SERVICES TO ELIGIBLE INCARCERATED INDIVIDUALS AND COMMITTED YOUTH FOR UP
+9 TO NINETY DAYS IMMEDIATELY BEFORE THE INDIVIDUALS' OR COMMITTED YOUTH'S
+10 EXPECTED DATE OF RELEASE FROM A PRISON, JAIL, SECURE CARE FACILITY OR
+11 TRIBAL CORRECTIONAL FACILITY.
+12 M. N. Notwithstanding section 36-2901.08, monies from the hospital
+13 assessment fund established by section 36-2901.09 may not be used to
+14 provide ANY OF THE FOLLOWING:
+15 1. Chiropractic services as prescribed in subsection A, paragraph
+16 15 of this section.
+17 N. Notwithstanding section 36-2901.08, monies from the hospital
+18 assessment fund established by section 36-2901.09 may not be used to
+19 provide
+20 2. Diabetes outpatient self-management training services as
+21 prescribed in subsection A, paragraph 16 of this section.
+22 3. SPEECH THERAPY PROVIDED IN AN OUTPATIENT SETTING TO ELIGIBLE
+23 PERSONS WHO ARE AT LEAST TWENTY-ONE YEARS OF AGE.
+24 4. COCHLEAR IMPLANTS TO ELIGIBLE PERSONS WHO ARE AT LEAST
+25 TWENTY-ONE YEARS OF AGE.
+26 O. For the purposes of this section: ,
+27 1. "Ambulance" has the same meaning prescribed in section 36-2201.
+28 2. "TRIBAL FACILITY" HAS THE SAME MEANING PRESCRIBED IN SECTION
+29 36-2981.
+30 Sec. 5. Section 36-2939, Arizona Revised Statutes, is amended to
+31 read:
+32 36-2939. Long-term care system services; definitions
+33 A. The following services shall be provided by the program
+34 contractors to members who are determined to need institutional services
+35 pursuant to this article:
+36 1. Nursing facility services other than services in an institution
+37 for tuberculosis or mental disease.
+38 2. Notwithstanding any other law, behavioral health services if
+39 these services are not duplicative of long-term care services provided as
+40 of January 30, 1993 under this subsection and are authorized by the
+41 program contractor through the long-term care case management system. If
+42 the administration is the program contractor, the administration may
+43 authorize these services.
+44 3. Hospice services. For the purposes of this paragraph, "hospice"
+45 means a program of palliative and supportive care for terminally ill
+46 members and their families or caregivers.
+-9-
+
+Senate Amendments to S.B. 1741
+1 4. Case management services as provided in section 36-2938.
+2 5. Health and medical services as provided in section 36-2907.
+3 6. Dental services as follows:
+4 (a) Except as provided in subdivision (b) of this paragraph, in an
+5 annual amount of not more than $1,000 per member.
+6 (b) Subject to approval by the centers for medicare and medicaid
+7 services, for persons treated at an Indian health service or tribal
+8 facility, adult dental services that are eligible for a federal medical
+9 assistance percentage of one hundred percent and that are in excess of the
+10 limit prescribed in subdivision (a) of this paragraph.
+11 7. PURSUANT TO THE TERMS AND CONDITIONS THAT ARE APPROVED BY THE
+12 CENTERS FOR MEDICARE AND MEDICAID SERVICES AND SUBJECT TO AVAILABLE
+13 FUNDING, TRADITIONAL HEALING SERVICES IF BOTH OF THE FOLLOWING APPLY:
+14 (a) THE MEMBER QUALIFIES FOR SERVICES THROUGH THE INDIAN HEALTH
+15 SERVICE OR A TRIBAL FACILITY PURSUANT TO THE CONDITIONS OF PARTICIPATION
+16 OUTLINED IN 42 CODE OF FEDERAL REGULATIONS SECTION 136.12.
+17 (b) THE TRADITIONAL HEALING SERVICE IS DELIVERED BY OR THROUGH THE
+18 INDIAN HEALTH SERVICE OR A TRIBAL FACILITY.
+19 B. In addition to the services prescribed in subsection A of this
+20 section, the department, as a program contractor, shall provide the
+21 following services if appropriate to members who have a developmental
+22 disability as defined in section 36-551 and who are determined to need
+23 institutional services pursuant to this article:
+24 1. Intermediate care facility services for a member who has a
+25 developmental disability as defined in section 36-551. For purposes of
+26 this article, a facility shall meet all federally approved standards and
+27 may only include the Arizona training program facilities, a state owned
+28 and operated service center, state owned or operated community residential
+29 settings and private facilities that contract with the department.
+30 2. Home and community based services that may be provided in a
+31 member's home, at an alternative residential setting as prescribed in
+32 section 36-591 or at other behavioral health alternative residential
+33 facilities licensed by the department of health services and approved by
+34 the director of the Arizona health care cost containment system
+35 administration and that may include:
+36 (a) Home health, which means the provision of nursing services,
+37 licensed health aide services, home health aide services or medical
+38 supplies, equipment and appliances, that are provided on a part-time or
+39 intermittent basis by a licensed home health agency within a member's
+40 residence based on a physician's or allowed practitioner's orders and in
+41 accordance with federal law. Physical therapy, occupational therapy, or
+42 speech and audiology services provided by a home health agency may be
+43 provided in accordance with federal law. Home health agencies shall
+44 comply with federal bonding requirements in a manner prescribed by the
+45 administration.
+-10-
+
+Senate Amendments to S.B. 1741
+1 (b) Licensed health aide services, which means a home health agency
+2 service provided pursuant to subsection G of this section that is ordered
+3 by a physician or an allowed practitioner on the member's plan of care and
+4 provided by a licensed health aide who is licensed pursuant to title 32,
+5 chapter 15.
+6 (c) Home health aide, which means a service that provides
+7 intermittent health maintenance, continued treatment or monitoring of a
+8 health condition and supportive care for activities of daily living
+9 provided within a member's residence.
+10 (d) Homemaker, which means a service that provides assistance in
+11 the performance of activities related to household maintenance within a
+12 member's residence.
+13 (e) Personal care, which means a service that provides assistance
+14 to meet essential physical needs within a member's residence.
+15 (f) Day care for persons with developmental disabilities, which
+16 means a service that provides planned care supervision and activities,
+17 personal care, activities of daily living skills training and habilitation
+18 services in a group setting during a portion of a continuous
+19 twenty-four-hour period.
+20 (g) Habilitation, which means the provision of physical therapy,
+21 occupational therapy, speech or audiology services or training in
+22 independent living, special developmental skills, sensory-motor
+23 development, behavior intervention, and orientation and mobility in
+24 accordance with federal law.
+25 (h) Respite care, which means a service that provides short-term
+26 care and supervision available on a twenty-four-hour basis.
+27 (i) Transportation, which means a service that provides or assists
+28 in obtaining transportation for the member.
+29 (j) Other services or licensed or certified settings approved by
+30 the director.
+31 C. In addition to services prescribed in subsection A of this
+32 section, home and community based services may be provided in a member's
+33 home, in an adult foster care home as prescribed in section 36-401, in an
+34 assisted living home or assisted living center as defined in section
+35 36-401 or in a level one or level two behavioral health alternative
+36 residential facility approved by the director by program contractors to
+37 all members who do not have a developmental disability as defined in
+38 section 36-551 and are determined to need institutional services pursuant
+39 to this article. Members residing in an assisted living center must be
+40 provided the choice of single occupancy. The director may also approve
+41 other licensed residential facilities as appropriate on a case-by-case
+42 basis for traumatic brain injured members. Home and community based
+43 services may include the following:
+44 1. Home health, which means the provision of nursing services, home
+45 health aide services or medical supplies, equipment and appliances, that
+46 are provided on a part-time or intermittent basis by a licensed home
+-11-
+
+Senate Amendments to S.B. 1741
+1 health agency within a member's residence based on a physician's or
+2 allowed practitioner's orders and in accordance with federal
+3 law. Physical therapy, occupational therapy, or speech and audiology
+4 services provided by a home health agency may be provided in accordance
+5 with federal law. Home health agencies shall comply with federal bonding
+6 requirements in a manner prescribed by the administration.
+7 2. Licensed health aide services, which means a home health agency
+8 service provided pursuant to subsection G of this section that is ordered
+9 by a physician or an allowed practitioner on the member's plan of care and
+10 provided by a licensed health aide who is licensed pursuant to title 32,
+11 chapter 15.
+12 3. Home health aide, which means a service that provides
+13 intermittent health maintenance, continued treatment or monitoring of a
+14 health condition and supportive care for activities of daily living
+15 provided within a member's residence.
+16 4. Homemaker, which means a service that provides assistance in the
+17 performance of activities related to household maintenance within a
+18 member's residence.
+19 5. Personal care, which means a service that provides assistance to
+20 meet essential physical needs within a member's residence.
+21 6. Adult day health, which means a service that provides planned
+22 care supervision and activities, personal care, personal living skills
+23 training, meals and health monitoring in a group setting during a portion
+24 of a continuous twenty-four-hour period. Adult day health may also
+25 include preventive, therapeutic and restorative health related services
+26 that do not include behavioral health services.
+27 7. Habilitation, which means the provision of physical therapy,
+28 occupational therapy, speech or audiology services or training in
+29 independent living, special developmental skills, sensory-motor
+30 development, behavior intervention, and orientation and mobility in
+31 accordance with federal law.
+32 8. Respite care, which means a service that provides short-term
+33 care and supervision available on a twenty-four-hour basis.
+34 9. Transportation, which means a service that provides or assists
+35 in obtaining transportation for the member.
+36 10. Home delivered meals, which means a service that provides for a
+37 nutritious meal that contains at least one-third of the recommended
+38 dietary allowance for an individual and that is delivered to the member's
+39 residence.
+40 11. Other services or licensed or certified settings approved by
+41 the director.
+42 D. The amount of monies expended by program contractors on home and
+43 community based services pursuant to subsection C of this section shall be
+44 limited by the director in accordance with the federal monies made
+45 available to this state for home and community based services pursuant to
+46 subsection C of this section. The director shall establish methods for
+-12-
+
+Senate Amendments to S.B. 1741
+1 allocating monies for home and community based services to program
+2 contractors and shall monitor expenditures on home and community based
+3 services by program contractors.
+4 E. Notwithstanding subsections A, B, C, F and G of this section, a
+5 service may not be provided that does not qualify for federal monies
+6 available under title XIX of the social security act or the section 1115
+7 waiver.
+8 F. In addition to services provided pursuant to subsections A, B
+9 and C of this section, the director may implement a demonstration project
+10 to provide home and community based services to special populations,
+11 including persons with disabilities who are eighteen years of age or
+12 younger, are medically fragile, reside at home and would be eligible for
+13 supplemental security income for the aged, blind or disabled or the state
+14 supplemental payment program, except for the amount of their parent's
+15 income or resources. In implementing this project, the director may
+16 provide for parental contributions for the care of their child.
+17 G. Consistent with the services provided pursuant to subsections A,
+18 B, C and F of this section and subject to approval by the centers for
+19 medicare and medicaid services, the director shall implement a program
+20 under which licensed health aide services may be provided to members who
+21 are under twenty-one years of age, who are eligible pursuant to section
+22 36-2934, including members with developmental disabilities as defined in
+23 chapter 5.1, article 1 of this title, and who require continuous skilled
+24 nursing or skilled nursing respite care services. The licensed health
+25 aide services may be provided only by a parent, guardian or family member
+26 who is a licensed health aide employed by a medicare-certified home health
+27 agency service provider. Not later than sixty days after the approval of
+28 the rules implementing section 32-1645, subsection C, the director shall
+29 request any necessary approvals from the centers for medicare and medicaid
+30 services to implement this subsection and to qualify for federal monies
+31 available under title XIX of the social security act or the section 1115
+32 waiver. The reimbursement rate for services provided under this
+33 subsection shall reflect the special skills needed to meet the health care
+34 needs of these members and shall exceed the reimbursement rate for home
+35 health aide services.
+36 H. Subject to section 36-562, the administration by rule shall
+37 prescribe a deductible schedule for programs provided to members who are
+38 eligible pursuant to subsection B of this section, except that the
+39 administration shall implement a deductible based on family income. In
+40 determining deductible amounts and whether a family is required to have
+41 deductibles, the department shall use adjusted gross income. Families
+42 whose adjusted gross income is at least four hundred percent and less than
+43 or equal to five hundred percent of the federal poverty guidelines shall
+44 have a deductible of two percent of adjusted gross income. Families whose
+45 adjusted gross income is more than five hundred percent of adjusted gross
+46 income shall have a deductible of four percent of adjusted gross income.
+-13-
+
+Senate Amendments to S.B. 1741
+1 Only families whose children are under eighteen years of age and who are
+2 members who are eligible pursuant to subsection B of this section may be
+3 required to have a deductible for services. For the purposes of this
+4 subsection, "deductible" means an amount a family, whose children are
+5 under eighteen years of age and who are members who are eligible pursuant
+6 to subsection B of this section, pays for services, other than
+7 departmental case management and acute care services, before the
+8 department will pay for services other than departmental case management
+9 and acute care services.
+10 I. For the purposes of this section: ,
+11 1. "Allowed practitioner" means a nurse practitioner who is
+12 certified pursuant to title 32, chapter 15, a clinical nurse specialist
+13 who is certified pursuant to title 32, chapter 15 or a physician assistant
+14 who is certified pursuant to title 32, chapter 25.
+15 2. "TRIBAL FACILITY" HAS THE SAME MEANING PRESCRIBED IN SECTION
+16 36-2981.
+17 Sec. 6. Section 36-2981, Arizona Revised Statutes, is amended to
+18 read:
+19 36-2981. Definitions
+20 In this article, unless the context otherwise requires:
+21 1. "Administration" means the Arizona health care cost containment
+22 system administration.
+23 2. "Contractor" means a health plan that contracts with the
+24 administration to provide hospitalization and medical care to members
+25 according to this article or a qualifying plan.
+26 3. "Director" means the director of the administration.
+27 4. "Federal poverty level" means the federal poverty level
+28 guidelines published annually by the United States department of health
+29 and human services.
+30 5. "Health plan" means an entity that contracts with the
+31 administration for services provided pursuant to article 1 of this
+32 chapter.
+33 6. "Member" means a person who is eligible for and enrolled in the
+34 program, who is under nineteen years of age and whose gross household
+35 income meets the following requirements:
+36 (a) Beginning on October 1, 1999 through September 30, 2023, has
+37 income at or below two hundred percent of the federal poverty level.
+38 (b) Beginning on October 1, 2023 and for each fiscal year
+39 thereafter, subject to the approval of the centers for medicare and
+40 medicaid services, has income at or below two hundred twenty-five percent
+41 of the federal poverty level.
+42 7. "Noncontracting provider" means an entity that provides hospital
+43 or medical care but does not have a contract or subcontract with the
+44 administration.
+45 8. "Physician" means a person who is licensed pursuant to title 32,
+46 chapter 13 or 17.
+-14-
+
+Senate Amendments to S.B. 1741
+1 9. "Prepaid capitated" means a method of payment by which a
+2 contractor delivers health care services for the duration of a contract to
+3 a specified number of members based on a fixed rate per member, per month
+4 without regard to the number of members who receive care or the amount of
+5 health care services provided to a member.
+6 10. "Primary care physician" means a physician who is a family
+7 practitioner, general practitioner, pediatrician, general internist,
+8 obstetrician or gynecologist.
+9 11. "Primary care practitioner" means a nurse practitioner who is
+10 certified pursuant to title 32, chapter 15 or a physician assistant who is
+11 licensed pursuant to title 32, chapter 25 and who is acting within the
+12 respective scope of practice of those chapters.
+13 12. "Program" means the children's health insurance program.
+14 13. "Qualifying plan" means a contractor that contracts with the
+15 state pursuant to section 38-651 to provide health and accident insurance
+16 for state employees and that provides services to members pursuant to
+17 section 36-2989, subsection A.
+18 14. "Special health care district" means a special health care
+19 district organized pursuant to title 48, chapter 31.
+20 15. "Tribal facility" means a facility that is operated by an
+21 Indian tribe OR TRIBAL ORGANIZATION and that is authorized to provide
+22 services pursuant to Public Law 93-638, as amended.
+23 Sec. 7. Section 36-2989, Arizona Revised Statutes, is amended to
+24 read:
+25 36-2989. Covered health and medical services; modifications;
+26 related delivery of service requirements
+27 A. Except as provided in this section, health and medical services
+28 prescribed in section 36-2907 are covered services and include:
+29 1. Inpatient hospital services that are ordinarily furnished by a
+30 hospital for the care and treatment of inpatients, that are medically
+31 necessary and that are provided under the direction of a physician or a
+32 primary care practitioner. For the purposes of this paragraph, inpatient
+33 hospital services exclude services in an institution for tuberculosis or
+34 mental diseases unless authorized by federal law.
+35 2. Outpatient health services that are medically necessary and
+36 ordinarily provided in hospitals, clinics, offices and other health care
+37 facilities by licensed health care providers. For the purposes of this
+38 paragraph, "outpatient health services" includes services provided by or
+39 under the direction of a physician or a primary care practitioner.
+40 3. Other laboratory and x-ray services ordered by a physician or a
+41 primary care practitioner.
+42 4. Medications that are medically necessary and ordered on
+43 prescription by a physician, a primary care practitioner or a dentist
+44 licensed pursuant to title 32, chapter 11.
+45 5. Medical supplies, equipment and prosthetic devices.
+-15-
+
+Senate Amendments to S.B. 1741
+1 6. Treatment of medical conditions of the eye, including eye
+2 examinations for prescriptive lenses and the provision of prescriptive
+3 lenses for members.
+4 7. Medically necessary dental services.
+5 8. Well child services, immunizations and prevention services.
+6 9. Family planning services that do not include abortion or
+7 abortion counseling. If a contractor elects not to provide family
+8 planning services, this election does not disqualify the contractor from
+9 delivering all other covered health and medical services under this
+10 article. In that event, the administration may contract directly with
+11 another contractor, including an outpatient surgical center or a
+12 noncontracting provider, to deliver family planning services to a member
+13 who is enrolled with a contractor who elects not to provide family
+14 planning services.
+15 10. Podiatry services that are performed by a podiatrist licensed
+16 pursuant to title 32, chapter 7 and that are ordered by a primary care
+17 physician or primary care practitioner.
+18 11. Medically necessary pancreas, heart, liver, kidney, cornea, lung
+19 and heart-lung transplants and autologous and allogeneic bone marrow
+20 transplants and immunosuppressant medications for these transplants
+21 ordered on prescription by a physician licensed pursuant to title 32,
+22 chapter 13 or 17.
+23 12. Medically necessary emergency and nonemergency transportation.
+24 13. Inpatient and outpatient behavioral health services that are the
+25 same as the least restrictive health benefits coverage plan for behavioral
+26 health services that are offered through a health care services
+27 organization for state employees under section 38-651.
+28 14. Hospice care.
+29 B. The administration shall pay noncontracting providers only for
+30 health and medical services as prescribed in subsection A of this section.
+31 C. To the extent possible and practicable, the administration and
+32 contractors shall provide for the prior approval of medically necessary
+33 services provided pursuant to this article.
+34 D. The director shall make available home health services in lieu
+35 of hospitalization pursuant to contracts awarded under this article.
+36 E. Behavioral health services shall be provided to members through
+37 the administration's contractors. The administration acting through
+38 regional behavioral health authorities as defined in section 36-3401 shall
+39 use its established diagnostic and evaluation program for referrals of
+40 children who are not already enrolled pursuant to this article and who may
+41 be in need of behavioral health services. In addition to an evaluation,
+42 the administration acting through regional behavioral health authorities
+43 as defined in section 36-3401 shall also identify children who may be
+44 eligible under section 36-2901, paragraph 6, subdivision (a) or section
+45 36-2931, paragraph 5 and shall refer the children to the appropriate
+46 agency responsible for making the final eligibility determination.
+-16-
+
+Senate Amendments to S.B. 1741
+1 F. The director shall adopt rules for the provision of
+2 transportation services for members. Prior authorization is not required
+3 for medically necessary ambulance transportation services rendered to
+4 members initiated by dialing telephone number 911 or other designated
+5 emergency response systems.
+6 G. The director may adopt rules to allow the administration to use
+7 a second opinion procedure under which surgery may not be eligible for
+8 coverage pursuant to this article without documentation as to need by at
+9 least two physicians or primary care practitioners.
+10 H. All health and medical services provided under this article
+11 shall be provided in the geographic service area of the member, except:
+12 1. Emergency services and specialty services.
+13 2. The director may permit the delivery of health and medical
+14 services in other than the geographic service area in this state or in an
+15 adjoining state if it is determined that medical practice patterns justify
+16 the delivery of services or a net reduction in transportation costs can
+17 reasonably be expected. Notwithstanding section 36-2981, paragraph 8 or
+18 11, if services are procured from a physician or primary care practitioner
+19 in an adjoining state, the physician or primary care practitioner shall be
+20 licensed to practice in that state pursuant to licensing statutes in that
+21 state that are similar to title 32, chapter 13, 15, 17 or 25.
+22 I. Covered outpatient services shall be subcontracted by a primary
+23 care physician or primary care practitioner to other licensed health care
+24 providers to the extent practicable for purposes of making health care
+25 services available to underserved areas, reducing costs of providing
+26 medical care and reducing transportation costs.
+27 J. The director shall adopt rules that prescribe the coordination
+28 of medical care for members and that include a mechanism to transfer
+29 members and medical records and initiate medical care.
+30 K. The director shall adopt rules for the reimbursement of
+31 specialty services provided to the member if authorized by the member's
+32 primary care physician or primary care practitioner.
+33 L. PURSUANT TO THE TERMS AND CONDITIONS THAT ARE APPROVED BY THE
+34 CENTERS FOR MEDICARE AND MEDICAID SERVICES AND SUBJECT TO AVAILABLE
+35 FUNDING, THE DIRECTOR SHALL IMPLEMENT LIMITED BENEFIT COVERAGE PRERELEASE
+36 SERVICES TO ELIGIBLE INCARCERATED INDIVIDUALS OR COMMITTED YOUTH FOR UP TO
+37 NINETY DAYS IMMEDIATELY BEFORE THE INDIVIDUALS' OR COMMITTED YOUTH'S
+38 EXPECTED DATE OF RELEASE FROM A PRISON, JAIL, SECURE CARE FACILITY OR
+39 TRIBAL CORRECTIONAL FACILITY.
+40 Sec. 8. Laws 2022, chapter 330, section 3 is amended to read:
+41 Sec. 3. Delayed repeal
+42 A. Title 36, chapter 16 SECTIONS 36-1803, 36-1804, 36-1805, 36-1806
+43 AND 36-1807, Arizona Revised Statutes, as added by this act, is ARE
+44 repealed from and after December 31, 2026.
+45 B. TITLE 36, CHAPTER 16, ARIZONA REVISED STATUTES, IS REPEALED FROM
+46 AND AFTER JUNE 30, 2027.
+-17-
+
+Senate Amendments to S.B. 1741
+1 Sec. 9. Laws 2023, chapter 139, section 4, as amended by Laws 2024,
+2 chapter 215, section 2, is amended to read:
+3 Sec. 4. Department of health services; collaborative care
+4 uptake fund; exemption; technical assistance
+5 grants; delayed repeal; transfer of monies;
+6 definitions
+7 A. The collaborative care uptake fund is established in the
+8 department. The fund consists of monies appropriated by the legislature.
+9 Monies in the fund are continuously appropriated and are exempt from the
+10 provisions of section 35-190, Arizona Revised Statutes, relating to
+11 lapsing of appropriations. The department may not use more than three
+12 percent of the monies deposited in the fund to administer the fund.
+13 B. The department shall use the collaborative care uptake fund
+14 monies to award grants to primary care physicians who are in a medical
+15 practice with not more than fifty employees to meet the initial costs of
+16 establishing and delivering behavioral health integration services through
+17 the collaborative care model and for technical assistance grants pursuant
+18 to subsection D of this section.
+19 C. A primary care physician who receives a grant under this section
+20 may use the grant monies:
+21 1. To hire staff.
+22 2. To identify and formalize contractual relationships with other
+23 health care practitioners, including health care practitioners who will
+24 function as psychiatric consultants and behavioral health care managers in
+25 providing behavioral health integration services through the collaborative
+26 care model.
+27 3. To purchase or upgrade software and other resources needed to
+28 appropriately provide behavioral health integration services through the
+29 collaborative care model, including resources needed to establish a
+30 patient registry and implement measurement-based care.
+31 4. For any other purposes the department prescribes as necessary to
+32 support the collaborative care model.
+33 D. The department shall solicit proposals from and enter into grant
+34 agreements with eligible collaborative care technical assistance center
+35 applicants to provide technical assistance to primary care physicians on
+36 providing behavioral health integration services through the collaborative
+37 care model. Each collaborative care technical assistance center applicant
+38 must provide in the grant application information on how the collaborative
+39 care technical assistance center will meet the assistance requirements
+40 prescribed in subsection E of this section in order to be eligible for a
+41 grant.
+42 E. A collaborative care technical assistance center that receives a
+43 grant under subsection D of this section shall provide technical
+44 assistance to primary care physicians and shall assist the primary care
+45 physicians with the following:
+-18-
+
+Senate Amendments to S.B. 1741
+1 1. Developing financial models and budgets for program launch and
+2 sustainability based on practice size.
+3 2. Developing staffing models for essential staff roles, including
+4 care managers and consulting psychiatrists.
+5 3. Providing information technology expertise to assist with
+6 building the model requirements into electronic health records, including
+7 assistance with care manager tools, patient registry, ongoing patient
+8 monitoring and patient records.
+9 4. Providing training support for all key staff and operational
+10 consultation to develop practice workflows.
+11 5. Establishing methods to ensure the sharing of best practices and
+12 operational knowledge among primary care physicians who provide behavioral
+13 health integration services through the collaborative care model.
+14 6. For any other purposes the department prescribes as necessary to
+15 support the collaborative care model.
+16 F. From and after June 30, 2025 2027, this section is repealed and
+17 any unexpended and unencumbered monies remaining in the collaborative care
+18 uptake fund established by this section are transferred to the state
+19 general fund.
+20 G. For the purposes of this section:
+21 1. "Collaborative care model" means the evidence-based, integrated
+22 behavioral health service delivery method that is described as the
+23 psychiatric collaborative care model in 81 Federal Register 80230, that
+24 includes a formal collaborative arrangement among a primary care team
+25 consisting of a primary care physician, a care manager and a psychiatric
+26 consultant and that includes the following elements:
+27 (a) Care directed by the primary care team.
+28 (b) Structured care management.
+29 (c) Regular assessments of clinical status using developmentally
+30 appropriate, validated tools.
+31 (d) Modification of treatment as appropriate.
+32 2. "Collaborative care technical assistance center":
+33 (a) Means a health care organization that can provide educational
+34 support and technical assistance related to the collaborative care model.
+35 (b) Includes an academic medical center.
+36 3. "Department" means the department of health services.
+37 4. "Primary care physician" has the same meaning prescribed in
+38 section 36-2901, Arizona Revised Statutes.
+39 Sec. 10. Department of administration; dialysis services;
+40 grant
+41 The department of administration shall award in fiscal year
+42 2025-2026 a onetime grant of $3,000,000 to an operator of a health care
+43 facility to construct an outpatient treatment center for dialysis
+44 services. To qualify for the grant, the health care facility at which the
+45 outpatient treatment center for dialysis services will be constructed
+46 shall meet all of the following:
+-19-
+
+Senate Amendments to S.B. 1741
+1 1. Operate pursuant to Public Law 93-638.
+2 2. Operate as a critical access hospital as defined in 42 Code of
+3 Federal Regulations section 440.170(g) and pursuant to 42 Code of Federal
+4 Regulations part 485, subpart F.
+5 3. Be located on unincorporated land within or on tribal land in a
+6 county in this state with a population of not more than seventy thousand
+7 persons.
+8 4. Benefit tribal members in need of dialysis treatment.
+9 5. Serve a patient population of at least ten thousand persons.
+10 6. Be located at least thirty miles from the nearest outpatient
+11 treatment center that is licensed pursuant to title 36, chapter 4, Arizona
+12 Revised Statutes, to provide dialysis services.
+13 <<Sec. 11. Department of administration; grant program;
+14 technology solution; hospital interoperability;
+15 reports; delayed repeal
+16 [A. Notwithstanding section 41-703.01, Arizona Revised Statutes,
+17 for fiscal years 2025-2026, 2026-2027 and 2027-2028, the department of
+18 administration shall administer a competitive grant program that provides
+19 an interoperability software technology solution to support the provision
+20 of acute care services in rural hospitals, health care providers and
+21 trauma centers by providing resources to further treatment and care
+22 coordination with a focus on reducing public and private health care costs
+23 and unnecessary transportation costs. The department of administration
+24 shall award the grant under this program not later than December 1, 2025.
+25 B. The Arizona health care cost containment system shall work with
+26 the department of administration to supplement the grant monies by
+27 identifying and applying to receive federal matching monies.
+28 C. For fiscal years 2025-2026, 2026-2027 and 2027-2028, the grant
+29 recipient shall provide to the department of administration a report that
+30 provides metrics and quantifies cost and time savings for using an
+31 interoperable software solution in health care that complies with the
+32 health insurance portability and accountability act privacy standards (45
+33 Code of Federal Regulations part 160 and part 164, subpart E). On or
+34 before June 30 of each fiscal year, the department of administration in
+35 coordination with the Arizona health care cost containment system shall
+36 provide to the governor, the president of the senate, the speaker of the
+37 house of representatives, the chairpersons of the health and human
+38 services committees of the senate and the house of representatives and the
+39 directors of the joint legislative budget committee and the governor's
+40 office of strategic planning and budgeting a report on the allocation of
+41 grant funding and a compiled analysis of the reports provided by the grant
+42 recipient.
+43 D. Monies appropriated for the purposes of this section do not
+44 affect the monies appropriated in fiscal year 2022-2023 for
+45 interoperability software technology solutions or any grant awarded to or
+-20-
+
+Senate Amendments to S.B. 1741
+1 contract with a grant recipient pursuant to section 41-703.01, Arizona
+2 Revised Statutes.
+3 E. This section is repealed from and after December 31, 2028.]>>
+4 Sec. 12. ALTCS; county contributions; fiscal year 2025-2026
+5 A. Notwithstanding section 11-292, Arizona Revised Statutes, county
+6 contributions for the Arizona long-term care system for fiscal year
+7 2025-2026 are as follows:
+8 1. Apache $ 707,000
+9 2. Cochise $ 7,510,100
+10 3. Coconino $ 2,122,700
+11 4. Gila $ 3,173,800
+12 5. Graham $ 2,339,400
+13 6. Greenlee $ 66,900
+14 7. La Paz $ 828,800
+15 8. Maricopa $275,201,600
+16 9. Mohave $ 10,438,200
+17 10. Navajo $ 2,926,600
+18 11. Pima $ 63,729,700
+19 12. Pinal $ 17,094,300
+20 13. Santa Cruz $ 2,949,900
+21 14. Yavapai $ 7,808,600
+22 15. Yuma $ 12,640,000
+23 B. If the overall cost for the Arizona long-term care system
+24 exceeds the amount specified in the general appropriations act for fiscal
+25 year 2025-2026, the state treasurer shall collect from the counties the
+26 difference between the amount specified in subsection A of this section
+27 and the counties' share of the state's actual contribution. The counties'
+28 share of the state's contribution must comply with any federal maintenance
+29 of effort requirements. The director of the Arizona health care cost
+30 containment system administration shall notify the state treasurer of the
+31 counties' share of the state's contribution and report the amount to the
+32 director of the joint legislative budget committee. The state treasurer
+33 shall withhold from any other monies payable to a county from whatever
+34 state funding source is available an amount necessary to fulfill that
+35 county's requirement specified in this subsection. The state treasurer
+36 may not withhold distributions from the Arizona highway user revenue fund
+37 pursuant to title 28, chapter 18, article 2, Arizona Revised Statutes.
+38 The state treasurer shall deposit the amounts withheld pursuant to this
+39 subsection and amounts paid pursuant to subsection A of this section in
+40 the long-term care system fund established by section 36-2913, Arizona
+41 Revised Statutes.
+42 Sec. 13. AHCCCS; disproportionate share payments; fiscal year
+43 2025-2026
+44 A. Disproportionate share payments for fiscal year 2025-2026 made
+45 pursuant to section 36-2903.01, subsection O, Arizona Revised Statutes,
+46 include:
+-21-
+
+Senate Amendments to S.B. 1741
+1 1. $28,474,900 for the Arizona state hospital. The Arizona state
+2 hospital shall provide a certified public expense form for the amount of
+3 qualifying disproportionate share hospital expenditures made on behalf of
+4 this state to the Arizona health care cost containment system
+5 administration on or before March 31, 2026. The administration shall
+6 assist the Arizona state hospital in determining the amount of qualifying
+7 disproportionate share hospital expenditures. Once the administration
+8 files a claim with the federal government and receives federal financial
+9 participation based on the amount certified by the Arizona state hospital,
+10 the administration shall deposit the entire amount of federal financial
+11 participation in the state general fund. If the certification provided is
+12 for an amount less than $28,474,900, the administration shall notify the
+13 governor, the president of the senate and the speaker of the house of
+14 representatives and shall deposit the entire amount of federal financial
+15 participation in the state general fund. The certified public expense
+16 form provided by the Arizona state hospital must contain both the total
+17 amount of qualifying disproportionate share hospital expenditures and the
+18 amount limited by section 1923(g) of the social security act.
+19 2. $884,800 for private qualifying disproportionate share
+20 hospitals. The Arizona health care cost containment system administration
+21 shall make payments to hospitals consistent with this appropriation and
+22 the terms of the state plan, but payments are limited to those hospitals
+23 that either:
+24 (a) Meet the mandatory definition of disproportionate share
+25 qualifying hospitals under section 1923 of the social security act.
+26 (b) Are located in Yuma county and contain at least three hundred
+27 beds.
+28 B. After the distributions made pursuant to subsection A of this
+29 section, the allocations of disproportionate share hospital payments made
+30 pursuant to section 36-2903.01, subsection P, Arizona Revised Statutes,
+31 shall be made available in the following order to qualifying private
+32 hospitals that are:
+33 1. Located in a county with a population of less than four hundred
+34 thousand persons.
+35 2. Located in a county with a population of at least four hundred
+36 thousand persons but less than nine hundred thousand persons.
+37 3. Located in a county with a population of at least nine hundred
+38 thousand persons.
+39 Sec. 14. AHCCCS transfer; counties; federal monies; fiscal
+40 year 2025-2026
+41 On or before December 31, 2026, notwithstanding any other law, for
+42 fiscal year 2025-2026, the Arizona health care cost containment system
+43 administration shall transfer to the counties the portion, if any, as may
+44 be necessary to comply with section 10201(c)(6) of the patient protection
+45 and affordable care act (P.L. 111-148), regarding the counties'
+46 proportional share of this state's contribution.
+-22-
+
+Senate Amendments to S.B. 1741
+1 Sec. 15. County acute care contributions; fiscal year
+2 2025-2026; intent
+3 A. Notwithstanding section 11-292, Arizona Revised Statutes, for
+4 fiscal year 2025-2026 for the provision of hospitalization and medical
+5 care, the counties shall contribute the following amounts:
+6 1. Apache $ 268,800
+7 2. Cochise $ 2,214,800
+8 3. Coconino $ 742,900
+9 4. Gila $ 1,413,200
+10 5. Graham $ 536,200
+11 6. Greenlee $ 190,700
+12 7. La Paz $ 212,100
+13 8. Maricopa $14,783,900
+14 9. Mohave $ 1,237,700
+15 10. Navajo $ 310,800
+16 11. Pima $14,951,800
+17 12. Pinal $ 2,715,600
+18 13. Santa Cruz $ 482,800
+19 14. Yavapai $ 1,427,800
+20 15. Yuma $ 1,325,100
+21 B. If a county does not provide funding as specified in subsection
+22 A of this section, the state treasurer shall subtract the amount owed by
+23 the county to the Arizona health care cost containment system fund and the
+24 long-term care system fund established by section 36-2913, Arizona Revised
+25 Statutes, from any payments required to be made by the state treasurer to
+26 that county pursuant to section 42-5029, subsection D, paragraph 2,
+27 Arizona Revised Statutes, plus interest on that amount pursuant to section
+28 44-1201, Arizona Revised Statutes, retroactive to the first day the
+29 funding was due. If the monies the state treasurer withholds are
+30 insufficient to meet that county's funding requirements as specified in
+31 subsection A of this section, the state treasurer shall withhold from any
+32 other monies payable to that county from whatever state funding source is
+33 available an amount necessary to fulfill that county's requirement. The
+34 state treasurer may not withhold distributions from the Arizona highway
+35 user revenue fund pursuant to title 28, chapter 18, article 2, Arizona
+36 Revised Statutes.
+37 C. Payment of an amount equal to one-twelfth of the total amount
+38 determined pursuant to subsection A of this section shall be made to the
+39 state treasurer on or before the fifth day of each month. On request from
+40 the director of the Arizona health care cost containment system
+41 administration, the state treasurer shall require that up to three months'
+42 payments be made in advance, if necessary.
+-23-
+
+Senate Amendments to S.B. 1741
+1 D. The state treasurer shall deposit the amounts paid pursuant to
+2 subsection C of this section and amounts withheld pursuant to subsection B
+3 of this section in the Arizona health care cost containment system fund
+4 and the long-term care system fund established by section 36-2913, Arizona
+5 Revised Statutes.
+6 E. If payments made pursuant to subsection C of this section exceed
+7 the amount required to meet the costs incurred by the Arizona health care
+8 cost containment system for the hospitalization and medical care of those
+9 persons defined as an eligible person pursuant to section 36-2901,
+10 paragraph 6, subdivisions (a), (b) and (c), Arizona Revised Statutes, the
+11 director of the Arizona health care cost containment system administration
+12 may instruct the state treasurer either to reduce remaining payments to be
+13 paid pursuant to this section by a specified amount or to provide to the
+14 counties specified amounts from the Arizona health care cost containment
+15 system fund and the long-term care system fund established by section
+16 36-2913, Arizona Revised Statutes.
+17 F. The legislature intends that the Maricopa county contribution
+18 pursuant to subsection A of this section be reduced in each subsequent
+19 year according to the changes in the GDP price deflator. For the purposes
+20 of this subsection, "GDP price deflator" has the same meaning prescribed
+21 in section 41-563, Arizona Revised Statutes.
+22 Sec. 16. Proposition 204 administration; exclusion; county
+23 expenditure limitations
+24 County contributions for the administrative costs of implementing
+25 sections 36-2901.01 and 36-2901.04, Arizona Revised Statutes, that are
+26 made pursuant to section 11-292, subsection O, Arizona Revised Statutes,
+27 are excluded from the county expenditure limitations.
+28 Sec. 17. Competency restoration; exclusion; county
+29 expenditure limitations
+30 County contributions made pursuant to section 13-4512, Arizona
+31 Revised Statutes, are excluded from the county expenditure limitations.
+32 Sec. 18. AHCCCS; risk contingency rate setting
+33 Notwithstanding any other law, for the contract year beginning
+34 October 1, 2025 and ending September 30, 2026, the Arizona health care
+35 cost containment system administration may continue the risk contingency
+36 rate setting for all managed care organizations and the funding for all
+37 managed care organizations administrative funding levels that were imposed
+38 for the contract year beginning October 1, 2010 and ending
+39 September 30, 2011.
+40 Sec. 19. Arizona nurse education investment pilot program;
+41 fiscal year 2025-2026; use of monies
+42 Notwithstanding section 36-1802, Arizona Revised Statutes, as
+43 amended by this act, the Arizona board of regents is excluded from the
+44 Arizona nurse education investment pilot program distributions in fiscal
+45 year 2025-2026.
+-24-
+
+Senate Amendments to S.B. 1741
+1 Sec. 20. AHCCCS; complete care contracts; extension
+2 A. On or before December 1, 2025, the director of the Arizona
+3 health care cost containment system shall offer one-year AHCCCS complete
+4 care contract extensions to all managed care entities with then-current
+5 AHCCCS complete care contracts beginning with the contract number
+6 YH19-0001, including those with regional behavioral health agreements. If
+7 accepted, the extensions shall be both:
+8 1. Effective between October 1, 2027 and September 30, 2028.
+9 2. Offered as otherwise provided by law, except that an extension
+10 may not be offered to any entity that will cause the Arizona health care
+11 cost containment system to lose any federal monies to which the Arizona
+12 health care cost containment system is otherwise entitled.
+13 B. The director of the Arizona health care cost containment system
+14 may offer additional extensions of the contracts extended pursuant to
+15 subsection A of this section on determination by the Arizona department of
+16 administration that the contract extensions are in the best interest of
+17 this state.
+18 Sec. 21. Legislative findings
+19 A. The legislature finds that the amendments to the Arizona health
+20 care cost containment system's 1115 demonstration waiver that were
+21 approved by the centers for medicare and medicaid services for the
+22 following amendments are not subject to section 36-3302, Arizona Revised
+23 Statutes, as added by Laws 2025, chapter 93, section 2, because both
+24 amendments were submitted to and approved by the centers for medicare and
+25 medicaid services before the effective date of this statutory requirement:
+26 1. Coverage of traditional health care practices.
+27 2. Prerelease services under the reentry demonstration initiative.
+28 B. The legislature further finds that if the Arizona health care
+29 cost containment system wished to submit demonstration waiver amendments
+30 for this or similar coverage on or after April 24, 2025, similar changes
+31 to the changes made in section 36-2907, Arizona Revised Statutes, as
+32 amended by this act, relating to traditional healing services and
+33 prerelease services would comply with the requirements of section 36-3302,
+34 Arizona Revised Statutes, as added by Laws 2025, chapter 93, section 2,.
+35 Sec. 22. Legislative intent; implementation of program
+36 The legislature intends that for fiscal year 2025-2026 the Arizona
+37 health care cost containment system administration implement a program
+38 within the available appropriation.
+39 Sec. 23. Retroactivity
+40 Laws 2023, chapter 139, section 4, as amended by Laws 2024, chapter
+41 215, section 2 and this act, applies retroactively to from and after June
+42 29, 2025.
+-25-
+
+Senate Amendments to S.B. 1741
+1 Sec. 24. Applicability; notification
+2 A. Section 36-694, Arizona Revised Statutes, as amended by this
+3 act, applies on the earlier of either of the following:
+4 1. October 1, 2027.
+5 2. Two years after the date Duchenne muscular dystrophy is added to
+6 the recommended uniform screening panel adopted by the secretary of the
+7 United States department of health and human services.
+8 Enroll and engross to conform
+9 Amend title to conform
+JOHN KAVANAGH
+1741FloorKAVANAGH.docx
+06/18/2025
+06:46 PM
+C: MH
+-26-

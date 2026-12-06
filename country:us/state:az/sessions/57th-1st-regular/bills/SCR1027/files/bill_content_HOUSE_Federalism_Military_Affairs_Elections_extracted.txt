@@ -1,0 +1,1616 @@
+Title: 
+Official Title: 
+Source: versions - HOUSE - Federalism, Military Affairs & Elections
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+Fifty-seventh Legislature
+First Regular Session
+COMMITTEE ON FEDERALISM, MILITARY AFFAIRS & ELECTIONS
+HOUSE OF REPRESENTATIVES AMENDMENTS TO S.C.R. 1027
+(Reference to Senate engrossed resolution)
+Amendment instruction key:
+[GREEN UNDERLINING IN BRACKETS] indicates text added to statute or
+previously enacted session law.
+[Green underlining in brackets] indicates text added to new session law
+or text restoring existing law.
+[GREEN STRIKEOUT IN BRACKETS] indicates new text removed from statute
+or previously enacted session law.
+[Green strikeout in brackets] indicates text removed from existing statute,
+previously enacted session law or new session law.
+<<Green carets>> indicate a section added to the bill.
+<<Green strikeout in carets>> indicates a section removed from the bill.
+1 The resolution as proposed to be amended is reprinted as follows:
+2 1. Under the power of the referendum, as vested in the Legislature,
+3 the following measure, relating to elections, is enacted to become valid
+4 as a law if approved by the voters and on proclamation of the Governor:
+5 AN ACT
+6 AMENDING TITLE 16, CHAPTER 4, ARTICLE 1, ARIZONA REVISED
+7 STATUTES, BY ADDING SECTIONS 16-407.04 AND 16-407.05; AMENDING
+8 SECTIONS 16-411, 16-449, 16-542, 16-544, 16-547, 16-548, 16-
+9 551, 16-552, 16-579.01 AND 16-579.02, ARIZONA REVISED
+10 STATUTES; AMENDING TITLE 16, CHAPTER 6, ARTICLE 1.2, ARIZONA
+11 REVISED STATUTES, BY ADDING SECTION 16-919; AMENDING TITLE 16,
+12 CHAPTER 6, ARTICLE 1.3, ARIZONA REVISED STATUTES, BY ADDING
+13 SECTION 16-923; RELATING TO ELECTIONS.
+14 Be it enacted by the Legislature of the State of Arizona:
+15 Section 1. Title 16, chapter 4, article 1, Arizona
+16 Revised Statutes, is amended by adding sections 16-407.04 and
+17 16-407.05, to read:
+18 16-407.04. Donations from a foreign national; election
+19 administration; certification; quarterly
+20 reports; records; violation;
+21 classification; definitions
+22 A. A GOVERNMENT ENTITY IN THIS STATE MAY NOT USE MONIES
+23 OR IN-KIND GOODS OR SERVICES THAT ARE DONATED, DIRECTLY OR
+24 INDIRECTLY, BY A FOREIGN NATIONAL [FOR ELECTION
+25 ADMINISTRATION].
+26 B. A PERSON OR VENDOR THAT PROVIDES SERVICES TO A
+27 GOVERNMENT ENTITY FOR ELECTION ADMINISTRATION SHALL PROVIDE A
+28 CERTIFICATION TO THE SECRETARY OF STATE THAT INCLUDES A DATED
+29 AND SWORN STATEMENT, UNDER PENALTY OF PERJURY, THAT THE PERSON
+30 IS NOT KNOWINGLY THE RECIPIENT, DIRECTLY OR INDIRECTLY, OF
+31 DONATIONS FROM A FOREIGN NATIONAL. THE PERSON SHALL ANNUALLY
+32 UPDATE THE CERTIFICATION. IF THE PERSON OBTAINS INFORMATION
+
+House Amendments to S.C.R. 1027
+1 THAT WAS UNKNOWN AT THE TIME OF THE INITIAL CERTIFICATION, THE
+2 PERSON SHALL UPDATE THE INITIAL CERTIFICATION WITHIN FIVE
+3 BUSINESS DAYS TO REFLECT THE NEW INFORMATION AND SHALL INCLUDE
+4 A NEW STATEMENT THAT THE PERSON IS NOT KNOWINGLY THE
+5 RECIPIENT, DIRECTLY OR INDIRECTLY, OF DONATIONS FROM A FOREIGN
+6 NATIONAL. THIS SUBSECTION DOES NOT APPLY TO A PERSON OR
+7 ORGANIZATION WHEN PROVIDING COMMON GOODS OR A FACILITY THAT
+8 SERVES AS THE VOTING LOCATION.
+9 C. THE SECRETARY OF STATE SHALL REQUIRE GOVERNMENT
+10 ENTITIES TO PROVIDE TO THE SECRETARY OF STATE A QUARTERLY
+11 REPORT THAT LISTS ANY PERSON OR VENDOR THAT PROVIDES SERVICES
+12 TO THAT GOVERNMENT ENTITY FOR ELECTION ADMINISTRATION. THE
+13 SECRETARY OF STATE SHALL NOTIFY THE GOVERNMENT ENTITY BY EMAIL
+14 IF THE GOVERNMENT ENTITY FAILS TO FILE ITS QUARTERLY REPORT
+15 PRESCRIBED BY THIS SUBSECTION AND ADVISE THE GOVERNMENT ENTITY
+16 THAT SECTION 16-407.05 PROVIDES FOR POSSIBLE ENFORCEMENT
+17 ACTIONS.
+18 D. THE SECRETARY OF STATE SHALL MAINTAIN RECORDS OF THE
+19 CERTIFICATIONS PRESCRIBED BY THIS SECTION AND SHALL POST THESE
+20 CERTIFICATIONS ON THE SECRETARY OF STATE'S WEBSITE.
+21 E. A PERSON OR VENDOR THAT FAILS TO PROVIDE THE
+22 CERTIFICATION PRESCRIBED BY THIS SECTION OR THAT PROVIDES AN
+23 INACCURATE CERTIFICATION TO THE SECRETARY OF STATE INVALIDATES
+24 ANY AGREEMENT WITH THE GOVERNMENT ENTITY, AND THE STATE,
+25 COUNTY OR LOCAL GOVERNMENT ENTITY IS BARRED FROM ENTERING INTO
+26 OR CONTINUING ANY AGREEMENT WITH THAT PERSON.
+27 F. A PERSON OR VENDOR THAT KNOWINGLY FAILS TO PROVIDE
+28 AN ACCURATE INITIAL OR UPDATED CERTIFICATION AS PRESCRIBED BY
+29 THIS SECTION IS GUILTY OF A CLASS 1 MISDEMEANOR.
+30 G. FOR THE PURPOSES OF THIS SECTION:
+31 1. "COMMON GOODS" MEANS ITEMS THAT ARE COMMONLY USED
+32 ACROSS A WIDE VARIETY OF ORGANIZATIONS AND THAT ARE NOT
+33 SPECIFIC TO THE ADMINISTRATION OF ELECTIONS.
+34 2. "FOREIGN NATIONAL":
+35 (a) MEANS:
+36 (i) AN INDIVIDUAL WHO IS NOT A CITIZEN OR LAWFUL
+37 PERMANENT RESIDENT OF THE UNITED STATES.
+38 (ii) A GOVERNMENT, SUBDIVISION OR MUNICIPALITY OF A
+39 FOREIGN COUNTRY.
+40 (iii) A FOREIGN POLITICAL PARTY.
+41 (iv) ANY ENTITY AS DEFINED IN SECTION 16-901 THAT IS
+42 ORGANIZED UNDER THE LAWS OF OR HAS ITS PRINCIPAL PLACE OF
+43 BUSINESS IN A FOREIGN COUNTRY.
+44 (v) ANY UNITED STATES ENTITY AS DEFINED IN SECTION
+45 16-901 THAT IS WHOLLY OR MAJORITY OWNED BY ANY FOREIGN
+46 NATIONAL UNLESS ANY CONTRIBUTION OR EXPENDITURE THE ENTITY
+47 MAKES DERIVES ENTIRELY FROM MONIES GENERATED BY THE ENTITY'S
+- 2 -
+
+House Amendments to S.C.R. 1027
+1 OPERATIONS IN THE UNITED STATES AND ALL DECISIONS CONCERNING
+2 THE CONTRIBUTION OR EXPENDITURE ARE MADE BY INDIVIDUALS WHO
+3 ARE UNITED STATES CITIZENS OR PERMANENT RESIDENTS, EXCEPT FOR
+4 DECISIONS SETTING OVERALL BUDGET AMOUNTS.
+5 (b) DOES NOT INCLUDE FEDERALLY RECOGNIZED SOVEREIGN
+6 TRIBAL NATIONS.
+7 3. "PERSON":
+8 (a) MEANS AN INDIVIDUAL OR A CORPORATION OR OTHER
+9 ENTITY AS DEFINED IN SECTION 16-901.
+10 (b) DOES NOT INCLUDE POLL WORKERS.
+11 16-407.05. Enforcement; attorney general; civil action
+12 for damages
+13 A. THE ATTORNEY GENERAL MAY FILE AN ACTION REGARDING A
+14 KNOWING VIOLATION OF SECTION 16-407.04. THE ACTION MAY
+15 INCLUDE A REQUEST FOR AN INJUNCTION, DAMAGES OF AT LEAST
+16 $5,000 FOR EACH KNOWING VIOLATION AND OTHER RELIEF THAT THE
+17 COURT MAY PROVIDE. IN ADDITION TO THE PENALTIES PRESCRIBED BY
+18 THIS SECTION, ANY PERSON THAT VIOLATES SECTION 16-407.04 IS
+19 SUBJECT TO ALL OF THE PENALTIES PRESCRIBED IN SECTION
+20 16-407.04.
+21 B. ANY QUALIFIED ELECTOR AND ANY STATE OFFICER MAY
+22 BRING A CIVIL ACTION TO DO ANY OR ALL OF THE FOLLOWING:
+23 1. ENJOIN A VIOLATION OF SECTION 16-407.04.
+24 2. ENFORCE ANY PROVISION OF SECTION 16-407.04.
+25 C. IF THE CLAIMANT PREVAILS IN AN ACTION BROUGHT UNDER
+26 SUBSECTION B OF THIS SECTION, THE COURT SHALL AWARD:
+27 1. INJUNCTIVE RELIEF SUFFICIENT TO PREVENT THE
+28 DEFENDANT FROM VIOLATING SECTION 16-407.04 OR ENGAGING IN ACTS
+29 THAT AID OR ABET VIOLATIONS OF SECTION 16-407.04.
+30 2. DAMAGES IN THE AMOUNT OF $1,000 PER DAY FROM THE
+31 DATE OF NONCOMPLIANCE UNTIL THE DEFENDANT COMES INTO
+32 COMPLIANCE.
+33 3. COSTS AND ATTORNEY FEES.
+34 D. THE REMEDIES, DUTIES, PROHIBITIONS AND PENALTIES
+35 PRESCRIBED BY THIS SECTION AND SECTION 16-407.04 ARE IN
+36 ADDITION TO ALL OTHER CAUSES OF ACTION, REMEDIES AND PENALTIES
+37 PROVIDED BY LAW.
+- 3 -
+
+House Amendments to S.C.R. 1027
+1 <<Sec. 2. Section 16-411, Arizona Revised Statutes, is
+2 amended to read:
+3 16-411. Designation of election precincts and polling
+4 places; voting centers; electioneering; wait
+5 times
+6 A. The board of supervisors of each county, on or
+7 before October 1 of each year preceding the year of a general
+8 election, by an order, shall establish a convenient number of
+9 election precincts in the county and define the boundaries of
+10 the precincts as follows:
+11 1. The election precinct boundaries shall be
+12 established so as to be included within election districts
+13 prescribed by law for elected officers of the state and its
+14 political subdivisions, including community college district
+15 precincts, except those elected officers provided for in
+16 titles 30 and 48.
+17 2. If after October 1 of the year preceding the year
+18 of a general election the board of supervisors must further
+19 adjust precinct boundaries due to the redistricting of
+20 election districts as prescribed by law and to comply with
+21 this subsection, the board of supervisors shall adjust these
+22 precinct boundaries as soon as is practicable.
+23 B. At least twenty days before a general or primary
+24 election, and at least ten days before a special election, the
+25 board shall designate one polling place within each precinct
+26 where the election shall be held, except that:
+27 1. On a specific finding of the board, included in the
+28 order or resolution designating polling places pursuant to
+29 this subsection, that no suitable polling place is available
+30 within a precinct, a polling place for that precinct may be
+31 designated within an adjacent precinct.
+32 2. Adjacent precincts may be combined if boundaries so
+33 established are included in election districts prescribed by
+34 law for state elected officials and political subdivisions
+35 including community college districts but not including
+36 elected officials prescribed by titles 30 and 48. The officer
+37 in charge of elections may also split a precinct for
+38 administrative purposes. The polling places shall be listed
+39 in separate sections of the order or resolution.
+40 3. On a specific finding of the board that the number
+41 of persons who are listed as early voters pursuant to section
+42 16-544 and who are not expected to have their ballots
+43 tabulated at the polling place as prescribed in section
+44 16-579.02 is likely to substantially reduce the number of
+45 voters appearing at one or more specific polling places at
+46 that election, adjacent precincts may be consolidated by
+47 combining polling places and precinct boards for that
+- 4 -
+
+House Amendments to S.C.R. 1027
+1 election. The board of supervisors shall ensure that a
+2 reasonable and adequate number of polling places will be
+3 designated for that election. Any consolidated polling places
+4 shall be listed in separate sections of the order or
+5 resolution of the board.
+6 4. On a specific resolution of the board, the board
+7 may authorize the use of voting centers in place of or in
+8 addition to specifically designated polling places. A voting
+9 center shall allow any voter in that county to receive the
+10 appropriate ballot for that voter on election day after
+11 presenting identification as prescribed in section 16-579 and
+12 to lawfully cast the ballot. Voting centers may be
+13 established in coordination and consultation with the county
+14 recorder, at other county offices or at other locations in the
+15 county deemed appropriate.
+16 [5. On a specific resolution of the board of
+17 supervisors that is limited to a specific election date and
+18 that is voted on by a recorded vote, the board may authorize
+19 the county recorder or other officer in charge of elections to
+20 use emergency voting centers as follows:
+21 (a) The board shall specify in the resolution the
+22 location and the hours of operation of the emergency voting
+23 centers.
+24 (b) A qualified elector voting at an emergency voting
+25 center shall provide identification as prescribed in section
+26 16-579, except that notwithstanding section 16-579, subsection
+27 A, paragraph 2, for any voting at an emergency voting center,
+28 the county recorder or other officer in charge of elections
+29 may allow a qualified elector to update the elector's voter
+30 registration information as provided for in the secretary of
+31 state's instructions and procedures manual adopted pursuant to
+32 section 16-452.
+33 (c) If an emergency voting center established pursuant
+34 to this section becomes unavailable and there is not
+35 sufficient time for the board of supervisors to convene to
+36 approve an alternate location for that emergency voting
+37 center, the county recorder or other officer in charge of
+38 elections may make changes to the approved emergency voting
+39 center location and shall notify the public and the board of
+40 supervisors regarding that change as soon as practicable. The
+41 alternate emergency voting center shall be as close in
+42 proximity to the approved emergency voting center location as
+43 possible.]
+44 C. If the board fails to designate the place for
+45 holding the election, or if it cannot be held at or about the
+46 place designated, the justice of the peace in the precinct,
+47 two days before the election, by an order, copies of which the
+- 5 -
+
+House Amendments to S.C.R. 1027
+1 justice of the peace shall immediately post in three public
+2 places in the precinct, shall designate the place within the
+3 precinct for holding the election. If there is no justice of
+4 the peace in the precinct, or if the justice of the peace
+5 fails to do so, the election board of the precinct shall
+6 designate and give notice of the place within the precinct of
+7 holding the election. For any election in which there are no
+8 candidates for elected office appearing on the ballot, the
+9 board may consolidate polling places and precinct boards and
+10 may consolidate the tabulation of results for that election if
+11 all of the following apply:
+12 1. All affected voters are notified by mail of the
+13 change at least thirty-three days before the election.
+14 2. Notice of the change in polling places includes
+15 notice of the new voting location, notice of the hours for
+16 voting on election day and notice of the telephone number to
+17 call for voter assistance.
+18 3. All affected voters receive information on early
+19 voting that includes the application used to request an early
+20 voting ballot.
+21 D. The board is not required to designate a polling
+22 place for special district mail ballot elections held pursuant
+23 to article 8.1 of this chapter, but the board may designate
+24 one or more sites for voters to deposit marked ballots until
+25 7:00 p.m. on the day of the election.
+26 E. [Except as provided in subsection F of this
+27 section,] A public school shall provide sufficient space for
+28 use as a [polling place] [VOTING LOCATION] for any city,
+29 county or state election when requested by the officer in
+30 charge of elections.
+31 [F. The principal of the school may deny a request to
+32 provide space for use as a polling place for any city, county
+33 or state election if, within two weeks after a request has
+34 been made, the principal provides a written statement
+35 indicating a reason the election cannot be held in the school,
+36 including any of the following:
+37 1. Space is not available at the school.
+38 2. The safety or welfare of the children would be
+39 jeopardized.]
+40 [G.] [F.] Beginning in 2026, the department of
+41 administration shall coordinate with state agencies and
+42 counties to provide available and appropriate state-owned
+43 facilities for use as a voting location for any city, county
+44 or state election when requested by the officer in charge of
+45 elections.
+- 6 -
+
+House Amendments to S.C.R. 1027
+1 [H.] [G.] The board shall make available to the
+2 public as a public record a list of the polling places for all
+3 precincts in which the election is to be held.
+4 [I.] [H.] Except in the case of an emergency, any
+5 facility that is used as a polling place on election day or
+6 that is used as an early voting site during the period of
+7 early voting shall allow persons to electioneer and engage in
+8 other political activity outside of the seventy-five foot
+9 limit prescribed by section 16-515 in public areas and parking
+10 lots used by voters. This subsection does not allow the
+11 temporary or permanent construction of structures in public
+12 areas and parking lots or the blocking or other impairment of
+13 access to parking spaces for voters. The county recorder or
+14 other officer in charge of elections shall post on its website
+15 at least two weeks before election day a list of those polling
+16 places in which emergency conditions prevent electioneering
+17 and shall specify the reason the emergency designation was
+18 granted and the number of attempts that were made to find a
+19 polling place before granting an emergency designation. If
+20 the polling place is not on the website list of polling places
+21 with emergency designations, electioneering and other
+22 political activity shall be allowed outside of the
+23 seventy-five foot limit. If an emergency arises after the
+24 county recorder or other officer in charge of elections'
+25 initial website posting, the county recorder or other officer
+26 in charge of elections shall update the website as soon as is
+27 practicable to include any new polling places, shall highlight
+28 the polling place location on the website and shall specify
+29 the reason the emergency designation was granted and the
+30 number of attempts that were made to find a polling place
+31 before granting an emergency designation.
+32 [J.] [I.] For the purposes of this section, a county
+33 recorder or other officer in charge of elections shall
+34 designate a polling place as an emergency polling place and
+35 thus prohibit persons from electioneering and engaging in
+36 other political activity outside of the seventy-five foot
+37 limit prescribed by section 16-515 but inside the property of
+38 the facility that is hosting the polling place if any of the
+39 following occurs:
+40 1. An act of God renders a previously set polling place
+41 as unusable.
+42 2. A county recorder or other officer in charge of
+43 elections has exhausted all options and there are no suitable
+44 facilities in a precinct that are willing to be a polling
+45 place unless a facility can be given an emergency designation.
+46 [K.] [J.] The secretary of state shall provide through
+47 the instructions and procedures manual adopted pursuant to
+- 7 -
+
+House Amendments to S.C.R. 1027
+1 section 16-452 the maximum allowable wait time for any
+2 election that is subject to section 16-204 and provide for a
+3 method to reduce voter wait time at the polls in the primary
+4 and general elections. The method shall consider at least all
+5 of the following for primary and general elections in each
+6 precinct:
+7 1. The number of ballots voted in the prior primary and
+8 general elections.
+9 2. The number of registered voters who voted early in
+10 the prior primary and general elections.
+11 3. The number of registered voters and the number of
+12 registered voters who cast an early ballot for the current
+13 primary or general election.
+14 4. The number of registered voters whose early ballots
+15 were tabulated on-site as prescribed in section 16-579.02 in
+16 the prior primary and general elections.
+17 5. The number of election board members and clerks and
+18 the number of rosters that will reduce voter wait time at the
+19 polls. >>
+20 <<Sec. 3. Section 16-449, Arizona Revised Statutes, is
+21 amended to read:
+22 16-449. Required test of equipment and programs;
+23 notice; procedures manual
+24 A. Within the period of time before the election day
+25 prescribed by the secretary of state in the instructions and
+26 procedures manual adopted pursuant to section 16-452, the
+27 board of supervisors or other [election] officer in charge [OF
+28 ELECTIONS,] or for an election involving state or federal
+29 candidates, the secretary of state, shall [have] [TEST] the
+30 automatic tabulating equipment and programs [tested] to
+31 ascertain that the equipment and programs will correctly count
+32 the votes cast for all offices and on all measures. Public
+33 notice of the time and place of the test shall be given at
+34 least forty-eight hours [prior thereto] [BEFORE THE TEST] by
+35 publication once in one or more daily or weekly newspapers
+36 published in the town, city or village using such equipment,
+37 if a newspaper is published [therein] [IN THE TOWN, CITY OR
+38 VILLAGE], otherwise in a newspaper of general circulation
+39 [therein]. The test shall be observed by at least two
+40 election inspectors, who shall not be of the same political
+41 party, and shall be open to representatives of the political
+42 parties, candidates, the press and the public. The test shall
+43 be conducted by processing a preaudited group of ballots so
+44 marked as to record a predetermined number of valid votes for
+45 each candidate and on each measure and shall include for each
+46 office one or more ballots that have votes in excess of the
+47 number allowed by law in order to test the ability of the
+- 8 -
+
+House Amendments to S.C.R. 1027
+1 automatic tabulating equipment and programs to reject such
+2 votes. If any error is detected, the cause [therefor] [FOR
+3 THE ERROR] shall be ascertained and corrected and an errorless
+4 count shall be made before the automatic tabulating equipment
+5 and programs are approved. A copy of a revised program shall
+6 be filed with the secretary of state within forty-eight hours
+7 after the revision is made. If the error was created by
+8 automatic tabulating equipment malfunction, a report shall be
+9 filed with the secretary of state within forty-eight hours
+10 after the correction is made, stating the cause and the
+11 corrective action taken. The test shall be repeated
+12 immediately before the start of the official count of the
+13 ballots in the same manner as set forth above. After the
+14 completion of the count, the programs used and the ballots
+15 shall be sealed, retained and disposed of as provided for
+16 paper ballots.
+17 B. Electronic ballot tabulating systems shall be tested
+18 for logic and accuracy within seven days before their use for
+19 early balloting pursuant to the instructions and procedures
+20 manual for electronic voting systems that is adopted by the
+21 secretary of state as prescribed by section 16-452. The
+22 instructions and procedures manual shall include procedures
+23 for the handling of ballots, the electronic scanning of
+24 ballots and any other matters necessary to ensure the maximum
+25 degree of correctness, impartiality and uniformity in the
+26 administration of an electronic ballot tabulating system.
+27 C. Notwithstanding subsections A and B of this section,
+28 if a county uses accessible voting equipment to mark ballots
+29 and that accessible voting equipment does not independently
+30 tabulate or tally votes, the secretary of state in cooperation
+31 with the county officer in charge of elections may designate a
+32 single date to test the logic and accuracy of both the
+33 accessible voting equipment and electronic ballot tabulating
+34 systems.
+35 [D. NOTWITHSTANDING SUBSECTION B OF THIS SECTION, FOR
+36 ANY COUNTY THAT PROVIDES FOR ON-SITE TABULATION PURSUANT TO
+37 SECTIONS 16-579.01 AND 16-579.02, THE BOARD OF SUPERVISORS OR
+38 OFFICER IN CHARGE OF ELECTIONS SHALL TEST THE ELECTRONIC
+39 BALLOT TABULATING EQUIPMENT TO BE UTILIZED PURSUANT TO SECTION
+40 16-579.01 FOR LOGIC AND ACCURACY WITHIN FIFTY DAYS BEFORE
+41 ELECTION DAY. THIS DOES NOT IMPACT THE DEADLINES FOR
+42 PERFORMING LOGIC AND ACCURACY TESTING ON OTHER EQUIPMENT.] >>
+- 9 -
+
+House Amendments to S.C.R. 1027
+1 <<Sec. 4. Section 16-542, Arizona Revised Statutes, is
+2 amended to read:
+3 16-542. Request for ballot; civil penalties; violation;
+4 classification
+5 A. Within ninety-three days before any election called
+6 pursuant to the laws of this state, an elector may make a
+7 verbal or signed request to the county recorder, or other
+8 officer in charge of elections for the applicable political
+9 subdivision of this state in whose jurisdiction the elector is
+10 registered to vote, for an official early ballot. In addition
+11 to name and address, the requesting elector shall provide the
+12 date of birth and state or country of birth or other
+13 information that if compared to the voter registration
+14 information on file would confirm the identity of the
+15 elector. If the request indicates that the elector needs a
+16 primary election ballot and a general election ballot, the
+17 county recorder or other officer in charge of elections shall
+18 honor the request. For any partisan primary election, if the
+19 elector is not registered as a member of a political party
+20 that is entitled to continued representation on the ballot
+21 pursuant to section 16-804, the elector shall designate the
+22 ballot of only one of the political parties that is entitled
+23 to continued representation on the ballot and the elector may
+24 receive and vote the ballot of only that one political party,
+25 which also shall include any nonpartisan offices and ballot
+26 questions, or the elector shall designate the ballot for
+27 nonpartisan offices and ballot questions only and the elector
+28 may receive and vote the ballot that contains only nonpartisan
+29 offices and ballot questions. The county recorder or other
+30 officer in charge of elections shall process any request for
+31 an early ballot for a municipal election pursuant to this
+32 subsection. The county recorder may establish on-site early
+33 voting locations at the recorder's office, which shall be open
+34 and available for use beginning the same day that a county
+35 begins to send out the early ballots. The county recorder may
+36 also establish any other early voting locations in the county
+37 the recorder deems necessary. Any on-site early voting
+38 location or other early voting location shall require each
+39 elector to present identification as prescribed in section
+40 16-579 before receiving a ballot. Notwithstanding section
+41 16-579, subsection A, paragraph 2, at any on-site early voting
+42 location or other early voting location the county recorder or
+43 other officer in charge of elections may provide for a
+44 qualified elector to update the elector's voter registration
+45 information as provided for in the secretary of state's
+46 instructions and procedures manual adopted pursuant to section
+47 16-452.
+- 10 -
+
+House Amendments to S.C.R. 1027
+1 B. Notwithstanding subsection A of this section, a
+2 request for an official early ballot from an absent uniformed
+3 services voter or overseas voter as defined in the uniformed
+4 and overseas citizens absentee voting act (P.L. 99-410; 52
+5 United States Code section 20310) or a voter whose information
+6 is protected pursuant to section 16-153 that is received by
+7 the county recorder or other officer in charge of elections
+8 more than ninety-three days before the election is valid. If
+9 requested by the absent uniformed services or overseas voter,
+10 or a voter whose information is protected pursuant to section
+11 16-153, the county recorder or other officer in charge of
+12 elections shall provide to the requesting voter early ballot
+13 materials through the next regularly scheduled general
+14 election for federal office immediately following receipt of
+15 the request unless a different period of time, which does not
+16 exceed the next two regularly scheduled general elections for
+17 federal office, is designated by the voter.
+18 C. The county recorder or other officer in charge of
+19 elections shall mail the early ballot and the envelope for its
+20 return postage prepaid to the address provided by the
+21 requesting elector within five days after receipt of the
+22 official early ballots from the officer charged by law with
+23 the duty of preparing ballots pursuant to section 16-545,
+24 except that early ballot distribution shall not begin more
+25 than twenty-seven days before the election. If an early
+26 ballot request is received on or before the thirty-first day
+27 before the election, the early ballot shall be distributed not
+28 earlier than the twenty-seventh day before the election and
+29 not later than the twenty-fourth day before the election.
+30 D. Only the elector may be in possession of that
+31 elector's unvoted early ballot. If a complete and correct
+32 request is made by the elector within twenty-seven days before
+33 the election, the mailing must be made within forty-eight
+34 hours after receipt of the request. Saturdays, Sundays and
+35 other legal holidays are excluded from the computation of the
+36 forty-eight-hour period prescribed by this subsection. If a
+37 complete and correct request is made by an absent uniformed
+38 services voter or an overseas voter before the election, the
+39 regular early ballot shall be transmitted by mail, by fax or
+40 by other electronic format approved by the secretary of state
+41 within twenty-four hours after the early ballots are delivered
+42 pursuant to section 16-545, subsection B, excluding Sundays.
+43 E. In order to be complete and correct and to receive
+44 an early ballot by mail, an elector's request that an early
+45 ballot be mailed to the elector's residence or temporary
+46 address must include all of the information prescribed by
+47 subsection A of this section and must be received by the
+- 11 -
+
+House Amendments to S.C.R. 1027
+1 county recorder or other officer in charge of elections not
+2 later than 5:00 p.m. on the eleventh day preceding the
+3 election. An elector who appears personally not later than
+4 7:00 p.m. on the [Friday] [MONDAY] preceding the election at
+5 an on-site early voting location [OR OTHER EARLY VOTING
+6 LOCATION] that is established by the county recorder or other
+7 officer in charge of elections shall be given a ballot after
+8 presenting identification as prescribed in section 16-579 and
+9 shall be allowed to vote at the on-site
+10 location. Notwithstanding section 16-579, subsection A,
+11 paragraph 2, at any on-site early voting location the county
+12 recorder or other officer in charge of elections may provide
+13 for a qualified elector to update the elector's voter
+14 registration information as provided for in the secretary of
+15 state's instructions and procedures manual adopted pursuant to
+16 section 16-452. If an elector's request to receive an early
+17 ballot is not complete and correct but complies with all other
+18 requirements of this section, the county recorder or other
+19 officer in charge of elections shall attempt to notify the
+20 elector of the deficiency of the request.
+21 F. Unless an elector specifies that the address to
+22 which an early ballot is to be sent is a temporary address,
+23 the recorder may use the information from an early ballot
+24 request form to update voter registration records.
+25 G. The county recorder or other officer in charge of
+26 early balloting shall provide an alphabetized list of all
+27 voters in the precinct who have requested and have been sent
+28 an early ballot to the election board of the precinct in which
+29 the voter is registered not later than the day before the
+30 election.
+31 [H. As a result of experiencing an emergency between
+32 7:00 p.m. on the Friday preceding the election and 5:00 p.m.
+33 on the Monday preceding the election, qualified electors may
+34 request to vote in the manner prescribed by the board of
+35 supervisors of their respective county. Before voting
+36 pursuant to this subsection, an elector who experiences an
+37 emergency shall provide identification as prescribed in
+38 section 16-579 and shall sign a statement under penalty of
+39 perjury that states that the person is experiencing or
+40 experienced an emergency after 7:00 p.m. on the Friday
+41 immediately preceding the election and before 5:00 p.m. on the
+42 Monday immediately preceding the election that would prevent
+43 the person from voting at the polls. Signed statements
+44 received pursuant to this subsection are not subject to
+45 inspection pursuant to title 39, chapter 1, article 2. For
+46 the purposes of this subsection, "emergency" means any
+- 12 -
+
+House Amendments to S.C.R. 1027
+1 unforeseen circumstances that would prevent the elector from
+2 voting at the polls.
+3 I. Notwithstanding section 16-579, subsection A,
+4 paragraph 2, for any voting pursuant to subsection H of this
+5 section, the county recorder or other officer in charge of
+6 elections may allow a qualified elector to update the
+7 elector's voter registration information as provided for in
+8 the secretary of state's instructions and procedures manual
+9 adopted pursuant to section 16-452.]
+10 [J.] [H.] A candidate, political committee or other
+11 organization may distribute early ballot request forms to
+12 voters. If the early ballot request forms include a printed
+13 address for return, the addressee shall be the political
+14 subdivision that will conduct the election. Failure to use
+15 the political subdivision as the return addressee is
+16 punishable by a civil penalty of up to three times the cost of
+17 the production and distribution of the request.
+18 [K.] [I.] All original and completed early ballot
+19 request forms that are received by a candidate, political
+20 committee or other organization shall be submitted within six
+21 business days after receipt by a candidate, political
+22 committee or other organization or eleven days before the
+23 election day, whichever is earlier, to the political
+24 subdivision that will conduct the election. Any person,
+25 political committee or other organization that fails to submit
+26 a completed early ballot request form within the prescribed
+27 time is subject to a civil penalty of up to $25 per day for
+28 each completed form withheld from submittal. Any person who
+29 knowingly fails to submit a completed early ballot request
+30 form before the submission deadline for the election
+31 immediately following the completion of the form is guilty of
+32 a class 6 felony.
+33 [L.] [J.] Except for a voter who is on the active
+34 early voting list prescribed by section 16-544, a voter who
+35 requests a onetime early ballot pursuant to this section or
+36 for an election conducted pursuant to section 16-409 or
+37 article 8.1 of this chapter, a county recorder, city or town
+38 clerk or other election officer may not deliver or mail an
+39 early ballot to a person who has not requested an early ballot
+40 for that election. An election officer who knowingly violates
+41 this subsection is guilty of a class 5 felony. >>
+- 13 -
+
+House Amendments to S.C.R. 1027
+1 <<Sec. 5. Section 16-544, Arizona Revised Statutes, is
+2 amended to read:
+3 16-544. Active early voting list; unique number; civil
+4 penalty; violation; classification
+5 A. Any voter may request to be included on a list of
+6 voters to receive an early ballot by mail for any election for
+7 which the county voter registration roll is used to prepare
+8 the election register. The county recorder of each county
+9 shall maintain the active early voting list as part of the
+10 voter registration roll.
+11 B. In order to be included on the active early voting
+12 list, the [EARLY MAIL] voter shall make a written request
+13 specifically requesting that the [EARLY MAIL] voter's name be
+14 added to the active early voting list for all elections in
+15 which the applicant is eligible to vote. [A COUNTY WITH A
+16 POPULATION OF FIVE HUNDRED THOUSAND PERSONS OR MORE SHALL
+17 REQUIRE THE EARLY MAIL VOTER, THROUGH AN AFFIRMATIVE ACT ON
+18 THE PART OF THE EARLY MAIL VOTER, TO CONFIRM THE EARLY MAIL
+19 VOTER'S ADDRESS PURSUANT TO THIS SECTION EACH ELECTION CYCLE
+20 BEFORE RECEIVING AN EARLY BALLOT BY MAIL REGARDLESS OF WHETHER
+21 THE EARLY MAIL VOTER IS ON THE ACTIVE EARLY VOTING LIST. A
+22 COUNTY WITH A POPULATION OF FEWER THAN FIVE HUNDRED THOUSAND
+23 PERSONS SHALL REQUIRE AN EARLY MAIL VOTER, THROUGH AN
+24 AFFIRMATIVE ACT ON THE PART OF THE EARLY MAIL VOTER, TO
+25 CONFIRM THE EARLY MAIL VOTER'S ADDRESS PURSUANT TO THIS
+26 SECTION DURING THE FOUR-YEAR PERIOD THAT CONSTITUTES TWO
+27 CONSECUTIVE ELECTION CYCLES BEFORE RECEIVING AN EARLY BALLOT
+28 BY MAIL REGARDLESS OF WHETHER THE EARLY MAIL VOTER IS ON THE
+29 ACTIVE EARLY VOTING LIST.] An early [MAIL] voter request form
+30 shall conform to requirements prescribed in the instructions
+31 and procedures manual issued pursuant to section 16-452. The
+32 application shall allow for the [EARLY MAIL] voter to provide
+33 the [EARLY MAIL] voter's name, residence address, mailing
+34 address in the [EARLY MAIL] voter's county of residence, date
+35 of birth and signature and shall state that the [EARLY MAIL]
+36 voter is attesting that the voter is a registered voter who is
+37 eligible to vote in the county of residence. The [EARLY MAIL]
+38 voter shall not list a mailing address that is outside of this
+39 state for the purpose of the active early voting list unless
+40 the [EARLY MAIL] voter is an absent uniformed services voter
+41 or overseas voter as defined in the uniformed and overseas
+42 citizens absentee voting act (P.L. 99-410; 52 United States
+43 Code section 20310). In lieu of the application, the
+44 applicant may submit a written request that contains the
+45 required information. [THE COUNTY RECORDER SHALL ALLOW THE
+46 EARLY MAIL VOTER TO PERFORM AN AFFIRMATIVE ACT TO CONFIRM THE
+- 14 -
+
+House Amendments to S.C.R. 1027
+1 EARLY MAIL VOTER'S ADDRESS BY ANY ONE OR MORE OF THE FOLLOWING
+2 METHODS:
+3 1. MAILING THE EARLY MAIL VOTER A NOTICE TO CONFIRM OR
+4 UPDATE THE EARLY MAIL VOTER'S ADDRESS.
+5 2. CALLING THE EARLY MAIL VOTER OR NOTIFYING THE EARLY
+6 MAIL VOTER TO CALL THE COUNTY RECORDER TO CONFIRM OR UPDATE
+7 THE EARLY MAIL VOTER'S ADDRESS.
+8 3. ALLOWING THE EARLY MAIL VOTER TO CONFIRM OR UPDATE
+9 THE EARLY MAIL VOTER'S ADDRESS BY WAY OF A COUNTY WEBSITE
+10 PORTAL. A COUNTY WEBSITE PORTAL FOR THIS PURPOSE SHALL PROMPT
+11 THE EARLY MAIL VOTER TO CONFIRM OR UPDATE THE EARLY MAIL
+12 VOTER'S ADDRESS EACH TIME THE VOTER'S EARLY MAIL VOTER LOGS IN
+13 IF THE ADDRESS HAS NOT YET BEEN CONFIRMED FOR THAT ELECTION
+14 CYCLE.
+15 C. A NOTICE SENT TO A VOTER TO CONFIRM THE VOTER'S
+16 ADDRESS PURSUANT TO SUBSECTION B, PARAGRAPH 1 OF THIS SECTION
+17 SHALL BE IN THE FOLLOWING FORM AND INCLUDE CHECK BOXES:
+18 [CHECK BOX] I AFFIRM THAT I HAVE NOT MOVED
+19 AND MY ADDRESS IS THE SAME AS THE ADDRESS
+20 INDICATED ON THE FRONT OF THE ENVELOPE.
+21 [CHECK BOX] MY ADDRESS HAS CHANGED AND I
+22 WOULD LIKE TO UPDATE MY ADDRESS:__________________
+23 D. ADDRESS CONFIRMATION RECEIVED AFTER THE LAST DAY TO
+24 REQUEST AN EARLY BALLOT WILL BE PROCESSED FOR THE NEXT
+25 UPCOMING ELECTION FOR WHICH THE EARLY MAIL VOTER IS ELIGIBLE
+26 IN THE CURRENT ELECTION CYCLE.]
+27 [C.] [E.] On receipt of a request to be included on
+28 the active early voting list, the county recorder or other
+29 officer in charge of elections shall compare the signature on
+30 the request form with the voter's signature on the voter's
+31 registration form and, if the request is from the voter, shall
+32 mark the voter's registration file as an active early ballot
+33 request.
+34 [D.] [F.] Not less than ninety days before any polling
+35 place election scheduled in March or August, the county
+36 recorder or other officer in charge of elections shall mail to
+37 all voters who are eligible for the election and who are
+38 included on the active early voting list an election notice by
+39 nonforwardable mail that is marked with the statement required
+40 by the postmaster to receive an address correction
+41 notification. If an election is not formally called by a
+42 jurisdiction by the one hundred eightieth day before the
+43 election, the recorder or other officer in charge of elections
+44 is not required to send the election notice. The notice shall
+45 include the dates of the elections that are the subject of the
+46 notice, the dates that the voter's ballot is expected to be
+47 mailed and the address where the ballot will be mailed. If
+- 15 -
+
+House Amendments to S.C.R. 1027
+1 the upcoming election is a partisan open primary election and
+2 the voter is not registered as a member of one of the
+3 political parties that is recognized for purposes of that
+4 primary, the notice shall include information on the procedure
+5 for the voter to designate a political party ballot. The
+6 notice shall be delivered with return postage prepaid and
+7 shall also include a means for the voter to do any of the
+8 following:
+9 1. Change the mailing address for the voter's ballot to
+10 another location in the voter's county of residence.
+11 2. Update the voter's residence address in the voter's
+12 county of residence.
+13 3. Request that the voter not be sent a ballot for the
+14 upcoming election or elections indicated on the notice.
+15 [E.] [G.] If the notice that is mailed to the voter is
+16 returned undeliverable by the postal service, the county
+17 recorder or other officer in charge of elections shall [take
+18 the necessary steps to contact the voter at the voter's new
+19 residence address in order to update that voter's address or
+20 to] move the voter to inactive status as prescribed in section
+21 16-166, subsection A. If a voter is moved to inactive status,
+22 the voter shall be removed from the active early voting list.
+23 If the voter is removed from the active early voting list, the
+24 voter shall only be added to the active early voting list
+25 again if the voter submits a new request pursuant to this
+26 section.
+27 [F.] [H.] Not later than the first day of early
+28 voting, the county recorder or other officer in charge of
+29 elections shall mail an early ballot to all eligible voters
+30 included on the active early voting list in the same manner
+31 prescribed in section 16-542, subsection C. If the voter has
+32 not returned the notice or otherwise notified the election
+33 officer within forty-five days before the election that the
+34 voter does not wish to receive an early ballot by mail for the
+35 election or elections indicated, the ballot shall
+36 automatically be scheduled for mailing.
+37 [G.] [I.] If a voter who is on the active early voting
+38 list is not registered as a member of a recognized political
+39 party and fails to notify the county recorder of the voter's
+40 choice for political party ballot within forty-five days
+41 before a partisan open primary election, the following apply:
+42 1. The voter shall not automatically be sent a ballot
+43 for that partisan open primary election only and the voter's
+44 name shall remain on the active early voting list for future
+45 elections.
+- 16 -
+
+House Amendments to S.C.R. 1027
+1 2. To receive an early ballot for the primary election,
+2 the voter shall submit the voter's choice for political party
+3 ballot to the county recorder.
+4 [H.] [J.] After a voter has requested to be included
+5 on the active early voting list, the voter shall be sent an
+6 early ballot by mail automatically for any election at which a
+7 voter at that residence address is eligible to vote until any
+8 of the following occurs:
+9 1. The voter requests in writing to be removed from the
+10 active early voting list.
+11 2. The voter's registration or eligibility for
+12 registration is moved to inactive status or canceled as
+13 otherwise provided by law.
+14 3. The notice sent by the county recorder or other
+15 officer in charge of elections is returned undeliverable and
+16 the county recorder or officer in charge of elections is
+17 unable to contact the voter to determine the voter's continued
+18 desire to remain on the list.
+19 4. The voter fails to vote an early ballot in all
+20 elections for two consecutive election cycles. For the
+21 purposes of this paragraph, "election" means any regular
+22 primary or regular general election for which there was a
+23 federal race on the ballot or for which a city or town
+24 candidate primary or first election or city or town candidate
+25 second, general or runoff election was on the ballot. This
+26 paragraph does not apply to:
+27 (a) A special taxing district that is authorized
+28 pursuant to section 16-191 to conduct its own elections.
+29 (b) A special district mail ballot election that is
+30 conducted pursuant to article 8.1 of this chapter.
+31 [I.] [K.] A voter may make a written request at any
+32 time to be removed from the active early voting list. The
+33 request shall include the voter's name, residence address,
+34 date of birth and signature. On receipt of a completed
+35 request to remove a voter from the active early voting list,
+36 the county recorder or other officer in charge of elections
+37 shall remove the voter's name from the list as soon as
+38 practicable.
+39 [J.] [L.] An absent uniformed services voter or
+40 overseas voter as defined in the uniformed and overseas
+41 citizens absentee voting act (P.L. 99-410; 52 United States
+42 Code section 20310) is eligible to be placed on the active
+43 early voting list pursuant to this section.
+44 [K.] [M.] A voter's failure to vote an early ballot
+45 once received does not constitute grounds to remove the voter
+46 from the active early voting list, except that a county
+- 17 -
+
+House Amendments to S.C.R. 1027
+1 recorder shall remove a voter from the active early voting
+2 list if both of the following apply:
+3 1. The county recorder or other officer in charge of
+4 elections complies with subsection [M ] [O] of this section.
+5 2. The voter fails to vote using an early ballot in all
+6 of the following elections for two consecutive election
+7 cycles:
+8 (a) A regular primary and regular general election for
+9 which there was a federal race on the ballot.
+10 (b) A city or town candidate primary or first election
+11 and a city or town candidate second, general or runoff
+12 election.
+13 [L.] [N.] On or before January 15 of each odd-numbered
+14 year, the county recorder or other officer in charge of
+15 elections shall send a notice to each voter who is on the
+16 active early voting list and who did not vote an early ballot
+17 in all elections for two consecutive election cycles as
+18 prescribed by subsection [K ] [M] of this section. If the
+19 voter has provided the voter's telephone or mobile phone
+20 number or email address to the county recorder, the county
+21 recorder may additionally provide the notice to the voter by
+22 telephone call, text message or email. The notice shall
+23 inform the voter that if the voter wishes to remain on the
+24 active early voting list, the voter shall do both of the
+25 following with the notice received:
+26 1. Confirm in writing the voter's desire to remain on
+27 the active early voting list.
+28 2. Return the completed notice to the county recorder
+29 or other officer in charge of elections within ninety days
+30 after the notice is sent to the voter. The notice shall be
+31 signed by the voter and shall contain the voter's address and
+32 date of birth.
+33 [M.] [O.] If a voter receives a notice as prescribed
+34 by subsection [L ] [N] of this section and the voter fails to
+35 respond within the ninety-day period, the county recorder or
+36 other officer in charge of elections shall remove the voter's
+37 name from the active early voting list.
+38 [N.] [P.] A candidate, political committee or other
+39 organization may distribute active early voting list request
+40 forms to voters. If the active early voting list request
+41 forms include a printed address for return, that address shall
+42 be the political subdivision that will conduct the election.
+43 Failure to use the political subdivision as the return
+44 addressee is punishable by a civil penalty of up to three
+45 times the cost of the production and distribution of the
+46 active early voting list request.
+- 18 -
+
+House Amendments to S.C.R. 1027
+1 [O.] [Q.] All original and completed active early
+2 voting list request forms that are received by a candidate,
+3 political committee or other organization shall be submitted
+4 within six business days after receipt by a candidate or
+5 political committee or eleven days before the election day,
+6 whichever is earlier, to the political subdivision that will
+7 conduct the election. Any person, political committee or
+8 other organization that fails to submit a completed active
+9 early voting list request form within the prescribed time is
+10 subject to a civil penalty of up to $25 per day for each
+11 completed form withheld from submittal. Any person who
+12 knowingly fails to submit a completed active early voting list
+13 request form before the submission deadline for the election
+14 immediately following the completion of the form is guilty of
+15 a class 6 felony.
+16 [P.] [R.] A person who receives an early ballot at an
+17 address at which another person formerly resided, without
+18 voting the ballot or signing the envelope, shall write "not at
+19 this address" on the envelope and place the mail piece in a
+20 United States postal service collection box or other mail
+21 receptacle. On receipt, the county recorder or other officer
+22 in charge of elections shall proceed in the manner prescribed
+23 in subsection [E ] [G ] of this section.
+24 [Q.] [S.] When the county recorder receives
+25 confirmation from another county that a person registered has
+26 registered to vote in that other county, the county recorder
+27 shall remove that person from the active early voting list.
+28 [R.] [T.] If the county recorder receives credible
+29 information that a person has registered to vote in a
+30 different county, the county recorder shall confirm the
+31 person's voter registration with that other county and, on
+32 confirmation, shall remove that person from the county's
+33 active early voting list pursuant to subsection [Q ] [S] of
+34 this section.
+35 [S.] [U.] For the purposes of this section, "election
+36 cycle" means the two-year period beginning on January 1 in the
+37 year after a statewide general election or, for cities and
+38 towns, the two-year period beginning on the first day of the
+39 calendar quarter after the calendar quarter in which the
+40 city's or town's second, runoff or general election is
+41 scheduled and ending on the last day of the calendar quarter
+42 in which the city's or town's immediately following second,
+43 runoff or general election is scheduled, however that election
+44 is designated by the city or town. >>
+- 19 -
+
+House Amendments to S.C.R. 1027
+1 <<Sec. 6. Section 16-547, Arizona Revised Statutes, is
+2 amended to read:
+3 16-547. Mail affidavit; form
+4 A. The early ballot shall be accompanied by an envelope
+5 bearing on the front the name, official title and post office
+6 address of the recorder or other officer in charge of
+7 elections and on the other side a printed affidavit in
+8 substantially the following form:
+9 I declare the following under penalty of
+10 perjury: I am a registered voter in ___________
+11 county Arizona, I have not voted and will not vote
+12 in this election in any other county or state, I
+13 understand that knowingly voting more than once in
+14 any election is a class 5 felony and I voted the
+15 enclosed ballot and signed this [MAIL] affidavit
+16 personally unless noted below.
+17 If the voter was assisted by another person
+18 in marking the ballot, complete the following:
+19 I declare the following under penalty of
+20 perjury: At the registered voter's request I
+21 assisted the voter identified in this [MAIL]
+22 affidavit with marking the voter's ballot, I
+23 marked the ballot as directly instructed by the
+24 voter, I provided the assistance because the voter
+25 was physically unable to mark the ballot solely
+26 due to illness, injury or physical limitation and
+27 I understand that there is no power of attorney
+28 for voting and that the voter must be able to make
+29 the voter's selection even if the voter cannot
+30 physically mark the ballot.
+31 Name of voter assistant: ___________________
+32 Address of voter assistant: ________________
+33 B. The face of each envelope in which a ballot is sent
+34 to a federal postcard applicant or in which a ballot is
+35 returned by the applicant to the recorder or other officer in
+36 charge of elections shall be in the form prescribed in
+37 accordance with the uniformed and overseas citizens absentee
+38 voting act (P.L. 99-410; 52 United States Code section 20301).
+39 Otherwise, the envelopes shall be the same as those used to
+40 send ballots to, or receive ballots from, other early voters.
+41 C. The officer charged by law with the duty of
+42 preparing ballots at any election shall ensure that the early
+43 ballot is sent in an envelope that states substantially the
+44 following:
+45 If the addressee does not reside at this
+46 address, mark the unopened envelope "return to
+47 sender" and deposit it in the United States mail.
+- 20 -
+
+House Amendments to S.C.R. 1027
+1 D. The county recorder or other officer in charge of
+2 elections shall supply printed instructions to early voters
+3 that direct them to sign the [MAIL] affidavit, mark the ballot
+4 and return both in the enclosed self-addressed envelope that
+5 complies with section 16-545, and:
+6 1. Through 2025, the instructions shall include the
+7 following statement:
+8 In order to be valid and counted, the ballot
+9 and mail affidavit must be delivered to the office
+10 of the county recorder or other officer in charge
+11 of elections or may be deposited at any polling
+12 place in the county not later than 7:00 p.m. on
+13 election day. The ballot will not be counted
+14 without the voter's signature on the envelope.
+15 (WARNING — It is a felony to offer or
+16 receive any compensation for a ballot.)
+17 2. Beginning in 2026, the instructions [FOR A COUNTY
+18 THAT PROVIDES ON-SITE TABULATION OF BALLOTS PURSUANT TO
+19 SECTION 16-579.01 OR 16-579.02] shall include the following
+20 statement:
+21 In order to be valid and counted, the mail
+22 affidavit that contains the mail ballot must have
+23 the voter's signature on the envelope and must be
+24 returned to the office of the county recorder by
+25 any one of the following methods:
+26 (a) [Delivering] [MAILING] it to the
+27 office of the county recorder or other officer in
+28 charge of elections [WHERE IT MUST BE RECEIVED]
+29 not later than 7:00 p.m. on election day.
+30 (b) [Depositing it at any polling place in
+31 the county not later than 7:00 p.m. on election
+32 day.] [HAND DELIVERING IT TO THE OFFICE OF THE
+33 COUNTY RECORDER OR OFFICER IN CHARGE OF ELECTIONS
+34 NOT LATER THAN 7:00 P.M. ON ELECTION DAY.]
+35 [(c) Bringing the ballot to any polling
+36 place in the county not later than 7:00 p.m. on
+37 election day and choosing to present valid
+38 identification that complies with section 16-579,
+39 subsection A, paragraph 1, Arizona Revised
+40 Statutes.]
+41 [(c) DEPOSITING IT AT ANY VOTING LOCATION
+42 IN THE COUNTY BY 7:00 P.M. ON THE FRIDAY BEFORE
+43 ELECTION DAY.
+44 (d) AFTER 7:00 P.M. ON THE FRIDAY BEFORE
+45 ELECTION DAY, BRINGING THE BALLOT TO ANY VOTING
+46 LOCATION IN THE COUNTY THAT OFFERS ON-SITE
+47 TABULATION AND SUBMITTING IT TO THE ELECTION
+- 21 -
+
+House Amendments to S.C.R. 1027
+1 OFFICIALS FOR SEPARATION FROM THE ENVELOPE AND
+2 PROCESSING AS REQUIRED BY THE COUNTY.
+3 3. BEGINNING IN 2026, THE INSTRUCTIONS FOR A COUNTY
+4 THAT DOES NOT PROVIDE ON-SITE TABULATION OF BALLOTS PURSUANT
+5 TO SECTION 16-579.01 OR 16-579.02 SHALL INCLUDE THE FOLLOWING
+6 STATEMENT:
+7 IN ORDER TO BE VALID AND COUNTED, THE MAIL AFFIDAVIT
+8 THAT CONTAINS THE MAIL BALLOT MUST HAVE THE VOTER'S SIGNATURE
+9 ON THE ENVELOPE AND MUST BE RETURNED TO THE OFFICE OF THE
+10 COUNTY RECORDER BY ANY ONE OF THE FOLLOWING METHODS:
+11 (a) MAILING IT TO THE OFFICE OF THE COUNTY
+12 RECORDER OR OTHER OFFICER IN CHARGE OF ELECTIONS,
+13 WHICH MUST BE RECEIVED NOT LATER THAN 7:00 P.M. ON
+14 ELECTION DAY.
+15 (b) HAND DELIVERING IT TO THE OFFICE OF THE
+16 COUNTY RECORDER OR OFFICER IN CHARGE OF ELECTIONS
+17 NOT LATER THAN 7:00 P.M. ON ELECTION DAY.
+18 (c) DEPOSITING IT AT ANY VOTING LOCATION IN
+19 THE COUNTY NOT LATER THAN 7:00 P.M. ON THE FRIDAY
+20 BEFORE ELECTION DAY.
+21 (d) AFTER 7:00 P.M. ON THE FRIDAY BEFORE
+22 ELECTION DAY, BRINGING THE BALLOT TO ANY POLLING
+23 PLACE IN THE COUNTY NOT LATER THAN 7:00 P.M. ON
+24 ELECTION DAY AND PRESENTING IDENTIFICATION THAT
+25 COMPLIES WITH SECTION 16-579, SUBSECTION A,
+26 PARAGRAPH 1, ARIZONA REVISED STATUTES.]
+27 (WARNING — It is a felony to offer or receive
+28 any compensation for a ballot.)
+29 E. The printed instructions prescribed by subsection D
+30 of this section shall also include the following information
+31 regarding section 16-1005, subsections H and I in
+32 substantially the following form:
+33 A person may only handle or return their own
+34 ballot or the ballot of family members, household
+35 members or persons for whom they are a caregiver.
+36 It is unlawful under section 16-1005[, ARIZONA
+37 REVISED STATUTES,] to handle or return the ballot
+38 of any other person. >>
+39 <<Sec. 7. Section 16-548, Arizona Revised Statutes, is
+40 amended to read:
+41 16-548. Preparation and transmission of ballot
+42 A. The early voter shall make and sign the affidavit
+43 and shall then mark [his] [THE] ballot in [such] a manner that
+44 [his] [THE EARLY VOTER'S] vote cannot be seen. The early
+45 voter shall fold the ballot, if a paper ballot, so as to
+46 conceal the vote, [and] deposit the voted ballot in the
+47 envelope provided for that purpose, which shall be securely
+- 22 -
+
+House Amendments to S.C.R. 1027
+1 sealed and, together with the affidavit, [delivered or]
+2 [RETURN THE VOTED BALLOT BY ONE OF THE FOLLOWING METHODS:
+3 1.] [Mailed] [MAIL THE VOTED BALLOT] to the county
+4 recorder or other officer in charge of elections of the
+5 political subdivision in which the [elector] [VOTER] is
+6 registered [or deposited by the voter or the voter's agent at
+7 any polling place in the county]. In order to be counted and
+8 valid, the ballot must be received by the county recorder or
+9 other officer in charge of elections [or deposited at any
+10 polling place in the county no] [NOT] later than 7:00 p.m. on
+11 election day.
+12 [2. HAND DELIVER THE VOTED BALLOT TO THE OFFICE OF THE
+13 COUNTY RECORDER OR OTHER OFFICER IN CHARGE OF ELECTIONS OF THE
+14 POLITICAL SUBDIVISION IN WHICH THE VOTER IS REGISTERED. IN
+15 ORDER TO BE COUNTED AND VALID, THE BALLOT MUST BE RECEIVED BY
+16 THE COUNTY RECORDER OR OTHER OFFICER IN CHARGE OF ELECTIONS
+17 NOT LATER THAN 7:00 P.M. ON ELECTION DAY.
+18 3. DEPOSIT THE VOTED BALLOT AT ANY VOTING LOCATION IN
+19 THE COUNTY. IN ORDER TO BE COUNTED AND VALID, THE BALLOT MUST
+20 BE RECEIVED AT THE VOTING LOCATION NOT LATER THAN 7:00 P.M. ON
+21 THE FRIDAY BEFORE ELECTION DAY.
+22 B. A PERSON WHO APPEARS PERSONALLY AT AN EARLY VOTING
+23 LOCATION ESTABLISHED PURSUANT TO SECTION 16-542 DURING THE
+24 PERIOD OF EARLY VOTING, INCLUDING ON THE SATURDAY, SUNDAY AND
+25 MONDAY BEFORE ELECTION DAY, SHALL PRESENT IDENTIFICATION AS
+26 PRESCRIBED BY SECTION 16-579, SIGN THE EARLY VOTER AFFIDAVIT,
+27 MARK THE BALLOT IN A MANNER THAT THE EARLY VOTER'S VOTE CANNOT
+28 BE SEEN AND RETURN THE VOTED BALLOT TO THE ELECTION OFFICIAL
+29 AT THE EARLY VOTING LOCATION. FOR A COUNTY THAT PROVIDES FOR
+30 ON-SITE TABULATION OF BALLOTS PURSUANT TO SECTION 16-579.01
+31 DURING THE SATURDAY, SUNDAY OR MONDAY IMMEDIATELY PRECEDING
+32 ELECTION DAY, THE FOLLOWING APPLY:
+33 1. THE EARLY VOTER SHALL APPEAR PERSONALLY AT THE
+34 ON-SITE TABULATION LOCATION AND SUBMIT THE VOTER'S EARLY
+35 BALLOT AND AFFIDAVIT.
+36 2. THE ELECTION OFFICIAL SHALL ALLOW THE EARLY VOTER TO
+37 TABULATE THE EARLY BALLOT ON-SITE AS PRESCRIBED BY SECTIONS
+38 16-579.01 AND 16-579.02.
+39 C. FOR EARLY BALLOTS THAT ARE CAST IN PERSON PURSUANT
+40 TO SUBSECTION B OF THIS SECTION, THE OFFICER IN CHARGE OF
+41 ELECTIONS SHALL ENSURE THAT CHAIN OF CUSTODY PROCEDURES FOR
+42 THESE EARLY BALLOTS ARE IDENTICAL TO THOSE PRESCRIBED FOR
+43 IN-PERSON ELECTION DAY VOTING.]
+44 [B.] [D.] If the early voter is an overseas citizen, a
+45 qualified elector absent from the United States or in the
+46 United States service, a spouse or dependent residing with the
+47 early voter or a qualified elector of a special district mail
+- 23 -
+
+House Amendments to S.C.R. 1027
+1 ballot election as provided in article 8.1 of this chapter,
+2 the early voter may subscribe to the affidavit before and
+3 obtain the signature and military identification number or
+4 passport number, if available, of any person who is a United
+5 States citizen eighteen years of age or older. >>
+6 <<Sec. 8. Section 16-551, Arizona Revised Statutes, is
+7 amended to read:
+8 16-551. Early election board; violation; classification
+9 A. The board of supervisors or the governing body of
+10 the political subdivision shall appoint one or more early
+11 election boards to serve at places to be designated by the
+12 board of supervisors or the governing body to canvass and
+13 tally early election ballots. Members of early election
+14 boards shall be selected in accordance with the provisions for
+15 selecting members of regular election boards as provided in
+16 section 16-531.
+17 B. If an electronic voting system is in use for early
+18 voting, the early election board shall consist of at least one
+19 inspector and two judges who shall perform the processing
+20 requirements in accordance with the rules issued by the
+21 secretary of state. The inspector and judges shall be
+22 appointed in the same manner by party as provided in section
+23 16-531.
+24 C. All early ballots received by the county recorder or
+25 other officer in charge of elections before 7:00 p.m. on
+26 election day and the original mail [ballot] affidavit of the
+27 voter shall be delivered to the early election boards for
+28 processing as provided in the rules of the secretary of
+29 state. Beginning in 2026, all early ballots that are
+30 delivered by a voter to a voting location without presenting
+31 identification that complies with section 16-579, subsection
+32 A, paragraph 1 must be signature verified. The office of the
+33 county recorder or other officer in charge of elections shall
+34 remain open until 7:00 p.m. on election day for the purpose of
+35 receiving early ballots. Partial or complete tallies of the
+36 early election board shall not be released or divulged before
+37 all precincts have reported or one hour after the closing of
+38 the polls on election day, whichever occurs first. Any person
+39 who unlawfully releases information regarding vote tallies or
+40 who possesses a tally sheet or summary without authorization
+41 from the recorder or officer in charge of elections is guilty
+42 of a class 6 felony.
+43 D. [The county recorder or other officer in charge of
+44 elections shall count the number of early ballots that are
+45 returned at voting locations on election day and shall post on
+46 its website those totals with the last unofficial results that
+47 are released on election night pursuant to section 16-622.]
+- 24 -
+
+House Amendments to S.C.R. 1027
+1 Beginning with the day following the election, the county
+2 recorder or other officer in charge of elections shall enter
+3 into the county's ballot tracking system, if established,
+4 early ballots that were returned at the voting location on
+5 election day.
+6 E. The necessary printed blanks for poll lists, tally
+7 lists, lists of voters, ballots, oaths and returns, together
+8 with envelopes in which to enclose the returns, shall be
+9 furnished by the board of supervisors or the governing body of
+10 the political subdivision to the early election board for each
+11 election precinct at the expense of the county or the
+12 political subdivision.>>
+13 <<Sec. 9. Section 16-552, Arizona Revised Statutes, is
+14 amended to read:
+15 16-552. Early ballots; processing; challenges
+16 A. In a jurisdiction that uses optical scan ballots,
+17 the officer in charge of elections may use the procedure
+18 prescribed by this section or may request approval from the
+19 secretary of state for a different method for processing early
+20 ballots. The request shall be made in writing at least ninety
+21 days before the election for which the procedure is intended
+22 to be used. After the election official has confirmed with
+23 the secretary of state that all election equipment passes the
+24 logic and accuracy test, the election official may begin to
+25 count early ballots. No early ballot results may be released
+26 except as prescribed by section 16-551.
+27 B. [EXCEPT FOR A PERSON WHO VOTES PERSONALLY AT AN
+28 EARLY VOTING LOCATION DURING THE PERIOD OF EARLY VOTING AS
+29 PRESCRIBED BY SECTION 16-548, SUBSECTION B,] the early
+30 election board shall check the voter's mail [ballot] affidavit
+31 on the envelope containing the early ballot. If it is found
+32 to be sufficient, the vote shall be allowed. If the mail
+33 [ballot] affidavit is insufficient, the vote shall not be
+34 allowed. Beginning in 2026, for an early ballot that is
+35 received and verified as prescribed by section 16-579,
+36 subsection A, paragraph 4, additional signature verification
+37 is not required.
+38 C. The county chairman of each political party
+39 represented on the ballot, by written appointment addressed to
+40 the early election board, may designate party representatives
+41 and alternates to act as early ballot challengers for the
+42 party. No party may have more than the number of such
+43 representatives or alternates that were mutually agreed on by
+44 each political party to be present at one time. If such
+45 agreement cannot be reached, the number of representatives
+46 shall be limited to one for each political party.
+- 25 -
+
+House Amendments to S.C.R. 1027
+1 D. An early ballot may be challenged on any grounds set
+2 forth in section 16-591. All challenges shall be made in
+3 writing with a brief statement of the grounds before the early
+4 ballot is placed in the ballot box. A record of all
+5 challenges and resulting proceedings shall be kept in
+6 substantially the same manner as provided in section
+7 16-594. If an early ballot is challenged, it shall be set
+8 aside and retained in the possession of the early election
+9 board or other officer in charge of early ballot processing
+10 until a time that the early election board sets for
+11 determination of the challenge, subject to the procedure in
+12 subsection E of this section, at which time the
+13 early election board shall hear the grounds for the challenge
+14 and shall decide what disposition shall be made of the early
+15 ballot by majority vote. If the early ballot is not allowed,
+16 it shall be handled pursuant to subsection G of this section.
+17 E. Within twenty-four hours of receipt of a challenge,
+18 the early election board or other officer in charge of early
+19 ballot processing shall mail, by first class mail, a notice of
+20 the challenge including a copy of the written challenge, and
+21 also including the time and place at which the voter may
+22 appear to defend the challenge, to the voter at the mailing
+23 address shown on the request for an early ballot or, if none
+24 was provided, to the mailing address shown on the registration
+25 rolls. Notice shall also be mailed to the challenger at the
+26 address listed on the written challenge and provided to the
+27 county chairman of each political party represented on the
+28 ballot. The board shall meet to determine the challenge at
+29 the time specified by the notice but, in any event, not
+30 earlier than ninety-six hours after the notice is mailed, or
+31 forty-eight hours if the notifying party chooses to deliver
+32 the notice by overnight or hand delivery, and not later than
+33 5:00 p.m. on the Monday following the election. The board
+34 shall provide the voter with an informal opportunity to make,
+35 or to submit, brief statements regarding the challenge. The
+36 board may decline to permit comments, either in person or in
+37 writing, by anyone other than the voter, the challenger and
+38 the party representatives. The burden of proof is on the
+39 challenger to show why the voter should not be permitted to
+40 vote. The fact that the voter fails to appear shall not be
+41 deemed to be an admission of the validity of the
+42 challenge. The early election board or other officer in
+43 charge of early ballot processing is not required to provide
+44 the notices described in this subsection if the written
+45 challenge fails to set forth at least one of the grounds
+46 listed in section 16-591 as a basis for the challenge. In
+47 that event, the challenge will be summarily rejected at the
+- 26 -
+
+House Amendments to S.C.R. 1027
+1 meeting of the board. Except for election contests pursuant
+2 to section 16-672, the board's decision is final and may not
+3 be appealed.
+4 F. If the vote is allowed, the board shall open the
+5 envelope containing the ballot in such a manner that the mail
+6 [ballot] affidavit thereon is not destroyed, take out the
+7 ballot without unfolding it or permitting it to be opened or
+8 examined and show by the records of the election that the
+9 elector has voted.
+10 G. If the vote is not allowed, the mail [ballot]
+11 affidavit envelope containing the early ballot shall not be
+12 opened and the board shall mark across the face of such
+13 envelope the grounds for rejection. The mail [ballot]
+14 affidavit envelope and its contents shall then be deposited
+15 with the opened mail [ballot] affidavit envelopes and shall be
+16 preserved with official returns. If the voter does not enter
+17 an appearance, the board shall send the voter a notice stating
+18 whether the early ballot was disallowed and, if disallowed,
+19 providing the grounds for the determination. The notice shall
+20 be mailed by first class mail to the voter's mailing address
+21 as shown on the registration rolls within three days after the
+22 board's determination.
+23 H. Party representatives and alternates may be
+24 appointed as provided in subsection C of this section to be
+25 present and to challenge the verification of questioned
+26 ballots pursuant to section 16-584 on any grounds allowed by
+27 this section. Questioned ballots that are challenged shall be
+28 presented to the early election board for decision under the
+29 provisions of this section.>>
+30 <<Sec. 10. Section 16-579.01, Arizona Revised Statutes,
+31 is amended to read:
+32 16-579.01. Early ballots; on-site tabulation
+33 A. Every county recorder or other officer in charge of
+34 elections may provide for a qualified elector who appears at
+35 that elector's designated polling location or at a voting
+36 center [AT ANY TIME DURING THE PERIOD OF EARLY VOTING AND] on
+37 election day with the elector's voted early ballot to have the
+38 elector's voted early ballot tabulated as prescribed in
+39 section 16-579.02.
+40 B. The county recorder or other officer in charge of
+41 elections shall do all of the following if the on-site
+42 tabulation of early ballots is allowed:
+43 1. Designate an area within a precinct or voting center
+44 for processing electors with their voted early ballots that is
+45 physically separate from the area for voters who are voting
+46 pursuant to section 16-579.
+- 27 -
+
+House Amendments to S.C.R. 1027
+1 2. Provide adequate poll workers, election officials
+2 and equipment necessary to conduct voting pursuant to this
+3 section and section 16-579.02.
+4 3. Categorize and tally separately in the official
+5 canvass and other reports electors whose voted early ballots
+6 are tabulated at the precinct or voting center. The tally
+7 shall be reported by precinct in the official canvass and
+8 other voting reports.
+9 4. Reconcile for that polling place or voting center
+10 the number of electors who appear on the signature roster or
+11 [e-pollbook] [ELECTRONIC POLLBOOK] with the number of
+12 completed early ballot affidavits and the voted early ballots
+13 tabulated on-site. >>
+14 <<Sec. 11. Section 16-579.02, Arizona Revised Statutes,
+15 is amended to read:
+16 16-579.02. Election day early ballot on-site tabulation
+17 procedure; fund
+18 A. A qualified elector who appears at a voting center
+19 or at the elector's designated polling place that allows for
+20 the on-site tabulation of early ballots with the elector's
+21 voted early ballot shall present identification as prescribed
+22 in section 16-579, subsection A, paragraph 1 and proceed as
+23 follows:
+24 1. If the elector does not present identification that
+25 complies with section 16-579, subsection A, paragraph 1, the
+26 elector shall [either deposit the elector's voted early ballot
+27 in its affidavit envelope in an official drop box or] proceed
+28 to the area designated for election day voting to surrender
+29 the early ballot to the election board for retention and not
+30 for tabulating. The elector shall then be allowed to vote a
+31 provisional ballot as prescribed in section 16-584. An
+32 election official may not allow for the on-site tabulation of
+33 an early ballot if the elector does not present identification
+34 that complies with section 16-579, subsection A, paragraph 1.
+35 2. If the elector presents sufficient identification to
+36 comply with section 16-579, subsection A, paragraph 1, the
+37 elector shall present the elector's early ballot affidavit to
+38 the election official in charge of the signature roster, and
+39 the election official shall confirm that the name and address
+40 on the completed affidavit reasonably appear to be the same as
+41 the name and address on the precinct register.
+42 3. If the elector's affidavit is not complete, the
+43 election official in charge of the signature roster shall
+44 allow the elector to complete the affidavit. The election
+45 official may not allow for the on-site tabulation of an early
+46 ballot until the elector presents a completed early ballot
+47 affidavit.
+- 28 -
+
+House Amendments to S.C.R. 1027
+1 B. If the elector's affidavit is complete, the
+2 elector's name shall be numbered consecutively by the clerk
+3 and in the order of application for early ballot tabulation.
+4 C. For precincts in which a paper signature roster is
+5 used, each qualified elector shall sign the elector's name in
+6 the signature roster as prescribed in section 16-579,
+7 subsection D before proceeding to the tabulating equipment.
+8 D. For precincts in which an electronic pollbook is
+9 used, each qualified elector shall sign the elector's name as
+10 prescribed in section 16-579, subsection E before proceeding
+11 to the tabulating equipment.
+12 E. After signing the signature roster or electronic
+13 pollbook, the elector shall proceed to the tabulating
+14 equipment and while under the observation of an election
+15 official, remove the early ballot from the completed affidavit
+16 envelope, deposit the empty completed affidavit envelope in
+17 the secured and labeled drop box and insert the early ballot
+18 into a tabulating machine. An early ballot that has been
+19 separated from the elector's completed affidavit envelope may
+20 not be removed from the on-site early ballot tabulation area.
+21 F. The drop box prescribed in subsection E of this
+22 section shall be clearly labeled to indicate that the
+23 completed affidavits are from ballots tabulated pursuant to
+24 this section and shall be secured in a manner substantially
+25 similar to other ballot boxes at that location.
+26 G. Any qualified elector who lawfully brings to a
+27 polling place or voting center another elector's voted early
+28 ballot that is sealed in its affidavit envelope shall deposit
+29 the other elector's voted early ballot in the appropriate
+30 ballot drop box before entering the on-site early ballot
+31 tabulation area for purposes of tabulating the elector's own
+32 early ballot. The county recorder or other officer in charge
+33 of elections shall ensure that a voter is not in possession of
+34 another voter's ballot within the on-site early ballot
+35 tabulation area.>>
+36 Sec. 12. Title 16, chapter 6, article 1.2, Arizona
+37 Revised Statutes, is amended by adding section 16-919, to
+38 read:
+39 16-919. Foreign contributions prohibited; ballot
+40 measures; certification; definitions
+41 A. A FOREIGN NATIONAL [SHALL] [MAY] NOT DIRECT,
+42 DICTATE, CONTROL OR DIRECTLY OR INDIRECTLY PARTICIPATE IN THE
+43 DECISION-MAKING PROCESS OF ANY PERSON[, ENTITY OR COMMITTEE]
+44 WITH REGARD TO THAT PERSON'S[, ENTITY'S OR COMMITTEE'S]
+45 ACTIVITIES TO INFLUENCE [THE OUTCOME OF] A BALLOT INITIATIVE
+46 OR REFERENDUM [, SUCH AS DECISIONS CONCERNING THE MAKING OF
+- 29 -
+
+House Amendments to S.C.R. 1027
+1 CONTRIBUTIONS OR EXPENDITURES TO INFLUENCE A BALLOT INITIATIVE
+2 OR REFERENDUM].
+3 B. A PERSON, ENTITY OR COMMITTEE SHALL NOT KNOWINGLY OR
+4 WILFULLY RECEIVE, SOLICIT, ACCEPT OR USE CONTRIBUTIONS,
+5 EXPENDITURES OR IN-KIND GOODS OR SERVICES THAT ARE CONTRIBUTED
+6 DIRECTLY OR INDIRECTLY BY A FOREIGN NATIONAL TO INFLUENCE THE
+7 OUTCOME OF AN ELECTION ON A BALLOT MEASURE.
+8 C. A PERSON, ENTITY OR COMMITTEE THAT IS REQUIRED TO
+9 FILE CAMPAIGN FINANCE REPORTS PURSUANT TO SECTION 16-926
+10 SHALL:
+11 1. CERTIFY UNDER PENALTY OF PERJURY IN THOSE REPORTS
+12 THAT THE PERSON, ENTITY OR COMMITTEE HAS NOT KNOWINGLY OR
+13 WILFULLY RECEIVED, SOLICITED, ACCEPTED OR USED CONTRIBUTIONS,
+14 EXPENDITURES OR IN-KIND GOODS OR SERVICES IN VIOLATION OF
+15 SUBSECTION B OF THIS SECTION.
+16 2. AFFIRM THAT EACH PERSON THAT CONTRIBUTED TO
+17 INFLUENCE THE OUTCOME OF AN ELECTION ON A BALLOT MEASURE IS
+18 NOT A FOREIGN NATIONAL AND HAS NOT KNOWINGLY OR WILFULLY
+19 RECEIVED, SOLICITED OR ACCEPTED, WHETHER DIRECTLY OR
+20 INDIRECTLY, CONTRIBUTIONS, EXPENDITURES OR IN-KIND GOODS OR
+21 SERVICES FROM ONE OR MORE PROHIBITED SOURCES AGGREGATING MORE
+22 THAN $100,000 WITHIN THE FOUR-YEAR PERIOD IMMEDIATELY
+23 PRECEDING THE DATE ON WHICH THE CONTRIBUTION IS MADE.
+24 D. THE SECRETARY OF STATE SHALL REQUIRE ANY PERSON,
+25 ENTITY OR COMMITTEE THAT FILES A STATEMENT OF ORGANIZATION
+26 PURSUANT TO SECTION 16-906 WITH THE INTENT OR PURPOSE OF
+27 INFLUENCING THE OUTCOME OF AN ELECTION ON A BALLOT MEASURE TO
+28 CERTIFY THAT NO PRELIMINARY ACTIVITY WAS FUNDED BY PROHIBITED
+29 SOURCES, WHETHER DIRECTLY OR INDIRECTLY.
+30 E. A PERSON THAT MAKES A CONTRIBUTION TO A PERSON,
+31 ENTITY OR COMMITTEE THAT IS REQUIRED TO FILE A CAMPAIGN
+32 FINANCE REPORT PURSUANT TO SECTION 16-926 FOR INFLUENCING THE
+33 OUTCOME OF AN ELECTION ON A BALLOT MEASURE OR A PERSON THAT
+34 MAKES A BALLOT MEASURE EXPENDITURE THAT IS REQUIRED TO BE
+35 REPORTED UNDER SECTION 16-926 SHALL PROVIDE WITHIN FORTY-EIGHT
+36 HOURS AFTER MAKING THAT CONTRIBUTION OR EXPENDITURE A
+37 CERTIFICATION TO THE PERSON, THE ENTITY OR THE COMMITTEE
+38 TREASURER, IF APPLICABLE, AND THE SECRETARY OF STATE THAT
+39 INCLUDES A DATED AND SWORN STATEMENT UNDER PENALTY OF PERJURY
+40 THAT THE PERSON IS NOT A FOREIGN NATIONAL, THAT THE PERSON HAS
+41 NOT KNOWINGLY OR WILFULLY RECEIVED, SOLICITED OR ACCEPTED,
+42 WHETHER DIRECTLY OR INDIRECTLY, CONTRIBUTIONS, EXPENDITURES OR
+43 IN-KIND GOODS OR SERVICES FROM ONE OR MORE PROHIBITED SOURCES
+44 AGGREGATING MORE THAN $100,000 WITHIN THE FOUR-YEAR PERIOD
+45 IMMEDIATELY PRECEDING THE DATE ON WHICH THE CONTRIBUTION OR
+46 EXPENDITURE IS MADE AND THAT THE PERSON WILL NOT ACCEPT
+47 CONTRIBUTIONS, EXPENDITURES OR IN-KIND GOODS OR SERVICES FROM
+- 30 -
+
+House Amendments to S.C.R. 1027
+1 A FOREIGN NATIONAL UNTIL AFTER THE DATE OF THE ELECTION IN
+2 WHICH THE BALLOT MEASURE WILL APPEAR ON THE BALLOT. THIS
+3 SUBSECTION DOES NOT APPLY TO A PERSON OR ORGANIZATION WHEN
+4 PROVIDING COMMON GOODS.
+5 F. THE CERTIFICATIONS PRESCRIBED BY THIS SECTION ARE IN
+6 ADDITION TO ANY REPORTS REQUIRED BY SECTION 16-926.
+7 G. NOTHING IN THIS SECTION SHALL BE DEEMED TO CREATE OR
+8 ELIMINATE ANY EXISTING DONOR DISCLOSURE RIGHTS OR DUTIES
+9 BEYOND THOSE ENUMERATED IN THIS SECTION.
+10 H. A DETERMINATION THAT A PERSON REQUIRED TO PROVIDE
+11 THE CERTIFICATION PRESCRIBED BY THIS SECTION HAS ACCEPTED
+12 CONTRIBUTIONS, EXPENDITURES OR IN-KIND GOODS OR SERVICES FROM
+13 FOREIGN NATIONALS IN AN AGGREGATE AMOUNT OF MORE THAN $100,000
+14 WITHIN THE APPLICABLE FOUR-YEAR PERIOD CREATES A PRESUMPTION
+15 THAT THE PERSON IS IN VIOLATION OF THIS SECTION.
+16 I. FOR THE PURPOSES OF THIS SECTION:
+17 1. "COMMON GOODS" MEANS ITEMS THAT ARE COMMONLY USED
+18 ACROSS A WIDE VARIETY OF ORGANIZATIONS AND THAT ARE NOT
+19 SPECIFIC TO INFLUENCING THE OUTCOME OF AN ELECTION ON A BALLOT
+20 MEASURE.
+21 2. "CONTRIBUTION" HAS THE SAME MEANING PRESCRIBED IN
+22 SECTION 16-901.
+23 3. "DIRECTLY OR INDIRECTLY" MEANS ACTING EITHER ALONE
+24 OR JOINTLY WITH, THROUGH OR ON BEHALF OF ANY OTHER INDIVIDUAL,
+25 PERSON, COMMITTEE OR ENTITY.
+26 4. "EXPENDITURE" HAS THE SAME MEANING PRESCRIBED IN
+27 SECTION 16-901.
+28 5. "FOREIGN NATIONAL" MEANS:
+29 (a) AN INDIVIDUAL WHO IS NOT A CITIZEN OR LAWFUL
+30 PERMANENT RESIDENT OF THE UNITED STATES.
+31 (b) A GOVERNMENT, SUBDIVISION OR MUNICIPALITY OF A
+32 FOREIGN COUNTRY.
+33 (c) A FOREIGN POLITICAL PARTY.
+34 (d) ANY ENTITY AS DEFINED IN SECTION 16-901 THAT IS
+35 ORGANIZED UNDER THE LAWS OF OR HAS ITS PRINCIPAL PLACE OF
+36 BUSINESS IN A FOREIGN COUNTRY.
+37 (e) ANY UNITED STATES ENTITY AS DEFINED IN SECTION
+38 16-901 THAT IS WHOLLY OR MAJORITY OWNED BY ANY FOREIGN
+39 NATIONAL UNLESS ALL OF THE FOLLOWING APPLY:
+40 (i) ANY CONTRIBUTION OR EXPENDITURE IT MAKES DERIVES
+41 ENTIRELY FROM MONIES GENERATED BY THE ENTITY'S OPERATIONS IN
+42 THE UNITED STATES.
+43 (ii) ALL DECISIONS CONCERNING THE CONTRIBUTION OR
+44 EXPENDITURE ARE MADE BY INDIVIDUALS WHO ARE UNITED STATES
+45 CITIZENS OR PERMANENT RESIDENTS, EXCEPT FOR DECISIONS SETTING
+46 OVERALL BUDGET AMOUNTS.
+- 31 -
+
+House Amendments to S.C.R. 1027
+1 (f) DOES NOT INCLUDE FEDERALLY RECOGNIZED SOVEREIGN
+2 TRIBAL NATIONS.
+3 6. "PERSON" MEANS AN INDIVIDUAL OR A CORPORATION OR
+4 OTHER ENTITY AS DEFINED IN SECTION 16-901.
+5 7. "PRELIMINARY ACTIVITY" INCLUDES CONDUCTING A POLL OR
+6 FOCUS GROUP, DRAFTING BALLOT MEASURE LANGUAGE, MAKING
+7 TELEPHONE CALLS OR TRAVELING.
+8 8. "PROHIBITED SOURCES" MEANS CONTRIBUTIONS, IN-KIND
+9 GOODS OR SERVICES OR EXPENDITURES BY A FOREIGN NATIONAL.
+10 Sec. 13. Title 16, chapter 6, article 1.3, Arizona
+11 Revised Statutes, is amended by adding section 16-923, to
+12 read:
+13 16-923. Ballot measure expenditures; recordkeeping
+14 A. ANY PERSON WHO MAKES A BALLOT MEASURE EXPENDITURE
+15 SHALL KEEP AND PRESERVE A RECORD OF THE EXPENDITURE FOR TWO
+16 YEARS FOLLOWING THE END OF THE ELECTION CYCLE DURING WHICH THE
+17 EXPENDITURE WAS MADE.
+18 B. A PERSON, ENTITY OR COMMITTEE THAT IS REQUIRED TO
+19 FILE CAMPAIGN FINANCE REPORTS PURSUANT TO SECTION 16-926 AND
+20 THAT RECEIVES A BALLOT MEASURE EXPENDITURE SHALL KEEP AND
+21 PRESERVE A RECORD OF THE EXPENDITURE FOR TWO YEARS FOLLOWING
+22 THE END OF THE ELECTION CYCLE IN WHICH THE BALLOT MEASURE
+23 EXPENDITURE WAS RECEIVED.
+24 <<Sec. 14. Severability
+25 [If a provision of this act or its application to any
+26 person or circumstance is held invalid, the invalidity does
+27 not affect other provisions or applications of the act that
+28 can be given effect without the invalid provision or
+29 application, and to this end the provisions of this act are
+30 severable.>>
+31 << Sec. 15. Legislative findings
+32 [The legislature finds that:
+33 1. Arizona takes far longer than most other states to
+34 report its final vote tabulations for elections.
+35 2. The most significant causal factor in Arizona's
+36 delayed vote count is matching signatures to the signatures in
+37 the voter file for envelopes for early ballots that are
+38 returned on or shortly before election day, sometimes called
+39 "late early ballots".
+40 3. Another cause of administrative delays in Arizona
+41 elections is the recent surge in emergency voting during the
+42 weekend before election day. Originally intended to
+43 accommodate voters with bona fide last-minute emergencies that
+44 would otherwise interfere with voting, emergency voting has
+45 recently shifted to an unauthorized expansion of the early
+46 voting period without any meaningful confirmation that voters
+47 are, in fact, burdened by a last-minute emergency that would
+- 32 -
+
+House Amendments to S.C.R. 1027
+1 otherwise prevent them from voting. This recent expansion of
+2 emergency voting diverts scarce resources from elections
+3 officials' offices at the very end of the election cycle, when
+4 time and manpower are most precious, that otherwise could be
+5 used to fully process early ballots, ensure smooth operations
+6 on election day and facilitate the prompt reporting of
+7 election results.
+8 4. Arizona's delayed results are sometimes perceived as
+9 evidence of election worker incompetence or inefficiency or as
+10 an opportunity for unscrupulous participants to affect the
+11 ballot tabulation process improperly. In this way, Arizona's
+12 delay in reporting final numbers reduces public confidence in
+13 Arizona's voting system.
+14 5. By decentralizing and streamlining the process for
+15 confirming voter identity associated with late early ballots
+16 and eliminating emergency voting during the days immediately
+17 before election day, Arizona can substantially reduce
+18 administrative burdens, speed up the ballot tabulation process
+19 and increase confidence in the electoral system.
+20 6. By enlarging the overall early voting period and
+21 maintaining other voting rights and processes such as
+22 in-person early voting, in person election day voting, early
+23 voting by mail through the Friday before election day, special
+24 election boards, accessible voting systems and translations
+25 for protected language groups, the proposed changes in Arizona
+26 election administration processes will not have a substantial
+27 net effect on either access to or the ease of voting in
+28 Arizona.>>
+29 <<Sec. 16 Short title
+30 [This act may be cited as the "Arizona Secure Elections
+31 Act".]>>
+32 2. The Secretary of State shall submit this proposition to the
+33 voters at the next general election as provided by article IV, part 1,
+34 section 1, Constitution of Arizona.
+35 Enroll and engross to conform
+36 Amend title to conform
+And, as so amended, it do pass
+JOHN GILLETTE
+CHAIRMAN
+SCR1027FEDERALISM MILITARY AFFAIRS ELECTIONS.docx
+03/26/2025
+07:07 PM
+H: JH/ls
+- 33 -

@@ -1,0 +1,180 @@
+Title: 
+Official Title: 
+Source: versions - HOUSE - Appropriations - Strike Everything
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+Fifty-seventh Legislature Appropriations
+First Regular Session H.B. 2323
+PROPOSED
+HOUSE OF REPRESENTATIVES AMENDMENTS TO H.B. 2323
+(Reference to printed bill)
+1 Strike everything after the enacting clause and insert:
+2 "Section 1. Laws 2023, chapter 133, section 113, as amended by Laws
+3 2024, chapter 209, section 11, is amended to read:
+4 Sec. 113. Automation projects fund; appropriations; quarterly
+5 reports; exemption; fiscal year 2023-2024
+6 A. The sum of $20,647,800 is appropriated from the human resources
+7 information system subaccount in the automation projects fund established
+8 pursuant to section 41-714, Arizona Revised Statutes, in fiscal year
+9 2023-2024 to the department of administration to replace the human
+10 resources information system.
+11 B. The following amounts are appropriated from the health and human
+12 services information system subaccount in the automation projects fund
+13 established pursuant to section 41-714, Arizona Revised Statutes, in fiscal
+14 year 2023-2024 to the department of administration for the following
+15 statewide health and human services information technology projects:
+16 1. $6,700,000 for a new information technology platform to
+17 authenticate individuals applying for health and human service programs to
+18 prevent fraud, waste and abuse. This project is subject to review by the
+19 joint legislative budget committee.
+20 2. $2,814,600 for the development of several modules associated with
+21 the medicaid enterprise system mainframe replacement. This project is
+22 deemed to have been favorably reviewed by the joint legislative budget
+23 committee.
+
+House Amendments to H.B. 2323
+1 3. $1,685,400 for medicaid enterprise system fraud and waste abuse
+2 prevention enhancements. This project is deemed to have been favorably
+3 reviewed by the joint legislative budget committee.
+4 4. $2,000,000 for the medicaid enterprise system systems integrator,
+5 which establishes a platform infrastructure in the cloud to serve as the
+6 foundation for the modular replacement of the prior prepaid medicaid
+7 management information system, and servicenow projects. This amount was
+8 favorably reviewed by the joint legislative budget committee in october
+9 2023.
+10 C. The sum of $1,800,000 is transferred from the health and human
+11 services information system subaccount in the automation projects fund
+12 established pursuant to section 41-714, Arizona revised statutes, in fiscal
+13 year 2023-2024 for deposit in the state general fund.
+14 D. The sum of $2,000,000 is appropriated from the department of
+15 administration subaccount in the automation projects fund established
+16 pursuant to section 41-714, Arizona Revised Statutes, in fiscal year
+17 2023-2024 to the department of administration for the K-12 school financial
+18 transparency reporting portal.
+19 E. The sum of $7,000,000 is appropriated from the corporation
+20 commission subaccount in the automation projects fund established pursuant
+21 to section 41-714, Arizona Revised Statutes, in fiscal year 2023-2024 to
+22 the corporation commission to replace the corporation commission's online
+23 records and filing system. As part of the department of administration's
+24 request for expenditure review pursuant to section 41-714, Arizona Revised
+25 Statutes, the department shall also submit a report for review of the
+26 agency's plan to support the business one-stop project through its
+27 completion, including plans for how the new system will integrate with the
+28 business one-stop solution.
+-2-
+
+House Amendments to H.B. 2323
+1 F. The sum of $494,500 is appropriated from the department of public
+2 safety subaccount in the automation projects fund established pursuant to
+3 section 41-714, Arizona Revised Statutes, in fiscal year 2023-2024 to the
+4 department of public safety to replace the concealed weapons tracking
+5 system.
+6 G. The sum of $19,369,400 is appropriated from the department of
+7 revenue subaccount in the automation projects fund established pursuant to
+8 section 41-714, Arizona Revised Statutes, in fiscal year 2023-2024 to the
+9 department of revenue to implement the integrated tax system modernization
+10 project. The monies appropriated in this subsection shall be spent for an
+11 integrated tax system modernization project that meets the following
+12 minimum specifications:
+13 1. Captures data fields from electronically filed individual and
+14 corporate income tax returns and makes the data available for querying and
+15 reporting purposes. The system shall provide the department of revenue
+16 staff, the joint legislative budget committee staff and governor's office
+17 of strategic planning and budgeting staff direct access to the querying and
+18 reporting functions. The querying and reporting functions shall include
+19 procedures to protect taxpayer confidentiality under applicable state and
+20 federal law.
+21 2. For electronic corporate income tax returns, captures information
+22 regarding the principal business activity of the corporation. This
+23 requirement may be satisfied through North American industry classification
+24 system data listed on federal tax forms. The tax system shall allow for
+25 querying and reporting based on principal business activity.
+26 3. Includes an integrated individual income tax model within the
+27 project and provides the department of revenue staff, the joint legislative
+28 budget committee staff and governor's office of strategic planning and
+29 budgeting staff direct access to the individual income tax model. At a
+30 minimum, the model shall allow the department of revenue staff, the joint
+31 legislative budget committee staff and governor's office of strategic
+-3-
+
+House Amendments to H.B. 2323
+1 planning and budgeting staff to adjust tax law parameters against an
+2 anonymized representative sample of income tax returns to estimate the
+3 fiscal impact of proposed tax legislation. The model shall only include
+4 data from state and federal tax returns that are captured by the tax
+5 system. The individual income tax model shall include procedures to
+6 protect taxpayer confidentiality under applicable state and federal law.
+7 4. Makes individual and corporate income tax data available for
+8 querying, modeling and reporting within twenty-four months following the
+9 end of a tax year.
+10 Before awarding any procurement contract for the tax system, the
+11 department of revenue shall submit a report addressing the project
+12 specifications contained in this subsection for review by the joint
+13 legislative budget committee.
+14 H. As part of the department of administration's request for
+15 expenditure review pursuant to section 41-714, Arizona Revised Statutes
+16 shall, the department shall also submit a report for review of the agency's
+17 plan to support the business one-stop project through its completion,
+18 including plans for how the new system will integrate with the business
+19 one-stop solution.
+20 I. The following amounts are appropriated from the judiciary-supreme
+21 court subaccount in the automation projects fund established pursuant to
+22 section 41-714, Arizona Revised Statutes, in fiscal year 2023-2024 to the
+23 Arizona supreme court for the following automation and information
+24 projects:
+25 1. $3,270,000 to replace the probation case management system.
+26 2. $2,500,000 for a statewide community supervision electronic
+27 monitoring system.
+-4-
+
+House Amendments to H.B. 2323
+1 Quarterly Reports
+2 J. Within thirty days after the last day of each calendar quarter,
+3 the department of administration shall submit to the joint legislative
+4 budget committee a quarterly report on implementing projects approved by
+5 the information technology authorization committee established by section
+6 18-121, Arizona Revised Statutes, including the projects' expenditures to
+7 date, deliverables, timeline for completion and current status.
+8 Nonlapsing
+9 K. The amount AMOUNTS appropriated pursuant to SUBSECTIONS A, B, C,
+10 D, F, G AND I OF this section from the automation projects fund established
+11 by section 41-714, Arizona Revised Statutes, in fiscal year 2023-2024 is
+12 ARE exempt from the provisions of section 35-190, Arizona Revised Statutes,
+13 relating to lapsing of appropriations, until June 30, 2025. THE AMOUNT
+14 APPROPRIATED PURSUANT TO SUBSECTION E OF THIS SECTION FROM THE AUTOMATION
+15 PROJECTS FUND ESTABLISHED BY SECTION 41-714, ARIZONA REVISED STATUTES, IN
+16 FISCAL YEAR 2023-2024 IS EXEMPT FROM THE PROVISIONS OF SECTION 35-190,
+17 ARIZONA REVISED STATUTES, RELATING TO LAPSING OF APPROPRIATIONS, UNTIL JUNE
+18 30, 2026.
+19 L. Notwithstanding Laws 2021, chapter 408, section 117, the
+20 following amounts appropriated from the automation projects fund
+21 established pursuant to section 41-714, Arizona Revised Statutes, in fiscal
+22 year 2021-2022 to the department of administration by Laws 2021, chapter
+23 408, section 117 are exempt from the provisions of section 35-190, Arizona
+24 Revised Statutes, relating to lapsing of appropriations, until June 30,
+25 2024:
+26 1. $7,758,900 from the department of administration subaccount in
+27 the automation projects fund established pursuant to section 41-714,
+28 Arizona Revised Statutes, to develop a business one-stop web portal.
+29 2. $9,000,000 appropriated from the department of economic security
+30 subaccount in the automation projects fund established pursuant to section
+31 41-714, Arizona Revised Statutes, to update the childcare management system
+32 at the department of economic security.
+-5-
+
+House Amendments to H.B. 2323
+1 3. $550,000 appropriated from the department of public safety
+2 subaccount in the automation projects fund established pursuant to section
+3 41-714, Arizona Revised Statutes, to the department of administration to
+4 update the concealed weapons tracking system at the department of public
+5 safety."
+6 Amend title to conform
+JEFF WENINGER
+2323WENINGER2.docx
+02/19/2025
+06:17 PM
+C: SH
+-6-

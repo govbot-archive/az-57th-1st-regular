@@ -1,0 +1,160 @@
+Title: 
+Official Title: 
+Source: versions - SENATE - Shope flr amend (ref GOV) adopted
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+Bill Number: H.B. 2895
+Shope Floor Amendment
+Reference to: Government Committee Amendment
+Amendment drafted by: Leg Council
+FLOOR AMENDMENT EXPLANATION
+1. Allows a contractor that enters into a task order contract with a state governmental
+unit, school district, city, town or county to redact any personal or proprietary
+information from the contract before the contract is posted on the entity's website.
+2. Prohibits the following information from being redacted:
+a) the total dollar amount of the contract;
+b) the identity of the contractor;
+c) a description of the services that will be performed under the contract; and
+d) the length of the contract.
+3. Makes conforming changes.
+Amendment explanation prepared by Samuel Rosenberg
+04/29/2025
+
+Fifty-seventh Legislature Shope
+First Regular Session H.B. 2895
+SHOPE FLOOR AMENDMENT
+SENATE AMENDMENTS TO H.B. 2895
+(Reference to GOVERNMENT Committee amendment)
+Amendment instruction key:
+[GREEN UPPERCASE UNDERLINING IN BRACKETS] indicates that the amendment is adding text to
+statute
+or previously enacted session law.
+[Green lowercase underlining in brackets] indicates that the amendment is adding text to new
+session law or is restoring previously stricken text to existing statute.
+[GREEN UPPERCASE STRIKEOUT IN BRACKETS] indicates that the amendment is removing new text from
+statute or previously enacted session law.
+[Green lowercase strikeout in brackets] indicates that the amendment is removing text from
+existing statute, previously enacted session law or new session law.
+<<Double green carets enclosing an entire section>> indicates that the amendment is adding the
+section to the bill.
+<<Green strikeout with double green carets enclosing an entire section>> indicates that the
+amendment is removing the section to the bill.
+{{ORANGE UPPERCASE UNDERLINING IN DOUBLE CURLY BRACKETS}} indicates that the amendment to an
+amendment is adding text to statute or previously enacted session law.
+{{Orange lowercase underlining in double curly brackets}} indicates that the amendment to an
+amendment is adding text to new session law or is restoring previously stricken text to
+existing statute.
+{{ORANGE UPPERCASE STRIKEOUT IN DOUBLE CURLY BRACKETS}} indicates that the amendment to an
+amendment is removing new text from statute or previously enacted session law.
+{{Orange lowercase strikeout in double curly brackets}} indicates that the amendment to an
+amendment is removing text from existing statute, previously enacted session law or new
+session law.
+≤≤Double orange underlined carets enclosing an entire section≥≥ indicate that the amendment to
+an amendment is adding the section to the bill.
+≤≤Orange strikeout with double orange underlined carets enclosing an entire section≥≥
+indicates that the amendment to an amendment is removing the section from the bill.
+1 The bill as proposed to be amended is reprinted as follows:
+2 <<Section 1. Title 9, chapter 4, article 8, Arizona Revised
+3 Statutes, is amended by adding section 9-500.52, to read:
+4 9-500.52. Task order contracts; website; posting; redaction;
+5 exceptions; definition
+6 [A. A CITY OR TOWN THAT ENTERS INTO A TASK ORDER CONTRACT WITH A
+7 CONTRACTOR IN THIS STATE SHALL CONSPICUOUSLY POST THE CONTRACT ON THE
+8 CITY'S OR TOWN'S WEBSITE.
+9 {{B. A CONTRACTOR THAT ENTERS INTO A TASK ORDER CONTRACT WITH A
+10 CITY OR TOWN MAY REDACT ANY PERSONAL OR PROPRIETARY INFORMATION FROM THE
+11 CONTRACT BEFORE THE CONTRACT IS POSTED ON THE CITY'S OR TOWN'S WEBSITE
+12 PURSUANT TO SUBSECTION A OF THIS SECTION.
+13 C. NOTWITHSTANDING SUBSECTION B OF THIS SECTION, THE FOLLOWING MAY
+14 NOT BE REDACTED:
+15 1. THE TOTAL DOLLAR AMOUNT OF THE CONTRACT.
+16 2. THE IDENTITY OF THE CONTRACTOR.
+
+Senate Amendments to H.B. 2895
+1 3. A DESCRIPTION OF THE SERVICES THAT WILL BE PERFORMED UNDER THE
+2 CONTRACT.
+3 4. THE LENGTH OF THE CONTRACT.}}
+4 {{B.}} {{D.}} FOR THE PURPOSES OF THIS SECTION, "TASK ORDER
+5 CONTRACT" MEANS AN INDEFINITE DELIVERY OR INDEFINITE QUANTITY CONTRACT FOR
+6 SUPPLIES OR SERVICES THAT PROVIDES FOR THE ISSUANCE OF A TASK ORDER FOR
+7 SERVICES OR SUPPLIES DURING THE CONTRACTUAL PERIOD.]>>
+8 <<Sec. 2. Title 11, chapter 2, article 4, Arizona Revised Statutes,
+9 is amended by adding section 11-269.30, to read:
+10 11-269.30. Task order contracts; website; posting; redaction;
+11 exceptions; definition
+12 [A. A COUNTY THAT ENTERS INTO A TASK ORDER CONTRACT WITH A
+13 CONTRACTOR IN THIS STATE SHALL CONSPICUOUSLY POST THE CONTRACT ON THE
+14 COUNTY'S WEBSITE.
+15 {{B. A CONTRACTOR THAT ENTERS INTO A TASK ORDER CONTRACT WITH A
+16 COUNTY MAY REDACT ANY PERSONAL OR PROPRIETARY INFORMATION FROM THE
+17 CONTRACT BEFORE THE CONTRACT IS POSTED ON THE COUNTY'S WEBSITE PURSUANT TO
+18 SUBSECTION A OF THIS SECTION.
+19 C. NOTWITHSTANDING SUBSECTION B OF THIS SECTION, THE FOLLOWING MAY
+20 NOT BE REDACTED:
+21 1. THE TOTAL DOLLAR AMOUNT OF THE CONTRACT.
+22 2. THE IDENTITY OF THE CONTRACTOR.
+23 3. A DESCRIPTION OF THE SERVICES THAT WILL BE PERFORMED UNDER THE
+24 CONTRACT.
+25 4. THE LENGTH OF THE CONTRACT.}}
+26 {{B.}} {{D.}} FOR THE PURPOSES OF THIS SECTION, "TASK ORDER
+27 CONTRACT" MEANS AN INDEFINITE DELIVERY OR INDEFINITE QUANTITY CONTRACT FOR
+28 SUPPLIES OR SERVICES THAT PROVIDES FOR THE ISSUANCE OF A TASK ORDER FOR
+29 SERVICES OR SUPPLIES DURING THE CONTRACTUAL PERIOD.]>>
+30 <<Sec. 3. Title 15, chapter 1, article 1, Arizona Revised Statutes,
+31 is amended by adding section 15-120.05, to read:
+32 15-120.05. Task order contracts; website; posting; redaction;
+33 exceptions; definition
+34 [A. A SCHOOL DISTRICT THAT ENTERS INTO A TASK ORDER CONTRACT WITH A
+35 CONTRACTOR IN THIS STATE SHALL CONSPICUOUSLY POST THE CONTRACT ON THE
+36 SCHOOL DISTRICT'S WEBSITE.
+37 {{B. A CONTRACTOR THAT ENTERS INTO A TASK ORDER CONTRACT WITH A
+38 SCHOOL DISTRICT MAY REDACT ANY PERSONAL OR PROPRIETARY INFORMATION FROM
+39 THE CONTRACT BEFORE THE CONTRACT IS POSTED ON THE SCHOOL DISTRICT'S
+40 WEBSITE PURSUANT TO SUBSECTION A OF THIS SECTION.
+41 C. NOTWITHSTANDING SUBSECTION B OF THIS SECTION, THE FOLLOWING MAY
+42 NOT BE REDACTED:
+43 1. THE TOTAL DOLLAR AMOUNT OF THE CONTRACT.
+44 2. THE IDENTITY OF THE CONTRACTOR.
+45 3. A DESCRIPTION OF THE SERVICES THAT WILL BE PERFORMED UNDER THE
+46 CONTRACT.
+47 4. THE LENGTH OF THE CONTRACT.}}
+-2-
+
+Senate Amendments to H.B. 2895
+1 {{B.}} {{D.}} FOR THE PURPOSES OF THIS SECTION, "TASK ORDER
+2 CONTRACT" MEANS AN INDEFINITE DELIVERY OR INDEFINITE QUANTITY CONTRACT FOR
+3 SUPPLIES OR SERVICES THAT PROVIDES FOR THE ISSUANCE OF A TASK ORDER FOR
+4 SERVICES OR SUPPLIES DURING THE CONTRACTUAL PERIOD.]>>
+5 Sec. 4. Title 41, chapter 23, article 1, Arizona Revised Statutes,
+6 is amended by adding section 41-2505, to read:
+7 41-2505. Task order contracts; website; posting; redaction;
+8 exceptions; definition
+9 A. A STATE [GOVERNMENT][GOVERNMENTAL] UNIT THAT ENTERS INTO A TASK
+10 ORDER CONTRACT WITH A CONTRACTOR IN THIS STATE SHALL CONSPICUOUSLY POST
+11 THE CONTRACT ON THE STATE GOVERNMENTAL UNIT'S WEBSITE.
+12 {{B. A CONTRACTOR THAT ENTERS INTO A TASK ORDER CONTRACT WITH A
+13 STATE GOVERNMENTAL UNIT MAY REDACT ANY PERSONAL OR PROPRIETARY INFORMATION
+14 FROM THE CONTRACT BEFORE THE CONTRACT IS POSTED ON THE STATE GOVERNMENTAL
+15 UNIT'S WEBSITE PURSUANT TO SUBSECTION A OF THIS SECTION.
+16 C. NOTWITHSTANDING SUBSECTION B OF THIS SECTION, THE FOLLOWING MAY
+17 NOT BE REDACTED:
+18 1. THE TOTAL DOLLAR AMOUNT OF THE CONTRACT.
+19 2. THE IDENTITY OF THE CONTRACTOR.
+20 3. A DESCRIPTION OF THE SERVICES THAT WILL BE PERFORMED UNDER THE
+21 CONTRACT.
+22 4. THE LENGTH OF THE CONTRACT.}}
+23 {{B.}} {{D.}} FOR THE PURPOSES OF THIS SECTION, "TASK ORDER
+24 CONTRACT" MEANS AN INDEFINITE DELIVERY OR INDEFINITE QUANTITY CONTRACT FOR
+25 SUPPLIES OR SERVICES THAT PROVIDES FOR THE ISSUANCE OF A TASK ORDER FOR
+26 SERVICES OR SUPPLIES DURING THE CONTRACTUAL PERIOD.
+27 Enroll and engross to conform
+28 Amend title to conform
+THOMAS "T.J." SHOPE
+2895FloorSHOPE.docx
+04/29/2025
+12:22 PM
+C: AH
+-3-

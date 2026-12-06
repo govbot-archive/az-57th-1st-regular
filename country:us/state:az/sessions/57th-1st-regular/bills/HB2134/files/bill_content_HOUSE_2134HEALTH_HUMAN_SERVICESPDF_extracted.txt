@@ -1,0 +1,432 @@
+Title: 
+Official Title: 
+Source: versions - HOUSE - 2134HEALTH  HUMAN SERVICES.PDF
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+Fifty-seventh Legislature
+First Regular Session
+COMMITTEE ON HEALTH & HUMAN SERVICES
+HOUSE OF REPRESENTATIVES AMENDMENTS TO H.B. 2134
+(Reference to printed bill)
+Amendment instruction key:
+[GREEN UNDERLINING IN BRACKETS] indicates text added to statute or
+previously enacted session law.
+[Green underlining in brackets] indicates text added to new session law
+or text restoring existing law.
+[GREEN STRIKEOUT IN BRACKETS] indicates new text removed from statute
+or previously enacted session law.
+[Green strikeout in brackets] indicates text removed from existing statute,
+previously enacted session law or new session law.
+<<Green carets>> indicate a section added to the bill.
+<<Green strikeout in carets>> indicates a section removed from the bill.
+1 The bill as proposed to be amended is reprinted as follows:
+2 <<Section 1. Section 32-2501, Arizona Revised Statutes, is amended
+3 to read:
+4 START_STATUTE32-2501. Definitions
+5 In this chapter, unless the context otherwise requires:
+6 1. "Active license" means a regular license issued pursuant to this
+7 chapter.
+8 2. "Adequate records" means legible medical records containing, at
+9 a minimum, sufficient information to identify the patient, support the
+10 diagnosis, justify the treatment, accurately document the results,
+11 indicate advice and cautionary warnings provided to the patient and
+12 provide sufficient information for another practitioner to assume
+13 continuity of the patient's care at any point in the course of treatment.
+14 3. "Advisory letter" means a nondisciplinary letter to notify a
+15 physician assistant that either:
+16 (a) While there is insufficient evidence to support disciplinary
+17 action, the board believes that continuation of the activities that led to
+18 the investigation may result in further board action against the licensee.
+19 (b) The violation is a minor or technical violation that is not of
+20 sufficient merit to warrant disciplinary action.
+21 (c) While the licensee has demonstrated substantial compliance
+22 through rehabilitation or remediation that has mitigated the need for
+23 disciplinary action, the board believes that repetition of the activities
+24 that led to the investigation may result in further board action against
+25 the licensee.
+26 4. "Approved program" means a physician assistant educational
+27 program accredited by the accreditation review commission on education for
+28 physician assistants, or one of its predecessor agencies, the committee on
+
+House Amendments to H.B. 2134
+1 allied health education and accreditation or the commission on the
+2 accreditation of allied health educational programs.
+3 5. "Board" means the Arizona regulatory board of physician
+4 assistants.
+5 6. "Collaborating physician or entity" means a physician, physician
+6 group practice, physician private practice or licensed health care
+7 institution that employs or collaborates with a physician assistant who
+8 has at least eight thousand hours of clinical practice as certified by the
+9 board pursuant to section 32-2536 and does not require a supervision
+10 agreement and that designates one or more physicians by name or position
+11 who is responsible for the oversight of COLLABORATE WITH the physician
+12 assistant.
+13 7. "Completed application" means an application for which the
+14 applicant has supplied all required fees, information and correspondence
+15 requested by the board on forms and in a manner acceptable to the board.
+16 8. "Immediate family" means the spouse, natural or adopted
+17 children, father, mother, brothers and sisters of the physician assistant
+18 and the natural or adopted children, father, mother, brothers and sisters
+19 of the physician assistant's spouse.
+20 9. "Letter of reprimand" means a disciplinary letter that is issued
+21 by the board and that informs the physician assistant that the physician
+22 assistant's conduct violates state or federal law and may require the
+23 board to monitor the physician assistant.
+24 10. "Limit" means a nondisciplinary action that is taken by the
+25 board and that alters a physician assistant's practice or medical
+26 activities if there is evidence that the physician assistant is or may be
+27 mentally or physically unable to safely engage in health care tasks.
+28 11. "Medically incompetent" means that a physician assistant lacks
+29 sufficient medical knowledge or skills, or both, in performing delegated
+30 health care tasks to a degree likely to endanger the health or safety of
+31 patients.
+32 12. "Minor surgery":
+33 (a) Means those invasive procedures that may be performed by a
+34 physician assistant, that are consistent with the training and experience
+35 of the physician assistant, that are normally taught in courses of
+36 training approved by the board, that have been approved by the board as
+37 falling within the scope of practice of a physician assistant and that are
+38 consistent with the practice setting requirements of the physician
+39 assistant.
+40 (b) Does not include a surgical abortion.
+41 13. "Physician" means a physician who is licensed pursuant to
+42 chapter 13 or 17 of this title.
+43 14. "Physician assistant" means a person who is licensed pursuant
+44 to this chapter.
+45 15. "Regular license" means a valid and existing license that is
+46 issued pursuant to section 32-2521 to perform health care tasks.
+-2-
+
+House Amendments to H.B. 2134
+1 16. "Restrict" means a disciplinary action that is taken by the
+2 board and that alters a physician assistant's practice or medical
+3 activities if there is evidence that the physician assistant is or may be
+4 medically incompetent or guilty of unprofessional conduct.
+5 17. "Supervising physician" means a physician who holds a current
+6 unrestricted license, who supervises a physician assistant who has less
+7 than eight thousand hours of clinical practice and who assumes legal
+8 responsibility for health care tasks performed by the physician assistant.
+9 18. "Supervision" means a physician's opportunity or ability to
+10 provide or exercise direction and control over the services of a physician
+11 assistant. Supervision does not require a physician's constant physical
+12 presence if the supervising physician is or can be easily in contact with
+13 the physician assistant by telecommunication.
+14 19. "Supervision agreement" means a written or electronic signed
+15 agreement that both:
+16 (a) Describes the scope of practice for a physician assistant who
+17 has less than eight thousand hours of clinical practice.
+18 (b) Is between the physician assistant and a physician or the
+19 physician assistant's employer that employs or has on medical staff at
+20 least one physician who may provide oversight, as applicable, and who
+21 holds a current unrestricted license. For the purposes of this
+22 subdivision, "employer" means a physician, physician group practice,
+23 physician private practice or licensed health care institution.
+24 20. "Unprofessional conduct" includes the following acts by a
+25 physician assistant that occur in this state or elsewhere:
+26 (a) Violating any federal or state law or rule that applies to the
+27 performance of health care tasks as a physician assistant. Conviction in
+28 any court of competent jurisdiction is conclusive evidence of a violation.
+29 (b) Claiming to be a physician or knowingly allowing another person
+30 to represent that person as a physician.
+31 (c) Performing health care tasks that do not meet the supervision
+32 or collaboration requirements, as applicable, pursuant to section 32-2531.
+33 (d) Exhibiting a pattern of using or being under the influence of
+34 alcohol or drugs or a similar substance while performing health care tasks
+35 or to the extent that judgment may be impaired and the ability to perform
+36 health care tasks detrimentally affected.
+37 (e) Signing a blank, undated or predated prescription form.
+38 (f) Committing gross malpractice, repeated malpractice or any
+39 malpractice resulting in the death of a patient.
+40 (g) Representing that a manifestly incurable disease or infirmity
+41 can be permanently cured or that a disease, ailment or infirmity can be
+42 cured by a secret method, procedure, treatment, medicine or device, if
+43 this is not true.
+44 (h) Refusing to divulge to the board on demand the means, method,
+45 procedure, modality of treatment or medicine used in treating a disease,
+46 injury, ailment or infirmity.
+-3-
+
+House Amendments to H.B. 2134
+1 (i) Prescribing or dispensing controlled substances or
+2 prescription-only drugs for which the physician assistant is not approved
+3 or in excess of the amount authorized pursuant to this chapter.
+4 (j) Committing any conduct or practice that is or might be harmful
+5 or dangerous to the health of a patient or the public.
+6 (k) Violating a formal order, probation or stipulation issued by
+7 the board.
+8 (l) Failing to clearly disclose the person's identity as a
+9 physician assistant in the course of the physician assistant's employment.
+10 (m) Failing to use and affix the initials "P.A." or "P.A.-C." after
+11 the physician assistant's name or signature on charts, prescriptions or
+12 professional correspondence.
+13 (n) Procuring or attempting to procure a physician assistant
+14 license by fraud, misrepresentation or knowingly taking advantage of the
+15 mistake of another.
+16 (o) Having professional connection with or lending the physician
+17 assistant's name to an illegal practitioner of any of the healing arts.
+18 (p) Failing or refusing to maintain adequate records for a patient.
+19 (q) Using controlled substances that have not been prescribed by a
+20 physician, physician assistant, dentist or nurse practitioner for use
+21 during a prescribed course of treatment.
+22 (r) Prescribing or dispensing controlled substances to members of
+23 the physician assistant's immediate family.
+24 (s) Prescribing, dispensing or administering any controlled
+25 substance or prescription-only drug for other than accepted therapeutic
+26 purposes.
+27 (t) Dispensing a schedule II controlled substance that is an
+28 opioid, except as provided in section 32-2532.
+29 (u) Knowingly making any written or oral false or fraudulent
+30 statement in connection with the performance of health care tasks or when
+31 applying for privileges or renewing an application for privileges at a
+32 health care institution.
+33 (v) Committing a felony, whether or not involving moral turpitude,
+34 or a misdemeanor involving moral turpitude. In either case, conviction by
+35 a court of competent jurisdiction or a plea of no contest is conclusive
+36 evidence of the commission.
+37 (w) Having a certification or license refused, revoked, suspended,
+38 limited or restricted by any other licensing jurisdiction for the
+39 inability to safely and skillfully perform health care tasks or for
+40 unprofessional conduct as defined by that jurisdiction that directly or
+41 indirectly corresponds to any act of unprofessional conduct as prescribed
+42 by this paragraph.
+43 (x) Having sanctions including restriction, suspension or removal
+44 from practice imposed by an agency of the federal government.
+45 (y) Violating or attempting to violate, directly or indirectly, or
+46 assisting in or abetting the violation of or conspiring to violate a
+47 provision of this chapter.
+-4-
+
+House Amendments to H.B. 2134
+1 (z) Using the term "doctor" or the abbreviation "Dr." on a name tag
+2 or in a way that leads the public to believe that the physician assistant
+3 is licensed to practice as an allopathic or osteopathic physician in this
+4 state.
+5 (aa) Failing to furnish legally requested information to the board
+6 or its investigator in a timely manner.
+7 (bb) Failing to allow properly authorized board personnel to
+8 examine on demand documents, reports and records of any kind relating to
+9 the physician assistant's performance of health care tasks.
+10 (cc) Knowingly making a false or misleading statement on a form
+11 required by the board or in written correspondence or attachments
+12 furnished to the board.
+13 (dd) Failing to submit to a body fluid examination and other
+14 examinations known to detect the presence of alcohol or other drugs
+15 pursuant to an agreement with the board or an order of the board.
+16 (ee) Violating a formal order, probation agreement or stipulation
+17 issued or entered into by the board or its executive director.
+18 (ff) Except as otherwise required by law, intentionally betraying a
+19 professional secret or intentionally violating a privileged communication.
+20 (gg) Allowing the use of the licensee's name in any way to enhance
+21 or allow the continuance of the activities of, or maintaining a
+22 professional connection with, an illegal practitioner of medicine or the
+23 performance of health care tasks by a person who is not licensed pursuant
+24 to this chapter.
+25 (hh) Committing false, fraudulent, deceptive or misleading
+26 advertising by a physician assistant or the physician assistant's staff or
+27 representative.
+28 (ii) Knowingly failing to disclose to a patient on a form that is
+29 prescribed by the board and that is dated and signed by the patient or
+30 guardian acknowledging that the patient or guardian has read and
+31 understands that the licensee has a direct financial interest in a
+32 separate diagnostic or treatment agency or in nonroutine goods or services
+33 that the patient is being prescribed and whether the prescribed treatment,
+34 goods or services are available on a competitive basis. This subdivision
+35 does not apply to a referral by one physician assistant to another
+36 physician assistant or to a doctor of medicine or a doctor of osteopathic
+37 medicine within a group working together.
+38 (jj) With the exception of heavy metal poisoning, using chelation
+39 therapy in the treatment of arteriosclerosis or as any other form of
+40 therapy without adequate informed patient consent or without conforming to
+41 generally accepted experimental criteria, including protocols, detailed
+42 records, periodic analysis of results and periodic review by a medical
+43 peer review committee, or without approval by the United States food and
+44 drug administration or its successor agency.
+45 (kk) Prescribing, dispensing or administering anabolic or
+46 androgenic steroids for other than therapeutic purposes.
+-5-
+
+House Amendments to H.B. 2134
+1 (ll) Prescribing, dispensing or furnishing a prescription
+2 medication or a prescription-only device as defined in section 32-1901 to
+3 a person unless the licensee first conducts a physical examination of that
+4 person or has previously established a professional relationship with the
+5 person. This subdivision does not apply to:
+6 (i) A physician assistant who provides temporary patient care on
+7 behalf of the patient's regular treating licensed health care
+8 professional.
+9 (ii) Emergency medical situations as defined in section 41-1831.
+10 (iii) Prescriptions written to prepare a patient for a medical
+11 examination.
+12 (iv) Prescriptions written or antimicrobials dispensed to a contact
+13 as defined in section 36-661 who is believed to have had significant
+14 exposure risk as defined in section 36-661 with another person who has
+15 been diagnosed with a communicable disease as defined in section 36-661 by
+16 the prescribing or dispensing physician assistant.
+17 (mm) Engaging in sexual conduct with a current patient or with a
+18 former patient within six months after the last medical consultation
+19 unless the patient was the licensee's spouse at the time of the contact
+20 or, immediately preceding the professional relationship, was in a dating
+21 or engagement relationship with the licensee. For the purposes of this
+22 subdivision, "sexual conduct" includes:
+23 (i) Engaging in or soliciting sexual relationships, whether
+24 consensual or nonconsensual.
+25 (ii) Making sexual advances, requesting sexual favors or engaging
+26 in other verbal conduct or physical contact of a sexual nature with a
+27 patient.
+28 (iii) Intentionally viewing a completely or partially disrobed
+29 patient in the course of treatment if the viewing is not related to
+30 patient diagnosis or treatment under current practice standards.
+31 (nn) Performing health care tasks under a false or assumed name in
+32 this state.>>
+33 Section 1. Section 32-2504, Arizona Revised Statutes, is amended to
+34 read:
+35 32-2504. Powers and duties; delegation of authority; rules;
+36 subcommittees; immunity
+37 A. The board shall:
+38 1. As its primary duty, protect the public from unlawful,
+39 incompetent, unqualified, impaired or unprofessional physician assistants.
+40 2. License ONLY THOSE PHYSICIAN ASSISTANT APPLICANTS WHO MEET ALL
+41 OF THE REQUIREMENTS OF THIS CHAPTER and regulate physician assistants
+42 pursuant to this chapter.
+43 3. Order and evaluate physical, psychological, psychiatric and
+44 competency testing of licensees and applicants AS the board determines is
+45 necessary to enforce this chapter.
+46 4. Review the credentials and the abilities of applicants for
+47 licensure WHO MEET ALL OTHER LICENSING REQUIREMENTS OF THIS CHAPTER BUT
+-6-
+
+House Amendments to H.B. 2134
+1 whose professional records or physical or mental capabilities may not meet
+2 the requirements of this chapter.
+3 5. Initiate investigations and determine on its own motion whether
+4 a licensee has engaged in unprofessional conduct or is or may be
+5 incompetent or mentally or physically unable to safely perform health care
+6 tasks.
+7 6. Establish fees and penalties pursuant to section 32-2526.
+8 7. Develop and recommend standards governing the profession.
+9 8. Engage in the full exchange of information with the PHYSICIAN
+10 ASSISTANT licensing and disciplinary boards and professional associations
+11 of other states and jurisdictions of the United States and foreign
+12 countries and a statewide association for physician assistants.
+13 9. Direct the preparation and circulation of educational material
+14 the board determines is helpful and proper for its licensees.
+15 10. Discipline and rehabilitate physician assistants pursuant to
+16 this chapter.
+17 11. Certify physician assistants for thirty-day prescription
+18 privileges for schedule II, schedule III, schedule IV and schedule V
+19 controlled substances that are opioids or benzodiazepine and ninety-day
+20 prescription privileges for schedule II, schedule III, schedule IV and
+21 schedule V controlled substances that are not opioids or benzodiazepine if
+22 the physician assistant either:
+23 (a) Within the preceding three years of application, completed
+24 forty-five hours in pharmacology or clinical management of drug therapy or
+25 at the time of application is certified by a national commission on the
+26 certification of physician assistants or its successor.
+27 (b) Met any other requirement established by board rule.
+28 B. The board may delegate to the executive director the board's
+29 authority pursuant to this section or section 32-2551. The board shall
+30 adopt a substantive policy statement pursuant to section 41-1091 for each
+31 specific licensing and regulatory authority the board delegates to the
+32 executive director.
+33 C. The board may make and adopt rules necessary or proper for the
+34 administration of this chapter.
+35 D. The chairperson may establish subcommittees consisting of board
+36 members and define their duties as the chairperson deems necessary to
+37 carry out the functions of the board.
+38 E. Board employees, including the executive director, temporary
+39 personnel and professional medical investigators, are immune from civil
+40 liability for good faith actions they take to enforce this chapter.
+41 F. In performing its duties pursuant to subsection A of this
+42 section, the board may receive and review staff reports on complaints,
+43 malpractice cases and all investigations.
+44 G. The chairperson and vice chairperson of the Arizona regulatory
+45 board of physician assistants are members of the committee on executive
+46 director selection and retention established by section 32-1403,
+-7-
+
+House Amendments to H.B. 2134
+1 subsection G, which is responsible for the appointment of the executive
+2 director pursuant to section 32-1405.
+3 Sec. 2. Section 32-2521, Arizona Revised Statutes, is amended to
+4 read:
+5 32-2521. Qualifications; investigations; disciplinary actions
+6 A. An applicant for licensure shall:
+7 1. Have graduated from a physician assistants educational program
+8 ACCREDITED BY A NATIONALLY RECOGNIZED ACCREDITATION ORGANIZATION OF
+9 PHYSICIAN ASSISTANT EDUCATION AND approved by the board.
+10 2. Pass a NATIONALLY RECOGNIZED certifying examination FOR
+11 PHYSICIAN ASSISTANTS approved by the board.
+12 3. Be physically and mentally able to safely perform health care
+13 tasks as a physician assistant.
+14 4. Have a professional record that indicates that the applicant has
+15 not committed any act or engaged in any conduct that constitutes grounds
+16 for disciplinary action against a licensee pursuant to this chapter. This
+17 paragraph does not prevent the board from considering the application of
+18 an applicant who was the subject of disciplinary action in another
+19 jurisdiction if the applicant's act or conduct was subsequently corrected,
+20 monitored and resolved to the satisfaction of that jurisdiction's
+21 regulatory board.
+22 5. Not have had a license to practice revoked by a regulatory board
+23 in another jurisdiction in the United States for an act that occurred in
+24 that jurisdiction that constitutes unprofessional conduct pursuant to this
+25 chapter.
+26 6. Not be currently under investigation, suspension or restriction
+27 by a regulatory board in another jurisdiction in the United States for an
+28 act that occurred in that jurisdiction AND that constitutes unprofessional
+29 conduct pursuant to this chapter. If the applicant is under investigation
+30 by a regulatory board in another jurisdiction, the board shall suspend the
+31 application process and may not issue or deny a license to the applicant
+32 until the investigation is resolved.
+33 7. Not have surrendered, relinquished or given up a license in lieu
+34 of disciplinary action by a regulatory board in another jurisdiction in
+35 the United States for an act that occurred in that jurisdiction AND that
+36 constitutes unprofessional conduct pursuant to this chapter. This
+37 paragraph does not prevent the board from considering the application of
+38 an applicant who surrendered, relinquished or gave up a license in lieu of
+39 disciplinary action by a regulatory board in another jurisdiction if that
+40 regulatory board subsequently reinstated the applicant's license.
+41 8. Have submitted verification of all hospital affiliations and
+42 employment for the five years preceding application. Each hospital must
+43 verify the applicant's affiliation or employment on the hospital's
+44 official letterhead or the electronic equivalent.
+45 B. The board shall require an applicant to have all credentials
+46 submitted from the primary source where the document originated, either
+47 electronically or by hard copy, except that the board may accept
+-8-
+
+House Amendments to H.B. 2134
+1 primary-source verified credentials from a credentials verification
+2 service approved by the board.
+3 C. The board may make investigations it deems necessary to advise
+4 itself with respect to the qualifications of the applicant, including
+5 physical examinations, mental evaluations, written competency examinations
+6 or any combination of these examinations and evaluations.
+7 D. If the board finds that the applicant committed an act or
+8 engaged in conduct that would constitute grounds for disciplinary action
+9 in this state, before issuing a license the board must determine to its
+10 satisfaction that the act or conduct has been corrected, monitored and
+11 resolved. If the act or conduct has not been resolved, before issuing a
+12 license the board must determine to its satisfaction that mitigating
+13 circumstances exist that prevent its resolution OF THE ACT OR CONDUCT.
+14 E. If another jurisdiction has taken disciplinary action against an
+15 applicant, before issuing a license the board must determine to its
+16 satisfaction that the cause for the action was corrected and the matter
+17 was resolved. If the other jurisdiction has not resolved the matter,
+18 before issuing a license the board must determine to its satisfaction that
+19 mitigating circumstances exist that prevent its THE MATTER'S resolution.
+20 F. The board may delegate to the executive director the authority
+21 to deny licenses to applicants who do not meet the requirements of this
+22 section.
+23 Enroll and engross to conform
+24 Amend title to conform
+And, as so amended, it do pass
+SELINA BLISS
+CHAIRMAN
+2134HEALTH HUMAN SERVICES.docx
+02/17/2025
+07:32 PM
+C: MH
+-9-

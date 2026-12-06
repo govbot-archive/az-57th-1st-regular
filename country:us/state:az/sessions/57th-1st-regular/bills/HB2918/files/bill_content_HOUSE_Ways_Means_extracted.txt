@@ -1,0 +1,607 @@
+Title: 
+Official Title: 
+Source: versions - HOUSE - Ways & Means
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+Fifty-seventh Legislature Ways & Means
+First Regular Session H.B. 2918
+PROPOSED
+HOUSE OF REPRESENTATIVES AMENDMENTS TO H.B. 2918
+(Reference to printed bill)
+Amendment instruction key:
+[GREEN UNDERLINING IN BRACKETS] indicates text added to statute or
+previously enacted session law.
+[Green underlining in brackets] indicates text added to new session law
+or text restoring existing law.
+[GREEN STRIKEOUT IN BRACKETS] indicates new text removed from statute
+or previously enacted session law.
+[Green strikeout in brackets] indicates text removed from existing statute,
+previously enacted session law or new session law.
+<<Green carets>> indicate a section added to the bill.
+<<Green strikeout in carets>> indicates a section removed from the bill.
+1 The bill as proposed to be amended is reprinted as follows:
+2 Section 1. Section 41-1276, Arizona Revised Statutes, is amended to
+3 read:
+4 41-1276. Truth in taxation levy for equalization assistance
+5 to school districts
+6 A. On or before February 15 of each year, the joint legislative
+7 budget committee shall compute and transmit the truth in taxation rates
+8 for equalization assistance for school districts for the following fiscal
+9 year to:
+10 1. The chairpersons of the house of representatives ways and means
+11 committee and the senate finance committee, or their successor committees.
+12 2. The chairpersons of the appropriations committees of the senate
+13 and the house of representatives, or their successor committees.
+14 B. The truth in taxation rates consist of the qualifying tax rate
+15 for a high school district or a common school district within a high
+16 school district that does not offer instruction in high school subjects
+17 pursuant to section 15-971, subsection B, paragraph 1 and a qualifying tax
+18 rate for a unified district, a common school district not within a high
+19 school district or a common school district within a high school district
+20 that offers instruction in high school subjects pursuant to section
+21 15-971, subsection B, paragraph 2 that will offset the change in net
+22 assessed valuation of property that was subject to tax in the prior year.
+23 C. The joint legislative budget committee shall compute the truth
+24 in taxation rates as follows:
+25 1. Determine the statewide net assessed value for the preceding tax
+26 year as provided in section 42-17151, subsection A, paragraph 3.
+
+House Amendments to H.B. 2918
+1 2. Determine the statewide net assessed value for the current tax
+2 year, excluding the net assessed value of property that was not subject to
+3 tax in the preceding year.
+4 3. Divide the amount determined in paragraph 1 of this subsection
+5 by the amount determined in paragraph 2 of this subsection.
+6 4. Adjust the qualifying tax rates for the current fiscal year by
+7 the percentage determined in paragraph 3 of this subsection in order to
+8 offset the change in net assessed value. [IN 2025, THE JOINT LEGISLATIVE
+9 BUDGET COMMITTEE SHALL FURTHER ADJUST THE PERCENTAGE DETERMINED IN
+10 PARAGRAPH 3 OF THIS SUBSECTION BY REDUCING THAT AMOUNT BY 1.2015 PERCENT.]
+11 D. Except as provided in subsections E and G of this section, the
+12 qualifying tax rate for a high school district or a common school district
+13 within a high school district that does not offer instruction in high
+14 school subjects and the qualifying tax rate for a unified school district,
+15 a common school district not within a high school district or a common
+16 school district within a high school district that offers instruction in
+17 high school subjects for the following fiscal year shall be the rate
+18 determined by the joint legislative budget committee pursuant to
+19 subsection C of this section. The committee shall transmit the rates to
+20 the superintendent of public instruction and the county boards of
+21 supervisors by March 15 of each year.
+22 E. If the legislature proposes qualifying tax rates that exceed the
+23 truth in taxation rate:
+24 1. The house of representatives ways and means committee and the
+25 senate finance committee, or their successor committees, shall hold a
+26 joint hearing on or before February 28 and publish a notice of a truth in
+27 taxation hearing subject to the following requirements:
+28 (a) The notice shall be published twice in a newspaper of general
+29 circulation in this state that is published at the state capital. The
+30 first publication shall be at least fourteen but not more than twenty days
+31 before the date of the hearing. The second publication shall be at least
+32 seven but not more than ten days before the date of the hearing.
+33 (b) The notice shall be published in a location other than the
+34 classified or legal advertising section of the newspaper.
+35 (c) The notice shall be at least one-fourth page in size and shall
+36 be surrounded by a solid black border at least one-eighth inch in width.
+37 (d) The notice shall be in the following form, with the "truth in
+38 taxation hearing notice of tax increase" headline in at least
+39 eighteen-point type:
+40 Truth in Taxation Hearing
+41 Notice of Tax Increase
+42 In compliance with section 41-1276, Arizona Revised
+43 Statutes, the state legislature is notifying property
+44 taxpayers in Arizona of the legislature's intention to raise
+45 the property tax levy over last year's level.
+46 The proposed tax increase will cause the taxes on a
+47 $100,000 home to be $(total proposed taxes including the tax
+-2-
+
+House Amendments to H.B. 2918
+1 increase). Without the proposed tax increase, the total taxes
+2 that would be owed on a $100,000 home would have been
+3 $_______.
+4 All interested citizens are invited to attend a public
+5 hearing on the tax increase that is scheduled to be held
+6 (date and time) at (location).
+7 (e) For the purposes of computing the tax increase on a $100,000
+8 home as required by the notice, the joint meeting of the house of
+9 representatives ways and means committee and the senate finance committee,
+10 or their successor committees, shall consider the difference between the
+11 truth in taxation rate and the proposed increased rate.
+12 2. The joint meeting of the house of representatives ways and means
+13 committee and the senate finance committee, or their successor committees,
+14 shall consider any motion to recommend the proposed tax rates to the full
+15 legislature by roll call vote.
+16 F. In addition to publishing the truth in taxation notice under
+17 subsection E, paragraph 1 of this section, the joint meeting of the house
+18 of representatives ways and means committee and the senate finance
+19 committee, or their successor committees, shall issue a press release
+20 containing the truth in taxation notice.
+21 G. Notwithstanding any other law, the legislature shall not adopt a
+22 state budget that provides for qualifying tax rates pursuant to section
+23 15-971 that exceed the truth in taxation rates computed pursuant to
+24 subsection A of this section unless the rates are adopted by a concurrent
+25 resolution approved by an affirmative roll call vote of two-thirds of the
+26 members of each house of the legislature before the legislature enacts the
+27 general appropriations bill. If the resolution is not approved by
+28 two-thirds of the members of each house of the legislature, the rates for
+29 the following fiscal year shall be the truth in taxation rates determined
+30 pursuant to subsection C of this section and shall be transmitted to the
+31 superintendent of public instruction and the county boards of supervisors.
+32 H. Notwithstanding subsection C of this section and if approved by
+33 the qualified electors voting at a statewide general election, the
+34 legislature shall not set a qualifying tax rate that exceeds $2.1265 for a
+35 common or high school district or $4.253 for a unified school district.
+36 The legislature shall not set a county equalization assistance for
+37 education rate that exceeds $0.5123.
+38 I. Pursuant to subsection C of this section, the qualifying tax
+39 rate in tax year 2024 2025 for a high school district or a common school
+40 district within a high school district that does not offer instruction in
+41 high school subjects as provided in section 15-447 is $1.5930 [_______]
+42 [$1.54185] and for a unified school district, a common school district not
+43 within a high school district or a common school district within a high
+44 school district that offers instruction in high school subjects as
+45 provided in section 15-447 is $3.1860 [______][$3.0837].
+-3-
+
+House Amendments to H.B. 2918
+1 Sec. 2. Section 42-5010, Arizona Revised Statutes, is amended to
+2 read:
+3 42-5010. Rates; distribution base
+4 A. The tax imposed by this article is levied and shall be collected
+5 at the following rates:
+6 1. Five FOUR AND NINETY-THREE HUNDREDTHS percent of the tax base as
+7 computed for the business of every person engaging or continuing in this
+8 state in the following business classifications described in article 2 of
+9 this chapter:
+10 (a) Transporting classification.
+11 (b) Utilities classification.
+12 (c) Telecommunications classification.
+13 (d) Pipeline classification.
+14 (e) Private car line classification.
+15 (f) Publication classification.
+16 (g) Job printing classification.
+17 (h) Prime contracting classification.
+18 (i) Amusement classification.
+19 (j) Restaurant classification.
+20 (k) Personal property rental classification.
+21 (l) Retail classification and amounts equal to retail transaction
+22 privilege tax due pursuant to section 42-5008.01.
+23 2. Five and one-half percent of the tax base as computed for the
+24 business of every person engaging or continuing in this state in:
+25 (a) The transient lodging classification described in section
+26 42-5070.
+27 (b) The online lodging marketplace classification described in
+28 section 42-5076 who has entered into an agreement with the department to
+29 register for, or has otherwise obtained from the department, a license to
+30 collect tax pursuant to section 42-5005, subsection L.
+31 3. Three and one-eighth percent of the tax base as computed for the
+32 business of every person engaging or continuing in this state in the
+33 mining classification described in section 42-5072.
+34 4. Zero percent of the tax base as computed for the business of
+35 every person engaging or continuing in this state in the commercial lease
+36 classification described in section 42-5069.
+37 B. Except as provided by subsection J of this section, twenty
+38 percent of the tax revenues collected at the rate prescribed by subsection
+39 A, paragraph 1 of this section from persons on account of engaging in
+40 business under the business classifications listed in subsection A,
+41 paragraph 1, subdivisions (a) through (h) of this section is designated as
+42 distribution base for purposes of section 42-5029.
+43 C. Forty percent of the tax revenues collected at the rate
+44 prescribed by subsection A, paragraph 1 of this section from persons on
+45 account of engaging in business under the business classifications listed
+46 in subsection A, paragraph 1, subdivisions (i) through (l) of this section
+47 is designated as distribution base for purposes of section 42-5029.
+-4-
+
+House Amendments to H.B. 2918
+1 D. Thirty-two percent of the tax revenues collected from persons on
+2 account of engaging in business under the business classification listed
+3 in subsection A, paragraph 3 of this section is designated as distribution
+4 base for purposes of section 42-5029.
+5 E. Fifty-three and one-third percent of the tax revenues collected
+6 from persons on account of engaging in business under the business
+7 classification listed in subsection A, paragraph 4 of this section is
+8 designated as distribution base for purposes of section 42-5029.
+9 F. Fifty percent of the tax revenues collected from persons on
+10 account of engaging in business under the business classification listed
+11 in subsection A, paragraph 2 of this section is designated as distribution
+12 base for purposes of section 42-5029.
+13 G. In addition to the rates prescribed by subsection A of this
+14 section, if approved by the qualified electors voting at a statewide
+15 general election, an additional rate increment is imposed and shall be
+16 collected through June 30, 2021. The taxpayer shall pay taxes pursuant to
+17 this subsection at the same time and in the same manner as under
+18 subsection A of this section. The department shall separately account for
+19 the revenues collected with respect to the rates imposed pursuant to this
+20 subsection and the state treasurer shall distribute all of those revenues
+21 in the manner prescribed by section 42-5029, subsection E. The rates
+22 imposed pursuant to this subsection shall not be considered local revenues
+23 for purposes of article IX, section 21, Constitution of Arizona. The
+24 additional tax rate increment is levied at the rate of six-tenths of one
+25 per cent of the tax base of every person engaging or continuing in this
+26 state in a business classification listed in subsection A, paragraph 1 of
+27 this section.
+28 H. Any increase in the rate of tax that is imposed by this chapter
+29 and that is enacted by the legislature or by a vote of the people does not
+30 apply with respect to contracts entered into by prime contractors or
+31 pursuant to written bids made by prime contractors on or before the
+32 effective date of the legislation or the date of the election enacting the
+33 increase. To qualify for the exemption under this subsection, the prime
+34 contractor must maintain sufficient documentation, in a manner and form
+35 prescribed by the department, to verify the date of the contract or
+36 written bid.
+37 I. For taxpayers THAT ARE taxable under this chapter other than
+38 prime contractors taxable pursuant to section 42-5075:
+39 1. Any increase in the rate of tax that is levied by this article
+40 or article 2 of this chapter enacted by the legislature or by a vote of
+41 the people does not apply for a period of one hundred twenty days from
+42 AFTER the date of the tax rate increase to the gross proceeds of sales or
+43 gross income from the business of the taxpayer with respect to written
+44 contracts entered into before the effective date of the tax rate increase
+45 unless the taxpayer has entered into a contract that contains a provision
+46 that entitles the taxpayer to recover from the purchaser the amount of the
+47 additional tax levied.
+-5-
+
+House Amendments to H.B. 2918
+1 2. The provisions of this subsection apply without regard to the
+2 accounting method used by the taxpayer to report the taxes imposed under
+3 article 2 of this chapter.
+4 3. The provisions of this subsection shall not be considered in
+5 determining the rate of tax imposed under chapter 6, article 3 of this
+6 title.
+7 J. Zero percent of the tax revenues that are collected at the rate
+8 prescribed by subsection A, paragraph 1 of this section from persons on
+9 account of engaging in business under the business classification listed
+10 in subsection A, paragraph 1, subdivision (h) of this section, and that
+11 are subject to any distribution required by section 42-5032.02, is
+12 designated as distribution base for the purposes of section 42-5029 until
+13 the total amount subject to distribution pursuant to section 42-5032.02
+14 has reached the maximum amount prescribed by section 42-5032.02,
+15 subsection C. Thereafter, twenty percent of the remaining tax revenues is
+16 designated as distribution base for the purposes of section 42-5029 as
+17 provided by subsection B of this section.
+18 Sec. 3. Section 43-1011, Arizona Revised Statutes, as amended by
+19 Laws 2021, chapter 412, section 15, is amended to read:
+20 43-1011. Taxes and tax rates
+21 A. There shall be levied, collected and paid for each taxable year
+22 on the entire taxable income of every resident of this state and on the
+23 entire taxable income of every nonresident that is derived from sources
+24 within this state taxes determined in the following manner:
+25 1. For taxable years beginning from and after December 31, 1996
+26 through December 31, 1997:
+27 (a) In the case of a single person or a married person filing
+28 separately:
+29 If taxable income is: The tax is:
+30 $0 $10,000 2.90% of taxable income
+31 $10,001 $25,000 $290, plus 3.30% of the excess
+32 over $10,000
+33 $25,001 $50,000 $785, plus 3.90% of the excess
+34 over $25,000
+35 $50,001 $150,000 $1,760, plus 4.80% of the excess
+36 over $50,000
+37 $150,001 and over $6,560, plus 5.17% of the excess
+38 over $150,000
+39 (b) In the case of a married couple filing a joint return or a
+40 single person who is a head of a household:
+41 If taxable income is: The tax is:
+42 $0 $20,000 2.90% of taxable income
+43 $20,001 $50,000 $580, plus 3.30% of the excess
+44 over $20,000
+45 $50,001 $100,000 $1,570, plus 3.90% of the excess
+46 over $50,000
+-6-
+
+House Amendments to H.B. 2918
+1 $100,001 $300,000 $3,520, plus 4.80% of the excess
+2 over $100,000
+3 $300,001 and over $13,120, plus 5.17% of the
+4 excess over $300,000
+5 2. For taxable years beginning from and after December 31, 1997
+6 through December 31, 1998:
+7 (a) In the case of a single person or a married person filing
+8 separately:
+9 If taxable income is: The tax is:
+10 $0 $10,000 2.88% of taxable income
+11 $10,001 $25,000 $288, plus 3.24% of the excess
+12 over $10,000
+13 $25,001 $50,000 $774, plus 3.82% of the excess
+14 over $25,000
+15 $50,001 $150,000 $1,729, plus 4.74% of the excess
+16 over $50,000
+17 $150,001 and over $6,469, plus 5.10% of the excess
+18 over $150,000
+19 (b) In the case of a married couple filing a joint return or a
+20 single person who is a head of a household:
+21 If taxable income is: The tax is:
+22 $0 $20,000 2.88% of taxable income
+23 $20,001 $50,000 $576, plus 3.24% of the excess
+24 over $20,000
+25 $50,001 $100,000 $1,548, plus 3.82% of the excess
+26 over $50,000
+27 $100,001 $300,000 $3,458, plus 4.74% of the excess
+28 over $100,000
+29 $300,001 and over $12,938, plus 5.10% of the
+30 excess over $300,000
+31 3. For taxable years beginning from and after December 31, 1998
+32 through December 31, 2005:
+33 (a) In the case of a single person or a married person filing
+34 separately:
+35 If taxable income is: The tax is:
+36 $0 $10,000 2.87% of taxable income
+37 $10,001 $25,000 $287, plus 3.20% of the excess
+38 over $10,000
+39 $25,001 $50,000 $767, plus 3.74% of the excess
+40 over $25,000
+41 $50,001 $150,000 $1,702, plus 4.72% of the excess
+42 over $50,000
+43 $150,001 and over $6,422, plus 5.04% of the excess
+44 over $150,000
+-7-
+
+House Amendments to H.B. 2918
+1 (b) In the case of a married couple filing a joint return or a
+2 single person who is a head of a household:
+3 If taxable income is: The tax is:
+4 $0 $20,000 2.87% of taxable income
+5 $20,001 $50,000 $574, plus 3.20% of the excess
+6 over $20,000
+7 $50,001 $100,000 $1,534, plus 3.74% of the excess
+8 over $50,000
+9 $100,001 $300,000 $3,404, plus 4.72% of the excess
+10 over $100,000
+11 $300,001 and over $12,844, plus 5.04% of the
+12 excess over $300,000
+13 4. For taxable years beginning from and after December 31, 2005
+14 through December 31, 2006:
+15 (a) In the case of a single person or a married person filing
+16 separately:
+17 If taxable income is: The tax is:
+18 $0 $10,000 2.73% of taxable income
+19 $10,001 $25,000 $273, plus 3.04% of the excess
+20 over $10,000
+21 $25,001 $50,000 $729, plus 3.55% of the excess
+22 over $25,000
+23 $50,001 $150,000 $1,617, plus 4.48% of the excess
+24 over $50,000
+25 $150,001 and over $6,097, plus 4.79% of the excess
+26 over $150,000
+27 (b) In the case of a married couple filing a joint return or a
+28 single person who is a head of a household:
+29 If taxable income is: The tax is:
+30 $0 $20,000 2.73% of taxable income
+31 $20,001 $50,000 $546, plus 3.04% of the excess
+32 over $20,000
+33 $50,001 $100,000 $1,458, plus 3.55% of the excess
+34 over $50,000
+35 $100,001 $300,000 $3,233, plus 4.48% of the excess
+36 over $100,000
+37 $300,001 and over $12,193, plus 4.79% of the
+38 excess over $300,000
+39 5. Subject to subsections B and C of this section, for taxable
+40 years beginning from and after December 31, 2006 through December 31,
+41 2018:
+42 (a) In the case of a single person or a married person filing
+43 separately:
+-8-
+
+House Amendments to H.B. 2918
+1 If taxable income is: The tax is:
+2 $0 $10,000 2.59% of taxable income
+3 $10,001 $25,000 $259, plus 2.88% of the excess
+4 over $10,000
+5 $25,001 $50,000 $691, plus 3.36% of the excess
+6 over $25,000
+7 $50,001 $150,000 $1,531, plus 4.24% of the excess
+8 over $50,000
+9 $150,001 and over $5,771, plus 4.54% of the excess
+10 over $150,000
+11 (b) In the case of a married couple filing a joint return or a
+12 single person who is a head of a household:
+13 If taxable income is: The tax is:
+14 $0 $20,000 2.59% of taxable income
+15 $20,001 $50,000 $518, plus 2.88% of the excess
+16 over $20,000
+17 $50,001 $100,000 $1,382, plus 3.36% of the excess
+18 over $50,000
+19 $100,001 $300,000 $3,062, plus 4.24% of the excess
+20 over $100,000
+21 $300,001 and over $11,542, plus 4.54% of the
+22 excess over $300,000
+23 6. Subject to subsections D and E of this section, for taxable
+24 years beginning from and after December 31, 2018 through December 31,
+25 2021:
+26 (a) In the case of a single person or a married person filing
+27 separately:
+28 If taxable income is: The tax is:
+29 $0 $26,500 2.59% of taxable income
+30 $26,501 $53,000 $686, plus 3.34% of the amount
+31 over $26,500
+32 $53,001 $159,000 $1,571, plus 4.17% of the
+33 amount over $53,000
+34 $159,001 and over $5,991, plus 4.50% of the amount
+35 over $159,000
+36 (b) In the case of a married couple filing a joint return or a
+37 single person who is a head of a household:
+38 If taxable income is: The tax is:
+39 $0 $53,000 2.59% of taxable income
+40 $53,001 $106,000 $1,373, plus 3.34% of the amount
+41 over $53,000
+42 $106,001 $318,000 $3,143, plus 4.17% of the amount
+43 over $106,000
+44 $318,001 and over $11,983, plus 4.50% of the
+45 amount over $318,000
+46 7. Subject to subsections SUBSECTION E and F of this section, for
+47 taxable years beginning from and after December 31, 2021 through December
+-9-
+
+House Amendments to H.B. 2918
+1 31 of the year in which notice is provided to the department pursuant to
+2 section 43-243, subsection A or subsection B, paragraph 1:
+3 (a) In the case of a single person or a married person filing
+4 separately:
+5 If taxable income is: The tax is:
+6 $0 $27,272 2.55% of taxable income
+7 $27,273 and over $695, plus 2.98% of the amount
+8 over $27,272
+9 (b) In the case of a married couple filing a joint return or a
+10 single person who is a head of a household:
+11 If taxable income is: The tax is:
+12 $0 $54,544 2.55% of taxable income
+13 $54,545 and over $1,391, plus 2.98% of the amount
+14 over $54,544
+15 8. Subject to subsections SUBSECTION E and F of this section, for
+16 taxable years beginning from and after December 31 of the year in which
+17 notice is provided to the department pursuant to section 43-243,
+18 subsection A or subsection B, paragraph 1 through December 31 of the year
+19 in which notice is provided to the department pursuant to section 43-243,
+20 subsection B, paragraph 2:
+21 (a) In the case of a single person or a married person filing
+22 separately:
+23 If taxable income is: The tax is:
+24 $0 $27,272 2.53% of taxable income
+25 $27,273 and over $690, plus 2.75% of the amount
+26 over $27,272
+27 (b) In the case of a married couple filing a joint return or a
+28 single person who is a head of a household:
+29 If taxable income is: The tax is:
+30 $0 $54,544 2.53% of taxable income
+31 $54,545 and over $1,380, plus 2.75% of the amount
+32 over $54,544
+33 9. Subject to subsection F of this section, For taxable years
+34 beginning from and after December 31, of the year in which notice is
+35 provided to the department pursuant to section 43-243, subsection B,
+36 paragraph 2, 2022 THROUGH DECEMBER 31, 2025, the tax is 2.5% of taxable
+37 income.
+38 10. FOR TAXABLE YEARS BEGINNING FROM AND AFTER DECEMBER 31, 2025,
+39 THE TAX IS 2.47% OF TAXABLE INCOME.
+40 B. For the taxable year beginning from and after December 31, 2014
+41 through December 31, 2015, the department shall adjust the income dollar
+42 amounts for each rate bracket prescribed by subsection A, paragraph 5 of
+43 this section according to the average annual change in the metropolitan
+44 Phoenix consumer price index published by the United States department of
+45 labor, bureau of labor statistics. The revised dollar amounts shall be
+46 raised to the nearest whole dollar. The income dollar amounts for each
+-10-
+
+House Amendments to H.B. 2918
+1 rate bracket may not be revised below the amounts prescribed in the prior
+2 taxable year.
+3 C. For each taxable year beginning from and after December 31, 2015
+4 through December 31, 2018, the department shall adjust the income dollar
+5 amounts for each rate bracket prescribed by subsection A, paragraph 5 of
+6 this section according to the average annual change in the metropolitan
+7 Phoenix consumer price index published by the United States department of
+8 labor, bureau of labor statistics. The revised dollar amounts shall be
+9 raised to the nearest whole dollar. The income dollar amounts for each
+10 rate bracket may not be revised below the amounts prescribed in the prior
+11 taxable year.
+12 D. For each taxable year beginning from and after December 31, 2019
+13 through December 31, 2021, the department shall adjust the income dollar
+14 amount for each rate bracket prescribed by subsection A, paragraph 6 of
+15 this section according to the average annual change in the metropolitan
+16 Phoenix consumer price index published by the United States department of
+17 labor, bureau of labor statistics. The revised dollar amounts shall be
+18 raised to the nearest whole dollar. The income dollar amounts for each
+19 rate bracket may not be revised below the amounts prescribed in the prior
+20 taxable year.
+21 E. For each taxable year beginning from and after December 31, 2021
+22 THROUGH DECEMBER 31, 2022, the department shall adjust the income dollar
+23 amount for each rate bracket prescribed by subsection A, paragraphs 7 and
+24 8 of this section, as applicable, according to the average annual change
+25 in the metropolitan Phoenix consumer price index published by the United
+26 States department of labor, bureau of labor statistics. The revised
+27 dollar amounts shall be raised to the nearest whole dollar. The income
+28 dollar amounts for each rate bracket may not be revised below the amounts
+29 prescribed in the prior taxable year.
+30 Sec. 4. Section 43-1311, Arizona Revised Statutes, is amended to
+31 read:
+32 43-1311. Tax imposed on estates and trusts; rates; annual
+33 adjustment
+34 A. Except for trusts that are taxable as partnerships or
+35 corporations under the internal revenue code, the income of estates or of
+36 any kind of property held in trust is subject only to the income tax
+37 imposed by subsection B of this section.
+38 B. There shall be levied, collected and paid for each taxable year
+39 on the entire taxable income of every resident trust of this state and on
+40 the entire taxable income of nonresident trust that is derived from
+41 sources within this state taxes determined in the following manner:
+42 1. For taxable years beginning from and after December 31, 2020
+43 through December 31, 2021:
+-11-
+
+House Amendments to H.B. 2918
+1 If taxable income is: The tax is:
+2 $0 $27,272 2.59% of taxable income
+3 $27,273 $54,544 $686, plus 3.34% of the amount
+4 over $27,272
+5 $54,545 $163,632 $1,571, plus 4.17% of the
+6 amount over $54,544
+7 $163,633 and over $5,991, plus 4.50% of the amount
+8 over $163,632
+9 2. Subject to subsection C of this section, for taxable years
+10 beginning from and after December 31, 2021 through December 31 of the year
+11 in which notice is provided to the department pursuant to section 43-244,
+12 subsection A or subsection B, paragraph 1:
+13 If taxable income is: The tax is:
+14 $0 $27,272 2.55% of taxable income
+15 $27,273 and over $695, plus 2.98% of the amount
+16 over $27,272
+17 3. Subject to subsection C of this section, for taxable years
+18 beginning from and after December 31 of the year in which notice is
+19 provided to the department pursuant to section 43-244, subsection A or
+20 subsection B, paragraph 1 through December 31 of the year in which notice
+21 is provided to the department pursuant to section 43-244, subsection B,
+22 paragraph 2:
+23 If taxable income is: The tax is:
+24 $0 $27,272 2.53% of taxable income
+25 $27,273 and over $690, plus 2.75% of the amount
+26 over $27,272
+27 4. For taxable years beginning from and after December 31, of the
+28 year in which notice is provided to the department pursuant to section
+29 43-244, subsection B, paragraph 2, 2022 THROUGH DECEMBER 31, 2025, the tax
+30 is 2.5% of taxable income.
+31 5. FOR TAXABLE YEARS BEGINNING FROM AND AFTER DECEMBER 31, 2025,
+32 THE TAX IS 2.47% OF TAXABLE INCOME.
+33 C. For each taxable year beginning from and after
+34 December 31, 2021 THROUGH DECEMBER 31, 2022, the department shall adjust
+35 the income dollar amount for each rate bracket prescribed by subsection B,
+36 paragraphs 2 and 3 of this section, as applicable, according to the
+37 average annual change in the metropolitan Phoenix consumer price index
+38 published by the United States department of labor, bureau of labor
+39 statistics. The revised dollar amounts shall be raised to the nearest
+40 whole dollar. The income dollar amounts for each rate bracket may not be
+41 revised below the amounts prescribed in the prior taxable year.
+42 Sec. 5. Section 43-1711, Arizona Revised Statutes, is amended to
+43 read:
+44 43-1711. Taxes and tax rate
+45 If an Arizona small business taxpayer makes the election pursuant to
+46 section 43-302, there shall be levied, collected and paid for each taxable
+-12-
+
+House Amendments to H.B. 2918
+1 year on the Arizona small business taxable income taxes as determined in
+2 the following manner:
+3 1. For taxable years beginning from and after December 31, 2020
+4 through December 31, 2021, an amount equal to 3.5% of the Arizona small
+5 business taxable income.
+6 2. For taxable years beginning from and after December 31, 2021
+7 through December 31, 2022, an amount equal to 3.0% of the Arizona small
+8 business taxable income.
+9 3. For taxable years beginning from and after December 31, 2022
+10 THROUGH DECEMBER 31, 2025, an amount equal to 2.5% of the Arizona small
+11 business taxable income.
+12 4. FOR TAXABLE YEARS BEGINNING FROM AND AFTER DECEMBER 31, 2025, AN
+13 AMOUNT EQUAL TO 2.47% OF THE ARIZONA SMALL BUSINESS TAXABLE INCOME.
+14 Enroll and engross to conform
+15 Amend title to conform
+JUSTIN OLSON
+2918OLSON.docx
+02/18/2025
+9:49 AM
+C: ED
+-13-

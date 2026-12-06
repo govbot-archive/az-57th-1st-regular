@@ -1,0 +1,70 @@
+Title: 
+Official Title: 
+Source: versions - SENATE - Mesnard flr amend (ref FIN) adopted
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+Bill Number: H.B. 2175
+Mesnard Floor Amendment
+Reference to: Finance Committee Amendment
+Amendment drafted by: Leg Council
+FLOOR AMENDMENT EXPLANATION
+• Narrows the requirement to individually review insurance claim and prior
+authorization denials before a health care insurer may issue the denial by requiring
+a medical director, rather than a medical director or health care provider, to review
+any claim or prior authorization that involves medical necessity, rather than claims
+and prior authorizations that involve medical necessity or experimental status or
+that require the use of medical judgment.
+Amendment explanation prepared by Molly Graver
+04/15/2025
+
+Fifty-seventh Legislature Mesnard
+First Regular Session H.B. 2175
+MESNARD FLOOR AMENDMENT
+SENATE AMENDMENTS TO H.B. 2175
+(Reference to FINANCE S/E Committee amendment)
+Amendment instruction key:
+[GREEN UNDERLINING IN BRACKETS] indicates text added to statute or
+previously enacted session law.
+[Green underlining in brackets] indicates text added to new session law
+or text restoring existing law.
+[GREEN STRIKEOUT IN BRACKETS] indicates new text removed from statute
+or previously enacted session law.
+[Green strikeout in brackets] indicates text removed from existing statute,
+previously enacted session law or new session law.
+<<Green carets>> indicate a section added to the bill.
+<<Green strikeout in carets>> indicates a section removed from the bill.
+1 The bill as proposed to be amended is reprinted as follows:
+2 Strike everything after the enacting clause and insert:
+3 "Section 1. Title 20, chapter [15] [20], article 1, Arizona Revised
+4 Statutes, is amended by adding section [20-2512] [20-3103], to read:
+5 [20-2512.] [20-3103.] Denial of claims; review of claims
+6 BEFORE A HEALTH CARE INSURER MAY DENY A CLAIM THAT WAS SUBMITTED BY
+7 A PROVIDER ON THE BASIS OF MEDICAL NECESSITY [OR EXPERIMENTAL STATUS OR
+8 THAT REQUIRES THE USE OF MEDICAL JUDGMENT], THE MEDICAL DIRECTOR [OR
+9 PROVIDER] SHALL INDIVIDUALLY REVIEW THE DENIAL. DURING EACH INDIVIDUAL
+10 REVIEW, THE MEDICAL DIRECTOR [OR PROVIDER] SHALL EXERCISE INDEPENDENT
+11 MEDICAL JUDGMENT AND MAY NOT RELY SOLELY ON RECOMMENDATIONS FROM ANY OTHER
+12 SOURCE.
+13 Sec. 2. Title 20, chapter 26, article 1, Arizona Revised Statutes,
+14 is amended by adding section 20-3407, to read:
+15 20-3407. Denial of prior authorization; review of prior
+16 authorization
+17 BEFORE A HEALTH CARE INSURER MAY ISSUE A DIRECT DENIAL OF A PRIOR
+18 AUTHORIZATION OF A SERVICE THAT WAS REQUESTED BY A PROVIDER AND THAT
+19 INVOLVES MEDICAL NECESSITY [OR EXPERIMENTAL STATUS OR THAT REQUIRES THE
+20 USE OF MEDICAL JUDGMENT], THE MEDICAL DIRECTOR [OR PROVIDER] SHALL
+21 INDIVIDUALLY REVIEW THE DENIAL. DURING EACH INDIVIDUAL REVIEW, THE
+22 MEDICAL DIRECTOR [OR PROVIDER] SHALL EXERCISE INDEPENDENT MEDICAL JUDGMENT
+23 AND MAY NOT RELY SOLELY ON RECOMMENDATIONS FROM ANY OTHER SOURCE.
+24 Sec. 3. Effective date
+25 This act is effective from and after June 30, 2026."
+26 Enroll and engross to conform
+27 Amend title to conform
+J.D. MESNARD
+2175FloorMESNARD2.docx
+04/02/2025
+02:45 PM
+C: SK
