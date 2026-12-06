@@ -1,0 +1,190 @@
+Title: 
+Official Title: 
+Source: versions - SENATE - Dunn flr amend (ref NR) adopted
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+Bill Number: H.B. 2091
+Dunn Floor Amendment
+Reference to: NATURAL RESOURCES S/E
+Committee amendment
+Amendment drafted by: Leg Council
+FLOOR AMENDMENT EXPLANATION
+1. Removes the requirement that the Arizona Department of Water Resources
+(ADWR), on request of an applicant to review the merits of an application for a
+certificate of assured water supply, issue a new written determination of action
+within 15 days if outlined conditions apply.
+2. Modifies the conditions that require ADWR to review the merits of an application
+for a certificate of assured water supply and issue a new written determination of
+action.
+3. Adds to the conditions that require ADWR to review the merits of an application for
+a certificate of assured water supply that the municipal provider for the land
+covered by the application has submitted to ADWR an outlined notice of intent to
+serve.
+4. Requires, if a municipal provider enters into a member service area agreement with
+the Central Arizona Groundwater Replenishment District (CAGRD), the minimum
+amount of excess groundwater that the municipal provider is obligated to report to
+CAGRD in a year and that is subject to an annual replenishment tax to be reduced
+by the long-term storage credits transferred to CAGRD by the municipal provider
+in that year.
+5. Prohibits CAGRD's purchase of long-term storage credits that are offered by a
+municipal provider from affecting the annual replenishment assessment charged
+by CAGRD against parcels of member land contained within the land covered by a
+certificate of assured water supply.
+6. Removes the requirement that ADWR review the determination to grant a certificate
+of assured water supply using either the 2006-2009 Salt River Valley regional model
+or the 2006 Lower Hassayampa Sub-basin groundwater flow model and any
+financial information submitted by the applicant.
+7. Requires ADWR, if an application for a certificate of assured water supply reviewed
+by ADWR was supported using either the 2006-2009 Salt River Valley regional
+model or the 2006 Lower Hassayampa Sub-basin groundwater flow model, to
+Amendment explanation prepared by Sawyer Bessler
+06/19/2025
+
+determine that the application meets the physical availability requirements for
+groundwater.
+8. Requires ADWR, within 10 days, rather than 5 days, after the effective date of this
+legislation, to notify all applicants that meet the outlined conditions of the ability
+to have their determinations of assured water supply reviewed.
+9. Allows, rather than requires, applicants to request that ADWR review their pending
+applications at any time, rather than within 90 days after the effective date of this
+legislation.
+10. Allows applicants to resubmit and request review of a withdrawn application.
+11. Requires a certificate of assured water supply issued pursuant to outlined
+requirements to relate back as if issued in calendar year 2023 for the purposes of
+an application for designation of assured water supply under rules adopted by
+ADWR for inclusion in the base supply of physically available groundwater for the
+municipal provider on issuance of the designation of assured water supply.
+12. Extends the delayed repeal date from January 1, 2026, to January 1, 2029.
+13. Makes technical and conforming changes.
+- 2 -
+
+Fifty-seventh Legislature Dunn
+First Regular Session H.B. 2091
+DUNN FLOOR AMENDMENT
+SENATE AMENDMENTS TO H.B. 2091
+(Reference to NATURAL RESOURCES S/E Committee amendment)
+Amendment instruction key:
+[GREEN UNDERLINING IN BRACKETS] indicates text added to statute or
+previously enacted session law.
+[Green underlining in brackets] indicates text added to new session law
+or text restoring existing law.
+[GREEN STRIKEOUT IN BRACKETS] indicates new text removed from statute
+or previously enacted session law.
+[Green strikeout in brackets] indicates text removed from existing statute,
+previously enacted session law or new session law.
+<<Green carets>> indicate a section added to the bill.
+<<Green strikeout in carets>> indicates a section removed from the bill.
+1 The bill as proposed to be amended is reprinted as follows:
+2 Strike everything after the enacting clause and insert:
+3 "Section 1. Certificate of assured water supply; review;
+4 delayed repeal
+5 A. On request of an [eligible] applicant, the department of water
+6 resources shall review the merits of an application for a certificate of
+7 assured water supply and shall issue a new written determination of action
+8 [within fifteen days] if all of the following apply:
+9 1. The application is for a certificate of assured water supply
+10 [for land located] in the Phoenix active management area.
+11 2. The application was submitted on or after January 26, 2021 and
+12 on or before [May] [August] 31, 2023.
+13 3. [The applicant] [As of the effective date of this section, the
+14 department of water resources] has not [received] [issued the applicant] a
+15 certificate of assured water supply [, or the application has been denied]
+16 as of the effective date of this section].
+17 [4. The municipal provider for the land covered by the application
+18 has submitted to the department of water resources a notice of intent to
+19 serve that states that:
+20 (a) Each year after the issuance of the certificate of assured
+21 water supply for the land covered by the application, the municipal
+22 provider shall calculate the total amount of excess groundwater delivered
+23 by the municipal provider during the preceding calendar year to parcels of
+24 member land contained within the land covered by the application.
+25 (b) On or before March 31 of each year after the issuance of the
+26 certificate of assured water supply for the land covered by the
+27 application, the municipal provider shall offer to assign to the
+28 multi-county water conservation district that is established pursuant to
+29 title 48, chapter 22, Arizona Revised Statutes, and that operates as the
+30 central Arizona groundwater replenishment district or the central Arizona
+31 groundwater replenishment district pursuant to title 48, chapter 22,
+32 article 4, Arizona Revised Statutes, long-term storage credits accrued
+
+1 pursuant to Title 45, chapter 3.1, Arizona Revised Statutes, in the
+2 Phoenix active management area and held by the municipal provider.
+3 (c) The number of long-term storage credits offered by the
+4 municipal provider in a year shall equal twenty-five percent of the total
+5 excess groundwater calculated by the municipal provider for the preceding
+6 calendar year pursuant to subdivision (a) of this paragraph.
+7 (d) The central Arizona groundwater replenishment district may
+8 elect to purchase all or a portion of the long-term storage credits
+9 offered in a year and the municipal provider shall accept a purchase price
+10 per acre foot of not less than the average per-acre-foot price paid by the
+11 central Arizona groundwater replenishment district for long-term storage
+12 credits in the Phoenix active management area during the preceding five
+13 calendar years.
+14 (e) The obligation to assign long-term storage credits shall
+15 continue for so long as the parcels of member land contained within the
+16 land covered by the certificate of assured water supply retain all or any
+17 portion of a parcel replenishment obligation pursuant to section 48-3771,
+18 Arizona Revised Statutes.
+19 B. If a municipal provider enters into a member service area
+20 agreement with the central Arizona groundwater replenishment district, the
+21 minimum amount of excess groundwater that the municipal provider is
+22 obligated to report to the central Arizona groundwater replenishment
+23 district in a year and that is subject to an annual replenishment tax
+24 under section 48-3781, Arizona Revised Statutes, shall be reduced by the
+25 long-term storage credits transferred to the central Arizona groundwater
+26 replenishment district by the municipal provider in that year pursuant to
+27 subsection A of this section.
+28 C. The central Arizona groundwater replenishment district's
+29 purchase of long-term storage credits that are offered by a municipal
+30 provider pursuant to subsection A of this section shall not affect the
+31 annual replenishment assessment charged by the central Arizona groundwater
+32 replenishment district against parcels of member land contained within the
+33 land covered by a certificate of assured water supply issued under this
+34 section.]
+35 [B. The department shall review the determination to grant a
+36 certificate]
+37 [D. If an application for a certificate of assured water supply
+38 reviewed by the department of water resources under this section was
+39 supported] using either the 2006-2009 Salt River valley regional model or
+40 the 2006 Lower Hassayampa Sub-basin groundwater flow model [and any
+41 financial information submitted by the applicant] [, the department of
+42 water resources shall determine that the application meets the physical
+43 availability requirements for groundwater pursuant to section 45-576,
+44 Arizona Revised Statutes. All remaining requirements for a certificate of
+45 assured water supply shall remain applicable to the determination to issue
+46 the certificate of assured water supply].
+47 [C.] [E.] Within [five] [ten] days after the effective date of
+48 this section, the department shall notify all [eligible] applicants [that
+49 meet the criteria of subsection A, paragraphs 1, 2 and 3 of this section]
+50 of the ability to have their determinations of assured water supply
+51 reviewed.
+-2-
+
+1 [D.] [F.] [Eligible] Applicants [shall] [may] request that the
+2 department review their [pending] applications [within ninety days after
+3 the effective date of this section] [or may resubmit and request review of
+4 a withdrawn application].
+5 [G. A certificate of assured water supply issued pursuant to this
+6 section shall relate back as if issued in calendar year 2023 for the
+7 purposes of an application for designation of assured water supply under
+8 rules adopted by the department of water resources pursuant to section
+9 45-576, Arizona Revised Statutes, for inclusion in the base supply of
+10 physically available groundwater for the municipal provider on issuance of
+11 the designation of assured water supply.]
+12 [E.] [H.] This section is repealed from and after December 31,
+13 [2025] [2028].
+14 Sec. 2. Emergency
+15 This act is an emergency measure that is necessary to preserve the
+16 public peace, health or safety and is operative immediately as provided by
+17 law."
+18 Enroll and engross to conform
+19 Amend title to conform
+TIMOTHY "TIM" DUNN
+2091FloorDUNN.docx
+06/19/2025
+06:36 PM
+C: CT
+-3-

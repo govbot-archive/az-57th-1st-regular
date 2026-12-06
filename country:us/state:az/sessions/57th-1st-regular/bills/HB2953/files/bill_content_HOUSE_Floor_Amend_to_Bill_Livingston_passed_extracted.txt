@@ -1,0 +1,1724 @@
+Title: 
+Official Title: 
+Source: versions - HOUSE - Floor Amend to Bill - Livingston - passed
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HOUSE FLOOR AMENDMENT EXPLANATION
+Bill Number: HB 2953
+Floor Amendment
+Livingston
+Arizona State Board of Nursing (AZBN)
+• Requires AZBN to issue a provisional license or certificate to an out-of-state
+advanced practice registered nurse, registered nurse or licensed practical
+nurse within five business days after receiving an application and any
+associated fees if certain criteria are met.
+Arizona Long Term Care System (ALTCS)
+• Requires the uniform preadmission screening instrument for ALTCS
+institution or home and community-based services to assess the cognitive
+needs regarding prompting, monitoring and supervising activities of daily
+living for elderly applicants and adult applicants with physical disabilities.
+• Requires the preadmission screening instrument to weigh cognitive
+impairment and physical impairment at the same weight if the impairment
+produces a similar level of functional difficulty.
+• Requires AHCCCS to update the elderly and adults with physical disabilities
+preadmission screening instrument and staff training manuals for the
+purposes of implementing the preadmission screening requirements.
+• Makes technical changes.
+Amendment explanation prepared by A. Graham
+Phone Number 63583
+ls
+6/13/2025
+
+Fifty-seventh Legislature Livingston
+First Regular Session H.B. 2953
+LIVINGSTON FLOOR AMENDMENT
+HOUSE OF REPRESENTATIVES AMENDMENTS TO H.B. 2953
+(Reference to printed bill)
+Amendment instruction key:
+[GREEN UNDERLINING IN BRACKETS] indicates text added to statute or
+previously enacted session law.
+[Green underlining in brackets] indicates text added to new session law
+or text restoring existing law.
+[GREEN STRIKEOUT IN BRACKETS] indicates new text removed from statute
+or previously enacted session law.
+[Green strikeout in brackets] indicates text removed from existing statute,
+previously enacted session law or new session law.
+<<Green carets>> indicate a section added to the bill.
+<<Green strikeout in carets>> indicates a section removed from the bill.
+1 The bill as proposed to be amended is reprinted as follows:
+2 <<Section 1. Title 32, chapter 15, article 2, Arizona Revised
+3 Statutes, is amended by adding section 32-1635.02, to read:
+4 32-1635.02. Provisional licensure or certification;
+5 qualifications; notification; termination;
+6 definitions
+7 [A. THE BOARD SHALL ISSUE A PROVISIONAL LICENSE OR CERTIFICATE TO
+8 AN ADVANCED PRACTICE REGISTERED NURSE, A REGISTERED NURSE OR A LICENSED
+9 PRACTICAL NURSE WITHIN FIVE BUSINESS DAYS AFTER THE BOARD RECEIVES A
+10 COMPLETE APPLICATION AND THE FEES REQUIRED BY THE BOARD FOR AN
+11 OUT-OF-STATE NURSE WHO IS SEEKING LICENSURE OR CERTIFICATION IF ALL OF THE
+12 FOLLOWING APPLY AND THE PERSON INCLUDES A SWORN DECLARATION ATTESTING TO
+13 THE COMPLETENESS AND VERACITY OF THE INFORMATION:
+14 1. THE PERSON HOLDS A CURRENT LICENSE OR CERTIFICATE TO PRACTICE AS
+15 AN ADVANCED PRACTICE REGISTERED NURSE, A REGISTERED NURSE OR A LICENSED
+16 PRACTICAL NURSE IN AT LEAST ONE OTHER STATE OF THE UNITED STATES, AND THE
+17 LICENSE OR CERTIFICATE IS IN GOOD STANDING IN ALL STATES OF THE UNITED
+18 STATES IN WHICH THE PERSON HOLDS A LICENSE OR CERTIFICATE.
+19 2. THE PERSON PROVIDES PROOF OF A VALID AND UNENCUMBERED LICENSE OR
+20 CERTIFICATE IN ANOTHER STATE OF THE UNITED STATES THROUGH BOARD REVIEW OF
+21 A NATIONAL NURSE LICENSE VERIFICATION SYSTEM OR IN ANOTHER MANNER
+22 DETERMINED BY THE BOARD AS SUFFICIENT PROOF THAT THE PERSON IS IN GOOD
+23 STANDING WITH ALL LICENSING ENTITIES THAT HAVE ISSUED THE PERSON A LICENSE
+24 OR CERTIFICATE.
+25 3. THE PERSON HAS NOT HAD A LICENSE OR CERTIFICATE REVOKED OR
+26 DENIED AND HAS NOT VOLUNTARILY SURRENDERED A LICENSE OR CERTIFICATE IN ANY
+27 STATE OF THE UNITED STATES.
+
+House Amendments to H.B. 2953
+1 4. THE PERSON DOES NOT HAVE A COMPLAINT OR INVESTIGATION PENDING
+2 BEFORE A LICENSING ENTITY IN ANY STATE OF THE UNITED STATES. IF THE
+3 PERSON HAS ANY COMPLAINT OR INVESTIGATION PENDING, THE FIVE-DAY TIME FRAME
+4 DOES NOT APPLY AND THE BOARD MAY DETERMINE WHETHER THE PERSON CAN SAFELY
+5 PRACTICE NURSING IN THIS STATE.
+6 5. THE PERSON HAS SUBMITTED A FULL SET OF FINGERPRINTS TO THE BOARD
+7 FOR THE PURPOSE OF OBTAINING A STATE AND FEDERAL CRIMINAL RECORDS CHECK
+8 PURSUANT TO SECTION 41-1750 AND PUBLIC LAW 92-544. THE DEPARTMENT OF
+9 PUBLIC SAFETY MAY EXCHANGE THIS FINGERPRINT DATA WITH THE FEDERAL BUREAU
+10 OF INVESTIGATION.
+11 6. THE PERSON IS A RESIDENT OF THIS STATE OR ATTESTS IN THE
+12 APPLICATION THAT THE PERSON IS PHYSICALLY WORKING OR HAS ACCEPTED AN OFFER
+13 TO PHYSICALLY WORK IN THIS STATE.
+14 B. IF AN ADVANCED PRACTICE REGISTERED NURSE, A REGISTERED NURSE OR
+15 A LICENSED PRACTICAL NURSE APPLIES FOR A PROVISIONAL LICENSE OR
+16 CERTIFICATE PURSUANT TO THIS SECTION AND HAD DISCIPLINE IMPOSED BY ANY
+17 LICENSING ENTITY IN ANOTHER STATE OF THE UNITED STATES, THE FIVE-DAY TIME
+18 FRAME PRESCRIBED IN SUBSECTION A OF THIS SECTION DOES NOT APPLY AND THE
+19 BOARD MAY DETERMINE WHETHER THE PERSON CAN SAFELY PRACTICE NURSING IN THIS
+20 STATE.
+21 C. THE BOARD SHALL ACKNOWLEDGE BY WRITTEN OR ORAL COMMUNICATION TO
+22 AN APPLICANT FOR A PROVISIONAL LICENSE OR CERTIFICATE PURSUANT TO THIS
+23 SECTION THE DATE OF RECEIPT OF THE APPLICATION FOR PROVISIONAL LICENSURE
+24 OR CERTIFICATION. WITHIN FIVE BUSINESS DAYS AFTER RECEIPT OF THE
+25 APPLICATION, THE BOARD SHALL PROVIDE TO THE APPLICANT EITHER:
+26 1. A NOTICE OF PROVISIONAL LICENSURE OR CERTIFICATION APPROVAL.
+27 2. A WRITTEN EXPLANATION OF THE REASON OR REASONS THE APPLICANT IS
+28 NOT ELIGIBLE FOR PROVISIONAL LICENSURE OR CERTIFICATION. THE BOARD SHALL
+29 FURTHER INVESTIGATE THE APPLICATION AS NECESSARY TO DETERMINE WHETHER THE
+30 APPLICANT MAY BE LICENSED OR CERTIFIED PURSUANT TO THIS SECTION OR ANOTHER
+31 SECTION OF THIS ARTICLE.
+32 D. A PERSON WHO APPLIES FOR OR RECEIVES A PROVISIONAL LICENSE OR
+33 CERTIFICATE PURSUANT TO THIS SECTION IS SUBJECT TO THE LAWS REGULATING THE
+34 PERSON'S PRACTICE IN THIS STATE AND IS SUBJECT TO THE BOARD'S
+35 JURISDICTION.
+36 E. A PROVISIONAL LICENSE OR CERTIFICATE ISSUED PURSUANT TO THIS
+37 SECTION IS VALID ONLY IN THIS STATE AND ALLOWS THE PERSON TO WHOM IT IS
+38 ISSUED TO PRACTICE AS AN ADVANCED PRACTICE REGISTERED NURSE, A REGISTERED
+39 NURSE OR A LICENSED PRACTICAL NURSE IN THIS STATE.
+40 F. EXCEPT AS PROVIDED IN SUBSECTION G OF THIS SECTION, A
+41 PROVISIONAL LICENSE OR CERTIFICATE ISSUED PURSUANT TO THIS SECTION MAY BE
+42 CONVERTED TO A REGULAR, SINGLE-STATE LICENSE OR CERTIFICATE SIX MONTHS
+43 AFTER THE PROVISIONAL LICENSE OR CERTIFICATE IS ISSUED AND IS VALID UNTIL
+44 THE REGULAR LICENSE OR CERTIFICATE IS REQUIRED TO BE RENEWED PURSUANT TO
+45 THIS ARTICLE.
+46 G. THE BOARD MAY TERMINATE A PROVISIONAL LICENSE OR CERTIFICATE
+47 ISSUED PURSUANT TO THIS SECTION WITHIN SIX MONTHS AFTER ISSUANCE IF THE
+-2-
+
+House Amendments to H.B. 2953
+1 BOARD DETERMINES THAT THERE IS A REASONABLE BASIS TO REQUIRE RESTRICTIONS
+2 ON OR THE TERMINATION OF THE PROVISIONAL LICENSE OR CERTIFICATE.
+3 H. ANY FEES REQUIRED PURSUANT TO THIS SECTION ARE WAIVED FOR
+4 VETERANS OF THE UNITED STATES ARMED FORCES AND SPOUSES OF ACTIVE DUTY
+5 MEMBERS OF THE UNITED STATES ARMED FORCES.
+6 I. FOR THE PURPOSES OF THIS SECTION:
+7 1. "LICENSING ENTITY" MEANS THE REGULATORY BODY OF A STATE
+8 TERRITORY OF THE UNITED STATES THAT IS RESPONSIBLE FOR REGULATING THE
+9 PRACTICE OF NURSING AND ADVANCED PRACTICE REGISTERED NURSING.
+10 2. "RESIDENT" MEANS A PERSON WHO MEETS ONE OF THE FOLLOWING:
+11 (a) HAS OBTAINED A DRIVER LICENSE OR NONOPERATING IDENTIFICATION
+12 LICENSE IN THIS STATE.
+13 (b) HAS REGISTERED TO VOTE IN THIS STATE.
+14 (c) DECLARES THIS STATE AS THE PERSON'S HOME STATE FOR FEDERAL TAX
+15 PURPOSES.
+16 (d) HAS LIVED IN THIS STATE FOR MORE THAN SIX MONTHS IN THE
+17 PRECEDING YEAR.
+18 (e) IS ACTIVE MILITARY OR AN ACTIVE MILITARY SPOUSE WHO IS
+19 CURRENTLY POSTED IN THIS STATE.]>>
+20 Sec. 2. Section 36-501, Arizona Revised Statutes, is amended to
+21 read:
+22 36-501. Definitions
+23 In this chapter, unless the context otherwise requires:
+24 1. "Administration" means the Arizona health care cost containment
+25 system administration.
+26 2. "Admitting officer" means a psychiatrist or other physician or
+27 psychiatric and mental health nurse practitioner with experience in
+28 performing psychiatric examinations who has been designated as an
+29 admitting officer of the evaluation agency by the person in charge of the
+30 evaluation agency.
+31 3. "Authorized transporter" means a transportation entity that is
+32 contracted with a city, town or county to provide services pursuant to
+33 this chapter and that is either:
+34 (a) An ambulance service that holds a valid certificate of
+35 necessity.
+36 (b) A transportation provider authorized by this state to provide
+37 safe behavioral health transportation for individuals requiring
+38 transportation pursuant to this chapter.
+39 4. "Chief medical officer" means the chief medical officer under
+40 the supervision of the superintendent of the state hospital.
+41 5. "Contraindicated" means that access is reasonably likely to
+42 endanger the life or physical safety of the patient or another person.
+43 6. "Court" means the superior court in the county in this state in
+44 which the patient resides or was found before screening or emergency
+45 admission under this title.
+46 7. "Criminal history" means police reports, lists of prior arrests
+47 and convictions, criminal case pleadings and court orders, including a
+-3-
+
+House Amendments to H.B. 2953
+1 determination that the person has been found incompetent to stand trial
+2 pursuant to section 13-4510.
+3 8. "Danger to others" means that the judgment of a person who has a
+4 mental disorder is so impaired that the person is unable to understand the
+5 person's need for treatment and as a result of the person's mental
+6 disorder the person's continued behavior can reasonably be expected, on
+7 the basis of competent medical opinion, to result in serious physical
+8 harm.
+9 9. "Danger to self":
+10 (a) Means behavior that, as a result of a mental disorder:
+11 (i) Constitutes a danger of inflicting serious physical harm on
+12 oneself, including attempted suicide or the serious threat thereof, if the
+13 threat is such that, when considered in the light of its context and in
+14 light of the individual's previous acts, it is substantially supportive of
+15 an expectation that the threat will be carried out.
+16 (ii) Without hospitalization will result in serious physical harm
+17 or serious illness to the person.
+18 (b) Does not include behavior that establishes only the condition
+19 of having a grave disability.
+20 10. "Department" means the department of health services.
+21 11. "Detention" means the taking into custody of a patient or
+22 proposed patient.
+23 12. "Director" means the director of the administration.
+24 13. "Evaluation" means:
+25 (a) A professional multidisciplinary analysis that may include
+26 firsthand observations or remote observations by interactive audiovisual
+27 media and that is based on data describing the person's identity,
+28 biography and medical, psychological and social conditions carried out by
+29 a group of persons consisting of at least the following:
+30 (i) Two licensed physicians who are qualified psychiatrists, if
+31 possible, or at least experienced in psychiatric matters, who shall
+32 examine and report their findings independently. The person against whom
+33 a petition has been filed shall be notified that the person may select one
+34 of the physicians. A psychiatric resident in a training program approved
+35 by the American medical association or by the American osteopathic
+36 association may examine the person in place of one of the psychiatrists if
+37 the resident is supervised in the examination and preparation of the
+38 affidavit and testimony in court by a qualified psychiatrist appointed to
+39 assist in the resident's training, and if the supervising psychiatrist is
+40 available for discussion with the attorneys for all parties and for court
+41 appearance and testimony if requested by the court or any of the
+42 attorneys.
+43 (ii) Two other individuals, one of whom, if available, is a
+44 psychologist and in any event a social worker familiar with mental health
+45 and human services that may be available placement alternatives
+46 appropriate for treatment. An evaluation may be conducted on an inpatient
+47 basis, an outpatient basis or a combination of both, and every reasonable
+-4-
+
+House Amendments to H.B. 2953
+1 attempt shall be made to conduct the evaluation in any language preferred
+2 by the person.
+3 (b) A physical examination that is consistent with the existing
+4 standards of care and that is performed by one of the evaluating
+5 physicians or by or under the supervision of a physician who is licensed
+6 pursuant to title 32, chapter 13 or 17 or a registered nurse practitioner
+7 who is licensed pursuant to title 32, chapter 15 if the results of that
+8 examination are reviewed or augmented by one of the evaluating physicians.
+9 14. "Evaluation agency" means either of the following:
+10 (a) A health care agency that is licensed by the department and
+11 that has been approved pursuant to this title to provide the services
+12 required of that agency by this chapter.
+13 (b) A facility that is exempt from licensure pursuant to section
+14 36-402, that possesses an accreditation from either a national commission
+15 on correctional health care or an American correctional association and
+16 that has been approved pursuant to this title to provide the services
+17 required of that facility by this chapter OR CHAPTER 18, ARTICLE 5 OF THIS
+18 TITLE.
+19 15. "Family member" means a spouse, parent, adult child, adult
+20 sibling or other blood relative of a person undergoing treatment or
+21 evaluation pursuant to this chapter.
+22 16. "Grave disability" means a condition evidenced by behavior in
+23 which a person, as a result of a mental disorder, is likely to come to
+24 serious physical harm or serious illness because the person is unable to
+25 provide for the person's own basic physical needs.
+26 17. "Health care decision maker" has the same meaning prescribed in
+27 section 12-2801.
+28 18. "Health care entity" means a health care provider, the
+29 department, the administration or a regional behavioral health authority
+30 that is under contract with the administration.
+31 19. "Health care provider" means a health care institution as
+32 defined in section 36-401 that is licensed as a behavioral health provider
+33 pursuant to department rules or a mental health provider.
+34 20. "Independent evaluator" means a licensed physician, psychiatric
+35 and mental health nurse practitioner or psychologist who is selected by
+36 the person to be evaluated or by the person's attorney.
+37 21. "Informed consent" means a voluntary decision following
+38 presentation of all facts necessary to form the basis of an intelligent
+39 consent by the patient or guardian with no minimizing of known dangers of
+40 any procedures.
+41 22. "Least restrictive treatment alternative" means the treatment
+42 plan and setting that infringe in the least possible degree with the
+43 patient's right to liberty and that are consistent with providing needed
+44 treatment in a safe and humane manner.
+45 23. "Licensed physician" means any medical doctor or doctor of
+46 osteopathy who is either:
+47 (a) Licensed in this state.
+-5-
+
+House Amendments to H.B. 2953
+1 (b) A full-time hospital physician licensed in another state and
+2 serving on the staff of a hospital operated or licensed by the United
+3 States government.
+4 24. "Medical director of an evaluation agency" means a
+5 psychiatrist, or other licensed physician experienced in psychiatric
+6 matters, who is designated in writing by the governing body of the agency
+7 as the person in charge of the medical services of the agency for the
+8 purposes of this chapter and may include the chief medical officer of the
+9 state hospital.
+10 25. "Medical director of a mental health treatment agency" means a
+11 psychiatrist, or other licensed physician experienced in psychiatric
+12 matters, who is designated in writing by the governing body of the agency
+13 as the person in charge of the medical services of the agency for the
+14 purposes of this chapter and includes the chief medical officer of the
+15 state hospital.
+16 26. "Mental disorder" means a substantial disorder of the person's
+17 emotional processes, thought, cognition or memory. Mental disorder is
+18 distinguished from:
+19 (a) Conditions that are primarily those of drug abuse, alcoholism
+20 or intellectual disability, unless, in addition to one or more of these
+21 conditions, the person has a mental disorder.
+22 (b) The declining mental abilities that directly accompany
+23 impending death.
+24 (c) Character and personality disorders characterized by lifelong
+25 and deeply ingrained antisocial behavior patterns, including sexual
+26 behaviors that are abnormal and prohibited by statute unless the behavior
+27 results from a mental disorder.
+28 27. "Mental health provider" means any physician or provider of
+29 mental health or behavioral health services who is involved in evaluating,
+30 caring for, treating or rehabilitating a patient.
+31 28. "Mental health treatment agency" means any of the following:
+32 (a) The state hospital.
+33 (b) A health care agency that is licensed by the department and
+34 that provides the services that are required of the agency by this
+35 chapter.
+36 (c) A facility that is exempt from licensure pursuant to section
+37 36-402, that possesses an accreditation from either a national commission
+38 on correctional health care or an American correctional association and
+39 that provides the services that are required of the facility by this
+40 chapter.
+41 29. "Outpatient treatment" or "combined inpatient and outpatient
+42 treatment" means any treatment program not requiring continuous inpatient
+43 hospitalization.
+44 30. "Outpatient treatment plan" means a treatment plan that does
+45 not require continuous inpatient hospitalization.
+46 31. "Patient" means any person who is undergoing examination,
+47 evaluation or behavioral or mental health treatment under this chapter.
+-6-
+
+House Amendments to H.B. 2953
+1 32. "Peace officers" means sheriffs of counties, constables,
+2 marshals and policemen of cities and towns.
+3 33. "Persistent or acute disability" means a severe mental disorder
+4 that meets all the following criteria:
+5 (a) Significantly impairs judgment, reason, behavior or capacity to
+6 recognize reality.
+7 (b) If not treated, has a substantial probability of causing the
+8 person to suffer or continue to suffer severe and abnormal mental,
+9 emotional or physical harm.
+10 (c) Substantially impairs the person's capacity to make an informed
+11 decision regarding treatment, and this impairment causes the person to be
+12 incapable of understanding and expressing an understanding of the
+13 advantages and disadvantages of accepting treatment and understanding and
+14 expressing an understanding of the alternatives to the particular
+15 treatment offered after the advantages, disadvantages and alternatives are
+16 explained to that person.
+17 (d) Has a reasonable prospect of being treatable by outpatient,
+18 inpatient or combined inpatient and outpatient treatment.
+19 34. "Prepetition screening" means the review of each application
+20 requesting court-ordered evaluation, including an investigation of facts
+21 alleged in the application, an interview with each applicant and an
+22 interview, if possible, with the proposed patient. The purpose of the
+23 interview with the proposed patient is to assess the problem, explain the
+24 application and, when indicated, attempt to persuade the proposed patient
+25 to receive, on a voluntary basis, evaluation or other services.
+26 35. "Prescribed form" means a form established by a court or the
+27 rules of the administration in accordance with the laws of this state.
+28 36. "Professional" means a physician who is licensed pursuant to
+29 title 32, chapter 13 or 17, a psychologist who is licensed pursuant to
+30 title 32, chapter 19.1 or a psychiatric and mental health nurse
+31 practitioner who is certified pursuant to title 32, chapter 15.
+32 37. "Proposed patient" means a person for whom an application for
+33 evaluation has been made or a petition for court-ordered evaluation has
+34 been filed.
+35 38. "Prosecuting agency" means the county attorney, attorney
+36 general or city attorney who applied or petitioned for an evaluation or
+37 treatment pursuant to this chapter.
+38 39. "Psychiatric and mental health nurse practitioner" means a
+39 registered nurse practitioner as defined in section 32-1601 who has
+40 completed an adult or family psychiatric and mental health nurse
+41 practitioner program and who is certified as an adult or family
+42 psychiatric and mental health nurse practitioner by the state board of
+43 nursing.
+44 40. "Psychiatrist" means a licensed physician who has completed
+45 three years of graduate training in psychiatry in a program approved by
+46 the American medical association or the American osteopathic association.
+-7-
+
+House Amendments to H.B. 2953
+1 41. "Psychologist" means a person who is licensed under title 32,
+2 chapter 19.1 and who is experienced in the practice of clinical
+3 psychology.
+4 42. "Records" means all communications that are recorded in any
+5 form or medium and that relate to patient examination, evaluation or
+6 behavioral or mental health treatment. Records include medical records
+7 that are prepared by a health care provider or other providers. Records
+8 do not include:
+9 (a) Materials that are prepared in connection with utilization
+10 review, peer review or quality assurance activities, including records
+11 that a health care provider prepares pursuant to section 36-441, 36-445,
+12 36-2402 or 36-2917.
+13 (b) Recorded telephone and radio calls to and from a publicly
+14 operated emergency dispatch office relating to requests for emergency
+15 services or reports of suspected criminal activity.
+16 43. "Regional behavioral health authority" has the same meaning
+17 prescribed in section 36-3401.
+18 44. "Screening agency" means a health care agency that is licensed
+19 by the department and that provides those services required of the agency
+20 by this chapter.
+21 45. "Social worker" means a person who has completed two years of
+22 graduate training in social work in a program approved by the council of
+23 social work education and who has experience in mental health.
+24 46. "State hospital" means the Arizona state hospital.
+25 47. "Superintendent" means the superintendent of the state
+26 hospital.
+27 48. "Voluntary evaluation" means the ongoing collection and
+28 analysis of a person's medical, psychological, psychiatric and social
+29 conditions in order to initially determine if a health disorder exists and
+30 if there is a need for behavioral health services and, on an ongoing
+31 basis, to ensure that the person's service plan is designed to meet the
+32 person's and the person's family's current needs and long-term goals.
+33 Sec. 3. Section 36-526, Arizona Revised Statutes, is amended to
+34 read:
+35 36-526. Emergency admission; examination; petition for
+36 court-ordered evaluation
+37 A. On presentation of the person for emergency admission, an
+38 admitting officer of an evaluation agency shall perform an examination of
+39 the person's psychiatric and physical condition and may admit the person
+40 to the agency as an emergency patient if the admitting officer finds, as a
+41 result of the examination and investigation of the application for
+42 emergency admission, that there is reasonable cause to believe that the
+43 person, as a result of a mental disorder, is a danger to self or others,
+44 has a persistent or acute disability or a grave disability and is unable
+45 or unwilling to undergo voluntary evaluation and that during the time
+46 necessary to complete the prepetition screening procedures set forth in
+47 sections 36-520 and 36-521 the person is likely without immediate
+-8-
+
+House Amendments to H.B. 2953
+1 hospitalization to suffer serious physical harm or serious illness or to
+2 inflict serious physical harm on another person. If a person is
+3 hospitalized pursuant to this section, the admitting officer may notify a
+4 screening agency and seek its assistance or guidance in developing
+5 alternatives to involuntary confinement and in counseling the person and
+6 the person's family.
+7 B. On the same or a succeeding court day, the medical director in
+8 charge of the agency shall file a petition for a court-ordered evaluation,
+9 unless the person has been discharged or has become a voluntary patient.
+10 The petition need not comply with the provisions of this chapter requiring
+11 preparation and filing of a prepetition screening report but shall meet
+12 all other requirements and shall seek an appropriate order pursuant to
+13 section 36-529.
+14 C. IF THE MEDICAL DIRECTOR OF AN EVALUATION AGENCY IN A COUNTY WITH
+15 A POPULATION OF MORE THAN ONE MILLION PERSONS AND LESS THAN ONE MILLION
+16 FIVE HUNDRED THOUSAND PERSONS, AFTER AN EXAMINATION OR EVALUATION,
+17 DETERMINES THAT THE PROPOSED PATIENT IS AN IMPAIRED PERSON AS DEFINED IN
+18 SECTION 36-2081, UNTIL DECEMBER 31, 2027, THE MEDICAL DIRECTOR OF AN
+19 EVALUATION AGENCY MAY FILE A PETITION FOR COURT-ORDERED STABILIZATION
+20 PURSUANT TO SECTION 36-2083.
+21 Sec. 4. Title 36, chapter 18, Arizona Revised Statutes, is amended
+22 by adding article 5, to read:
+23 ARTICLE 5. INVOLUNTARY STABILIZATION
+24 36-2081. Definitions
+25 IN THIS ARTICLE, UNLESS THE CONTEXT OTHERWISE REQUIRES:
+26 1. "ADMINISTRATION" MEANS THE ARIZONA HEALTH CARE COST CONTAINMENT
+27 SYSTEM ADMINISTRATION.
+28 2. "DEPARTMENT" MEANS THE DEPARTMENT OF HEALTH SERVICES.
+29 3. "DETAIN" MEANS TO INVOLUNTARY ADMIT A PATIENT, PROPOSED PATIENT
+30 OR IMPAIRED PERSON TO AN EVALUATION AGENCY.
+31 4. "EVALUATION AGENCY" HAS THE SAME MEANING PRESCRIBED IN SECTION
+32 36-501.
+33 5. "IMPAIRED PERSON" MEANS AN INDIVIDUAL WHO, AS A RESULT OF
+34 INTOXICATION, WITHDRAWAL OR SUBSTANCE-INDUCED SYMPTOMS, HAS IMPAIRED
+35 JUDGMENT CAUSING THE INDIVIDUAL TO BE INCAPABLE OF MAKING OR COMMUNICATING
+36 RATIONAL DECISIONS WITH REGARD TO THE INDIVIDUAL'S SAFETY, HEALTH OR BASIC
+37 PERSONAL NEEDS, SUCH AS FOOD, CLOTHING, SHELTER OR MEDICAL CARE.
+38 6. "MEDICAL DIRECTOR OF AN EVALUATION AGENCY" HAS THE SAME MEANING
+39 PRESCRIBED IN SECTION 36-501.
+40 7. "PSYCHIATRIC AND MENTAL HEALTH NURSE PRACTITIONER" HAS THE SAME
+41 MEANING PRESCRIBED IN SECTION 36-501.
+42 8. "PSYCHIATRIST" HAS THE SAME MEANING AS PRESCRIBED IN SECTION
+43 36-501.
+44 9. "STABILIZATION PERIOD" MEANS THE TIME PERIOD FOR WHICH AN
+45 IMPAIRED PERSON MAY BE ADMITTED INVOLUNTARILY TO AN EVALUATION AGENCY FOR
+46 THE PURPOSES OF ALLOWING THE EFFECTS OF SUBSTANCES TO RESOLVE SUCH THAT
+47 THE PERSON NO LONGER MEETS THE DEFINITION OF IMPAIRED PERSON.
+-9-
+
+House Amendments to H.B. 2953
+1 36-2082. Impaired persons; civil and legal rights; records;
+2 confidentiality
+3 AN IMPAIRED PERSON WHO IS INVOLUNTARILY ADMITTED FOR A STABILIZATION
+4 PERIOD PURSUANT TO THIS ARTICLE HAS ALL OF THE CIVIL AND LEGAL RIGHTS
+5 ENUMERATED IN CHAPTER 5, ARTICLE 2 OF THIS TITLE. ALL RECORDS PERTAINING
+6 TO AN IMPAIRED PERSON AND THE INFORMATION CONTAINED IN THOSE RECORDS ARE
+7 CONFIDENTIAL, ARE NOT PUBLIC RECORDS AND MAY BE DISCLOSED ONLY AS PROVIDED
+8 IN CHAPTER 5, ARTICLE 2 OF THIS TITLE.
+9 36-2083. Petition for court-ordered stabilization
+10 A. UNTIL DECEMBER 31, 2027, A PETITION FOR COURT-ORDERED
+11 STABILIZATION MAY BE FILED BY THE MEDICAL DIRECTOR OF AN EVALUATION AGENCY
+12 BASED ON A PERSONAL ASSESSMENT AND REVIEW OF AN INDIVIDUAL'S MEDICAL
+13 RECORD AND MUST BE ACCOMPANIED BY AN AFFIDAVIT FROM THE MEDICAL DIRECTOR
+14 OF AN EVALUATION AGENCY DETAILING ALL OF THE FOLLOWING:
+15 1. THAT THE INDIVIDUAL IS AN IMPAIRED PERSON AND THE CLINICAL FACTS
+16 THAT SUPPORT THAT CONCLUSION.
+17 2. THAT THE INDIVIDUAL IS EITHER UNABLE OR UNWILLING TO CONSENT TO
+18 VOLUNTARY ADMISSION.
+19 3. THE REASONS WHY DISCHARGING THE INDIVIDUAL WOULD BE UNSAFE.
+20 4. THE REASONS WHY PROCEEDINGS UNDER CHAPTER 5 OF THIS TITLE ARE
+21 INAPPROPRIATE.
+22 5. THE DATE THE INDIVIDUAL WAS INITIALLY INVOLUNTARILY ADMITTED TO
+23 THE EVALUATION AGENCY PURSUANT TO CHAPTER 5 OF THIS TITLE.
+24 B. THE PETITION FOR COURT-ORDERED STABILIZATION SHALL REQUEST THAT
+25 THE COURT ISSUE AN ORDER ADMITTING THE IMPAIRED PERSON TO THE EVALUATION
+26 AGENCY FOR A STABILIZATION PERIOD OF NOT MORE THAN FIVE CALENDAR DAYS
+27 AFTER THE DATE THE INDIVIDUAL WAS INVOLUNTARILY ADMITTED TO THE EVALUATION
+28 AGENCY PURSUANT TO CHAPTER 5 OF THIS TITLE.
+29 C. A PETITION FOR COURT-ORDERED STABILIZATION MAY NOT BE FILED
+30 SOLELY TO DETAIN AN INDIVIDUAL WHO IS AT RISK OF USING SUBSTANCES BUT WHO
+31 IS NOT CURRENTLY INTOXICATED, IN WITHDRAWAL OR HAVING SUBSTANCE-INDUCED
+32 SYMPTOMS.
+33 36-2084. Order for stabilization period; duty of counsel;
+34 personal service
+35 A. IF THE COURT, AFTER REVIEWING THE PETITION FOR COURT-ORDERED
+36 STABILIZATION, DETERMINES THAT INSUFFICIENT EVIDENCE HAS BEEN PRESENTED TO
+37 FIND THAT THE INDIVIDUAL IS AN IMPAIRED PERSON, THE COURT SHALL DENY THE
+38 PETITION FOR COURT-ORDERED STABILIZATION AND THE EVALUATION AGENCY SHALL
+39 [IMMEDIATE][IMMEDIATELY] RELEASE THE IMPAIRED PERSON.
+40 B. IF THE COURT, AFTER REVIEWING THE PETITION FOR COURT-ORDERED
+41 STABILIZATION, DETERMINES THAT THERE IS REASONABLE CAUSE TO BELIEVE THAT
+42 THE INDIVIDUAL IS AN IMPAIRED PERSON, THE COURT SHALL GRANT THE PETITION
+43 FOR COURT-ORDERED STABILIZATION FOR A PERIOD OF NOT MORE THAN FIVE
+44 CALENDAR DAYS AFTER THE DATE THE IMPAIRED PERSON WAS INVOLUNTARILY
+45 ADMITTED TO THE EVALUATION AGENCY PURSUANT TO CHAPTER 5 OF THIS TITLE.
+46 C. THE COURT SHALL APPOINT COUNSEL FOR THE IMPAIRED PERSON AT THE
+47 TIME OF ISSUING THE ORDER FOR STABILIZATION. AN ATTORNEY WHO IS APPOINTED
+-10-
+
+House Amendments to H.B. 2953
+1 TO REPRESENT THE IMPAIRED PERSON SHALL CONFER WITH THE IMPAIRED PERSON
+2 WITHIN TWENTY-FOUR HOURS AFTER APPOINTMENT AND INFORM THE IMPAIRED PERSON
+3 OF THE PERSON'S RIGHTS.
+4 D. A COPY OF ANY ORDER ISSUED BY THE COURT PURSUANT TO THIS
+5 SECTION, TOGETHER WITH A COPY OF THE PETITION FOR COURT-ORDERED
+6 STABILIZATION, SHALL BE PERSONALLY SERVED ON THE IMPAIRED PERSON AS
+7 PRESCRIBED BY LAW OR COURT RULE OR AS ORDERED BY THE COURT.
+8 E. IF AN IMPAIRED PERSON IS INVOLUNTARILY DETAINED FOR
+9 STABILIZATION, THE IMPAIRED PERSON SHALL BE INFORMED BY THE IMPAIRED
+10 PERSON'S APPOINTED ATTORNEY OF THE RIGHT TO A HEARING TO DETERMINE WHETHER
+11 THE IMPAIRED PERSON SHOULD BE INVOLUNTARILY DETAINED FOR STABILIZATION AND
+12 TO BE REPRESENTED AT THE HEARING BY AN ATTORNEY. IF THE IMPAIRED PERSON
+13 REQUESTS A HEARING TO DETERMINE WHETHER THE IMPAIRED PERSON SHOULD BE
+14 INVOLUNTARILY DETAINED FOR STABILIZATION, THE COURT SHALL SCHEDULE A
+15 HEARING AT ITS EARLIEST OPPORTUNITY TO DETERMINE WHETHER THERE IS A
+16 REASONABLE BASIS FOR THE DETENTION.
+17 36-2085. Duty of evaluation agency
+18 A. EACH DAY THAT AN IMPAIRED PERSON IS DETAINED UNDER AN ORDER FOR
+19 STABILIZATION THE IMPAIRED PERSON MUST BE OFFERED TREATMENT FOR THE
+20 IMPAIRED PERSON'S IMPAIRMENT TO WHICH THEY MAY CONSENT. THE IMPAIRED
+21 PERSON MAY NOT BE TREATED FOR IMPAIRMENT WITHOUT THE IMPAIRED PERSON'S
+22 EXPRESS CONSENT, EXCEPT THAT SECLUSION AND MECHANICAL OR PHARMACOLOGICAL
+23 RESTRAINTS MAY BE EMPLOYED AS EMERGENCY MEASURES FOR THE SAFETY OF THE
+24 IMPAIRED PERSON OR OTHERS PURSUANT TO SECTION 36-2087.
+25 B. THE EVALUATION AGENCY SHALL ASSESS THE IMPAIRED PERSON EACH DAY
+26 TO DETERMINE WHETHER THE PERSON REMAINS IMPAIRED. IF THE PERSON NO LONGER
+27 MEETS THE DEFINITION OF AN IMPAIRED PERSON, THE EVALUATION AGENCY SHALL
+28 EITHER RELEASE THE PERSON FROM THE COURT-ORDERED STABILIZATION PERIOD AND
+29 DISCHARGE THE PERSON FROM THE FACILITY OR ADMIT THE PERSON TO THE
+30 EVALUATION AGENCY ON A VOLUNTARY BASIS.
+31 C. THE EVALUATION AGENCY SHALL COMPLY WITH THE QUALITY OF TREATMENT
+32 PROVISIONS PRESCRIBED IN SECTION 36-2086, AS APPLICABLE.
+33 36-2086. Quality of treatment; clinical records; postrelease
+34 plan of care
+35 A. SUBJECT TO THE RIGHT TO REFUSE PSYCHIATRIC AND MEDICAL TREATMENT
+36 PURSUANT TO SECTIONS 36-512 AND 36-513 AND PURSUANT TO RULES OF THE
+37 ADMINISTRATION, EACH IMPAIRED PERSON UNDERGOING STABILIZATION CARE
+38 PURSUANT TO THIS ARTICLE SHALL RECEIVE PHYSICAL CARE AND TREATMENT THAT IS
+39 DELIVERED IN A MANNER THAT ALLOWS THE IMPAIRED PERSON'S FAMILY MEMBERS OR
+40 GUARDIAN, IF APPLICABLE, TO PARTICIPATE IN THE CARE AND TREATMENT, WHEN
+41 APPROPRIATE, FOR THE FULL PERIOD THE IMPAIRED PERSON IS DETAINED. THE
+42 EVALUATION AGENCY PROVIDING CARE AND TREATMENT SHALL KEEP A CLINICAL
+43 RECORD FOR EACH IMPAIRED PERSON THAT DETAILS ALL MEDICAL EVALUATIONS AND
+44 ALL CARE AND TREATMENT RECEIVED BY THE IMPAIRED PERSON.
+45 B. AN EVALUATION AGENCY ADMINISTERING OBSERVATION OR INPATIENT
+46 STABILIZATION CARE AND TREATMENT, IN CONJUNCTION WITH THE COMMUNITY
+47 TREATMENT AGENCY, IF APPLICABLE, AND BEFORE THE RELEASE OF AN IMPAIRED
+-11-
+
+House Amendments to H.B. 2953
+1 PERSON, SHALL PREPARE A PLAN FOR THE IMPAIRED PERSON'S CARE AFTER RELEASE
+2 AND SHALL PROVIDE THE PLAN TO THE IMPAIRED PERSON'S GUARDIAN, IF
+3 APPLICABLE.
+4 36-2087. Seclusion; restraint; treatment
+5 AN IMPAIRED PERSON UNDERGOING STABILIZATION PURSUANT TO THIS ARTICLE
+6 SHALL NOT BE SUBJECTED TO SECLUSION OR MECHANICAL OR PHARMACOLOGICAL
+7 RESTRAINTS EXCEPT IN THE CASE OF AN EMERGENCY FOR THE SAFETY OF THE
+8 IMPAIRED PERSON OR OTHERS OR AS A PART OF A WRITTEN PLAN FOR THE
+9 STABILIZATION OF THE IMPAIRED PERSON THAT IS PREPARED BY STAFF MEMBERS
+10 RESPONSIBLE FOR THE IMPAIRED PERSON'S CARE AND PURSUANT TO RULES ADOPTED
+11 BY THE DEPARTMENT. ANY INSTANCE OF SECLUSION OR RESTRAINT MUST BE
+12 PROPERLY RECORDED IN THE IMPAIRED PERSON'S MEDICAL RECORD. THE USE OF ANY
+13 RESTRAINT OR SECLUSION MEASURE SHALL BE GOVERNED BY WRITTEN PROCEDURES OF
+14 THE EVALUATION AGENCY CARING FOR THE IMPAIRED PERSON AND IS SUBJECT TO THE
+15 RULES OF THE DEPARTMENT.
+16 36-2088. Maximum time of stabilization period; medical
+17 director determination; release; immunity
+18 A. AN IMPAIRED PERSON WHO IS UNDERGOING A COURT-ORDERED
+19 STABILIZATION PERIOD MAY NOT BE DETAINED FOR MORE THAN FIVE CALENDAR DAYS
+20 AFTER THE DATE THE IMPAIRED PERSON WAS INVOLUNTARILY ADMITTED TO THE
+21 EVALUATION AGENCY.
+22 B. AN IMPAIRED PERSON WHO IS ADMITTED FOR A STABILIZATION PERIOD
+23 MAY BE RELEASED AT ANY TIME IF IN THE OPINION OF THE MEDICAL DIRECTOR OF
+24 AN EVALUATION AGENCY RELEASE IS APPROPRIATE. THE MEDICAL DIRECTOR OF AN
+25 EVALUATION AGENCY IS NOT CIVILLY LIABLE FOR ANY ACT COMMITTED BY A
+26 RELEASED PERSON IF THE MEDICAL DIRECTOR OF AN EVALUATION AGENCY HAS IN
+27 GOOD FAITH FOLLOWED THE REQUIREMENTS OF THIS ARTICLE. THE PERSON MAY
+28 CONTINUE CARE AND TREATMENT ON A VOLUNTARY BASIS AT ANY TIME AND MUST BE
+29 PROVIDED THE OPPORTUNITY FOR VOLUNTARY ADMISSION EACH DAY.
+30 C. IF AN IMPAIRED PERSON WHO IS ADMITTED FOR A STABILIZATION PERIOD
+31 IS RELEASED, THE PETITION FOR COURT-ORDERED STABILIZATION MUST BE RETAINED
+32 TOGETHER WITH A WRITTEN STATEMENT BY THE MEDICAL DIRECTOR OF AN EVALUATION
+33 AGENCY STATING THE REASON THE RELEASE WAS APPROPRIATE.
+34 36-2089. County attorney; duties
+35 WHEN A PHYSICIAN OR OTHER PERSON FILES A PETITION FOR COURT-ORDERED
+36 STABILIZATION ON BEHALF OF AN EVALUATION AGENCY, THE COUNTY ATTORNEY FOR
+37 THE COUNTY IN WHICH THE PROCEEDING IS INITIATED SHALL REPRESENT THE PERSON
+38 WHO FILED THE PETITION OR THE EVALUATION AGENCY IN ANY JUDICIAL PROCEEDING
+39 FOR COURT-ORDERED STABILIZATION AND SHALL DEFEND ALL CHALLENGES TO THE
+40 DETENTION.
+41 36-2090. Costs; financial responsibility
+42 A. THE COSTS OF THE COURT PROCEEDINGS AND SERVICES PROVIDED UNDER
+43 THIS ARTICLE SHALL BE CHARGED TO THE ADMINISTRATION OR, IF AVAILABLE, TO
+44 ANOTHER THIRD-PARTY PAYOR. THE IMPAIRED PERSON MAY NOT BE CHARGED FOR
+45 SERVICES PROVIDED UNDER THIS ARTICLE.
+46 B. AN EVALUATION AGENCY IS NOT FINANCIALLY RESPONSIBLE FOR SERVING
+47 THE DOCUMENTS REQUIRED BY SECTION 36-2084, SUBSECTION D.
+-12-
+
+House Amendments to H.B. 2953
+1 36-2091. Report; review
+2 A. ON OR BEFORE JANUARY 1, 2028, A COUNTY PRESCRIBED IN SECTION
+3 36-2092 SHALL SUBMIT A REPORT TO THE GOVERNOR AND THE CHAIRPERSONS OF THE
+4 HEALTH AND HUMAN SERVICES COMMITTEES, OR THEIR SUCCESSOR COMMITTEES, IN
+5 THE SENATE AND THE HOUSE OF REPRESENTATIVES, AND SHALL PROVIDE A COPY TO
+6 THE SECRETARY OF STATE, THAT INCLUDES AT LEAST THE FOLLOWING INFORMATION
+7 RELATING TO COURT-ORDERED STABILIZATION PURSUANT TO THIS ARTICLE:
+8 1. THE NUMBER OF IMPAIRED PERSONS WHO RECEIVED COURT-ORDERED
+9 STABILIZATION.
+10 2. THE AVERAGE LENGTH OF STAY OF IMPAIRED PERSONS.
+11 3. A LIST OF THE SUBSTANCES INVOLVED IN APPLICABLE CASES.
+12 4. THE NUMBER AND PERCENTAGES OF IMPAIRED PERSONS WHO AGREED TO
+13 VOLUNTARY TREATMENT AND ADDITIONAL TIME IN THE EVALUATION AGENCY.
+14 5. THE LOCATIONS TO WHICH IMPAIRED PERSONS WERE DISCHARGED, BY
+15 NUMBER AND PERCENTAGE.
+16 6. THE NUMBER AND PERCENTAGES OF IMPAIRED PERSONS WHO RECEIVED
+17 COURT-ORDERED STABILIZATION AND WHO HAD A CO-OCCURRING MENTAL HEALTH
+18 DIAGNOSIS.
+19 7. THE NAME OF THE PAYOR OF THE COURT-ORDERED STABILIZATION
+20 SERVICES.
+21 8. WHETHER IMPAIRED PERSONS WHO RECEIVED COURT-ORDERED
+22 STABILIZATION HAD REPEAT APPLICATIONS FILED ON THEIR BEHALF AND RECEIVED
+23 SUBSEQUENT COURT-ORDERED STABILIZATION.
+24 B. THE HEALTH AND HUMAN SERVICES COMMITTEES, OR THEIR SUCCESSOR
+25 COMMITTEES, IN THE SENATE AND THE HOUSE OF REPRESENTATIVES SHALL REVIEW
+26 THE REPORT SUBMITTED PURSUANT TO SUBSECTION A OF THIS SECTION AND
+27 DETERMINE WHETHER COURT-ORDERED STABILIZATION PURSUANT TO THIS ARTICLE
+28 SHOULD BE CONTINUED, MODIFIED OR DISCONTINUED.
+29 36-2092. Applicability
+30 THIS ARTICLE APPLIES ONLY IN A COUNTY WITH A POPULATION OF MORE THAN
+31 ONE MILLION PERSONS AND LESS THAN ONE MILLION FIVE HUNDRED THOUSAND
+32 PERSONS.
+33 Sec. 5. Delayed repeal
+34 Title 36, chapter 18, article 5, Arizona Revised Statutes, as added
+35 by this act, is repealed from and after December 31, 2028.
+36 Sec. 6. Section 36-2901.08, Arizona Revised Statutes, is amended to
+37 read:
+38 36-2901.08. Hospital assessment
+39 A. The director shall establish, administer and collect an
+40 assessment on hospital revenues, discharges or bed days for the purpose of
+41 funding the nonfederal share of the costs, except for INCLUDING A PORTION
+42 OF THE costs of the services described in section 36-2907, subsection F,
+43 that are incurred beginning January 1, 2014 and that are not covered by
+44 the proposition 204 protection account established by section 36-778 and
+45 the Arizona tobacco litigation settlement fund established by section
+46 36-2901.02 or any other monies appropriated to cover these costs, for all
+47 of the following individuals:
+-13-
+
+House Amendments to H.B. 2953
+1 1. Persons who are defined as eligible pursuant to section
+2 36-2901.07.
+3 2. Persons who do not meet the eligibility standards described in
+4 the state plan or the section 1115 waiver that were in effect immediately
+5 before November 27, 2000, but who meet the eligibility standards described
+6 in the state plan as effective October 1, 2001.
+7 3. Persons who are defined as eligible pursuant to section
+8 36-2901.01 but who do not meet the eligibility standards in either section
+9 36-2934 or the state plan in effect as of January 1, 2013.
+10 B. The director shall adopt rules regarding the method for
+11 determining the assessment, the amount or rate of the assessment, and
+12 modifications or exemptions from the assessment. The assessment is
+13 subject to approval by the federal government to ensure that the
+14 assessment is not established or administered in a manner that causes a
+15 reduction in federal financial participation.
+16 C. The director may establish modifications or exemptions to the
+17 assessment. In determining the modifications or exemptions, the director
+18 may consider factors including the size of the hospital, the specialty
+19 services available to patients and the geographic location of the
+20 hospital.
+21 D. Before implementing the assessment, and thereafter if the
+22 methodology is modified, the director shall present the methodology to the
+23 joint legislative budget committee for review.
+24 E. The administration shall not collect an assessment for costs
+25 associated with service after the effective date of any reduction of the
+26 federal medical assistance percentage established by 42 United States Code
+27 section 1396d(y) or 1396d(z) that is applicable to this state to less than
+28 eighty per cent PERCENT.
+29 F. The administration shall deposit the revenues collected pursuant
+30 to this section in the hospital assessment fund established by section
+31 36-2901.09.
+32 G. A hospital shall not pass the cost of the assessment on to
+33 patients or third-party payors that are liable to pay for care on a
+34 patient's behalf. As part of its financial statement submissions pursuant
+35 to section 36-125.04, a hospital shall submit to the department of health
+36 services an attestation that it has not passed on the cost of the
+37 assessment to patients or third-party payors.
+38 H. If a hospital does not comply with this section as prescribed by
+39 the director, the director may suspend or revoke the hospital's Arizona
+40 health care cost containment system provider agreement registration. If
+41 the hospital does not comply within one hundred eighty days after the
+42 director suspends or revokes the hospital's provider agreement, the
+43 director shall notify the director of the department of health services,
+44 who shall suspend or revoke the hospital's license pursuant to section
+45 36-427.
+-14-
+
+House Amendments to H.B. 2953
+1 Sec. 7. Title 36, chapter 29, article 1, Arizona Revised Statutes,
+2 is amended by adding sections 36-2903.18, 36-2903.19 and 36-2903.20, to
+3 read:
+4 36-2903.18. Data matching agreements; review of member
+5 eligibility information; eligibility
+6 redeterminations; waiver requests
+7 A. THE ADMINISTRATION SHALL ENTER INTO A DATA MATCHING AGREEMENT
+8 WITH THE DEPARTMENT OF REVENUE TO IDENTIFY MEMBERS WHO HAVE LOTTERY OR
+9 GAMBLING WINNINGS OF $3,000 OR MORE. THE ADMINISTRATION SHALL REVIEW THIS
+10 INFORMATION ON AT LEAST A MONTHLY BASIS. IF A MEMBER FAILS TO DISCLOSE
+11 WINNINGS OF $3,000 OR MORE AND IS IDENTIFIED THROUGH THE DATABASE MATCH,
+12 THE ADMINISTRATION SHALL CONSIDER THE MEMBER'S FAILURE TO DISCLOSE THE
+13 INFORMATION A VIOLATION OF THE SYSTEM'S TERMS OF ELIGIBILITY.
+14 B. ON AT LEAST A MONTHLY BASIS, THE ADMINISTRATION SHALL RECEIVE
+15 AND REVIEW DEATH RECORD INFORMATION FROM THE DEPARTMENT OF HEALTH SERVICES
+16 CONCERNING MEMBERS AND SHALL ADJUST SYSTEM ELIGIBILITY ACCORDINGLY.
+17 C. ON AT LEAST A QUARTERLY BASIS, THE ADMINISTRATION SHALL RECEIVE
+18 AND REVIEW INFORMATION FROM THE DEPARTMENT OF ECONOMIC SECURITY CONCERNING
+19 MEMBERS THAT INDICATES A CHANGE IN CIRCUMSTANCES THAT MAY AFFECT
+20 ELIGIBILITY, INCLUDING CHANGES TO UNEMPLOYMENT BENEFITS, EMPLOYMENT STATUS
+21 OR WAGES.
+22 D. ON AT LEAST A MONTHLY BASIS, THE ADMINISTRATION SHALL REVIEW
+23 INFORMATION CONCERNING MEMBERS THAT INDICATES A CHANGE IN CIRCUMSTANCES
+24 THAT MAY AFFECT ELIGIBILITY, INCLUDING POTENTIAL CHANGES IN RESIDENCY AS
+25 IDENTIFIED BY OUT-OF-STATE ELECTRONIC BENEFIT TRANSFER CARD TRANSACTIONS.
+26 E. ON AT LEAST A QUARTERLY BASIS, THE ADMINISTRATION SHALL RECEIVE
+27 AND REVIEW INFORMATION FROM THE DEPARTMENT OF REVENUE CONCERNING MEMBERS
+28 THAT INDICATES A CHANGE IN CIRCUMSTANCES THAT MAY AFFECT ELIGIBILITY FOR
+29 THE SYSTEM, INCLUDING POTENTIAL CHANGES IN INCOME, WAGES OR RESIDENCY AS
+30 IDENTIFIED BY TAX RECORDS.
+31 F. UNLESS REQUIRED BY FEDERAL LAW, THE ADMINISTRATION MAY NOT
+32 ACCEPT SELF-ATTESTATION OF INCOME, RESIDENCY, AGE, HOUSEHOLD COMPOSITION,
+33 CARETAKER OR RELATIVE STATUS OR RECEIPT OF OTHER HEALTH INSURANCE COVERAGE
+34 WITHOUT INDEPENDENT VERIFICATION BEFORE ENROLLMENT. THE ADMINISTRATION
+35 MAY NOT REQUEST THE AUTHORITY TO WAIVE OR DECLINE TO PERIODICALLY CHECK
+36 ANY AVAILABLE INCOME-RELATED DATA SOURCES TO VERIFY ELIGIBILITY.
+37 G. THE ADMINISTRATION MAY NOT ACCEPT ELIGIBILITY DETERMINATIONS FOR
+38 THE SYSTEM FROM AN EXCHANGE ESTABLISHED PURSUANT TO 42 UNITED STATES CODE
+39 SECTION 18041(c). THE ADMINISTRATION MAY ACCEPT ASSESSMENTS FROM AN
+40 EXCHANGE ESTABLISHED PURSUANT TO 42 UNITED STATES CODE SECTION 18041(c)
+41 BUT SHALL INDEPENDENTLY VERIFY ELIGIBILITY AND MAKE ELIGIBILITY
+42 DETERMINATIONS.
+43 H. IF THE ADMINISTRATION RECEIVES INFORMATION CONCERNING A MEMBER
+44 THAT INDICATES A CHANGE IN THE MEMBER'S CIRCUMSTANCES THAT MAY AFFECT
+45 ELIGIBILITY, THE ADMINISTRATION SHALL REVIEW THE MEMBER'S ELIGIBILITY.
+46 I. SUBJECT TO APPROVAL BY THE CENTERS FOR MEDICARE AND MEDICAID
+47 SERVICES, THE ADMINISTRATION SHALL IMPLEMENT QUARTERLY REDETERMINATIONS
+-15-
+
+House Amendments to H.B. 2953
+1 FOR CONTINUED ELIGIBILITY UNDER THIS ARTICLE. THIS SUBSECTION DOES NOT
+2 APPLY TO A MEMBER WHO HAS A DISABILITY.
+3 J. THE ADMINISTRATION MAY EXECUTE A MEMORANDUM OF UNDERSTANDING
+4 WITH ANY OTHER DEPARTMENT OF THIS STATE FOR INFORMATION REQUIRED TO BE
+5 SHARED PURSUANT TO THIS SECTION. THE ADMINISTRATION MAY CONTRACT WITH ONE
+6 OR MORE INDEPENDENT VENDORS TO PROVIDE ADDITIONAL DATA OR INFORMATION THAT
+7 MAY INDICATE A CHANGE IN CIRCUMSTANCES AND AFFECT AN INDIVIDUAL'S
+8 ELIGIBILITY.
+9 K. ON OR BEFORE APRIL 1, 2026, THE ADMINISTRATION SHALL SUBMIT TO
+10 THE CENTERS FOR MEDICARE AND MEDICAID SERVICES ANY WAIVER REQUESTS
+11 NECESSARY TO IMPLEMENT THIS SECTION.
+12 36-2903.19. Presumptive eligibility; limits; standards;
+13 notification; training
+14 A. THE ADMINISTRATION SHALL REQUEST APPROVAL FROM THE CENTERS FOR
+15 MEDICARE AND MEDICAID SERVICES FOR A SECTION 1115 WAIVER TO ALLOW THE
+16 ADMINISTRATION TO ELIMINATE MANDATORY HOSPITAL PRESUMPTIVE ELIGIBILITY AND
+17 RESTRICT PRESUMPTIVE ELIGIBILITY DETERMINATIONS TO CHILDREN AND PREGNANT
+18 WOMEN ELIGIBILITY GROUPS. IF APPROVAL FOR THE SECTION 1115 WAIVER IS
+19 DENIED, THE ADMINISTRATION SHALL RESUBMIT A SUBSEQUENT REQUEST FOR
+20 APPROVAL WITHIN TWELVE MONTHS AFTER EACH DENIAL.
+21 B. UNLESS REQUIRED BY FEDERAL LAW, THE ADMINISTRATION MAY NOT
+22 DESIGNATE ITSELF AS A QUALIFIED HEALTH ENTITY FOR THE PURPOSE OF MAKING
+23 PRESUMPTIVE ELIGIBILITY DETERMINATIONS OR FOR ANY PURPOSE NOT EXPRESSLY
+24 AUTHORIZED BY STATE LAW.
+25 C. WHEN MAKING PRESUMPTIVE ELIGIBILITY DETERMINATIONS, A QUALIFIED
+26 HOSPITAL SHALL DO ALL OF THE FOLLOWING:
+27 1. NOTIFY THE ADMINISTRATION OF EACH PRESUMPTIVE ELIGIBILITY
+28 DETERMINATION WITHIN FIVE WORKING DAYS AFTER THE DATE THE DETERMINATION IS
+29 MADE.
+30 2. ASSIST INDIVIDUALS WHO ARE DETERMINED PRESUMPTIVELY ELIGIBLE
+31 UNDER THE SYSTEM WITH COMPLETING AND SUBMITTING A FULL APPLICATION FOR
+32 SYSTEM ELIGIBILITY.
+33 3. NOTIFY EACH APPLICANT IN WRITING AND ON ALL RELEVANT FORMS WITH
+34 PLAIN LANGUAGE AND LARGE PRINT THAT IF THE APPLICANT DOES NOT FILE A FULL
+35 APPLICATION FOR SYSTEM ELIGIBILITY WITH THE ADMINISTRATION BEFORE THE LAST
+36 DAY OF THE FOLLOWING MONTH, PRESUMPTIVE ELIGIBILITY COVERAGE WILL END ON
+37 THE LAST DAY OF THE FOLLOWING MONTH.
+38 4. NOTIFY EACH APPLICANT THAT IF THE APPLICANT FILES A FULL
+39 APPLICATION FOR SYSTEM ELIGIBILITY WITH THE ADMINISTRATION BEFORE THE LAST
+40 DAY OF THE FOLLOWING MONTH, PRESUMPTIVE ELIGIBILITY COVERAGE WILL CONTINUE
+41 UNTIL AN ELIGIBILITY DETERMINATION IS MADE ON THE APPLICATION THAT WAS
+42 FILED.
+43 D. THE ADMINISTRATION SHALL APPLY THE FOLLOWING STANDARDS TO
+44 ESTABLISH AND ENSURE THAT ACCURATE PRESUMPTIVE ELIGIBILITY DETERMINATIONS
+45 ARE MADE BY EACH QUALIFIED HOSPITAL:
+-16-
+
+House Amendments to H.B. 2953
+1 1. WHETHER THE QUALIFIED HOSPITAL SUBMITTED TO THE ADMINISTRATION
+2 THE PRESUMPTIVE ELIGIBILITY CARD WITHIN FIVE WORKING DAYS AFTER THE
+3 DETERMINATION DATE.
+4 2. WHETHER A FULL APPLICATION FOR SYSTEM ELIGIBILITY WAS RECEIVED
+5 BY THE ADMINISTRATION BEFORE THE EXPIRATION OF THE PRESUMPTIVE ELIGIBILITY
+6 PERIOD.
+7 3. IF A FULL APPLICATION WAS RECEIVED BY THE ADMINISTRATION,
+8 WHETHER THE INDIVIDUAL WAS FOUND TO BE ELIGIBLE UNDER THE SYSTEM.
+9 E. IF THE ADMINISTRATION DETERMINES THAT A QUALIFIED HOSPITAL FAILS
+10 TO MEET ANY OF THE STANDARDS ESTABLISHED UNDER SUBSECTION D OF THIS
+11 SECTION FOR ANY PRESUMPTIVE ELIGIBILITY DETERMINATION THAT THE QUALIFIED
+12 HOSPITAL MADE, THE ADMINISTRATION SHALL NOTIFY THE QUALIFIED HOSPITAL IN
+13 WRITING WITHIN FIVE DAYS AFTER THE DETERMINATION. THE NOTICE SHALL
+14 INCLUDE:
+15 1. FOR THE FIRST VIOLATION, BOTH OF THE FOLLOWING:
+16 (a) A DESCRIPTION OF THE STANDARD THAT WAS NOT MET AND AN
+17 EXPLANATION OF WHY IT WAS NOT MET.
+18 (b) CONFIRMATION THAT A SECOND FINDING WILL REQUIRE THAT ALL
+19 APPLICABLE HOSPITAL STAFF PARTICIPATE IN MANDATORY TRAINING BY THE
+20 ADMINISTRATION ON HOSPITAL PRESUMPTIVE ELIGIBILITY RULES.
+21 2. FOR THE SECOND VIOLATION, ALL OF THE FOLLOWING:
+22 (a) A DESCRIPTION OF THE STANDARD THAT WAS NOT MET AND AN
+23 EXPLANATION OF WHY IT WAS NOT MET.
+24 (b) CONFIRMATION THAT ALL APPLICABLE HOSPITAL STAFF WILL BE
+25 REQUIRED TO PARTICIPATE IN A MANDATORY TRAINING BY THE ADMINISTRATION ON
+26 HOSPITAL PRESUMPTIVE ELIGIBILITY RULES, INCLUDING THE DATE, TIME AND
+27 LOCATION OF THE TRAINING AS DETERMINED BY THE ADMINISTRATION.
+28 (c) A DESCRIPTION OF AVAILABLE APPELLATE PROCEDURES BY WHICH A
+29 QUALIFIED HOSPITAL MAY DISPUTE THE FINDING AND REMOVE THE FINDING FROM THE
+30 QUALIFIED HOSPITAL'S RECORD BY PROVIDING CLEAR AND CONVINCING EVIDENCE
+31 THAT THE STANDARD WAS MET.
+32 (d) CONFIRMATION THAT IF THE QUALIFIED HOSPITAL SUBSEQUENTLY FAILS
+33 TO MEET ANY OF THE STANDARDS FOR PRESUMPTIVE ELIGIBILITY FOR ANY
+34 DETERMINATION, THE QUALIFIED HOSPITAL WILL NO LONGER BE QUALIFIED TO MAKE
+35 PRESUMPTIVE ELIGIBILITY DETERMINATIONS UNDER THE SYSTEM.
+36 3. FOR THE THIRD VIOLATION, ALL OF THE FOLLOWING:
+37 (a) A DESCRIPTION OF THE STANDARD THAT WAS NOT MET AND AN
+38 EXPLANATION OF WHY IT WAS NOT MET.
+39 (b) A DESCRIPTION OF AVAILABLE APPELLATE PROCEDURES BY WHICH A
+40 QUALIFIED HOSPITAL MAY DISPUTE THE FINDING AND REMOVE THE FINDING FROM THE
+41 HOSPITAL'S RECORD BY PROVIDING CLEAR AND CONVINCING EVIDENCE THAT THE
+42 STANDARD WAS MET.
+43 (c) CONFIRMATION THAT, EFFECTIVE IMMEDIATELY, THE HOSPITAL IS NO
+44 LONGER QUALIFIED TO MAKE PRESUMPTIVE ELIGIBILITY DETERMINATIONS UNDER THE
+45 SYSTEM.
+46 36-2903.20. Eligibility; retroactive limitation; waiver
+47 request
+-17-
+
+House Amendments to H.B. 2953
+1 A. NOTWITHSTANDING ANY PROVISION OF THIS ARTICLE OR THE RULES
+2 ADOPTED PURSUANT TO THIS ARTICLE TO THE CONTRARY, SUBJECT TO THE APPROVAL
+3 BY THE CENTERS FOR MEDICARE AND MEDICAID SERVICES, ELIGIBILITY UNDER THIS
+4 ARTICLE FOR ANY ELIGIBLE PERSON IS THE FIRST DAY OF THE MONTH THAT THE
+5 ELIGIBLE PERSON SUBMITTED A FULL APPLICATION TO THE ADMINISTRATION.
+6 B. ON OR BEFORE APRIL 1, 2026, THE ADMINISTRATION SHALL SUBMIT TO
+7 THE CENTERS FOR MEDICARE AND MEDICAID SERVICES ANY WAIVER REQUEST
+8 NECESSARY TO IMPLEMENT THIS SECTION.
+9 Sec. 8. Section 36-2907, Arizona Revised Statutes, is amended to
+10 read:
+11 36-2907. Covered health and medical services; modifications;
+12 related delivery of service requirements; rules;
+13 definition
+14 A. Subject to the limits and exclusions specified in this section,
+15 contractors shall provide the following medically necessary health and
+16 medical services:
+17 1. Inpatient hospital services that are ordinarily furnished by a
+18 hospital to care FOR and treat inpatients and that are provided under the
+19 direction of a physician or a primary care practitioner. For the purposes
+20 of this section, inpatient hospital services exclude services in an
+21 institution for tuberculosis or mental diseases unless authorized under an
+22 approved section 1115 waiver.
+23 2. Outpatient health services that are ordinarily provided in
+24 hospitals, clinics, offices and other health care facilities by licensed
+25 health care providers. Outpatient health services include services
+26 provided by or under the direction of a physician or a primary care
+27 practitioner, including occupational therapy.
+28 3. Other laboratory and X-ray services ordered by a physician or a
+29 primary care practitioner.
+30 4. Medications that are ordered on prescription by a physician or a
+31 dentist who is licensed pursuant to title 32, chapter 11. Persons who are
+32 dually eligible for title XVIII and title XIX services must obtain
+33 available medications through a medicare licensed or certified medicare
+34 advantage prescription drug plan, a medicare prescription drug plan or any
+35 other entity authorized by medicare to provide a medicare part D
+36 prescription drug benefit.
+37 5. Medical supplies, durable medical equipment, insulin pumps and
+38 prosthetic devices ordered by a physician or a primary care practitioner.
+39 Suppliers of durable medical equipment shall provide the administration
+40 with complete information about the identity of each person who has an
+41 ownership or controlling interest in their business and shall comply with
+42 federal bonding requirements in a manner prescribed by the administration.
+43 6. For persons who are at least twenty-one years of age, treatment
+44 of medical conditions of the eye, excluding eye examinations for
+45 prescriptive lenses and the provision of prescriptive lenses.
+-18-
+
+House Amendments to H.B. 2953
+1 7. Early and periodic health screening and diagnostic services as
+2 required by section 1905(r) of title XIX of the social security act for
+3 members who are under twenty-one years of age.
+4 8. Family planning services that do not include abortion or
+5 abortion counseling. If a contractor elects not to provide family
+6 planning services, this election does not disqualify the contractor from
+7 delivering all other covered health and medical services under this
+8 chapter. In that event, the administration may contract directly with
+9 another contractor, including an outpatient surgical center or a
+10 noncontracting provider, to deliver family planning services to a member
+11 who is enrolled with the contractor that elects not to provide family
+12 planning services.
+13 9. Podiatry services that are performed by a podiatrist who is
+14 licensed pursuant to title 32, chapter 7 and ordered by a primary care
+15 physician or primary care practitioner.
+16 10. Nonexperimental transplants approved for title XIX
+17 reimbursement.
+18 11. Dental services as follows:
+19 (a) Except as provided in subdivision (b) of this paragraph, for
+20 persons who are at least twenty-one years of age, emergency dental care
+21 and extractions in an annual amount of not more than $1,000 per member.
+22 (b) Subject to approval by the centers for medicare and medicaid
+23 services, for persons treated at an Indian health service or tribal
+24 facility, adult dental services that are eligible for a federal medical
+25 assistance percentage of one hundred percent and that exceed the limit
+26 prescribed in subdivision (a) of this paragraph.
+27 12. Ambulance and nonambulance transportation, except as provided
+28 in subsection G of this section.
+29 13. Hospice care.
+30 14. Orthotics, if all of the following apply:
+31 (a) The use of the orthotic is medically necessary as the preferred
+32 treatment option consistent with medicare guidelines.
+33 (b) The orthotic is less expensive than all other treatment options
+34 or surgical procedures to treat the same diagnosed condition.
+35 (c) The orthotic is ordered by a physician or primary care
+36 practitioner.
+37 15. Subject to approval by the centers for medicare and medicaid
+38 services, medically necessary chiropractic services that are performed by
+39 a chiropractor who is licensed pursuant to title 32, chapter 8 and that
+40 are ordered by a primary care physician or primary care practitioner
+41 pursuant to rules adopted by the administration. The primary care
+42 physician or primary care practitioner may initially order up to twenty
+43 visits annually that include treatment and may request authorization for
+44 additional chiropractic services in that same year if additional
+45 chiropractic services are medically necessary.
+46 16. For up to ten program hours annually, diabetes outpatient
+47 self-management training services, as defined in 42 United States Code
+-19-
+
+House Amendments to H.B. 2953
+1 section 1395x, if prescribed by a primary care practitioner in either of
+2 the following circumstances:
+3 (a) The member is initially diagnosed with diabetes.
+4 (b) For a member who has previously been diagnosed with diabetes,
+5 either:
+6 (i) A change occurs in the member's diagnosis, medical condition or
+7 treatment regimen.
+8 (ii) The member is not meeting appropriate clinical outcomes.
+9 B. The limits and exclusions for health and medical services
+10 provided under this section are as follows:
+11 1. Circumcision of newborn males is not a covered health and
+12 medical service.
+13 2. For eligible persons who are at least twenty-one years of age:
+14 (a) Outpatient health services do not include speech therapy.
+15 (b) (a) Prosthetic devices do not include hearing aids,
+16 dentures, OR bone-anchored hearing aids or cochlear implants. Prosthetic
+17 devices, except prosthetic implants, may be limited to $12,500 per
+18 contract year.
+19 (c) (b) Percussive vests are not covered health and medical
+20 services.
+21 (d) (c) Durable medical equipment is limited to items covered by
+22 medicare.
+23 (e) (d) Nonexperimental transplants do not include pancreas-only
+24 transplants.
+25 (f) (e) Bariatric surgery procedures, including laparoscopic and
+26 open gastric bypass and restrictive procedures, are not covered health and
+27 medical services.
+28 C. The system shall pay noncontracting providers only for health
+29 and medical services as prescribed in subsection A of this section and as
+30 prescribed by rule.
+31 D. The director shall adopt rules necessary to limit, to the extent
+32 possible, the scope, duration and amount of services, including maximum
+33 limits for inpatient services that are consistent with federal regulations
+34 under title XIX of the social security act (P.L. 89-97; 79 Stat. 344;
+35 42 United States Code section 1396 (1980)). To the extent possible and
+36 practicable, these rules shall provide for the prior approval of medically
+37 necessary services provided pursuant to this chapter.
+38 E. The director shall make available home health services in lieu
+39 of hospitalization pursuant to contracts awarded under this article. For
+40 the purposes of this subsection, "home health services" means the
+41 provision of nursing services, home health aide services or medical
+42 supplies, equipment and appliances that are provided on a part-time or
+43 intermittent basis by a licensed home health agency within a member's
+44 residence based on the orders of a physician or a primary care
+45 practitioner. Home health agencies shall comply with the federal bonding
+46 requirements in a manner prescribed by the administration.
+-20-
+
+House Amendments to H.B. 2953
+1 F. The director shall adopt rules for the coverage of behavioral
+2 health services for persons who are eligible under section 36-2901,
+3 paragraph 6, subdivision (a). The administration acting through the
+4 regional behavioral health authorities shall establish a diagnostic and
+5 evaluation program to which other state agencies shall refer children who
+6 are not already enrolled pursuant to this chapter and who may be in need
+7 of behavioral health services. In addition to an evaluation, the
+8 administration acting through regional behavioral health authorities shall
+9 also identify children who may be eligible under section 36-2901,
+10 paragraph 6, subdivision (a) or section 36-2931, paragraph 5 and shall
+11 refer the children to the appropriate agency responsible for making the
+12 final eligibility determination.
+13 G. The director shall adopt rules providing for transportation
+14 services and rules providing for copayment by members for transportation
+15 for other than emergency purposes. Subject to approval by the centers for
+16 medicare and medicaid services, nonemergency medical transportation shall
+17 not be provided except for stretcher vans and ambulance transportation.
+18 Prior authorization is required for transportation by stretcher van and
+19 for medically necessary ambulance transportation initiated pursuant to a
+20 physician's direction. Prior authorization is not required for medically
+21 necessary ambulance transportation services rendered to members or
+22 eligible persons initiated by dialing telephone number 911 or other
+23 designated emergency response systems.
+24 H. The director may adopt rules to allow the administration, at the
+25 director's discretion, to use a second opinion procedure under which
+26 surgery may not be eligible for coverage pursuant to this chapter without
+27 documentation as to need by at least two physicians or primary care
+28 practitioners.
+29 I. If the director does not receive bids within the amounts
+30 budgeted or if at any time the amount remaining in the Arizona health care
+31 cost containment system fund is insufficient to pay for full contract
+32 services for the remainder of the contract term, the administration, on
+33 notification to system contractors at least thirty days in advance, may
+34 modify the list of services required under subsection A of this section
+35 for persons defined as eligible other than those persons defined pursuant
+36 to section 36-2901, paragraph 6, subdivision (a). The director may also
+37 suspend services or may limit categories of expense for services defined
+38 as optional pursuant to title XIX of the social security act (P.L. 89-97;
+39 79 Stat. 344; 42 United States Code section 1396 (1980)) for persons
+40 defined pursuant to section 36-2901, paragraph 6, subdivision (a). Such
+41 reductions or suspensions do not apply to the continuity of care for
+42 persons already receiving these services.
+43 J. All health and medical services provided under this article
+44 shall be provided in the geographic service area of the member, except:
+45 1. Emergency services and specialty services provided pursuant to
+46 section 36-2908.
+-21-
+
+House Amendments to H.B. 2953
+1 2. That the director may allow the delivery of health and medical
+2 services in other than the geographic service area in this state or in an
+3 adjoining state if the director determines that medical practice patterns
+4 justify the delivery of services or a net reduction in transportation
+5 costs can reasonably be expected. Notwithstanding the definition of
+6 physician as prescribed in section 36-2901, if services are procured from
+7 a physician or primary care practitioner in an adjoining state, the
+8 physician or primary care practitioner shall be licensed to practice in
+9 that state pursuant to licensing statutes in that state that are similar
+10 to title 32, chapter 13, 15, 17 or 25 and shall complete a provider
+11 agreement for this state.
+12 K. Covered outpatient services shall be subcontracted by a primary
+13 care physician or primary care practitioner to other licensed health care
+14 providers to the extent practicable for purposes including, but not
+15 limited to, making health care services available to underserved areas,
+16 reducing costs of providing medical care and reducing transportation
+17 costs.
+18 L. The director shall adopt rules that prescribe the coordination
+19 of medical care for persons who are eligible for system services. The
+20 rules shall include provisions for transferring patients and medical
+21 records and initiating medical care.
+22 M. Notwithstanding section 36-2901.08, monies from the hospital
+23 assessment fund established by section 36-2901.09 may not be used to
+24 provide ANY OF THE FOLLOWING:
+25 1. Chiropractic services as prescribed in subsection A, paragraph
+26 15 of this section.
+27 N. Notwithstanding section 36-2901.08, monies from the hospital
+28 assessment fund established by section 36-2901.09 may not be used to
+29 provide
+30 2. Diabetes outpatient self-management training services as
+31 prescribed in subsection A, paragraph 16 of this section.
+32 3. SPEECH THERAPY PROVIDED IN AN OUTPATIENT SETTING TO ELIGIBLE
+33 PERSONS WHO ARE AT LEAST TWENTY-ONE YEARS OF AGE.
+34 4. COCHLEAR IMPLANTS TO ELIGIBLE PERSONS WHO ARE AT LEAST
+35 TWENTY-ONE YEARS OF AGE.
+36 O. N. For the purposes of this section, "ambulance" has the same
+37 meaning prescribed in section 36-2201.
+38 <<Sec. 9. Section 36-2936, Arizona Revised Statutes, is amended to
+39 read:
+40 36-2936. Preadmission screening programs; functional tests;
+41 screening review; rules
+42 A. The director shall adopt rules establishing a uniform statewide
+43 preadmission screening program to determine if a person who has met the
+44 eligibility criteria prescribed in section 36-2934 is eligible for
+45 institutional services pursuant to this article. To be eligible for
+46 institutional services or home and community based services [as defined in
+47 section 36-2931], a person shall have a nonpsychiatric medical condition
+-22-
+
+House Amendments to H.B. 2953
+1 or have a developmental disability as defined in section 36-551 that, by
+2 itself or in combination with other medical conditions, necessitates the
+3 level of care that is provided in a nursing facility or intermediate care
+4 facility. These rules shall establish a uniform preadmission screening
+5 instrument that assesses the functional, medical, nursing, social and
+6 developmental needs of the applicant. [FOR ELDERLY APPLICANTS AND ADULT
+7 APPLICANTS WITH PHYSICAL DISABILITIES, THE PREADMISSION SCREENING
+8 INSTRUMENT SHALL ALSO ASSESS COGNITIVE NEEDS REGARDING PROMPTING,
+9 MONITORING AND SUPERVISING ACTIVITIES OF DAILY LIVING. THE PREADMISSION
+10 SCREENING INSTRUMENT SHALL WEIGH COGNITIVE IMPAIRMENT AND PHYSICAL
+11 IMPAIRMENT AT THE SAME WEIGHT IF THE IMPAIRMENT PRODUCES A SIMILAR LEVEL
+12 OF FUNCTIONAL DIFFICULTY.]
+13 B. A person is not eligible to receive home and community based
+14 services unless that person has been determined to need institutional
+15 services as determined by the preadmission screening instrument pursuant
+16 to subsection D of this section. The administration shall establish
+17 guidelines for the periodic reassessment of each member.
+18 C. Preadmission screening conducted pursuant to subsection B of
+19 this section shall be conducted telephonically or virtually, unless the
+20 administration determines it is necessary to conduct the assessment in
+21 person or the applicant being screened or the applicant's representative
+22 requests an in-person assessment. The administration shall provide notice
+23 to applicants that the purpose of preadmission screening is to conduct a
+24 meaningful review of an applicant's medical needs, functional capacity,
+25 social and developmental needs and emotional and cognitive behaviors. The
+26 notice shall inform applicants that the applicant or the applicant's
+27 representative may request an in-person assessment and may request
+28 accommodations in the preadmission screening process under the Americans
+29 with disabilities act of 1990.
+30 D. Preadmission screening conducted pursuant to subsection B of
+31 this section shall be conducted by a registered nurse who is licensed
+32 pursuant to title 32, chapter 15 or by a social worker. The nurse or
+33 social worker shall have a physician who is licensed pursuant to title 32,
+34 chapter 13 or 17 available for consultation and may use the applicant's
+35 attending physician's physical assessment form, if appropriate, in
+36 assessing needs for long-term care services under this article. A
+37 physician who receives a referral from the nurse or social worker may use
+38 the physician's medical judgment to determine the medical eligibility of
+39 an applicant for the system or the continued medical eligibility of a
+40 member or eligible person. In the medical referral, the physician shall
+41 use the established combined thresholds for functional ability and medical
+42 condition as a guide to determine the risk of institutionalization.
+43 E. If a person who is eligible for services pursuant to this
+44 article, who is enrolled with a program contractor pursuant to this
+45 article and who is enrolled with a program contractor pursuant to section
+46 36-2940 fails the preadmission screening for institutional services
+47 pursuant to subsection A of this section at the time of a reassessment,
+-23-
+
+House Amendments to H.B. 2953
+1 the administration may administer a second preadmission screening designed
+2 to measure the functioning level of the person based on rules adopted by
+3 the director. If the person meets the established thresholds of the
+4 functional preadmission screening, the person is eligible for home and
+5 community based services pursuant to section 36-2939, subsection A,
+6 paragraphs 2, 3 and 4, subsection B, paragraph 2 and subsection C. If a
+7 person who is determined eligible pursuant to this subsection is
+8 institutionalized pursuant to section 36-2939, including residence in an
+9 intermediate care facility, institution for mental disease, inpatient
+10 psychiatric facility or nursing facility, the person has a maximum of
+11 ninety days to vacate the institutional setting and relocate to a home and
+12 community based setting approved pursuant to section 36-2939.
+13 F. If the person is determined not to need services pursuant to
+14 this section, the administration shall provide the person with information
+15 on other available community services.
+16 G. The administration or its designee shall complete the
+17 preadmission screening under subsection A of this section within eight
+18 days, excluding Saturdays and holidays, and excluding the time period
+19 allowed to determine eligibility pursuant to section 36-2934.
+20 H. If a provider who contracts with the administration pursuant to
+21 section 36-2904, subsection A is dissatisfied with any action or decision
+22 of the administration regarding the eligibility of a person for the system
+23 as prescribed in this article, that provider may file a grievance in
+24 accordance with the provider grievance procedure prescribed in section
+25 36-2932, subsection I, paragraph 1. If the director determines pursuant
+26 to the grievance process that the person should have been determined
+27 eligible pursuant to section 36-2933, the director may reimburse the
+28 provider for the net cost of services provided pursuant to this article
+29 after the cumulative time periods allowed pursuant to section 36-2934 and
+30 this section.
+31 I. In addition to those persons seeking services pursuant to this
+32 article, the preadmission screening conducted pursuant to this section
+33 shall be made available to all other persons applying for admission to a
+34 nursing care institution. The cost of preadmission screenings conducted
+35 by the administration pursuant to this subsection shall be borne by the
+36 state. The administration shall provide nursing care institutions and the
+37 general public on request with detailed information about the preadmission
+38 screening program and booklets that describe in clear and simple language
+39 the availability of services and benefits from the system. The booklet
+40 shall:
+41 1. Explain the availability of preadmission screening that will
+42 assess the functional, medical, nursing and social needs of the patient
+43 and make recommendations on services that meet the patient's needs as
+44 identified by the preadmission screening assessment.
+45 2. Describe the availability of public and private services
+46 appropriate to meet the patient's needs in institutions and alternatives
+47 to institutions.
+-24-
+
+House Amendments to H.B. 2953
+1 3. Explain financial eligibility standards for the Arizona
+2 long-term care system and its effect on separate and community property.
+3 J. In addition to the preadmission screening program established in
+4 this section, the administration shall implement the preadmission
+5 screening program as set forth in section 1919 of the social security act.
+6 For persons applying for admission to a title XIX certified nursing care
+7 institution, an initial level I preadmission screening shall be conducted
+8 by the administration on all nursing care institution applicants who are
+9 applying for eligibility pursuant to section 36-2933 and by the nursing
+10 care institution on all other nursing care institution applicants. The
+11 administration shall develop a uniform identification screening
+12 instrument, which shall be used by the nursing care institution and the
+13 administration in conducting the initial level I screens. If the
+14 identification screen indicates the applicant may be mentally ill, the
+15 applicant shall be referred to the administration, which shall conduct the
+16 level II preadmission screening review using a level II screening
+17 instrument developed by the administration. If the identification screen
+18 indicates the applicant may have an intellectual disability, the applicant
+19 shall be referred to the department, which shall conduct the level II
+20 preadmission screening review using a level II screening instrument
+21 developed by the department.
+22 K. Within ten working days a nursing care institution shall notify
+23 the administration for a person who is mentally ill or the department of
+24 economic security for a person with developmental disabilities and the
+25 department of child safety if the person is a minor dependent of this
+26 state about any significant change that occurs in the physical or mental
+27 condition of a member who is residing in the nursing care institution.
+28 The administration or the department of economic security shall conduct a
+29 subsequent level II screening review of the member within the time frame
+30 required by the administration after the notification by the nursing care
+31 institution.>>
+32 Sec. 10. Laws 2023, chapter 139, section 4, as amended by Laws
+33 2024, chapter 215, section 2, is amended to read:
+34 Sec. 4. Department of health services; collaborative care
+35 uptake fund; exemption; technical assistance
+36 grants; delayed repeal; transfer of monies;
+37 definitions
+38 A. The collaborative care uptake fund is established in the
+39 department. The fund consists of monies appropriated by the legislature.
+40 Monies in the fund are continuously appropriated and are exempt from the
+41 provisions of section 35-190, Arizona Revised Statutes, relating to
+42 lapsing of appropriations. The department may not use more than three
+43 percent of the monies deposited in the fund to administer the fund.
+44 B. The department shall use the collaborative care uptake fund
+45 monies to award grants to primary care physicians who are in a medical
+46 practice with not more than fifty employees to meet the initial costs of
+47 establishing and delivering behavioral health integration services through
+-25-
+
+House Amendments to H.B. 2953
+1 the collaborative care model and for technical assistance grants pursuant
+2 to subsection D of this section.
+3 C. A primary care physician who receives a grant under this section
+4 may use the grant monies:
+5 1. To hire staff.
+6 2. To identify and formalize contractual relationships with other
+7 health care practitioners, including health care practitioners who will
+8 function as psychiatric consultants and behavioral health care managers in
+9 providing behavioral health integration services through the collaborative
+10 care model.
+11 3. To purchase or upgrade software and other resources needed to
+12 appropriately provide behavioral health integration services through the
+13 collaborative care model, including resources needed to establish a
+14 patient registry and implement measurement-based care.
+15 4. For any other purposes the department prescribes as necessary to
+16 support the collaborative care model.
+17 D. The department shall solicit proposals from and enter into grant
+18 agreements with eligible collaborative care technical assistance center
+19 applicants to provide technical assistance to primary care physicians on
+20 providing behavioral health integration services through the collaborative
+21 care model. Each collaborative care technical assistance center applicant
+22 must provide in the grant application information on how the collaborative
+23 care technical assistance center will meet the assistance requirements
+24 prescribed in subsection E of this section in order to be eligible for a
+25 grant.
+26 E. A collaborative care technical assistance center that receives a
+27 grant under subsection D of this section shall provide technical
+28 assistance to primary care physicians and shall assist the primary care
+29 physicians with the following:
+30 1. Developing financial models and budgets for program launch and
+31 sustainability based on practice size.
+32 2. Developing staffing models for essential staff roles, including
+33 care managers and consulting psychiatrists.
+34 3. Providing information technology expertise to assist with
+35 building the model requirements into electronic health records, including
+36 assistance with care manager tools, patient registry, ongoing patient
+37 monitoring and patient records.
+38 4. Providing training support for all key staff and operational
+39 consultation to develop practice workflows.
+40 5. Establishing methods to ensure the sharing of best practices and
+41 operational knowledge among primary care physicians who provide behavioral
+42 health integration services through the collaborative care model.
+43 6. For any other purposes the department prescribes as necessary to
+44 support the collaborative care model.
+45 F. From and after June 30, 2025 2027, this section is repealed and
+46 any unexpended and unencumbered monies remaining in the collaborative care
+-26-
+
+House Amendments to H.B. 2953
+1 uptake fund established by this section are transferred to the state
+2 general fund.
+3 G. For the purposes of this section:
+4 1. "Collaborative care model" means the evidence-based, integrated
+5 behavioral health service delivery method that is described as the
+6 psychiatric collaborative care model in 81 Federal Register 80230, that
+7 includes a formal collaborative arrangement among a primary care team
+8 consisting of a primary care physician, a care manager and a psychiatric
+9 consultant and that includes the following elements:
+10 (a) Care directed by the primary care team.
+11 (b) Structured care management.
+12 (c) Regular assessments of clinical status using developmentally
+13 appropriate, validated tools.
+14 (d) Modification of treatment as appropriate.
+15 2. "Collaborative care technical assistance center":
+16 (a) Means a health care organization that can provide educational
+17 support and technical assistance related to the collaborative care model.
+18 (b) Includes an academic medical center.
+19 3. "Department" means the department of health services.
+20 4. "Primary care physician" has the same meaning prescribed in
+21 section 36-2901, Arizona Revised Statutes.
+22 Sec. 11. Department of health services; dementia awareness;
+23 report
+24 A. The department of health services shall distribute the monies
+25 appropriated for fiscal year 2025-2026 in the general appropriations act
+26 for Alzheimer's disease and dementia awareness to a nonprofit organization
+27 to implement a public education campaign to increase awareness of
+28 Alzheimer's disease and dementia in rural and underserved urban areas in
+29 this state. The nonprofit organization that receives monies pursuant to
+30 this subsection must meet all of the following:
+31 1. Demonstrate expertise in memory loss, dementia and Alzheimer's
+32 disease.
+33 2. Host a toll-free hotline that is available twenty-four hours a
+34 day, seven days a week, with interpreter service if needed, and that is
+35 staffed by master's level consultants to provide education on Alzheimer's
+36 disease signs and symptoms, decision-making support, dementia crisis
+37 assistance, treatment options and referrals to local community resources.
+38 3. Provide care and support for those affected by Alzheimer's
+39 disease and other dementias.
+40 4. Demonstrate experience in marketing and public awareness
+41 campaigns.
+42 B. On or before November 1, 2026, the department of health services
+43 shall submit a report regarding the impact of the public awareness
+44 campaign to the governor, the president of the senate and the speaker of
+45 the house of representatives. The department shall submit a copy of the
+46 report to the secretary of state.
+-27-
+
+House Amendments to H.B. 2953
+1 Sec. 12. Arizona state board of nursing; student registered
+2 nurse anesthetists; clinical rotation program;
+3 definitions
+4 A. The student registered nurse anesthetist clinical rotation
+5 program is established for fiscal year 2025-2026 in the Arizona state
+6 board of nursing to expand the capacity of preceptor training programs at
+7 health care institutions for registered nurse anesthetist students.
+8 B. The Arizona state board of nursing shall develop a grant program
+9 for fiscal year 2025-2026 to distribute monies appropriated for fiscal
+10 year 2025-2026 in the general appropriations act for the student
+11 registered nurse anesthetist clinical rotation program to health care
+12 institutions that are licensed pursuant to title 36, chapter 4, Arizona
+13 Revised Statutes, to pay for the direct and indirect costs related to
+14 expanding or developing clinical training placements for registered nurse
+15 anesthetist students, with preference given to expanding or developing
+16 clinical rotations in obstetrics, pediatrics, cardiovascular, thoracic and
+17 neurological care.
+18 C. Grant monies awarded pursuant to this section are intended to
+19 supplement and not supplant existing training program expenses covered by
+20 the health care institution grantee. A grant may fund a clinical training
+21 placement through an anesthesia provider group contracted with a health
+22 care institution, through an authorized preceptor or through a health care
+23 institution directly. Not more than twenty percent of a grant award may
+24 be spent on the indirect costs of expanding or developing clinical
+25 training placements. Grant monies shall be distributed to grantees before
+26 the expenses for expanding or developing clinical rotations are incurred.
+27 The grantees shall return all monies to the Arizona state board of nursing
+28 that are not spent on the direct and indirect costs related to expanding
+29 or developing clinical rotations.
+30 D. The Arizona state board of nursing shall establish an
+31 application process for the grant program. The Arizona state board of
+32 nursing shall consider the following factors when determining grant
+33 awards:
+34 1. The geographic and population distribution.
+35 2. The number of registered nurse anesthetist students expected to
+36 be trained and retained.
+37 3. The cost of the proposal for the number of registered nurse
+38 anesthetist students expected to participate and be retained compared to
+39 other proposals.
+40 E. For the purposes of this section:
+41 1. "Authorized preceptor" means a certified registered nurse
+42 anesthetist or physician anesthesiologist that provides a preceptorship in
+43 an operating room that allows a student registered nurse anesthetist to
+44 meet the council on accreditation of nurse anesthesia educational program
+45 requirements.
+46 2. "Health care institution" has the same meaning prescribed in
+47 section 36-401, Arizona Revised Statutes.
+-28-
+
+House Amendments to H.B. 2953
+1 Sec. 13. Department of administration; grant program;
+2 technology solution; hospital interoperability;
+3 reports; delayed repeal; definitions
+4 A. Notwithstanding section 41-703.01, Arizona Revised Statutes, for
+5 fiscal years 2025-2026, 2026-2027 and 2027-2028, the department of
+6 administration shall administer a competitive grant program that provides
+7 a single company that licenses an interoperability software technology
+8 solution to support acute care for rural hospitals, health care providers
+9 and trauma centers with resources to further treatment and care
+10 coordination with a focus on reducing public and private health care costs
+11 and unnecessary transportation costs. The grant recipient may not use a
+12 third-party vendor to comply with any of the grant program requirements.
+13 The department of administration shall award the grant under this program
+14 not later than September 30, 2025.
+15 B. The Arizona health care cost containment system shall work with
+16 the department of administration to supplement the grant monies by
+17 identifying and applying to receive federal matching monies.
+18 C. The grant program shall enable the implementation of a single
+19 licensed interoperability software technology solution that is shared by
+20 hospitals and health care providers to benefit patients before and after
+21 discharge from provider care and that is accessible to current and future
+22 providers via a mobile, native smartphone application.
+23 D. The software shall be made available to rural hospitals, health
+24 care providers and trauma centers that wish to participate by enabling a
+25 hospital's electronic medical records system to interface with
+26 interoperability technology and other electronic medical records systems
+27 and providers to promote mobile connectivity between hospital systems and
+28 facilitate increased communication between hospital staff and providers
+29 that use different or distinctive online and mobile platforms and
+30 information systems when treating acute patients. The department of
+31 administration shall award one grant for an interoperability software
+32 technology solution that, at a minimum:
+33 1. Complies with the health insurance portability and
+34 accountability act privacy standards (45 Code of Federal Regulations part
+35 160 and part 164, subpart E).
+36 2. Captures and forwards clinical data, including laboratory
+37 results and images, and provides synchronous patient clinical data to
+38 health care providers regardless of geographic location.
+39 3. Provides a synchronous data exchange that is not batched or
+40 delayed, at the point the clinical data is captured and available in the
+41 hospital's electronic record system.
+42 4. Is capable of providing proactive alerts to health care
+43 providers on their smartphones or a smart device.
+44 5. Allows both synchronous and asynchronous communication via a
+45 native smartphone application.
+46 6. Is mobile and can be used on multiple electronic devices. The
+47 mobile technology must include, at a minimum, the industry standard
+-29-
+
+House Amendments to H.B. 2953
+1 built-in application for the two most popular operating systems and a
+2 built-in application available to all users.
+3 7. Has patient-centric communication and is tracked with date and
+4 time stamping.
+5 8. Is connected to the appropriate physician resources.
+6 9. Provides data to update cost reports to enhance emergency triage
+7 and to treat and transport patients.
+8 E. The grant recipient shall demonstrate both of the following:
+9 1. That its interoperability software technology solution meets all
+10 of the requirements of subsection D of this section at least thirty days
+11 before applying for the grant.
+12 2. Proof of veteran employment.
+13 F. For fiscal years 2025-2026, 2026-2027 and 2027-2028, the grant
+14 recipient shall provide to the department of administration a report that
+15 provides metrics and quantifies cost and time savings for using an
+16 interoperable software solution in health care that complies with the
+17 health insurance portability and accountability act privacy standards (45
+18 Code of Federal Regulations part 160 and part 164, subpart E). On or
+19 before June 30 of each fiscal year, the department of administration in
+20 coordination with the Arizona health care cost containment system shall
+21 provide to the president of the senate, the speaker of the house of
+22 representatives, the chairpersons of the health and human services
+23 committees of the senate and the house of representatives and the
+24 directors of the joint legislative budget committee and the governor's
+25 office of strategic planning and budgeting a report on the allocation of
+26 grant funding and a compiled analysis of the reports provided by the grant
+27 recipient.
+28 G. Monies appropriated for the purposes of this section do not
+29 affect the monies appropriated in fiscal year 2022-2023 for
+30 interoperability software technology solutions or any grant awarded to or
+31 contract with a grant recipient pursuant to section 41-703.01, Arizona
+32 Revised Statutes.
+33 H. This section is repealed from and after December 31, 2028.
+34 I. For the purposes of this section:
+35 1. "Mobile" means available to end users on a smart device via a
+36 native application and not an internet page or web portal.
+37 2. "Native" means an application that is specifically developed for
+38 the hardware and operating system that runs the application.
+39 3. "Rural" means a county with a population of less than nine
+40 hundred thousand persons.
+41 4. "Veteran employment" means a business organization that employs
+42 an individual or has a company officer who served and who was honorably
+43 discharged from or released under honorable conditions from service in the
+44 United States armed forces.
+45 Sec. 14. ALTCS; county contributions; fiscal year 2025-2026
+-30-
+
+House Amendments to H.B. 2953
+1 A. Notwithstanding section 11-292, Arizona Revised Statutes, county
+2 contributions for the Arizona long-term care system for fiscal year
+3 2025-2026 are as follows:
+4 1. Apache $ 707,000
+5 2. Cochise $ 7,510,100
+6 3. Coconino $ 2,122,700
+7 4. Gila $ 3,173,800
+8 5. Graham $ 2,339,400
+9 6. Greenlee $ 66,900
+10 7. La Paz $ 828,800
+11 8. Maricopa $275,201,600
+12 9. Mohave $ 10,438,200
+13 10. Navajo $ 2,926,600
+14 11. Pima $ 63,729,700
+15 12. Pinal $ 17,094,300
+16 13. Santa Cruz $ 2,949,900
+17 14. Yavapai $ 7,808,600
+18 15. Yuma $ 12,640,000
+19 B. If the overall cost for the Arizona long-term care system
+20 exceeds the amount specified in the general appropriations act for fiscal
+21 year 2025-2026, the state treasurer shall collect from the counties the
+22 difference between the amount specified in subsection A of this section
+23 and the counties' share of the state's actual contribution. The counties'
+24 share of the state's contribution must comply with any federal maintenance
+25 of effort requirements. The director of the Arizona health care cost
+26 containment system administration shall notify the state treasurer of the
+27 counties' share of the state's contribution and report the amount to the
+28 director of the joint legislative budget committee. The state treasurer
+29 shall withhold from any other monies payable to a county from whatever
+30 state funding source is available an amount necessary to fulfill that
+31 county's requirement specified in this subsection. The state treasurer
+32 may not withhold distributions from the Arizona highway user revenue fund
+33 pursuant to title 28, chapter 18, article 2, Arizona Revised Statutes.
+34 The state treasurer shall deposit the amounts withheld pursuant to this
+35 subsection and amounts paid pursuant to subsection A of this section in
+36 the long-term care system fund established by section 36-2913, Arizona
+37 Revised Statutes.
+38 Sec. 15. AHCCCS; disproportionate share payments; fiscal year
+39 2025-2026
+40 A. Disproportionate share payments for fiscal year 2025-2026 made
+41 pursuant to section 36-2903.01, subsection O, Arizona Revised Statutes,
+42 include:
+43 1. $28,474,900 for the Arizona state hospital. The Arizona state
+44 hospital shall provide a certified public expense form for the amount of
+45 qualifying disproportionate share hospital expenditures made on behalf of
+46 this state to the Arizona health care cost containment system
+47 administration on or before March 31, 2026. The administration shall
+-31-
+
+House Amendments to H.B. 2953
+1 assist the Arizona state hospital in determining the amount of qualifying
+2 disproportionate share hospital expenditures. Once the administration
+3 files a claim with the federal government and receives federal financial
+4 participation based on the amount certified by the Arizona state hospital,
+5 the administration shall deposit the entire amount of federal financial
+6 participation in the state general fund. If the certification provided is
+7 for an amount less than $28,474,900, the administration shall notify the
+8 governor, the president of the senate and the speaker of the house of
+9 representatives and shall deposit the entire amount of federal financial
+10 participation in the state general fund. The certified public expense
+11 form provided by the Arizona state hospital must contain both the total
+12 amount of qualifying disproportionate share hospital expenditures and the
+13 amount limited by section 1923(g) of the social security act.
+14 2. $884,800 for private qualifying disproportionate share
+15 hospitals. The Arizona health care cost containment system administration
+16 shall make payments to hospitals consistent with this appropriation and
+17 the terms of the state plan, but payments are limited to those hospitals
+18 that either:
+19 (a) Meet the mandatory definition of disproportionate share
+20 qualifying hospitals under section 1923 of the social security act.
+21 (b) Are located in Yuma county and contain at least three hundred
+22 beds.
+23 B. After the distributions made pursuant to subsection A of this
+24 section, the allocations of disproportionate share hospital payments made
+25 pursuant to section 36-2903.01, subsection P, Arizona Revised Statutes,
+26 shall be made available in the following order to qualifying private
+27 hospitals that are:
+28 1. Located in a county with a population of fewer than four hundred
+29 thousand persons.
+30 2. Located in a county with a population of at least four hundred
+31 thousand persons but fewer than nine hundred thousand persons.
+32 3. Located in a county with a population of at least nine hundred
+33 thousand persons.
+34 Sec. 16. AHCCCS transfer; counties; federal monies; fiscal
+35 year 2025-2026
+36 On or before December 31, 2026, notwithstanding any other law, for
+37 fiscal year 2025-2026, the Arizona health care cost containment system
+38 administration shall transfer to the counties the portion, if any, as may
+39 be necessary to comply with section 10201(c)(6) of the patient protection
+40 and affordable care act (P.L. 111-148), regarding the counties'
+41 proportional share of this state's contribution.
+42 Sec. 17. County acute care contributions; fiscal year
+43 2025-2026; intent
+44 A. Notwithstanding section 11-292, Arizona Revised Statutes, for
+45 fiscal year 2025-2026 for the provision of hospitalization and medical
+46 care, the counties shall contribute the following amounts:
+47 1. Apache $ 268,800
+-32-
+
+House Amendments to H.B. 2953
+1 2. Cochise $ 2,214,800
+2 3. Coconino $ 742,900
+3 4. Gila $ 1,413,200
+4 5. Graham $ 536,200
+5 6. Greenlee $ 190,700
+6 7. La Paz $ 212,100
+7 8. Maricopa $14,783,900
+8 9. Mohave $ 1,237,700
+9 10. Navajo $ 310,800
+10 11. Pima $14,951,800
+11 12. Pinal $ 2,715,600
+12 13. Santa Cruz $ 482,800
+13 14. Yavapai $ 1,427,800
+14 15. Yuma $ 1,325,100
+15 B. If a county does not provide funding as specified in subsection
+16 A of this section, the state treasurer shall subtract the amount owed by
+17 the county to the Arizona health care cost containment system fund and the
+18 long-term care system fund established by section 36-2913, Arizona Revised
+19 Statutes, from any payments required to be made by the state treasurer to
+20 that county pursuant to section 42-5029, subsection D, paragraph 2,
+21 Arizona Revised Statutes, plus interest on that amount pursuant to section
+22 44-1201, Arizona Revised Statutes, retroactive to the first day the
+23 funding was due. If the monies the state treasurer withholds are
+24 insufficient to meet that county's funding requirements as specified in
+25 subsection A of this section, the state treasurer shall withhold from any
+26 other monies payable to that county from whatever state funding source is
+27 available an amount necessary to fulfill that county's requirement. The
+28 state treasurer may not withhold distributions from the Arizona highway
+29 user revenue fund pursuant to title 28, chapter 18, article 2, Arizona
+30 Revised Statutes.
+31 C. Payment of an amount equal to one-twelfth of the total amount
+32 determined pursuant to subsection A of this section shall be made to the
+33 state treasurer on or before the fifth day of each month. On request from
+34 the director of the Arizona health care cost containment system
+35 administration, the state treasurer shall require that up to three months'
+36 payments be made in advance, if necessary.
+37 D. The state treasurer shall deposit the amounts paid pursuant to
+38 subsection C of this section and amounts withheld pursuant to subsection B
+39 of this section in the Arizona health care cost containment system fund
+40 and the long-term care system fund established by section 36-2913, Arizona
+41 Revised Statutes.
+42 E. If payments made pursuant to subsection C of this section exceed
+43 the amount required to meet the costs incurred by the Arizona health care
+44 cost containment system for the hospitalization and medical care of those
+45 persons defined as an eligible person pursuant to section 36-2901,
+46 paragraph 6, subdivisions (a), (b) and (c), Arizona Revised Statutes, the
+47 director of the Arizona health care cost containment system administration
+-33-
+
+House Amendments to H.B. 2953
+1 may instruct the state treasurer either to reduce remaining payments to be
+2 paid pursuant to this section by a specified amount or to provide to the
+3 counties specified amounts from the Arizona health care cost containment
+4 system fund and the long-term care system fund established by section
+5 36-2913, Arizona Revised Statutes.
+6 F. The legislature intends that the Maricopa county contribution
+7 pursuant to subsection A of this section be reduced in each subsequent
+8 year according to the changes in the GDP price deflator. For the purposes
+9 of this subsection, "GDP price deflator" has the same meaning prescribed
+10 in section 41-563, Arizona Revised Statutes.
+11 Sec. 18. Proposition 204 administration; exclusion; county
+12 expenditure limitations
+13 County contributions for the administrative costs of implementing
+14 sections 36-2901.01 and 36-2901.04, Arizona Revised Statutes, that are
+15 made pursuant to section 11-292, subsection O, Arizona Revised Statutes,
+16 are excluded from the county expenditure limitations.
+17 Sec. 19. Competency restoration; exclusion; county
+18 expenditure limitations
+19 County contributions made pursuant to section 13-4512, Arizona
+20 Revised Statutes, are excluded from the county expenditure limitations.
+21 Sec. 20. AHCCCS; risk contingency rate setting
+22 Notwithstanding any other law, for the contract year beginning
+23 October 1, 2025 and ending September 30, 2026, the Arizona health care
+24 cost containment system administration may continue the risk contingency
+25 rate setting for all managed care organizations and the funding for all
+26 managed care organizations administrative funding levels that were imposed
+27 for the contract year beginning October 1, 2010 and ending
+28 September 30, 2011.
+29 Sec. 21. AHCCCS; acute care contracts; extension
+30 Notwithstanding any law to the contrary, the Arizona health care
+31 cost containment system administration shall extend the existing acute
+32 care contracts with all contracted managed care organizations through
+33 September 30, 2028.
+34 <<Sec. 22. AHCCCS; preadmission screening instrument; staff
+35 training manuals
+36 [The Arizona health care cost containment system administration
+37 shall update the elderly and adults with physical disabilities
+38 preadmission screening instrument and staff training manuals for the
+39 purposes of section 36-2936, Arizona Revised Statutes, as amended by this
+40 act.]>>
+41 Sec. 23. Legislative intent; implementation of program
+42 The legislature intends that for fiscal year 2025-2026 the Arizona
+43 health care cost containment system administration implement a program
+44 within the available appropriation.
+45 Sec. 24. Effective date
+46 Sections 36-2903.18 and 36-2903.19, Arizona Revised Statutes, as
+47 added by this act, are effective from and after December 31, 2025.
+-34-
+
+House Amendments to H.B. 2953
+1 Enroll and engross to conform
+2 Amend title to conform
+DAVID LIVINGSTON
+2953FloorLIVINGSTON.docx
+06/12/2025
+09:37 PM
+C: MH
+-35-

@@ -1,0 +1,516 @@
+Title: 
+Official Title: 
+Source: versions - HOUSE - Education (528203)
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+Fifty-seventh Legislature Education
+First Regular Session S.B. 1503
+PROPOSED
+HOUSE OF REPRESENTATIVES AMENDMENTS TO S.B. 1503
+(Reference to Senate engrossed bill)
+Amendment instruction key:
+[GREEN UNDERLINING IN BRACKETS] indicates text added to statute or
+previously enacted session law.
+[Green underlining in brackets] indicates text added to new session law
+or text restoring existing law.
+[GREEN STRIKEOUT IN BRACKETS] indicates new text removed from statute
+or previously enacted session law.
+[Green strikeout in brackets] indicates text removed from existing statute,
+previously enacted session law or new session law.
+<<Green carets>> indicate a section added to the bill.
+<<Green strikeout in carets>> indicates a section removed from the bill.
+1 The bill as proposed to be amended is reprinted as follows:
+2 <<Section 1. Section 9-500.18, Arizona Revised Statutes, is amended
+3 to read:
+4 9-500.18. School district construction fees; prohibition;
+5 exception
+6 Notwithstanding any other law, a city or town shall not assess or
+7 collect any fees or costs from a school district or charter school for
+8 fees pursuant to section 9-463.05[. This prohibition does not include
+9 fees assessed or collected] [, EXCEPT THAT A CITY OR TOWN MAY ASSESS OR
+10 COLLECT FEES] for streets and water and sewer utility functions [ONLY IF
+11 THE DEVELOPMENT AS DEFINED IN SECTION 9-463.05 IS NOT FUNDED IN WHOLE OR
+12 IN PART WITH MONIES DISTRIBUTED FROM THE NEW SCHOOL FACILITIES FUND
+13 PURSUANT TO SECTION 41-5741].>>
+14 Sec. 2. Repeal
+15 Section 41-3025.07, Arizona Revised Statutes, is repealed.
+16 Sec. 3. Title 41, chapter 27, article 2, Arizona Revised Statutes,
+17 is amended by adding section 41-3030.17, to read:
+18 41-3030.17. School facilities oversight board; termination
+19 July 1, 2030
+20 A. THE SCHOOL FACILITIES OVERSIGHT BOARD TERMINATES ON JULY 1,
+21 2030.
+22 B. TITLE 41, CHAPTER 56, ARTICLES 1, 2, 3, 4, 5, 6, 7, 8 AND 9 AND
+23 THIS SECTION ARE REPEALED ON JANUARY 1, 2031 ONLY IF EITHER:
+24 1. THE BOARD HAS NO OUTSTANDING STATE SCHOOL FACILITIES REVENUE
+25 BONDS ISSUED PURSUANT TO TITLE 41, CHAPTER 56, ARTICLE 6, NO OUTSTANDING
+26 STATE SCHOOL IMPROVEMENT REVENUE BONDS ISSUED PURSUANT TO TITLE 41,
+27 CHAPTER 56, ARTICLE 7 AND NO OUTSTANDING LEASE-TO-OWN TRANSACTIONS
+28 PURSUANT TO SECTIONS 41-5703, 41-5704 AND 41-5705.
+
+House Amendments to S.B. 1503
+1 2. THE LEGISLATURE HAS OTHERWISE PROVIDED FOR PAYING OR RETIRING
+2 ANY OUTSTANDING STATE SCHOOL FACILITIES REVENUE BONDS, ANY OUTSTANDING
+3 STATE SCHOOL IMPROVEMENT REVENUE BONDS AND ANY OUTSTANDING LEASE-TO-OWN
+4 TRANSACTIONS.
+5 C. IF NEITHER OF THE CONDITIONS IN SUBSECTION B OF THIS SECTION HAS
+6 OCCURRED ON OR BEFORE JANUARY 1, 2031, TITLE 41, CHAPTER 56, ARTICLES 1,
+7 2, 3, 4, 5, 6, 7, 8 AND 9 AND THIS SECTION ARE REPEALED THIRTY DAYS AFTER
+8 THE RETIREMENT OF ALL REVENUE BONDS ISSUED PURSUANT TO TITLE 41, CHAPTER
+9 56, ARTICLES 6 AND 7 AND ALL OUTSTANDING LEASE-TO-OWN TRANSACTIONS ISSUED
+10 PURSUANT TO SECTIONS 41-5703, 41-5704 AND 41-5705.
+11 Sec. 4. Section 41-5702, Arizona Revised Statutes, is amended to
+12 read:
+13 41-5702. Powers and duties; staffing; reporting requirements
+14 A. The division shall:
+15 1. Assess school facilities and equipment deficiencies and approve
+16 the distribution of grants as appropriate.
+17 2. Maintain a database of school facilities to allow for the
+18 administration of the new school facilities formula and the building
+19 renewal grant fund. The facilities listed in the database must include
+20 all buildings that are owned by school districts. The division shall
+21 ensure that the database is updated on at least an annual basis. Each
+22 school district shall report to the division not later than September 1 of
+23 each year information as required by the division to administer the
+24 building renewal grant fund and by the school facilities oversight board
+25 to compute new school facilities formula distributions, including the
+26 nature and cost of major repairs, renovations or physical improvements to
+27 or replacement of building systems or equipment that were made in the
+28 previous year and that were paid for either with local monies or monies
+29 provided from the building renewal grant fund. Each school district shall
+30 report any school or school buildings that have been closed, that are
+31 vacant or partially used pursuant to section 15-119 and that have been
+32 leased to another entity or that operate as a charter school. The
+33 division shall develop guidelines and definitions for the reporting
+34 prescribed in this paragraph and may review or audit the information, or
+35 both, to confirm the information submitted by a school district.
+36 Notwithstanding any other provision of this chapter, if a school district
+37 converts space that is listed in the database maintained pursuant to this
+38 paragraph to space that will be used for administrative purposes, the
+39 school district is responsible for any costs associated with converting,
+40 maintaining and replacing that space. If a building is significantly
+41 upgraded or remodeled, the division shall adjust the age of that school
+42 facility in the database as follows:
+43 (a) Determine the building capacity value as follows:
+44 (i) Multiply the student capacity of the building by the per pupil
+45 square foot capacity established by section 41-5741.
+- 2 -
+
+House Amendments to S.B. 1503
+1 (ii) Multiply the product determined in item (i) of this
+2 subdivision by the cost per square foot established by section 41-5741.
+3 (b) Divide the cost of the renovation by the building capacity
+4 value determined in subdivision (a) of this paragraph.
+5 (c) Multiply the quotient determined in subdivision (b) of this
+6 paragraph by the currently listed age of the building in the database.
+7 (d) Subtract the product determined in subdivision (c) of this
+8 paragraph from the currently listed age of the building in the database,
+9 rounded to the nearest whole number. If the result is a negative number,
+10 use zero.
+11 3. Inspect, contract with a third party to inspect or certify
+12 school district self-inspections of school buildings at least once every
+13 five years to ensure compliance with the building adequacy standards
+14 prescribed in section 41-5711, the accuracy of the reporting of vacant and
+15 partially used buildings pursuant to this subsection and routine
+16 preventive maintenance guidelines as prescribed in this section with
+17 respect to constructing new buildings and maintaining existing buildings.
+18 The division shall randomly select twenty school districts every thirty
+19 months and provide for them to be inspected pursuant to this paragraph.
+20 4. Develop prototypical elementary and high school designs. The
+21 division shall review the design differences between the schools with the
+22 highest academic productivity scores and the schools with the lowest
+23 academic productivity scores. The division shall also review the results
+24 of a valid and reliable survey of parent quality rating in the highest
+25 performing schools and the lowest performing schools in this state. The
+26 survey of parent quality rating shall be administered by the department of
+27 education. The division shall consider the design elements of the schools
+28 with the highest academic productivity scores and parent quality ratings
+29 in the development of elementary and high school designs. The division
+30 shall develop separate school designs for elementary, middle and high
+31 schools with varying pupil capacities.
+32 5. Develop application forms, reporting forms and procedures to
+33 carry out the requirements of this article, including developing and
+34 implementing policies and procedures to:
+35 (a) Ensure that the division and the school facilities oversight
+36 board, as applicable, notify school districts in a uniform manner of the
+37 services and funding available for school districts from the board or the
+38 division for facility construction, renovation and repair projects. The
+39 policies and procedures shall require the division and the board to
+40 provide at least one annual communication to school districts in a manner
+41 prescribed by the division and shall require each school district to
+42 develop and maintain a list of persons who are responsible for facilities
+43 management at that school district.
+44 (b) Establish a project eligibility assessment for all projects
+45 submitted for building renewal grant funding or emergency deficiencies
+46 correction funding, including establishing standardized criteria for
+- 3 -
+
+House Amendments to S.B. 1503
+1 project eligibility. Before the division formally approves a project, the
+2 staff of the division may review the costs and scope of the proposed
+3 project with persons and entities that have submitted bids on the project.
+4 (c) Ensure that the division and the school facilities oversight
+5 board maintain standardized documentation of all projects submitted to the
+6 board and the division for consideration to receive services or a
+7 financial award from the board or the division. The board and the
+8 division shall maintain standardized documentation of any project awarded
+9 monies by the board or the division, including records of payments to
+10 school districts in a manner prescribed by the division. The standardized
+11 documentation shall include the following as part of the eligibility
+12 determination criteria:
+13 (i) Whether the problem that the proposed project intends to
+14 address caused the building or facility to fall below the minimum school
+15 facility adequacy guidelines prescribed in section 41-5711.
+16 (ii) Whether the school district performed the routine preventive
+17 maintenance required by section 41-5731 on the building or facility.
+18 (d) Require a school district to submit contact information for
+19 each proposed project, including the name, email address and telephone
+20 number of persons who are responsible for facilities management at the
+21 school district.
+22 (e) Require a school district to provide justification for each
+23 proposed project, including all of the following:
+24 (i) The school district's use or planned use of the facility.
+25 (ii) A detailed description of the problem and the school
+26 district's recommended solution.
+27 (iii) Any completed professional study regarding the proposed
+28 project.
+29 (iv) Any citation or report from government entities.
+30 (v) The estimated cost of the proposed project, with documentation.
+31 (vi) The project category.
+32 (vii) A description of any local funding that will be used for the
+33 proposed project.
+34 (viii) Documentation on associated insurance coverage, if
+35 applicable.
+36 (f) Require that an initial application not be considered complete
+37 until all necessary information is submitted.
+38 (g) Allow a school district to submit an incomplete application and
+39 request technical assistance from the staff of the board if the school
+40 district is unable to provide sufficient information in the initial
+41 application.
+42 (h) If applicable, require that a complete application be received
+43 by the board at least fifteen business days before the next regularly
+44 scheduled board meeting in order for the application to be considered at
+45 that meeting. An incomplete application may be considered at that meeting
+- 4 -
+
+House Amendments to S.B. 1503
+1 if both the staff of the board and the superintendent of the school
+2 district deem the project critical.
+3 (i) Allow the staff of the board or the division, as applicable, to
+4 notify a school district in writing before review by the board or division
+5 that the proposed project does not meet eligibility criteria prescribed in
+6 this chapter. The written notification shall include documentation to
+7 support the determination that the proposed project does not meet the
+8 eligibility criteria prescribed in this chapter. The school district may
+9 directly appeal the determination of ineligibility to the director of the
+10 division. The school district may directly appeal the director's
+11 determination of ineligibility to the board.
+12 (j) Prohibit the staff of the board or division from requesting
+13 that a school district withdraw a project application from review by the
+14 board or division if the initial review determines that the proposed
+15 project may be ineligible for monies pursuant to this chapter.
+16 6. Submit Electronically SUBMIT an annual report on or before
+17 December 15 to the speaker of the house of representatives, the president
+18 of the senate, the superintendent of public instruction, the secretary of
+19 state and the governor that includes the following information:
+20 (a) A detailed description of the amount of monies distributed by
+21 the division under this chapter in the previous fiscal year.
+22 (b) A list of each capital project that received monies from the
+23 division under this chapter during the previous fiscal year, a brief
+24 description of each project that was funded and a summary of the
+25 division's reasons for distributing monies for the project.
+26 (c) A summary of the findings and conclusions of the building
+27 maintenance inspections conducted pursuant to this article during the
+28 previous fiscal year.
+29 (d) A summary of the findings of common design elements and
+30 characteristics of the highest performing schools and the lowest
+31 performing schools based on academic productivity, including the results
+32 of the parent quality rating survey. For the purposes of this
+33 subdivision, "academic productivity" means academic year advancement per
+34 calendar year as measured with student-level data using the statewide
+35 nationally standardized norm-referenced achievement test.
+36 7. On or before December 1 of each year, report electronically to
+37 the joint committee on capital review the amounts necessary to fulfill the
+38 requirements of section 41-5721 for the following three fiscal years. In
+39 developing the amounts necessary for this report, the division shall use
+40 the most recent average daily membership data available. On request from
+41 the division, the department of education shall make available the most
+42 recent average daily membership data for use in calculating the amounts
+43 necessary to fulfill the requirements of section 41-5721 for the following
+44 three fiscal years. The division shall provide copies of the report to
+45 the president of the senate, the speaker of the house of representatives
+46 and the governor.
+- 5 -
+
+House Amendments to S.B. 1503
+1 8. On or before June 15 of each year, submit electronically SUBMIT
+2 detailed information regarding demographic assumptions and a proposed
+3 construction schedule for individual projects approved in the current
+4 fiscal year and expected project approvals for the upcoming fiscal year to
+5 the joint committee on capital review for its review. A copy of the
+6 report shall also be submitted electronically to the governor's office of
+7 strategic planning and budgeting. The joint legislative budget committee
+8 staff, the governor's office of strategic planning and budgeting staff and
+9 the division staff shall agree on the format of the report.
+10 9. Every two years, provide school districts with information on
+11 improving and maintaining the indoor environmental quality in school
+12 buildings.
+13 10. Adopt rules regarding the validation of adjacent ways projects
+14 pursuant to paragraph 11 of this subsection.
+15 11. Validate proposed adjacent ways projects that are submitted by
+16 school districts as prescribed in section 15-995 pursuant to rules adopted
+17 by the division under paragraph 10 of this subsection.
+18 12. Submit a monthly report to the school facilities oversight
+19 board that details each adjacent ways project validated pursuant to
+20 paragraph 11 of this subsection.
+21 13. Brief the joint committee on capital review at least once each
+22 year regarding the use of monies from all of the following:
+23 (a) The emergency deficiencies correction fund established by
+24 section 41-5721.
+25 (b) The building renewal grant fund established by section 41-5731.
+26 (c) The new school facilities fund established by section 41-5741.
+27 B. The school facilities oversight board or the division may
+28 contract for the following services in compliance with the procurement
+29 practices prescribed in chapter 23 of this title:
+30 1. Private services.
+31 2. Construction project management services.
+32 3. Assessments for school buildings to determine if the buildings
+33 have outlived their useful life pursuant to section 41-5741, subsection G
+34 or have been condemned.
+35 4. Services related to land acquisition and development of a school
+36 site.
+37 C. The school facilities oversight board shall:
+38 1. Review and approve student population projections submitted by
+39 school districts to determine to what extent school districts are entitled
+40 to monies to construct new facilities pursuant to section 41-5741. The
+41 board shall make a final determination within five months after receiving
+42 an application from a school district for monies from the new school
+43 facilities fund.
+44 2. Certify that plans for new school facilities meet the building
+45 adequacy standards prescribed in section 41-5711.
+- 6 -
+
+House Amendments to S.B. 1503
+1 3. Review and approve or reject requests submitted by school
+2 districts to take actions pursuant to section 15-341, subsection G.
+3 4. On or before December 15 of each year, electronically submit a
+4 report to the speaker of the house of representatives, the president of
+5 the senate, the superintendent of public instruction, the secretary of
+6 state and the governor that includes the following information:
+7 (a) A detailed description of the amount of monies the board
+8 distributed under this chapter in the previous fiscal year.
+9 (b) A list of each capital project that received monies from the
+10 board under this chapter during the previous fiscal year, a brief
+11 description of each project that was funded and a summary of the board's
+12 reasons for distributing monies for the project.
+13 (c) A summary of the findings and conclusions of the building
+14 maintenance inspections conducted pursuant to this article during the
+15 previous fiscal year.
+16 5. On or before December 1 of each year, electronically report to
+17 the joint committee on capital review the amounts necessary to fulfill the
+18 requirements of section 41-5741 for the following three fiscal years. In
+19 developing the amounts necessary for this report, the board shall use the
+20 most recent average daily membership data available. On request from the
+21 board, the department of education shall make available the most recent
+22 average daily membership data for use in calculating the amounts necessary
+23 to fulfill the requirements of section 41-5741 for the following three
+24 fiscal years. The board shall provide copies of the report to the
+25 president of the senate, the speaker of the house of representatives and
+26 the governor.
+27 6. Adopt minimum school facility adequacy guidelines to provide the
+28 minimum quality and quantity of school buildings and the facilities and
+29 equipment necessary and appropriate to enable pupils to achieve the
+30 educational goals of the Arizona state schools for the deaf and the blind.
+31 The board shall establish minimum school facility adequacy guidelines
+32 applicable to the Arizona state schools for the deaf and the blind.
+33 7. On or before June 15 of each year, electronically submit to the
+34 joint committee on capital review for its review detailed information
+35 regarding demographic assumptions, a proposed construction schedule and
+36 new school construction cost estimates for individual projects approved in
+37 the current fiscal year and expected project approvals for the upcoming
+38 fiscal year. A copy of the report shall also be submitted electronically
+39 to the governor's office of strategic planning and budgeting. The joint
+40 legislative budget committee staff, the governor's office of strategic
+41 planning and budgeting staff and the board staff shall agree on the format
+42 of the report.
+43 8. On or before December 31 of each year, report to the joint
+44 legislative budget committee on all class B bond approvals by school
+45 districts in that year. Each school district shall report to the board on
+- 7 -
+
+House Amendments to S.B. 1503
+1 or before December 1 of each year information required by the board for
+2 the report prescribed in this paragraph.
+3 9. DETERMINE WHETHER ANY INTEREST DISCLOSED PURSUANT TO SUBSECTION
+4 D, PARAGRAPH 13 OF THIS SECTION IS A SUBSTANTIAL INTEREST AS DEFINED IN
+5 SECTION 38-502 AND SHALL MAINTAIN A RECORD OF ALL SUBSTANTIAL INTERESTS
+6 THAT ARE IDENTIFIED PURSUANT TO THIS PARAGRAPH.
+7 D. The director of the division shall serve as the director of the
+8 school facilities oversight board. The director may hire and fire
+9 necessary staff subject to chapter 4, article 4 of this title and as
+10 approved by the legislature in the budget. The staff of the school
+11 facilities oversight board is exempt from chapter 4, articles 5 and 6 of
+12 this title. The director:
+13 1. Shall analyze applications for monies submitted to the board and
+14 to the division by school districts.
+15 2. Shall assist the board and the division in developing forms and
+16 procedures for distributing and reviewing applications and distributing
+17 monies to school districts.
+18 3. May review or audit, or both, the expenditure of monies by a
+19 school district for deficiencies corrections and new school facilities.
+20 4. Shall assist the board and the division in preparing the board's
+21 and division's annual reports.
+22 5. Shall research and provide reports on issues of general interest
+23 to the board and the division.
+24 6. May aid school districts in developing reasonable and
+25 cost-effective school designs in order to avoid statewide duplicated
+26 efforts and unwarranted expenditures in the area of school design.
+27 7. May assist school districts in facilitating the development of
+28 multijurisdictional facilities.
+29 8. Shall assist the board and the division in any other appropriate
+30 matter or method as directed by the division and the members of the board.
+31 9. Shall establish procedures to ensure compliance with the notice
+32 and hearing requirements prescribed in section 15-905. The notice and
+33 hearing procedures adopted by the board shall include the requirement,
+34 with respect to the board's consideration of any application filed after
+35 July 1, 2001 or after December 31 of the year in which the property
+36 becomes territory in the vicinity of a military airport or ancillary
+37 military facility as defined in section 28-8461 for monies to fund the
+38 construction of new school facilities proposed to be located in territory
+39 in the vicinity of a military airport or ancillary military facility, that
+40 the military airport receive notification of the application by first
+41 class mail at least thirty days before any hearing concerning the
+42 application.
+43 10. May expedite any request for monies in which the local match
+44 was not obtained for a project that received preliminary approval by the
+45 state board for school capital facilities.
+- 8 -
+
+House Amendments to S.B. 1503
+1 11. 10. Shall expedite any request for monies in which the school
+2 district governing board submits an application that shows an immediate
+3 need for a new school facility.
+4 12. 11. Shall determine administrative completeness within one
+5 month after receiving an application from a school district for monies
+6 from the new school facilities fund.
+7 13. 12. Shall provide technical support to school districts as
+8 requested by school districts in connection with constructing new school
+9 facilities and maintaining existing school facilities and may contract
+10 directly with construction project managers pursuant to subsection B of
+11 this section. This paragraph does not restrict a school district from
+12 contracting with a construction project manager using district or state
+13 resources.
+14 13. SHALL REQUIRE EACH EMPLOYEE OF THE SCHOOL FACILITIES OVERSIGHT
+15 BOARD TO DISCLOSE IN WRITING TO THE BOARD AT LEAST ONCE PER YEAR ANY
+16 INTEREST THAT THE EMPLOYEE HAS IN ANY CONTRACT, SALE, PURCHASE, SERVICE OR
+17 OTHER TRANSACTION OF THE BOARD OR DIVISION OR OF A SCHOOL DISTRICT.
+18 E. When appropriate, the board and the division shall review and
+19 use the statewide school facilities inventory and needs assessment
+20 conducted by the joint committee on capital review and issued in
+21 July, 1995.
+22 F. The school facilities oversight board shall contract with one or
+23 more private building inspectors to complete an initial assessment of
+24 school facilities and equipment and shall inspect each school building in
+25 this state at least once every five years to ensure compliance with
+26 section 41-5711. A copy of the inspection report, together with any
+27 recommendations for building maintenance, shall be provided to the school
+28 facilities oversight board and the governing board of the school district.
+29 G. The division or the board, as applicable, may consider
+30 appropriate combinations of facilities or uses in assessing and curing
+31 deficiencies pursuant to subsection A, paragraph 1 of this section and in
+32 certifying plans for new school facilities pursuant to subsection C,
+33 paragraph 2 of this section.
+34 H. The board shall not award any monies to fund new facilities that
+35 are financed by class A bonds that are issued by the school district.
+36 I. The board or the division shall not distribute monies to a
+37 school district for replacing or repairing facilities if the costs
+38 associated with the replacement or repair are covered by insurance or a
+39 performance or payment bond.
+40 J. The division may contract for construction services and
+41 materials that are necessary to correct existing deficiencies in school
+42 district facilities. The division may procure the construction services
+43 necessary pursuant to this subsection by any method, including
+44 construction-manager-at-risk, design-build, design-bid-build or
+45 job-order-contracting as provided by chapter 23 of this title. The
+- 9 -
+
+House Amendments to S.B. 1503
+1 construction planning and services performed pursuant to this subsection
+2 are exempt from section 41-791.01.
+3 K. The division may enter into agreements with school districts to
+4 allow division staff and contractors access to school property for the
+5 purposes of performing the construction services necessary pursuant to
+6 subsection J of this section.
+7 L. Each school district shall develop routine preventive
+8 maintenance guidelines for its facilities. The guidelines shall include
+9 plumbing systems, electrical systems, heating, ventilation and air
+10 conditioning systems, special equipment and other systems and for roofing
+11 systems shall recommend visual inspections performed by district staff for
+12 signs of structural stress and weakness. The guidelines shall be
+13 submitted to the division for review and approval. If on inspection by
+14 the division it is determined that a school district facility was
+15 inadequately maintained pursuant to the school district's routine
+16 preventive maintenance guidelines, the school district shall return the
+17 building to compliance with the school district's routine preventive
+18 maintenance guidelines.
+19 M. The board and the division may temporarily transfer monies, or,
+20 if applicable, THE BOARD MAY direct the division to transfer monies,
+21 between the emergency deficiencies correction fund established by section
+22 41-5721 and the new school facilities fund established by section 41-5741
+23 if all of the following conditions are met:
+24 1. The transfer is necessary to avoid a temporary shortfall in the
+25 fund into which the monies are transferred.
+26 2. The transferred monies are restored to the fund where the monies
+27 originated as soon as practicable after the temporary shortfall in the
+28 other fund has been addressed.
+29 3. The board and the division report to the joint committee on
+30 capital review the amount of and the reason for any monies transferred.
+31 N. After notifying each school district, and if a written objection
+32 from the school district is not received by the board or the division
+33 within thirty days after the notification, the board or the division may
+34 access public utility company records of power, water, natural gas,
+35 telephone and broadband usage to assemble consistent and accurate data on
+36 utility consumption at school facilities to determine the effectiveness of
+37 facility design, operation and maintenance measures intended to reduce
+38 energy and water consumption and costs. Any public utility that provides
+39 service to a school district in this state shall provide the data
+40 requested by the board or the division pursuant to this subsection.
+41 O. The division or the board shall not require a common school
+42 district that provides instruction to pupils in grade nine to obtain
+43 approval from the division or the board to reconfigure its school
+44 facilities. A common school district that provides instruction to pupils
+45 in grade nine is not entitled to additional monies from the division or
+46 the board for facilities to educate pupils in grade nine.
+- 10 -
+
+House Amendments to S.B. 1503
+1 P. A school district may appeal the denial of a request for monies
+2 pursuant to this chapter or any other appealable agency action by the
+3 division or the board pursuant to chapter 6, article 10 of this
+4 title. For the purposes of this subsection, "appealable agency action"
+5 has the same meaning prescribed in section 41-1092.
+6 <<Sec. 5. Intent
+7 [The legislature intends that the school facilities oversight board
+8 provide only one estimate of projected enrollment, and the associated
+9 costs, to the legislature for the purposes of section 41-5741, Arizona
+10 Revised Statutes.]>>
+11 Sec. 6. Purpose
+12 Pursuant to section 41–2955, subsection B, Arizona Revised Statutes,
+13 the legislature continues the school facilities oversight board to
+14 evaluate the capital needs of school districts and to distribute monies to
+15 school districts to cure existing deficiencies and to provide for building
+16 renewal and the construction of new facilities.
+17 Sec. 7. Retroactivity
+18 Sections [1 and] 2 [and 3] of this act are effective retroactively
+19 to July 1, 2025.
+20 Enroll and engross to conform
+21 Amend title to conform
+MATT GRESS
+1503GRESS.docx
+03/24/2025
+10:09 AM
+C: VS
+- 11 -

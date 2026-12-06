@@ -1,0 +1,699 @@
+Title: 
+Official Title: 
+Source: versions - HOUSE - Floor Amend to Engrossed Bill - Nguyen - passed
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HOUSE FLOOR AMENDMENT EXPLANATION
+Bill Number: HB 2786
+Floor Amendment
+Nguyen
+• Makes the use of speed inhibiting devices something that the offender may
+request of the court, rather than something the court imposes without the
+offender's request.
+• Excludes the use of inhibiting devices for violations obtained via photo
+enforcement systems.
+• Modifies the outlined time periods for speed inhibiting devices to be used for
+various offences.
+• Permits the Arizona Department of Transportation (ADOT) to charge a fee
+for instillation of an inhibitor.
+• Removes the 90-day calibration requirement from the list of requirements
+that a speed inhibiting device provider must meet.
+• Authorizes ADOT to create rules for the timelines for installing an inhibitor
+in a new vehicle and for early removal of inhibitors.
+• Outlines requirements for how the inhibitor's override feature must operate.
+• Specifies that motor vehicle manufacturers, distributers and retailers are not
+liable for any injury related to the use of speed inhibiting devices, unless they
+have knowingly repaired the device and that repair is the proximate cause of
+the injury.
+• Excludes fleet vehicles and commercial vehicles from eligibility for an
+inhibitor.
+• Specifies that motor vehicle manufacturers, distributers and retailers are not
+required to make motor vehicles compatible with speed inhibiting devices.
+• Specifies that a lessor of a motor vehicle may require the driver to notify the
+instillation of an inhibitor and permits the lessor to charge a fee for the
+removal of the device.
+Amendment explanation prepared by Nathan M
+Phone Number x3646
+ls
+3/3/2025
+
+Fifty-seventh Legislature Nguyen
+First Regular Session H.B. 2786
+ADDITIONAL COW
+NGUYEN FLOOR AMENDMENT
+HOUSE OF REPRESENTATIVES AMENDMENTS TO H.B. 2786
+(Reference to House engrossed bill)
+Amendment instruction key:
+[GREEN UNDERLINING IN BRACKETS] indicates text added to statute or
+previously enacted session law.
+[Green underlining in brackets] indicates text added to new session law
+or text restoring existing law.
+[GREEN STRIKEOUT IN BRACKETS] indicates new text removed from statute
+or previously enacted session law.
+[Green strikeout in brackets] indicates text removed from existing statute,
+previously enacted session law or new session law.
+<<Green carets>> indicate a section added to the bill.
+<<Green strikeout in carets>> indicates a section removed from the bill.
+1 The bill as proposed to be amended is reprinted as follows:
+2 Section 1. Title 28, chapter 3, article 6, Arizona Revised
+3 Statutes, is amended by adding section 28-711, to read:
+4 28-711. Use of speed inhibiting device; proof of compliance;
+5 installation; violations; classification; rules;
+6 definitions
+7 A. IF THE LICENSE OF A PERSON OR THE DRIVING PRIVILEGE OF A
+8 NONRESIDENT IS SUSPENDED OR REVOKED FOR A VIOLATION DESCRIBED IN
+9 [PARAGRAPHS] [PARAGRAPH] 1, 2, 3 OR 4 OF THIS SUBSECTION[, EXCEPT FOR A
+10 NOTICE OF VIOLATION THAT WAS OBTAINED BY USING A PHOTO ENFORCEMENT
+11 SYSTEM,] IN LIEU OF THE SUSPENSION OR REVOCATION [AND ON REQUEST OF THE
+12 PERSON,] THE COURT MAY ORDER THAT THE DEPARTMENT [MAY INSTALL] [REQUIRE
+13 THE INSTALLATION OF] A SPEED INHIBITING DEVICE ON ANY MOTOR VEHICLE THE
+14 PERSON OPERATES IN ADDITION TO ANY OTHER PENALTY PRESCRIBED BY LAW. ON
+15 RECEIPT OF AN ORDER FROM THE COURT, THE DEPARTMENT [MAY] [SHALL] REQUIRE A
+16 SPEED INHIBITING DEVICE TO BE INSTALLED ON ANY MOTOR VEHICLE A PERSON
+17 OPERATES FOR A PERIOD [OF AT LEAST] [THAT IS EQUIVALENT TO THE LENGTH OF
+18 THE SUSPENSION OR REVOCATION OF THE PERSON'S LICENSE OR DRIVING PRIVILEGES
+19 THAT WOULD HAVE OTHERWISE BEEN IMPOSED FOR THE FOLLOWING IF THE PERSON]:
+20 1. [NINETY DAYS IF THE PERSON] IS CONVICTED OF A FIRST VIOLATION OF
+21 SECTION [28-693, 28-695 OR] 28-708 [AND A SUSPENSION OR REVOCATION OF THE
+22 PERSON'S LICENSE OR DRIVING PRIVILEGE IS REQUIRED].
+23 [2. ONE HUNDRED EIGHTY DAYS IF THE PERSON IS CITED FOR EITHER:
+24 (a) DRIVING ONE HUNDRED MILES PER HOUR OR MORE AND THE CITATION IS
+25 THE PERSON'S FIRST OFFENSE PURSUANT TO SECTION 28-701 OR A VIOLATION OF
+26 SECTION 28-701.02.
+
+House Amendments to H.B. 2786
+1 (b) A SECOND OFFENSE PURSUANT TO SECTION 28-701 OR A VIOLATION OF
+2 SECTION 28-701.02 WITHIN A TWELVE-MONTH PERIOD. THE PERSON SHALL PAY ANY
+3 CIVIL PENALTY FINES OR SURCHARGES IMPOSED AND MAY BE REQUIRED TO ATTEND
+4 AND SUCCESSFULLY COMPLETE TRAFFIC SURVIVAL SCHOOL EDUCATIONAL SESSIONS.]
+5 [[3.] ONE YEAR IF THE PERSON EITHER:]
+6 [(a)] [2.] HAS ASSESSED POINTS AGAINST THE PERSON'S DRIVING RECORD
+7 THAT WOULD REQUIRE THE ONE-YEAR SUSPENSION OF [THE PERSON'S LICENSE OR]
+8 DRIVING PRIVILEGES FOR ACCUMULATING EXCESSIVE POINTS PURSUANT TO RULES
+9 ADOPTED BY THE DEPARTMENT.
+10 [(b)] [3.] IS CONVICTED OF A SECOND VIOLATION OF SECTION [28-693,
+11 28-695 OR] 28-708 WITHIN A TWENTY-FOUR MONTH PERIOD. [A PERSON WHO IS
+12 CONVICTED OF A VIOLATION DESCRIBED IN THIS PARAGRAPH AND WHO IS ORDERED BY
+13 THE COURT TO INSTALL A SPEED INHIBITING DEVICE PURSUANT TO THIS SECTION IS
+14 NOT SUBJECT TO ANY MINIMUM SUSPENSION OF LICENSE OR DRIVING PRIVILEGES.]
+15 4. [NOTWITHSTANDING SECTION 28-3304, THE DURATION OF ANY SUSPENSION
+16 OR REVOCATION PERIOD THAT COULD HAVE BEEN IMPOSED BY THE DEPARTMENT ON THE
+17 PERSON PURSUANT TO:
+18 [(a) SECTION 28-3304 IF THE FELONY CONVICTION OF THE OFFENSE
+19 INCLUDED SPEEDING.
+20 (b)] [(a)] SECTION 28-701 IF THE PERSON] IS A MINOR AND THE
+21 OFFENSE IS THE MINOR'S FIRST EXCESSIVE SPEEDING OFFENSE [PURSUANT TO
+22 SECTION 28-701.02].
+23 B. IF A PERSON IS REQUIRED TO INSTALL A SPEED INHIBITING DEVICE
+24 PURSUANT TO THIS SECTION, THE PERSON SHALL PAY THE COST FOR INSTALLING AND
+25 MAINTAINING THE SPEED INHIBITING DEVICE. [THE DEPARTMENT MAY CHARGE A FEE
+26 FOR INSTALLATION.]
+27 C. THE MANUFACTURER OF A SPEED INHIBITING DEVICE SHALL
+28 ELECTRONICALLY PROVIDE TO THE DEPARTMENT PROOF OF COMPLIANCE BY THE PERSON
+29 WHOSE DRIVING PRIVILEGE IS LIMITED PURSUANT TO THIS SECTION IN THE MANNER
+30 AND FORMAT PRESCRIBED BY THE DEPARTMENT BY RULE, AND THE DEPARTMENT SHALL
+31 REJECT ANY INFORMATION THAT DOES NOT MEET THESE REQUIREMENTS, INCLUDING
+32 PROOF OF:
+33 1. THE INSTALLATION OF A FUNCTIONING SPEED INHIBITING DEVICE IN
+34 EACH MOTOR VEHICLE OPERATED BY THE PERSON.
+35 2. COMPLIANCE BY THE PERSON OF AT LEAST ONCE EVERY NINETY DAYS
+36 DURING THE PERIOD THE PERSON IS ORDERED TO USE A SPEED INHIBITING DEVICE.
+37 [3. CALIBRATION OF THE SPEED INHIBITING DEVICE AT LEAST ONCE EVERY
+38 NINETY DAYS DURING THE PERIOD THE PERSON IS ORDERED TO USE A SPEED
+39 INHIBITING DEVICE.]
+40 [4.] [3.] ANY TAMPERING OR CIRCUMVENTION OF THE SPEED INHIBITING
+41 DEVICE.
+42 [5.] [4.] THE REMOVAL OF THE SPEED INHIBITING DEVICE FROM ANY
+43 MOTOR VEHICLE.
+44 [6.] [5.] A COPY OF THE NOTIFICATION PROVIDED TO THE PERSON THAT
+45 THE PERSON HAS COMPLETED THE TERM REQUIRING THE INSTALLATION OF THE SPEED
+46 INHIBITING TECHNOLOGY.
+-2-
+
+House Amendments to H.B. 2786
+1 [7.] [6.] ANY OTHER COMMUNICATIONS DETERMINED NECESSARY BY THE
+2 DEPARTMENT.
+3 D. THE DEPARTMENT MAY NOT REINSTATE THE PERSON'S [LICENSE OR]
+4 DRIVING PRIVILEGE UNTIL THE PERSON HAS INSTALLED A FUNCTIONING SPEED
+5 INHIBITING DEVICE IN EACH MOTOR VEHICLE THAT IS OPERATED BY THE PERSON AND
+6 THE MANUFACTURER OF THE SPEED INHIBITING DEVICE HAS PROVIDED PROOF OF
+7 INSTALLATION TO THE DEPARTMENT.
+8 E. IF THE MANUFACTURER OF THE SPEED INHIBITING DEVICE DOES NOT
+9 SUBMIT PROOF OF COMPLIANCE BY THE PERSON WHOSE [LICENSE OR] DRIVING
+10 PRIVILEGE IS LIMITED PURSUANT TO THIS SECTION, THE DEPARTMENT SHALL
+11 SUSPEND THE PERSON'S [LICENSE OR] DRIVING PRIVILEGES UNTIL PROOF OF
+12 COMPLIANCE IS SUBMITTED TO THE DEPARTMENT. [IF A PERSON DOES NOT REQUEST
+13 A HEARING PURSUANT TO SUBSECTION G OF THIS SECTION] [ON NOTIFICATION FROM
+14 THE COURT], THE DEPARTMENT SHALL IMMEDIATELY SUSPEND THE PERSON'S [LICENSE
+15 OR] DRIVING PRIVILEGES.
+16 F. IF A PERSON IS REQUIRED TO INSTALL A SPEED INHIBITING DEVICE
+17 PURSUANT TO THIS SECTION AND THE PERSON IS FOUND TO BE OPERATING A MOTOR
+18 VEHICLE WITHOUT A SPEED INHIBITING DEVICE INSTALLED [EXCEPT AS PROVIDED IN
+19 SUBSECTION K OF THIS SECTION], THE PERSON IS GUILTY OF A CLASS [ONE] [1]
+20 MISDEMEANOR. [IF A PERSON DOES NOT REQUEST A HEARING PURSUANT TO
+21 SUBSECTION G OF THIS SECTION,] [ON NOTIFICATION FROM THE COURT,] THE
+22 DEPARTMENT SHALL IMMEDIATELY SUSPEND THE PERSON'S [LICENSE OR] DRIVING
+23 PRIVILEGES. THE DURATION OF THE [REVOCATION] [SUSPENSION] OF [LICENSE OR]
+24 DRIVING PRIVILEGES SHALL BE THE LENGTH OF THE ORIGINAL SENTENCE.
+25 [G. A PERSON WHOSE DRIVER LICENSE IS SUSPENDED PURSUANT TO
+26 SUBSECTION E OR F OF THIS SECTION MAY SUBMIT A WRITTEN REQUEST FOR A
+27 HEARING WITHIN FIFTEEN DAYS AFTER RECEIPT OF AN ORDER OF SUSPENSION OR
+28 REVOCATION. ON RECEIPT OF THE WRITTEN REQUEST FOR A HEARING, THE HEARING
+29 SHALL BE HELD WITHIN THIRTY DAYS. A HEARING REQUESTED PURSUANT TO THIS
+30 SUBSECTION SHALL BE CONDUCTED IN THE SAME MANNER AND UNDER THE SAME
+31 CONDITIONS AS PROVIDED IN SECTION 28-3306.]
+32 [H.] [G.] AFTER CONSULTING WITH THE DIRECTOR OF THE DEPARTMENT OF
+33 PUBLIC SAFETY, THE ASSISTANT DIRECTOR FOR THE MOTOR VEHICLE DIVISION OF
+34 THE DEPARTMENT OF TRANSPORTATION SHALL:
+35 1. ADOPT RULES PRESCRIBING THE REQUIREMENTS FOR [CERTIFICATION AND
+36 DECERTIFICATION OF] A SPEED INHIBITING DEVICE. THE RULES SHALL INCLUDE:
+37 (a) THE PROCEDURE FOR CERTIFYING SPEED INHIBITING DEVICES.
+38 (b) PROVISIONS TO ENSURE THE RELIABILITY OF THE SPEED INHIBITING
+39 DEVICE OVER THE RANGE OF MOTOR VEHICLE ENVIRONMENTS.
+40 (c) PROVISIONS TO ENSURE THE SPEED INHIBITING DEVICE WORKS
+41 ACCURATELY IN AN UNSUPERVISED ENVIRONMENT.
+42 (d) THE PROCEDURE FOR DECERTIFYING OF A SPEED INHIBITING DEVICE FOR
+43 CAUSE.
+44 (e) THE REQUIRED TIME FRAME TO INSTALL A SPEED INHIBITING DEVICE ON
+45 ANY NEW MOTOR VEHICLE OPERATED BY THE PERSON IF THE ORIGINAL MOTOR VEHICLE
+46 WITH A SPEED INHIBITING DEVICE INSTALLED IS SOLD, LOST, STOLEN, WRECKED OR
+47 SCRAPPED.
+-3-
+
+House Amendments to H.B. 2786
+1 (f) PROCEDURES AND HEARING RIGHTS FOR EARLY REMOVAL OF SPEED
+2 INHIBITING DEVICES.]
+3 2. CERTIFY SPEED INHIBITING DEVICES. ANY SPEED INHIBITING DEVICE
+4 MAY NOT BE CERTIFIED UNTIL:
+5 (a) THE SPEED INHIBITING DEVICE IS MADE BY A MANUFACTURER THAT IS
+6 COVERED BY PRODUCT LIABILITY INSURANCE IN THE AMOUNT OF $1,000,000 PER
+7 EVENT AND $3,000,000 IN AGGREGATE.
+8 (b) THE MANUFACTURER OF THE SPEED INHIBITING DEVICE INDEMNIFIES
+9 THIS STATE AGAINST ANY LIABILITY THAT MAY RESULT FROM THE USE OF THE SPEED
+10 INHIBITING DEVICE.
+11 (c) THE SPEED INHIBITING DEVICE IS REPAIRED OR MODIFIED ONLY BY THE
+12 MANUFACTURER OF THE SPEED INHIBITING DEVICE.
+13 (d) ALL OF THE SPEED INHIBITING DEVICE REPORTING REQUIRED BY THIS
+14 SECTION ORIGINATES FROM THE SPEED INHIBITING DEVICE MANUFACTURER.
+15 [(e) THE SPEED INHIBITING DEVICE INCLUDES AN OVERRIDE FEATURE TO BE
+16 USED BY THE PERSON. THE OVERRIDE FEATURE SHALL:
+17 (i) BE AVAILABLE NO MORE THAN THREE TIMES DURING A THIRTY-DAY
+18 PERIOD.
+19 (ii) ALLOW THE MOTOR VEHICLE TO EXCEED THE POSTED SPEED LIMIT BY
+20 NOT MORE THAN TEN MILES FOR A PERIOD NOT TO EXCEED SIXTY SECONDS.
+21 3. PUBLISH A LIST OF SPEED INHIBITING DEVICES THAT INCLUDES
+22 INFORMATION ABOUT THE MANUFACTURERS OF THE SPEED INHIBITING DEVICES AND
+23 WHERE THE SPEED INHIBITING DEVICES MAY BE ORDERED.
+24 4. MAKE THE LIST AVAILABLE TO THE COURTS AND PROBATION DEPARTMENTS
+25 WITHOUT CHARGE.
+26 5. ESTABLISH STANDARDS AND QUALIFICATIONS FOR TECHNICIANS.
+27 6. ADOPT A WARNING LABEL DESIGN TO BE AFFIXED TO EACH CERTIFIED
+28 SPEED INHIBITING DEVICE ON INSTALLATION. THE LABEL SHALL CONTAIN A
+29 WARNING THAT A PERSON TAMPERING WITH, CIRCUMVENTING OR OTHERWISE MISUSING
+30 THE SPEED INHIBITING DEVICE IS GUILTY OF A CLASS 1 MISDEMEANOR.
+31 7. ADOPT RULES THAT ALLOW THE DIRECTOR TO IMPOSE A CIVIL PENALTY
+32 AGAINST A MANUFACTURER OF A CERTIFIED SPEED INHIBITING DEVICE THAT FAILS
+33 TO PROPERLY REPORT DATA TO THE DIRECTOR IN THE MANNER PRESCRIBED BY THE
+34 DIRECTOR.
+35 [I.] [H.] EXCEPT IN CASES OF SUBSTANTIAL EMERGENCY, A PERSON MAY
+36 NOT KNOWINGLY RENT, LEASE OR LEND A MOTOR VEHICLE TO A PERSON WHOSE
+37 DRIVING PRIVILEGE IS LIMITED PURSUANT TO THIS SECTION UNLESS THE MOTOR
+38 VEHICLE IS EQUIPPED WITH A FUNCTIONING CERTIFIED SPEED INHIBITING DEVICE.
+39 [J.] [I.] A PERSON WHOSE [LICENSE OR] DRIVING PRIVILEGE IS LIMITED
+40 PURSUANT TO THIS SECTION AND WHO RENTS, LEASES OR BORROWS A MOTOR VEHICLE
+41 FROM ANOTHER PERSON SHALL NOTIFY THE PERSON WHO RENTS, LEASES OR LENDS THE
+42 MOTOR VEHICLE TO THE PERSON THAT THE PERSON HAS SPECIFIC REQUIREMENTS FOR
+43 THE OPERATION OF THE MOTOR VEHICLE AND THE NATURE OF THE REQUIREMENTS.
+44 [J. A MOTOR VEHICLE MANUFACTURER, DISTRIBUTOR OR RETAILER IS NOT
+45 LIABLE FOR ANY LOSS, INJURY OR DAMAGE CAUSED BY THE DESIGN, MANUFACTURER,
+46 INSTALLATION, INCLUDING IMPROPER INSTALLATION OR USE OR MISUSE OF A SPEED
+47 INHIBITING DEVICE UNLESS A MOTOR VEHICLE MANUFACTURER, DISTRIBUTOR OR
+-4-
+
+House Amendments to H.B. 2786
+1 RETAILER KNOWINGLY ENGAGES IN A REPAIR OR UPDATE TO THE SPEED INHIBITING
+2 DEVICE AND THE REPAIR OR UPDATE IS THE PROXIMATE CAUSE OF ANY LOSS, INJURY
+3 OR DAMAGE.
+4 K. THIS SECTION DOES NOT:
+5 1. APPLY TO FLEET VEHICLES OPERATED BY A PERSON WHOSE LICENSE OR
+6 DRIVING PRIVILEGE IS LIMITED PURSUANT TO THIS SECTION.
+7 2. APPLY TO COMMERCIAL VEHICLES AS DEFINED IN SECTION 28-2231.
+8 3. REQUIRE A MOTOR VEHICLE MANUFACTURER, DISTRIBUTOR OR RETAILER TO
+9 MANUFACTURE, DISTRIBUTE OR OFFER FOR SALE A MOTOR VEHICLE THAT INCLUDES OR
+10 IS COMPATIBLE WITH A SPEED INHIBITING DEVICE.
+11 4. PROHIBIT A LESSOR OR LIENHOLDER FROM REQUIRING NOTIFICATION BY
+12 THE PERSON THAT A SPEED INHIBITING DEVICE HAS BEEN INSTALLED ON A MOTOR
+13 VEHICLE SUBJECT TO A LEASE OR FINANCE AGREEMENT.
+14 5. PROHIBIT A LESSOR OR LIENHOLDER FROM CHARGING A REASONABLE FEE
+15 TO THE CUSTOMER FOR THE REMOVAL OF A SPEED INHIBITING DEVICE.]
+16 [K.] [L.] FOR THE PURPOSES OF THIS SECTION:
+17 1. "SPEED INHIBITING DEVICE" MEANS AN INTEGRATED MOTOR VEHICLE
+18 SYSTEM THAT DETERMINES THE SPEED LIMIT OF THE ROADWAY THE MOTOR VEHICLE IS
+19 ON AND THAT PREVENTS THE SPEED OF THE MOTOR VEHICLE FROM EXCEEDING THE
+20 POSTED SPEED LIMIT.
+21 2. "SUBSTANTIAL EMERGENCY" MEANS AN EMERGENCY SITUATION DURING
+22 WHICH A PERSON OTHER THAN THE PERSON WHOSE DRIVING PRIVILEGE IS LIMITED
+23 PURSUANT TO THIS SECTION IS NOT REASONABLY AVAILABLE TO DRIVE IN RESPONSE
+24 TO THAT EMERGENCY SITUATION[.]
+25 Sec. 2. Section 28-3318, Arizona Revised Statutes, is amended to
+26 read:
+27 28-3318. Service of notice; definitions
+28 A. The department shall provide written, electronic or digital
+29 notice to a person possessing a driver license, to an unlicensed driver or
+30 to a nonresident driver of the following:
+31 1. A suspension, revocation, cancellation, disqualification OR
+32 SPEED INHIBITING DEVICE LIMITING or certified ignition interlock device
+33 limitation of the license or privilege to operate a motor vehicle.
+34 2. Required attendance at training and education sessions.
+35 B. The department may include additional information in the
+36 written, electronic or digital notice developed in consultation with the
+37 director of the department of public safety as prescribed in section
+38 28-1462 regarding certified ignition interlock devices.
+39 C. The department shall send the notice by mail or electronically
+40 or digitally to the address provided to the department on the licensee's
+41 application or provided to the department pursuant to section 28-448. If
+42 an address has not been provided to the department as provided in this
+43 subsection, the department shall send the notice to any address known to
+44 the department, including the address listed on a traffic citation
+45 received by the department.
+46 D. Service of the notice provided by this section is complete on
+47 mailing. The department shall provide further service of notice only if
+-5-
+
+House Amendments to H.B. 2786
+1 the department is notified of a change of address pursuant to section
+2 28-448.
+3 E. Compliance with the mailing provisions of this section
+4 constitutes notice of the suspension, revocation, cancellation,
+5 disqualification or certified ignition interlock device limitation for
+6 purposes of prosecution under section 28-1383, 28-1464 or 28-3473. The
+7 state is not required to prove actual receipt of the notice or actual
+8 knowledge of the suspension, revocation, cancellation, disqualification or
+9 certified ignition interlock device limitation.
+10 F. Compliance with the mailing provisions of this section
+11 constitutes notice of suspension or restriction for the purposes of
+12 suspension or restriction under section 28-3320. The state is not
+13 required to prove actual receipt of the notice or actual knowledge of the
+14 suspension or restriction.
+15 G. For the purposes of this section:
+16 1. "Certified ignition interlock device" has the same meaning
+17 prescribed in section 28-1301.
+18 2. "Mail" or "mailing" means delivery by first class or certified
+19 mail or through a department electronic or digital system.
+20 3. "SPEED INHIBITING DEVICE" HAS THE SAME MEANING PRESCRIBED IN
+21 SECTION 28-711.
+22 Sec. 3. Section 28-3511, Arizona Revised Statutes, is amended to
+23 read:
+24 28-3511. Removal and immobilization or impoundment of
+25 vehicle; Arizona crime information center database
+26 A. A peace officer shall cause the removal and either
+27 immobilization or impoundment of a vehicle if the peace officer determines
+28 that:
+29 1. A person is driving the vehicle while any of the following
+30 applies:
+31 (a) Except as otherwise provided in this subdivision, the person's
+32 driving privilege is revoked for any reason. A peace officer shall not
+33 cause the removal and either immobilization or impoundment of a vehicle
+34 pursuant to this subdivision if the person's privilege to drive is valid
+35 in this state.
+36 (b) The person has not ever NEVER been issued a valid driver
+37 license or permit by this state and the person does not produce evidence
+38 of ever having a valid driver license or permit issued by another
+39 jurisdiction. This subdivision does not apply to the operation of an
+40 implement of husbandry.
+41 (c) The person is subject to an ignition interlock device
+42 requirement pursuant to chapter 4 of this title OR A SPEED INHIBITING
+43 DEVICE PURSUANT TO SECTION 28-711 and the person is operating a vehicle
+44 without a functioning certified ignition interlock device OR A SPEED
+45 INHIBITING DEVICE. This subdivision does not apply to the operation of a
+46 vehicle due to a substantial emergency as defined in section 28-1464.
+-6-
+
+House Amendments to H.B. 2786
+1 (d) In furtherance of the illegal presence of an alien in the
+2 United States and in violation of a criminal offense, the person is
+3 transporting or moving or attempting to transport or move an alien in this
+4 state in a vehicle if the person knows or recklessly disregards the fact
+5 that the alien has come to, has entered or remains in the United States in
+6 violation of law.
+7 (e) The person is concealing, harboring or shielding or attempting
+8 to conceal, harbor or shield from detection an alien in this state in a
+9 vehicle if the person knows or recklessly disregards the fact that the
+10 alien has come to, entered or remains in the United States in violation of
+11 law.
+12 2. A person is driving a THE vehicle in violation of section
+13 28-693 and the peace officer reasonably believes that allowing the person
+14 to continue driving the vehicle would expose other persons to the risk of
+15 serious bodily injury or death.
+16 3. A person is driving a THE vehicle in violation of section
+17 28-708 and the peace officer reasonably believes that allowing the person
+18 to continue driving the vehicle would expose other persons to the risk of
+19 serious bodily injury or death.
+20 4. A person is obstructing a highway or other public thoroughfare
+21 in violation of section 13-2906 and the peace officer reasonably believes
+22 that allowing the person to continue driving the vehicle would expose
+23 other persons to the risk of serious bodily injury or death.
+24 5. The vehicle is displayed for sale or for transfer of ownership
+25 with a vehicle identification number that has been destroyed, removed,
+26 covered, altered or defaced.
+27 B. A peace officer shall cause the removal and impoundment of a
+28 vehicle if the peace officer determines that a person is driving the
+29 vehicle and if all of the following apply:
+30 1. The person's driving privilege is canceled or revoked for any
+31 reason or the person has not ever been issued a driver license or permit
+32 by this state and the person does not produce evidence of ever having a
+33 driver license or permit issued by another jurisdiction.
+34 2. The person is not in compliance with the financial
+35 responsibility requirements of chapter 9, article 4 of this title.
+36 3. The person is driving a vehicle that is involved in an accident
+37 that results in either property damage or injury to or death of another
+38 person.
+39 C. Except as provided in subsection D of this section, while a
+40 peace officer has control of the vehicle the peace officer shall cause the
+41 removal and either immobilization or impoundment of the vehicle if the
+42 peace officer has probable cause to arrest the driver of the vehicle for a
+43 violation of section 4-244, paragraph 34 or section 28-1382 or 28-1383.
+44 D. A peace officer shall not cause the removal and either the
+45 immobilization or impoundment of a vehicle pursuant to subsection C of
+46 this section if all of the following apply:
+-7-
+
+House Amendments to H.B. 2786
+1 1. The peace officer determines that the vehicle is currently
+2 registered and that the driver or the vehicle is in compliance with the
+3 financial responsibility requirements of chapter 9, article 4 of this
+4 title.
+5 2. Another person is with the driver at the time of the arrest.
+6 3. The peace officer has reasonable grounds to believe that the
+7 other person who is with the driver at the time of the arrest meets all of
+8 the following:
+9 (a) Has a valid driver license.
+10 (b) Is not impaired by intoxicating liquor, any drug, a vapor
+11 releasing substance containing a toxic substance or any combination of
+12 liquor, drugs or vapor releasing substances.
+13 (c) Does not have any spirituous liquor in the person's body if the
+14 person is under twenty-one years of age.
+15 4. The other person who is with the driver at the time of the
+16 arrest notifies the peace officer that the person will drive the vehicle
+17 from the place of arrest to the driver's home or other place of safety.
+18 5. The other person drives the vehicle as prescribed by paragraph 4
+19 of this subsection.
+20 E. Except as provided in subsection H of this section and as
+21 otherwise provided in this article, a vehicle that is removed and either
+22 immobilized or impounded pursuant to subsection A, B or C of this section
+23 shall be immobilized or impounded for twenty days. An insurance company
+24 does not have a duty to pay any benefits for charges or fees for
+25 immobilization or impoundment.
+26 F. The owner of a vehicle that is removed and either immobilized or
+27 impounded pursuant to subsection A, B or C of this section, the spouse of
+28 the owner and each person who has provided the department with indicia of
+29 ownership as prescribed in section 28-3514 or other interest in the
+30 vehicle that exists immediately before the immobilization or impoundment
+31 shall be provided with an opportunity for an immobilization or poststorage
+32 hearing pursuant to section 28-3514.
+33 G. A law enforcement agency that employs the peace officer who
+34 removes and either immobilizes or impounds a vehicle pursuant to this
+35 section shall enter information about the removal and either
+36 immobilization or impoundment of the vehicle in the Arizona crime
+37 information center database within three business days after the removal
+38 and either immobilization or impoundment.
+39 H. A vehicle that is removed and either immobilized or impounded
+40 pursuant to subsection A, paragraph 4 of this section shall be immobilized
+41 or impounded for seven days.
+42 Sec. 4. Section 28-3512, Arizona Revised Statutes, is amended to
+43 read:
+44 28-3512. Release of vehicle; civil penalties; definitions
+45 A. An immobilizing or impounding agency shall release a vehicle
+46 before the end of the immobilization or impoundment period as follows:
+47 1. To the registered owner, if the vehicle is a stolen vehicle.
+-8-
+
+House Amendments to H.B. 2786
+1 2. To the registered owner, if the vehicle is subject to bailment
+2 and is driven by an employee of a business establishment, including a
+3 parking service or repair garage, who is subject to section 28-3511,
+4 subsection A, B or C.
+5 3. To the registered owner, if the owner was operating the vehicle
+6 at the time of removal and either immobilization or impoundment and
+7 presents proof satisfactory to the immobilizing or impounding agency that
+8 the owner's driving privilege has been reinstated.
+9 4. To the registered owner, if all of the following apply:
+10 (a) The owner or the owner's agent was not the person driving the
+11 vehicle pursuant to section 28-3511, subsection A.
+12 (b) The owner or the owner's agent is in the business of renting
+13 motor vehicles without drivers.
+14 (c) The vehicle is registered pursuant to section 28-2166.
+15 (d) There was a rental agreement in effect at the time of the
+16 immobilization or impoundment.
+17 5. Except as provided in paragraph 7 of this subsection, to the
+18 spouse of the registered owner or any person who is identified as an owner
+19 of the vehicle on the records of the department at the time of removal and
+20 either immobilization or impoundment, if the spouse or person was not the
+21 driver of the vehicle at the time of removal and either immobilization or
+22 impoundment and the spouse or person enters into an agreement with the
+23 immobilizing or impounding agency that stipulates that if the spouse or
+24 person allows a driver who does not have a valid driving privilege or a
+25 driver who commits a violation that causes the spouse's or person's
+26 vehicle to be removed and either immobilized or impounded pursuant to this
+27 article within one year after any agreement is signed by an immobilizing
+28 or impounding agency, the spouse or person will not be eligible to obtain
+29 release of the spouse's or person's vehicle before the end of the
+30 immobilization or impoundment period.
+31 6. To the motor vehicle dealer, if the vehicle is owned by a motor
+32 vehicle dealer who has paid fees pursuant to section 28-4302 and is driven
+33 by a customer, potential customer or employee of the motor vehicle dealer
+34 and the motor vehicle dealer has provided to the immobilizing or
+35 impounding agency indicia of the motor vehicle dealer's ownership of the
+36 vehicle, including a certificate of title or a manufacturer-issued
+37 certificate or statement of origin.
+38 7. To any person who is identified as an owner of the vehicle on
+39 the records of the department at the time of removal and either
+40 immobilization or impoundment, if the vehicle is a commercial motor
+41 vehicle, a street sweeper or heavy equipment as defined in section 28-854
+42 and the person was not the driver of the vehicle at the time of removal
+43 and either immobilization or impoundment.
+44 B. A vehicle shall not be released pursuant to subsection A of this
+45 section except pursuant to an immobilization or a poststorage hearing
+46 under section 28-3514 or if all of the following are presented to the
+47 immobilizing or impounding agency:
+-9-
+
+House Amendments to H.B. 2786
+1 1. The owner's or owner's spouse's currently valid driver license
+2 issued by this state or the owner's or owner's spouse's state of domicile.
+3 2. Proof of current vehicle registration or a valid salvage or
+4 dismantle certificate of title.
+5 3. Proof that the vehicle is in compliance with the financial
+6 responsibility requirements of chapter 9, article 4 of this title.
+7 4. If the person is required by the department to install a
+8 certified ignition interlock device OR A SPEED INHIBITING DEVICE on the
+9 vehicle, proof of installation of a functioning certified ignition
+10 interlock device OR A SPEED INHIBITING DEVICE in the vehicle. The
+11 impounding agency, storage yard, facility, person or agency having
+12 physical possession of the vehicle shall allow access during normal
+13 business hours to the impounded vehicle for the purpose of installing a
+14 certified ignition interlock device OR A SPEED INHIBITING DEVICE. The
+15 impounding agency, storage yard, facility, person or agency having
+16 physical possession of the vehicle shall not charge any fee or require
+17 compensation for providing access to the vehicle or for the installation
+18 of the certified ignition interlock device.
+19 C. The owner or the owner's spouse if the vehicle is released to
+20 the owner's spouse is responsible for paying all immobilization, towing
+21 and storage charges related to the immobilization or impoundment of the
+22 vehicle and any administrative charges established pursuant to section
+23 28-3513, unless the vehicle is stolen and the theft was reported to the
+24 appropriate law enforcement agency. If the vehicle is stolen and the
+25 theft was reported to the appropriate law enforcement agency, the operator
+26 of the vehicle at the time of immobilization or impoundment is responsible
+27 for all immobilization, towing, storage and administrative charges.
+28 D. Before the end of the immobilization or impoundment period, the
+29 immobilizing or impounding agency shall release a vehicle to a person,
+30 other than the owner, identified on the department's record as having an
+31 interest in the vehicle immediately before the immobilization or
+32 impoundment if all of the following conditions are met:
+33 1. The person is either of the following:
+34 (a) In the business of renting motor vehicles without drivers and
+35 the vehicle is registered pursuant to section 28-2166.
+36 (b) A motor vehicle dealer, bank, credit union or acceptance
+37 corporation or any other licensed financial institution legally operating
+38 in this state or is another person who is not the owner and who holds a
+39 security interest in the vehicle immediately before the immobilization or
+40 impoundment.
+41 2. The person pays all immobilization, towing and storage charges
+42 related to the immobilization or impoundment of the vehicle and any
+43 administrative charges established pursuant to section 28-3513 unless the
+44 vehicle is stolen and the theft was reported to the appropriate law
+45 enforcement agency. If the vehicle is stolen and the theft was reported
+46 to the appropriate law enforcement agency, the operator of the vehicle at
+-10-
+
+House Amendments to H.B. 2786
+1 the time of immobilization or impoundment is responsible for all
+2 immobilization, towing, storage and administrative charges.
+3 3. The person presents foreclosure documents or an affidavit of
+4 repossession of the vehicle.
+5 4. The person requesting release of the vehicle was not the person
+6 driving the vehicle at the time of removal and immobilization or
+7 impoundment.
+8 E. Before a person described in subsection D of this section
+9 releases the vehicle to the owner who was operating the vehicle at the
+10 time of removal and immobilization or impoundment, the person described in
+11 subsection D of this section shall require the owner to present and shall
+12 retain for a period of at least three years from the date of releasing the
+13 vehicle a copy of all of the following:
+14 1. A driver license issued by this state or the owner's or owner's
+15 agent's state of domicile.
+16 2. A current vehicle registration or a valid salvage or dismantle
+17 certificate of title.
+18 3. Evidence that the vehicle is in compliance with the financial
+19 responsibility requirements of chapter 9, article 4 of this title.
+20 F. The person described in subsection D of this section may require
+21 the owner to pay charges that the person incurred in connection with
+22 obtaining custody of the vehicle, including all immobilization, towing and
+23 storage charges that are related to the immobilization or impoundment of
+24 the vehicle and any administrative charges that are established pursuant
+25 to section 28-3513.
+26 G. A vehicle shall not be released after the end of the
+27 immobilization or impoundment period unless the owner or owner's agent
+28 presents all of the following to the impounding or immobilizing agency:
+29 1. A valid driver license issued by this state or by the owner's or
+30 owner's agent's state of domicile.
+31 2. A current vehicle registration or a valid salvage or dismantle
+32 certificate of title.
+33 3. Evidence that the vehicle is in compliance with the financial
+34 responsibility requirements of chapter 9, article 4 of this title.
+35 4. If the person is required by the department to install a
+36 certified ignition interlock device OR A SPEED INHIBITING DEVICE on the
+37 vehicle, proof of installation of a functioning certified ignition
+38 interlock device OR A SPEED INHIBITING DEVICE in the vehicle. The
+39 impounding agency, storage yard, facility, person or agency having
+40 physical possession of the vehicle shall allow access during normal
+41 business hours to the impounded vehicle for the purpose of installing a
+42 certified ignition interlock device OR A SPEED INHIBITING DEVICE. The
+43 impounding agency, storage yard, facility, person or agency having
+44 physical possession of the vehicle shall not charge any fee or require
+45 compensation for providing access to the vehicle or for the installation
+46 of the certified ignition interlock device OR A SPEED INHIBITING DEVICE.
+-11-
+
+House Amendments to H.B. 2786
+1 H. The storage charges relating to the impoundment of a vehicle
+2 pursuant to this section shall be subject to a contractual agreement
+3 between the impounding agency and a towing firm for storage services
+4 pursuant to section 41-1830.51 and shall be $25 for each day of storage,
+5 including any time the vehicle remains in storage after the end of the
+6 impoundment period.
+7 I. The immobilizing or impounding agency shall have no lien or
+8 possessory interest in a stolen vehicle if the theft was reported to the
+9 appropriate law enforcement agency. The immobilizing or impounding agency
+10 shall release the vehicle to the owner or person other than the owner as
+11 identified in subsection D of this section even if the operator at the
+12 time of immobilization or impoundment has not paid all immobilization,
+13 towing, storage and administrative charges.
+14 J. A person who enters into an agreement pursuant to subsection A,
+15 paragraph 5 of this section and who allows another person to operate the
+16 vehicle in violation of the agreement is responsible for a civil traffic
+17 violation and shall pay a civil penalty of at least $250.
+18 K. A person described in subsection D, paragraph 1 of this section
+19 who violates subsection E of this section is responsible for a civil
+20 traffic violation and shall pay a civil penalty of at least $250.
+21 L. For the purposes of this section: ,
+22 1. "Certified ignition interlock device" has the same meaning
+23 prescribed in section 28-1301.
+24 2. "SPEED INHIBITING DEVICE" HAS THE SAME MEANING PRESCRIBED IN
+25 SECTION 28-711.
+26 Sec. 5. Section 28-4848, Arizona Revised Statutes, is amended to
+27 read:
+28 28-4848. Access to vehicle; ignition interlock service
+29 provider; lienholder; fee prohibited; violation;
+30 classification
+31 A. A towing company, storage yard, facility or person that has
+32 physical possession of a vehicle that was removed pursuant to section
+33 9-499.05, 11-251.04 or 28-872, that was impounded pursuant to chapter 8,
+34 article 9 of this title or that was abandoned shall provide access during
+35 normal business hours to a person who presents evidence that the person
+36 either:
+37 1. Is certified by the department as an ignition interlock device
+38 OR A SPEED INHIBITING DEVICE manufacturer or ignition interlock service
+39 provider and requires access to the vehicle for the purpose of removing
+40 the device from the vehicle.
+41 2. Is listed as a lienholder on the department’s records for the
+42 vehicle and requires access to the vehicle for the purpose of assessing
+43 the condition of the vehicle.
+-12-
+
+House Amendments to H.B. 2786
+1 B. After complying with subsection C of this section, an ignition
+2 interlock device OR A SPEED INHIBITING DEVICE manufacturer or ignition
+3 interlock service provider or a lienholder who is denied access to a
+4 vehicle by a towing company, storage yard, facility or person that has
+5 physical possession of the vehicle may report the denial to the impounding
+6 agency or a law enforcement agency that has jurisdiction in the city or
+7 county in which the vehicle is being stored and may submit a written
+8 request for assistance as prescribed by the impounding agency or law
+9 enforcement agency to obtain access to the vehicle for the purposes
+10 prescribed in this section. The impounding agency or the law enforcement
+11 agency shall provide assistance to the lienholder in obtaining access to
+12 the vehicle within five business days after the date the written request
+13 is received by the impounding agency or law enforcement agency.
+14 C. A towing company, storage yard, facility or person that has
+15 physical possession of a vehicle as prescribed in subsection A of this
+16 section shall provide access during normal business hours to an ignition
+17 interlock device OR A SPEED INHIBITING DEVICE manufacturer or ignition
+18 interlock service provider or lienholder who submits a request for access
+19 to a vehicle. The request for access shall be in writing, shall contain
+20 the name, address and telephone number of the person making the request
+21 for access to the vehicle and either:
+22 1. For a lienholder, shall include a copy of a signed contract,
+23 loan agreement or credit agreement indicating the vehicle owner’s name,
+24 the vehicle identification number, the vehicle make and model or other
+25 identifying indicia or a certified record issued by the department listing
+26 the person as a lienholder.
+27 2. For an ignition interlock device OR A SPEED INHIBITING DEVICE
+28 manufacturer or ignition interlock service provider, shall include a copy
+29 of a signed contract identifying the make and model or serial number of
+30 the ignition interlock device OR THE SPEED INHIBITING DEVICE, the make and
+31 model of the vehicle or the vehicle identification number of the vehicle
+32 in which the device is installed.
+33 D. If the vehicle owner does not inspect the vehicle before removal
+34 of the ignition interlock device OR THE SPEED INHIBITING DEVICE by the
+35 manufacturer or ignition interlock service provider, or has inspected the
+36 vehicle and has had the opportunity to remove personal property in the
+37 vehicle, a rebuttable presumption is created that damage to the vehicle
+38 and any loss of personal property in the vehicle occurred while the
+39 vehicle was not in the custody of the towing company, storage yard,
+40 facility or person that has physical possession of the vehicle. The
+41 presumption may be overcome by a preponderance of evidence to the
+42 contrary.
+43 E. This section does not create a cause of action or a right to
+44 bring an action against a towing company, storage yard, facility or person
+45 that has physical possession of the vehicle for allowing access to a
+46 vehicle to a person other than the owner if the written request as
+-13-
+
+House Amendments to H.B. 2786
+1 prescribed in this section is provided to the towing company, storage
+2 yard, facility or person that has physical possession of the vehicle.
+3 F. A towing company, storage yard, facility or person that has
+4 physical possession of a vehicle shall not charge a fee or require or
+5 request any compensation for providing access to a vehicle pursuant to
+6 this section.
+7 G. A person who violates this section is guilty of a class 2
+8 misdemeanor.
+9 <<Sec. 6. Effective date
+10 [This act is effective from and after June 30, 2026.>>
+11 Enroll and engross to conform
+12 Amend title to conform
+QUANG H. NGUYEN
+2786FloorNGUYEN.docx
+03/3/2025
+07:47 AM
+C: JR
+2786FloorNGUYEN.docx
+03/3/2025
+10:10 AM
+H: NM/ls
+-14-

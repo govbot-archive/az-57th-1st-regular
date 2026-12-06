@@ -1,0 +1,148 @@
+Title: 
+Official Title: 
+Source: versions - SENATE - Bolick flr amend (ref RAGE) adopted
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+Bill Number: H.B. 2068
+Bolick Floor Amendment
+Reference to: Regulatory Affairs and Government
+Efficiency Committee Amendment
+Amendment drafted by: Jason Theodorou
+FLOOR AMENDMENT EXPLANATION
+• Specifies that a landlord is not liable for injuries or damages, rather than only
+injuries, caused by a purported assistance or service animal that is allowed as a
+reasonable accommodation or modification on the landlord's property or within
+property controlled by the landlord.
+• States that the landlord liability requirement does not limit or abridge the rights of
+a person with a disability as otherwise prescribed in Arizona fair housing laws.
+• Redefines assistance animal as a trained or untrained animal that works, provides
+assistance, performs a task or provides therapeutic or emotional support for the
+benefit of a person with a disability.
+• Removes the definition of reasonable accommodation.
+• Makes technical and conforming changes.
+Amendment explanation prepared by Jason Theodorou
+04/15/2025
+
+Fifty-seventh Legislature Bolick
+First Regular Session H.B. 2068
+BOLICK FLOOR AMENDMENT
+SENATE AMENDMENTS TO H.B. 2068
+(Reference to REGULATORY AFFAIRS AND GOVERNMENT EFFICIENCY S/E Committee amendment)
+Amendment instruction key:
+[GREEN UNDERLINING IN BRACKETS] indicates text added to statute or
+previously enacted session law.
+[Green underlining in brackets] indicates text added to new session law
+or text restoring existing law.
+[GREEN STRIKEOUT IN BRACKETS] indicates new text removed from statute
+or previously enacted session law.
+[Green strikeout in brackets] indicates text removed from existing statute,
+previously enacted session law or new session law.
+<<Green carets>> indicate a section added to the bill.
+<<Green strikeout in carets>> indicates a section removed from the bill.
+1 The bill as proposed to be amended is reprinted as follows:
+2 Strike everything after the enacting clause and insert:
+3 <<Section 1. Section 41-1491, Arizona Revised Statutes, is amended
+4 to read:
+5 41-1491. Definitions
+6 In this article, unless the context otherwise requires:
+7 1. "Aggrieved person" includes any person who either:
+8 (a) Claims to have been injured by a discriminatory housing
+9 practice.
+10 (b) Believes that [he] [THE PERSON] will be injured by a
+11 discriminatory housing practice that is about to occur.
+12 [2. "ASSISTANCE ANIMAL" MEANS A TRAINED OR UNTRAINED ANIMAL THAT
+13 WORKS, PROVIDES ASSISTANCE, PERFORMS TASKS OR PROVIDES THERAPEUTIC OR
+14 EMOTIONAL SUPPORT FOR THE BENEFIT OF A PERSON WITH A DISABILITY.]
+15 [2.] [3.] "Complainant" means a person, including the attorney
+16 general, who files a complaint under section 41-1491.22.
+17 [3.] [4.] "Conciliation" means the attempted resolution of issues
+18 raised by a complaint or by the investigation of the complaint through
+19 informal negotiations involving the aggrieved person, the respondent and
+20 the attorney general.
+21 [4.] [5.] "Conciliation agreement" means a written agreement
+22 setting forth the resolution of the issues in conciliation.
+23 [5.] [6.] "Disability" means a mental or physical impairment that
+24 substantially limits at least one major life activity, a record of such an
+25 impairment or being regarded as having such an impairment. Disability
+26 does not include current illegal use of or addiction to any drug or
+27 illegal or federally controlled substance. Disability shall be defined
+28 and construed as the term is defined and construed by the Americans with
+29 disabilities act of 1990 (P.L. 101-336) and the ADA amendments act of 2008
+30 (P.L. 110-325; 122 Stat. 3553).
+31 [6.] [7.] "Discriminatory housing practice" means an act
+32 prohibited by sections 41-1491.14 through 41-1491.21.
+
+Senate Amendments to H.B. 2068
+1 [7.] [8.] "Dwelling" means either:
+2 (a) Any building, structure or part of a building or structure that
+3 is occupied as, or designed or intended for occupancy as, a residence by
+4 one or more families.
+5 (b) Any vacant land that is offered for sale or lease for the
+6 construction or location of a building, structure or part of a building or
+7 structure described by subdivision (a) of this paragraph.
+8 [8.] [9.] "Family" includes a single individual.
+9 [9.] [10.] "Person" means one or more individuals, corporations,
+10 partnerships, associations, labor organizations, legal representatives,
+11 mutual companies, joint stock companies, trusts, unincorporated
+12 organizations, trustees, receivers, fiduciaries, banks, credit unions and
+13 financial institutions.
+14 [10.] [11.] "Respondent" means either:
+15 (a) The person accused of a violation of this article in a
+16 complaint of a discriminatory housing practice.
+17 (b) Any person identified as an additional or substitute respondent
+18 under section 41-1491.25 or an agent of an additional or substitute
+19 respondent.
+20 [12. "SERVICE ANIMAL":
+21 (a) MEANS ANY DOG OR MINIATURE HORSE THAT IS INDIVIDUALLY TRAINED
+22 OR IN TRAINING TO DO WORK OR PERFORM TASKS FOR THE BENEFIT OF AN
+23 INDIVIDUAL WITH A DISABILITY, INCLUDING A PHYSICAL, SENSORY, PSYCHIATRIC,
+24 INTELLECTUAL OR OTHER MENTAL DISABILITY.
+25 (b) DOES NOT INCLUDE OTHER SPECIES OF ANIMALS, WHETHER WILD OR
+26 DOMESTIC, TRAINED OR UNTRAINED.]
+27 [11.] [13.] "To rent" includes to lease, to sublease, to let or to
+28 otherwise grant for a consideration the right to occupy premises not owned
+29 by the occupant.>>
+30 "Sec. 2. Title 41, chapter 9, article 7, Arizona Revised Statutes,
+31 is amended by adding section 41-1497.38, to read:
+32 41-1497.38. Assistance animals; reasonable accommodation
+33 [A.] NOTWITHSTANDING ANY OTHER LAW, A LANDLORD IS NOT LIABLE FOR
+34 INJURIES [OR DAMAGES] CAUSED BY A PURPORTED ASSISTANCE ANIMAL OR PURPORTED
+35 SERVICE ANIMAL THAT IS ALLOWED AS A REASONABLE ACCOMMODATION OR A
+36 REASONABLE MODIFICATION ON THE LANDLORD'S PROPERTY OR WITHIN PROPERTY
+37 CONTROLLED BY THE LANDLORD.[ THIS SECTION DOES NOT LIMIT OR ABRIDGE THE
+38 RIGHTS OF A PERSON WITH A DISABILITY AS OTHERWISE PRESCRIBED IN THIS
+39 CHAPTER.]
+40 [B. FOR THE PURPOSES OF THIS SECTION:
+41 1. "ASSISTANCE ANIMAL" MEANS AN ANIMAL, INCLUDING AN EMOTIONAL
+42 SUPPORT ANIMAL, THAT IS A REASONABLE ACCOMMODATION UNDER THE FAIR HOUSING
+43 ACT (P.L. 90-284; 82 STAT. 81; 42 UNITED STATES CODE SECTION 3604) OR
+44 SECTION 504 OF THE REHABILITATION ACT OF 1973 (P.L. 93-112; 87 STAT. 355;
+45 29 UNITED STATES CODE SECTION 794).
+46 2. "REASONABLE ACCOMMODATION" MEANS ANY CHANGE, WAIVER OR EXCEPTION
+47 TO [HOUSING POLICIES AS DEFINED UNDER THE FAIR HOUSING ACT THAT IS MADE TO
+48 ACCOMMODATE THE DISABILITY-RELATED NEEDS OF A TENANT.
+-2-
+
+Senate Amendments to H.B. 2068
+1 3. "SERVICE ANIMAL":
+2 (a) MEANS ANY DOG OR MINIATURE HORSE THAT IS INDIVIDUALLY TRAINED
+3 OR IN TRAINING TO DO WORK OR PERFORM TASKS FOR THE BENEFIT OF AN
+4 INDIVIDUAL WITH A DISABILITY, INCLUDING A PHYSICAL, SENSORY, PSYCHIATRIC,
+5 INTELLECTUAL OR OTHER MENTAL DISABILITY.
+6 (b) DOES NOT INCLUDE OTHER SPECIES OF ANIMALS, WHETHER WILD OR
+7 DOMESTIC, TRAINED OR UNTRAINED.]"
+8 Enroll and engross to conform
+9 Amend title to conform
+SHAWNNA BOLICK
+2068FloorBOLICK.docx
+04/15/2025
+2:43 PM
+C: MR
+2068FloorBOLICK.docx
+04/15/2025
+4:42 PM
+S: JT/ci
+-3-

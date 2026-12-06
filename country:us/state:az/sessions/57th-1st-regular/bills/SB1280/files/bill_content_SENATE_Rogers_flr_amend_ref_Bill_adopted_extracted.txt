@@ -1,0 +1,80 @@
+Title: 
+Official Title: 
+Source: versions - SENATE - Rogers flr amend (ref Bill) adopted
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+Bill Number: S.B. 1280
+Rogers Floor Amendment
+Reference to: printed bill
+Amendment drafted by: Leg Council
+FLOOR AMENDMENT EXPLANATION
+1. Removes the requirement that the county recorder make the name, voter
+identification number and political party registration of each voter available as a
+public record within one hour of the polls closing.
+2. Requires the county recorder to transmit the cast vote record to the Secretary of
+State (SOS) within 48-hours after the county board of supervisors transmits the
+county canvass to the SOS.
+3. Prohibits the transmitted cast vote record from being altered, except for precincts
+and precinct splits that contain fewer than 25 registered voters.
+4. Stipulates that if the precinct or precinct split contains fewer than 25 registered
+voters the transmitted cast vote record must only include the number of voters and
+the number of cast vote records.
+5. Defines cast vote record as an electronic record of the voters' selections as
+captured by a tabulation device from a ballot or a ballot image that cannot be linked
+to a specific voter.
+Amendment explanation prepared by Kaytie Sherman
+03/02/2025
+
+Fifty-seventh Legislature Rogers
+First Regular Session S.B. 1280
+ROGERS FLOOR AMENDMENT
+SENATE AMENDMENTS TO S.B. 1280
+(Reference to printed bill)
+Amendment instruction key:
+[GREEN UNDERLINING IN BRACKETS] indicates text added to statute or
+previously enacted session law.
+[Green underlining in brackets] indicates text added to new session law
+or text restoring existing law.
+[GREEN STRIKEOUT IN BRACKETS] indicates new text removed from statute
+or previously enacted session law.
+[Green strikeout in brackets] indicates text removed from existing statute,
+previously enacted session law or new session law.
+<<Green carets>> indicate a section added to the bill.
+<<Green strikeout in carets>> indicates a section removed from the bill.
+1 The bill as proposed to be amended is reprinted as follows:
+2 Section 1. Title 16, chapter 4, article 1, Arizona Revised
+3 Statutes, is amended by adding section 16-407.04, to read:
+4 16-407.04. Cast vote record; public record; definition
+5 [A. NOTWITHSTANDING ANY OTHER LAW, WITHIN ONE HOUR AFTER THE
+6 CLOSING OF THE POLLS FOR EACH ELECTION, THE COUNTY RECORDER SHALL MAKE
+7 AVAILABLE AS A PUBLIC RECORD THE FOLLOWING:
+8 1. THE NAME, VOTER IDENTIFICATION NUMBER AND POLITICAL PARTY
+9 REGISTRATION, IF ANY, OF EVERY PERSON WHO VOTED IN THAT ELECTION.
+10 2.] [A. WITHIN FORTY-EIGHT HOURS AFTER THE COUNTY BOARD OF
+11 SUPERVISORS TRANSMITS THE COUNTY CANVASS TO THE SECRETARY OF STATE, THE
+12 COUNTY RECORDER SHALL TRANSMIT] THE CAST VOTE RECORD [TO THE SECRETARY OF
+13 STATE] IN A SORTABLE FORMAT. [THE TRANSMITTED CAST VOTE RECORD SHALL BE
+14 UNALTERED EXCEPT THAT, FOR PRECINCTS AND PRECINCT SPLITS THAT CONTAIN
+15 FEWER THAN TWENTY-FIVE REGISTERED VOTERS, THE COUNTY RECORDER SHALL
+16 INCLUDE ONLY THE NUMBER OF VOTERS AND THE NUMBER OF CAST VOTE RECORDS.]
+17 B. THE COUNTY RECORDER SHALL NOT RANDOMIZE OR OTHERWISE ALTER THE
+18 ORIGINAL FILES.
+19 C. THE INFORMATION AND RECORDS PRESCRIBED BY SUBSECTION A OF THIS
+20 SECTION CONSTITUTE A PUBLIC RECORD.
+
+Senate Amendments to S.B. 1280
+1 [D. FOR PURPOSES OF THIS SECTION, "CAST VOTE RECORD" MEANS AN
+2 ELECTRONIC RECORD OF THE VOTERS' SELECTIONS AS CAPTURED BY A TABULATION
+3 DEVICE FROM A BALLOT OR A BALLOT IMAGE THAT CANNOT BE LINKED TO A SPECIFIC
+4 VOTER.]
+5 Enroll and engross to conform
+6 Amend title to conform
+WENDY ROGERS
+1280FloorROGERS
+02/20/2025
+02:57 PM
+C: MR
+-2-

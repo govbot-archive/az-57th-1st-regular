@@ -1,0 +1,757 @@
+Title: 
+Official Title: 
+Source: versions - SENATE - Finchem flr amend (ref Bill) adopted
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+Bill Number: S.B. 1062
+Finchem Floor Amendment
+Reference to: printed bill
+Amendment drafted by: Molly Graver
+FLOOR AMENDMENT EXPLANATION
+• Removes digital currency issued by a central bank from the definition of
+cryptocurrency for the purposes of the statutory definition of legal tender.
+Amendment explanation prepared by Molly Graver
+02/24/2025
+
+Fifty-seventh Legislature Finchem
+First Regular Session S.B. 1062
+FINCHEM FLOOR AMENDMENT
+SENATE AMENDMENTS TO S.B. 1062
+(Reference to printed bill)
+Amendment instruction key:
+[GREEN UNDERLINING IN BRACKETS] indicates text added to statute or
+previously enacted session law.
+[Green underlining in brackets] indicates text added to new session law
+or text restoring existing law.
+[GREEN STRIKEOUT IN BRACKETS] indicates new text removed from statute
+or previously enacted session law.
+[Green strikeout in brackets] indicates text removed from existing statute,
+previously enacted session law or new session law.
+<<Green carets>> indicate a section added to the bill.
+<<Green strikeout in carets>> indicates a section removed from the bill.
+1 The bill as proposed to be amended is reprinted as follows:
+2 Section 1. Title 1, Arizona Revised Statutes, is amended by adding
+3 chapter 9, to read:
+4 CHAPTER 9
+5 LEGAL TENDER
+6 ARTICLE 1. GENERAL PROVISIONS
+7 1-901. Legal tender; definitions
+8 A. LEGAL TENDER IN THIS STATE CONSISTS OF ALL OF THE FOLLOWING:
+9 1. ANY MEDIUM OF EXCHANGE THAT IS AUTHORIZED BY THE UNITED STATES
+10 CONSTITUTION OR CONGRESS FOR THE PAYMENT OF DEBTS, PUBLIC CHARGES, TAXES
+11 AND DUES.
+12 2. SPECIE.
+13 3. CRYPTOCURRENCY.
+14 B. FOR THE PURPOSES OF THIS SECTION:
+15 1. "CRYPTOCURRENCY" MEANS ANY FORM OF DIGITAL CURRENCY IN WHICH
+16 ENCRYPTION TECHNIQUES ARE USED TO REGULATE THE GENERATION OF UNITS OF
+17 CURRENCY AND VERIFY THE TRANSFER OF MONIES, INCLUDING BITCOIN, XRP,
+18 ETHEREUM, LITECOIN[,][AND] BITCOIN CASH [AND DIGITAL CURRENCY ISSUED BY A
+19 CENTRAL BANK].
+20 2. "SPECIE" MEANS COINS HAVING PRECIOUS METAL CONTENT.
+21 Sec. 2. Section 6-851, Arizona Revised Statutes, is amended to
+22 read:
+23 6-851. Definitions
+24 A. In this chapter, unless the context otherwise requires:
+25 1. "Trust business" means the holding out by a person to the public
+26 at large by advertising, solicitation or other means that the person is
+27 available to act as a fiduciary in this state and accepting and
+28 undertaking to perform the duties as such a fiduciary in the regular
+29 course of business.
+
+Senate Amendments to S.B. 1062
+1 2. "Trust company" means a corporation holding a certificate issued
+2 under this article.
+3 B. In this article, unless the context otherwise requires:
+4 1. "Agent" means a person who receives compensation to regularly
+5 perform services specifically related to the conduct of the trust
+6 business.
+7 2. "Asset" means any property or property right held by a licensee
+8 for the benefit of another.
+9 3. "Capital" means the total of outstanding common stock, preferred
+10 stock and surplus and undivided profits.
+11 4. "Certificate" means a certificate of authority issued under this
+12 chapter to engage in trust business.
+13 5. "Contingency plan" means a document stating a trust company's
+14 means of conducting business and preserving records in the event of any
+15 power outage, flood or other physical emergency.
+16 6. "Discretionary assets" means those assets in which the trust
+17 company has the unilateral authority to determine investment strategies
+18 and execute investment transactions without seeking the concurrence,
+19 approval or authority from the customer or any other external party.
+20 7. "Fiduciary" means a personal representative, administrator,
+21 guardian, conservator, trustee, agent or other person who acts in a
+22 fiduciary capacity and who is not exempt by section 6-852.
+23 8. "Impaired" or "insolvent" means the trust company does not
+24 possess assets that are at least equal to liabilities, required reserves
+25 and total issued and outstanding capital.
+26 9. "Legal tender" means a medium of exchange, including specie,
+27 that is authorized by the United States Constitution or Congress for the
+28 payment of debts, public charges, taxes and dues LEGAL TENDER AS
+29 PRESCRIBED IN SECTION 1-901.
+30 10. "Liquid capital" means legal tender, capital in the form of
+31 certificates of deposit issued by banks, savings banks or savings and loan
+32 associations doing business in this state and insured by the federal
+33 deposit insurance corporation or any successor institution, including
+34 deposits to a single depository where excess deposit insurance is provided
+35 through a reciprocal deposit arrangement by participating banks, or direct
+36 obligations of the United States government with maturity of not more than
+37 five years.
+38 11. "Nondiscretionary assets" means those assets for which the
+39 trust company must obtain from the customer, broker or investment advisor
+40 specific direction and instructions regarding both investment strategies
+41 and investment executions.
+42 12. "Specie" means coins having precious metal content.
+43 13. "Surplus" means the total amount paid by shareholders in excess
+44 of the par or stated value of the shares of capital stock of a trust
+45 business in consideration for the shares.
+46 Sec. 3. Section 9-1443, Arizona Revised Statutes, is amended to
+47 read:
+-2-
+
+Senate Amendments to S.B. 1062
+1 9-1443. License fee; requirements, conditions and
+2 limitations; pass through to subscribers
+3 A. For the privilege of a video service provider to occupy or use,
+4 in whole or in part, any highway within the boundaries of a local
+5 government to provide video service through a video service network, the
+6 local government may require a video service provider to pay a license fee
+7 to the local government based on the gross revenue that the video service
+8 provider receives from its subscribers located within the boundaries of
+9 the local government. The license fee both:
+10 1. Is subject to the limit prescribed in section 9-1442, subsection
+11 B and to offset, including amounts collected from subscribers, as
+12 prescribed by section 9-1442, subsections A and I and subsection D of this
+13 section.
+14 2. Shall be due no NOT more often than quarterly.
+15 B. If the local government requires a license fee pursuant to
+16 subsection A of this section, the local government shall adopt a local law
+17 that imposes the license fee equally and uniformly on all of the following
+18 that are operating within the boundaries of the local government:
+19 1. Video service providers.
+20 2. Holdover cable operators.
+21 C. A video service provider shall pay the entire amount of the
+22 license fee directly to the local government in a check, draft or note or
+23 automated clearinghouse transaction that is payable in legal tender as
+24 defined PRESCRIBED in section 43-1021 1-901.
+25 D. A video service provider may do all of the following:
+26 1. Pass the license fee through to and collect the license fee from
+27 its subscribers within the boundaries of the local government, including
+28 for an incumbent cable operator any change in license fees that results
+29 from a change in the applicable definition of gross revenue.
+30 2. Designate the amount of the license fee collected from each
+31 subscriber as a separate line item on the subscriber's bill.
+32 Sec. 4. Section 11-1943, Arizona Revised Statutes, is amended to
+33 read:
+34 11-1943. License fee; requirements; conditions and
+35 limitations; pass through to subscribers
+36 A. For the privilege of a video service provider to occupy or use,
+37 in whole or in part, any highway within the boundaries of a county to
+38 provide video service through a video service network, the county may
+39 require a video service provider to pay a license fee to the county based
+40 on the gross revenue that the video service provider receives from its
+41 subscribers located within the boundaries of the county. The license fee
+42 both:
+43 1. Is subject to the limit prescribed by section 11-1942,
+44 subsection B and to offset, including amounts collected from subscribers,
+45 as prescribed by section 11-1942, subsections A and I and subsection D of
+46 this section.
+47 2. Shall be due no NOT more often than quarterly.
+-3-
+
+Senate Amendments to S.B. 1062
+1 B. If the county requires a license fee pursuant to subsection A of
+2 this section, the county shall adopt a local law that imposes the license
+3 fee equally and uniformly on all of the following that are operating
+4 within the boundaries of the county:
+5 1. Video service providers.
+6 2. Holdover cable operators.
+7 C. A video service provider shall pay the entire amount of the
+8 license fee directly to the county in a check, draft or note or automated
+9 clearinghouse transaction that is payable in legal tender as defined
+10 PRESCRIBED in section 43-1021 1-901.
+11 D. A video service provider may do all of the following:
+12 1. Pass the license fee through to and collect the license fee from
+13 its subscribers within the boundaries of the county, including for an
+14 incumbent cable operator any change in license fees that results from a
+15 change in the applicable definition of gross revenue.
+16 2. Designate the amount of the license fee collected from each
+17 subscriber as a separate line item on the subscriber's bill.
+18 Sec. 5. Section 43-1021, Arizona Revised Statutes, is amended to
+19 read:
+20 43-1021. Addition to Arizona gross income
+21 In computing Arizona adjusted gross income, the following amounts
+22 shall be added to Arizona gross income:
+23 1. A beneficiary's share of the fiduciary adjustment to the extent
+24 that the amount determined by section 43-1333 increases the beneficiary's
+25 Arizona gross income.
+26 2. An amount equal to the ordinary income portion of a lump sum
+27 distribution that was excluded from federal adjusted gross income pursuant
+28 to the special rule for individuals who attained fifty years of age before
+29 January 1, 1986 under Public Law 99-514, section 1122(h)(3).
+30 3. The amount of interest income received on obligations of any
+31 state, territory or possession of the United States, or any political
+32 subdivision thereof, located outside of this state, reduced, for taxable
+33 years beginning from and after December 31, 1996, by the amount of any
+34 interest on indebtedness and other related expenses that were incurred or
+35 continued to purchase or carry those obligations and that are not
+36 otherwise deducted or subtracted in arriving at Arizona gross income.
+37 4. The excess of a partner's share of partnership taxable income
+38 required to be included under chapter 14, article 2 of this title over the
+39 income required to be reported under section 702(a)(8) of the internal
+40 revenue code.
+41 5. The excess of a partner's share of partnership losses determined
+42 pursuant to section 702(a)(8) of the internal revenue code over the losses
+43 allowable under chapter 14, article 2 of this title.
+44 6. Any amount of agricultural water conservation expenses that were
+45 deducted pursuant to the internal revenue code for which a credit is
+46 claimed under section 43-1084.
+47 7. The amount by which the depreciation or amortization computed
+48 under the internal revenue code with respect to property for which a
+-4-
+
+Senate Amendments to S.B. 1062
+1 credit was taken under section 43-1081.01 or that is pollution control
+2 equipment for which a credit was taken before taxable year 2022 exceeds
+3 the amount of depreciation or amortization computed pursuant to the
+4 internal revenue code on the Arizona adjusted basis of the property.
+5 8. The amount by which the adjusted basis computed under the
+6 internal revenue code with respect to property for which a credit was
+7 claimed under section 43-1074.02 or 43-1081.01 or that is pollution
+8 control equipment for which a credit was taken before taxable year 2022
+9 and that is sold or otherwise disposed of during the taxable year exceeds
+10 the adjusted basis of the property computed under section 43-1074.02 or
+11 43-1081.01 or for pollution control equipment, the section in which the
+12 credit was taken, as applicable.
+13 9. The deduction referred to in section 1341(a)(4) of the internal
+14 revenue code for restoration of a substantial amount held under a claim of
+15 right.
+16 10. The amount by which a net operating loss carryover or capital
+17 loss carryover allowable pursuant to section 1341(b)(5) of the internal
+18 revenue code exceeds the net operating loss carryover or capital loss
+19 carryover allowable pursuant to section 43-1029, subsection F.
+20 11. The amount of any depreciation allowance allowed pursuant to
+21 section 167(a) of the internal revenue code to the extent not previously
+22 added.
+23 12. The amount of a nonqualified withdrawal, as defined in section
+24 15-1871, from a college savings plan established pursuant to section 529
+25 of the internal revenue code that is made to a distributee to the extent
+26 the amount is not included in computing federal adjusted gross income,
+27 except that the amount added under this paragraph shall not exceed the
+28 difference between the amount subtracted under section 43-1022 in prior
+29 taxable years and the amount added under this section in any prior taxable
+30 years.
+31 13. If a subtraction is or has been taken by the taxpayer under
+32 section 43-1024, in the current or a prior taxable year for the full
+33 amount of eligible access expenditures paid or incurred to comply with the
+34 requirements of the Americans with disabilities act of 1990 (P.L. 101-336)
+35 or title 41, chapter 9, article 8, any amount of eligible access
+36 expenditures that is recognized under the internal revenue code, including
+37 any amount that is amortized according to federal amortization schedules,
+38 and that is included in computing taxable income for the current taxable
+39 year.
+40 14. For taxable years beginning from and after December 31, 2017,
+41 the amount of any net capital loss included in Arizona gross income for
+42 the taxable year that is derived from the exchange of one kind of legal
+43 tender for another kind of legal tender. For the purposes of this
+44 paragraph, :
+45 (a) "legal tender" means a medium of exchange, including specie,
+46 that is authorized by the United States Constitution or Congress to pay
+47 debts, public charges, taxes and dues LEGAL TENDER AS PRESCRIBED IN
+48 SECTION 1-901.
+-5-
+
+Senate Amendments to S.B. 1062
+1 (b) "Specie" means coins having precious metal content.
+2 15. For taxable years beginning from and after December 31, 2021,
+3 the amount deducted by the partnership or S corporation pursuant to the
+4 internal revenue code for the amount paid to this state under section
+5 43-1014 and for taxes that the department determines are substantially
+6 similar to the tax imposed under section 43-1014. This amount shall be
+7 reflected in the partner's or shareholder's Arizona gross income and the
+8 partnership's or S corporation's Arizona taxable income.
+9 16. The amount of any motion picture production costs that was
+10 deducted pursuant to the internal revenue code for which a tax credit is
+11 claimed under section 43-1082.
+12 Sec. 6. Section 43-1022, Arizona Revised Statutes, is amended to
+13 read:
+14 43-1022. Subtractions from Arizona gross income
+15 In computing Arizona adjusted gross income, the following amounts
+16 shall be subtracted from Arizona gross income:
+17 1. The amount of exemptions allowed by section 43-1023.
+18 2. Benefits, annuities and pensions in an amount totaling not more
+19 than $2,500 received from one or more of the following:
+20 (a) The United States government service retirement and disability
+21 fund, the United States foreign service retirement and disability system
+22 and any other retirement system or plan established by federal law, except
+23 retired or retainer pay of the uniformed services of the United States
+24 that qualifies for a subtraction under paragraph 26 of this section.
+25 (b) The Arizona state retirement system, the corrections officer
+26 retirement plan, the public safety personnel retirement system, the
+27 elected officials' retirement plan, an optional retirement program
+28 established by the Arizona board of regents under section 15-1628, an
+29 optional retirement program established by a community college district
+30 board under section 15-1451 or a retirement plan established for employees
+31 of a county, city or town in this state.
+32 3. A beneficiary's share of the fiduciary adjustment to the extent
+33 that the amount determined by section 43-1333 decreases the beneficiary's
+34 Arizona gross income.
+35 4. Interest income received on obligations of the United States,
+36 minus any interest on indebtedness, or other related expenses, and
+37 deducted in arriving at Arizona gross income, that were incurred or
+38 continued to purchase or carry such obligations.
+39 5. The excess of a partner's share of income required to be
+40 included under section 702(a)(8) of the internal revenue code over the
+41 income required to be included under chapter 14, article 2 of this title.
+42 6. The excess of a partner's share of partnership losses determined
+43 pursuant to chapter 14, article 2 of this title over the losses allowable
+44 under section 702(a)(8) of the internal revenue code.
+45 7. The amount allowed by section 43-1025 for contributions during
+46 the taxable year of agricultural crops to charitable organizations.
+47 8. The portion of any wages or salaries paid or incurred by the
+48 taxpayer for the taxable year that is equal to the amount of the federal
+-6-
+
+Senate Amendments to S.B. 1062
+1 work opportunity credit, the empowerment zone employment credit, the
+2 credit for employer paid social security taxes on employee cash tips and
+3 the Indian employment credit that the taxpayer received under sections
+4 45A, 45B, 51(a) and 1396 of the internal revenue code.
+5 9. The amount of exploration expenses that is determined pursuant
+6 to section 617 of the internal revenue code, that has been deferred in a
+7 taxable year ending before January 1, 1990 and for which a subtraction has
+8 not previously been made. The subtraction shall be made on a ratable
+9 basis as the units of produced ores or minerals discovered or explored as
+10 a result of this exploration are sold.
+11 10. The amount included in federal adjusted gross income pursuant
+12 to section 86 of the internal revenue code, relating to taxation of social
+13 security and railroad retirement benefits.
+14 11. To the extent not already excluded from Arizona gross income
+15 under the internal revenue code, compensation received for active service
+16 as a member of the reserves, the national guard or the armed forces of the
+17 United States, including compensation for service in a combat zone as
+18 determined under section 112 of the internal revenue code.
+19 12. The amount of unreimbursed medical and hospital costs, adoption
+20 counseling, legal and agency fees and other nonrecurring costs of adoption
+21 not to exceed $3,000. In the case of a husband and wife who file separate
+22 returns, the subtraction may be taken by either taxpayer or may be divided
+23 between them, but the total subtractions allowed both husband and wife may
+24 not exceed $3,000. The subtraction under this paragraph may be taken for
+25 the costs that are described in this paragraph and that are incurred in
+26 prior years, but the subtraction may be taken only in the year during
+27 which the final adoption order is granted.
+28 13. The amount authorized by section 43-1027 for the taxable year
+29 relating to qualified wood stoves, wood fireplaces or gas fired
+30 fireplaces.
+31 14. The amount by which a net operating loss carryover or capital
+32 loss carryover allowable pursuant to section 43-1029, subsection F exceeds
+33 the net operating loss carryover or capital loss carryover allowable
+34 pursuant to section 1341(b)(5) of the internal revenue code.
+35 15. Any amount of qualified educational expenses that is
+36 distributed from a qualified state tuition program determined pursuant to
+37 section 529 of the internal revenue code and that is included in income in
+38 computing federal adjusted gross income.
+39 16. Any item of income resulting from an installment sale that has
+40 been properly subjected to income tax in another state in a previous
+41 taxable year and that is included in Arizona gross income in the current
+42 taxable year.
+43 17. For property placed in service:
+44 (a) In taxable years beginning before December 31, 2012, an amount
+45 equal to the depreciation allowable pursuant to section 167(a) of the
+46 internal revenue code for the taxable year computed as if the election
+47 described in section 168(k) of the internal revenue code had been made for
+-7-
+
+Senate Amendments to S.B. 1062
+1 each applicable class of property in the year the property was placed in
+2 service.
+3 (b) In taxable years beginning from and after December 31, 2012
+4 through December 31, 2013, an amount determined in the year the asset was
+5 placed in service based on the calculation in subdivision (a) of this
+6 paragraph. In the first taxable year beginning from and after
+7 December 31, 2013, the taxpayer may elect to subtract the amount necessary
+8 to make the depreciation claimed to date for the purposes of this title
+9 the same as it would have been if subdivision (c) of this paragraph had
+10 applied for the entire time the asset was in service. Subdivision (c) of
+11 this paragraph applies for the remainder of the asset's life. If the
+12 taxpayer does not make the election under this subdivision, subdivision
+13 (a) of this paragraph applies for the remainder of the asset's life.
+14 (c) In taxable years beginning from and after December 31, 2013
+15 through December 31, 2015, an amount equal to the depreciation allowable
+16 pursuant to section 167(a) of the internal revenue code for the taxable
+17 year as computed as if the additional allowance for depreciation had been
+18 ten percent of the amount allowed pursuant to section 168(k) of the
+19 internal revenue code.
+20 (d) In taxable years beginning from and after December 31, 2015
+21 through December 31, 2016, an amount equal to the depreciation allowable
+22 pursuant to section 167(a) of the internal revenue code for the taxable
+23 year as computed as if the additional allowance for depreciation had been
+24 fifty-five percent of the amount allowed pursuant to section 168(k) of the
+25 internal revenue code.
+26 (e) In taxable years beginning from and after December 31, 2016, an
+27 amount equal to the depreciation allowable pursuant to section 167(a) of
+28 the internal revenue code for the taxable year as computed as if the
+29 additional allowance for depreciation had been the full amount allowed
+30 pursuant to section 168(k) of the internal revenue code.
+31 18. With respect to property that is sold or otherwise disposed of
+32 during the taxable year by a taxpayer that complied with section 43-1021,
+33 paragraph 11 with respect to that property, the amount of depreciation
+34 that has been allowed pursuant to section 167(a) of the internal revenue
+35 code to the extent that the amount has not already reduced Arizona taxable
+36 income in the current or prior taxable years.
+37 19. The amount contributed during the taxable year to college
+38 savings plans established pursuant to section 529 of the internal revenue
+39 code on behalf of the designated beneficiary to the extent that the
+40 contributions were not deducted in computing federal adjusted gross
+41 income. The amount subtracted may not exceed:
+42 (a) $2,000 per beneficiary for a single individual or a head of
+43 household.
+44 (b) $4,000 per beneficiary for a married couple filing a joint
+45 return. In the case of a husband and wife who file separate returns, the
+46 subtraction may be taken by either taxpayer or may be divided between
+47 them, but the total subtractions allowed both husband and wife may not
+48 exceed $4,000 per beneficiary.
+-8-
+
+Senate Amendments to S.B. 1062
+1 20. The portion of the net operating loss carryforward that would
+2 have been allowed as a deduction in the current year pursuant to section
+3 172 of the internal revenue code if the election described in section
+4 172(b)(1)(H) of the internal revenue code had not been made in the year of
+5 the loss that exceeds the actual net operating loss carryforward that was
+6 deducted in arriving at federal adjusted gross income. This subtraction
+7 only applies to taxpayers who made an election under section 172(b)(1)(H)
+8 of the internal revenue code as amended by section 1211 of the American
+9 recovery and reinvestment act of 2009 (P.L. 111-5) or as amended by
+10 section 13 of the worker, homeownership, and business assistance act of
+11 2009 (P.L. 111-92).
+12 21. For taxable years beginning from and after December 31, 2013,
+13 the amount of any net capital gain included in federal adjusted gross
+14 income for the taxable year derived from investment in a qualified small
+15 business as determined by the Arizona commerce authority pursuant to
+16 section 41-1518.
+17 22. An amount of any net long-term capital gain included in federal
+18 adjusted gross income for the taxable year that is derived from an
+19 investment in an asset acquired after December 31, 2011, as follows:
+20 (a) For taxable years beginning from and after December 31, 2012
+21 through December 31, 2013, ten percent of the net long-term capital gain
+22 included in federal adjusted gross income.
+23 (b) For taxable years beginning from and after December 31, 2013
+24 through December 31, 2014, twenty percent of the net long-term capital
+25 gain included in federal adjusted gross income.
+26 (c) For taxable years beginning from and after December 31, 2014,
+27 twenty-five percent of the net long-term capital gain included in federal
+28 adjusted gross income. For the purposes of this paragraph, a transferee
+29 that receives an asset by gift or at the death of a transferor is
+30 considered to have acquired the asset when the asset was acquired by the
+31 transferor. If the date an asset is acquired cannot be verified, a
+32 subtraction under this paragraph is not allowed.
+33 23. If an individual is not claiming itemized deductions pursuant
+34 to section 43-1042, the amount of premium costs for long-term care
+35 insurance, as defined in section 20-1691.
+36 24. The amount of eligible access expenditures paid or incurred
+37 during the taxable year to comply with the requirements of the Americans
+38 with disabilities act of 1990 (P.L. 101-336) or title 41, chapter 9,
+39 article 8 as provided by section 43-1024.
+40 25. For taxable years beginning from and after December 31, 2017,
+41 the amount of any net capital gain included in Arizona gross income for
+42 the taxable year that is derived from the exchange of one kind of legal
+43 tender for another kind of legal tender. For the purposes of this
+44 paragraph, :
+45 (a) "legal tender" means a medium of exchange, including specie,
+46 that is authorized by the United States Constitution or Congress to pay
+47 debts, public charges, taxes and dues LEGAL TENDER AS PRESCRIBED IN
+48 SECTION 1-901.
+-9-
+
+Senate Amendments to S.B. 1062
+1 (b) "Specie" means coins having precious metal content.
+2 26. Benefits, annuities and pensions received as retired or
+3 retainer pay of the uniformed services of the United States in amounts as
+4 follows:
+5 (a) For taxable years through December 31, 2018, an amount totaling
+6 not more than $2,500.
+7 (b) For taxable years beginning from and after December 31, 2018
+8 through December 31, 2020, an amount totaling not more than $3,500.
+9 (c) For taxable years beginning from and after December 31, 2020,
+10 the full amount received.
+11 27. For taxable years beginning from and after December 31, 2020,
+12 the amount contributed during the taxable year to an achieving a better
+13 life experience account established pursuant to section 529A of the
+14 internal revenue code on behalf of the designated beneficiary to the
+15 extent that the contributions were not deducted in computing federal
+16 adjusted gross income. The amount subtracted may not exceed:
+17 (a) $2,000 per beneficiary for a single individual or a head of
+18 household.
+19 (b) $4,000 per beneficiary for a married couple filing a joint
+20 return. In the case of a husband and wife who file separate returns, the
+21 subtraction may be taken by either taxpayer or may be divided between
+22 them, but the total subtractions allowed both husband and wife may not
+23 exceed $4,000 per beneficiary.
+24 28. For taxable years beginning from and after December 31, 2020,
+25 Arizona small business gross income but only if an individual taxpayer has
+26 elected to separately report and pay tax on the taxpayer's Arizona small
+27 business adjusted gross income on the Arizona small business income tax
+28 return.
+29 29. To the extent not already excluded from Arizona gross income
+30 under the internal revenue code, the value of virtual currency and
+31 non-fungible tokens the taxpayer received pursuant to an airdrop at the
+32 time of the airdrop. This paragraph may not be interpreted as providing a
+33 subtraction for any appreciation in value that occurs from holding the
+34 virtual currency after the initial receipt of the airdrop. For the
+35 purposes of this paragraph:
+36 (a) "Airdrop" means the receipt of virtual currency through a means
+37 of distribution of virtual currency to the distributed ledger addresses of
+38 multiple taxpayers.
+39 (b) "Non-fungible token" has the same meaning prescribed in section
+40 43-1028.
+41 (c) "Virtual currency" has the same meaning prescribed in section
+42 43-1028.
+43 30. The amount allowed as a subtraction by section 43-1028 for gas
+44 fees not already included in the taxpayer's virtual currency or
+45 non-fungible token basis.
+46 Sec. 7. Section 43-1121, Arizona Revised Statutes, is amended to
+47 read:
+48 43-1121. Additions to Arizona gross income; corporations
+-10-
+
+Senate Amendments to S.B. 1062
+1 In computing Arizona taxable income for a corporation, the following
+2 amounts shall be added to Arizona gross income:
+3 1. The amount of interest income received on obligations of any
+4 state, territory or possession of the United States, or any political
+5 subdivision thereof, located outside this state, reduced, for taxable
+6 years beginning from and after December 31, 1996, by the amount of any
+7 interest on indebtedness and other related expenses that were incurred or
+8 continued to purchase or carry those obligations and that are not
+9 otherwise deducted or subtracted in arriving at Arizona gross income.
+10 2. The excess of a partner's share of partnership taxable income
+11 required to be included under chapter 14, article 2 of this title over the
+12 income required to be reported under section 702(a)(8) of the internal
+13 revenue code.
+14 3. The excess of a partner's share of partnership losses determined
+15 pursuant to section 702(a)(8) of the internal revenue code over the losses
+16 allowable under chapter 14, article 2 of this title.
+17 4. The amount of any depreciation allowance allowed pursuant to
+18 section 167(a) of the internal revenue code to the extent not previously
+19 added.
+20 5. The amount of dividend income received from corporations and
+21 allowed as a deduction pursuant to sections 243, 245, 245A and
+22 250(a)(1)(B) of the internal revenue code.
+23 6. Taxes that are based on income paid to states, local governments
+24 or foreign governments and that were deducted in computing federal taxable
+25 income.
+26 7. Expenses and interest relating to tax-exempt income on
+27 indebtedness incurred or continued to purchase or carry obligations the
+28 interest on which is wholly exempt from the tax imposed by this title.
+29 Financial institutions, as defined in section 6-101, shall be governed by
+30 section 43-961, paragraph 2.
+31 8. Commissions, rentals and other amounts paid or accrued to a
+32 domestic international sales corporation controlled by the payor
+33 corporation if the domestic international sales corporation is not
+34 required to report its taxable income to this state because its income is
+35 not derived from or attributable to sources within this state. If the
+36 domestic international sales corporation is subject to article 4 of this
+37 chapter, the department shall prescribe by rule the method of determining
+38 the portion of the commissions, rentals and other amounts that are paid or
+39 accrued to the controlled domestic international sales corporation and
+40 that shall be deducted by the payor. For the purposes of this paragraph,
+41 "control" means direct or indirect ownership or control of fifty percent
+42 or more of the voting stock of the domestic international sales
+43 corporation by the payor corporation.
+44 9. The amount of net operating loss taken pursuant to section 172
+45 of the internal revenue code.
+46 10. The amount of exploration expenses determined pursuant to
+47 section 617 of the internal revenue code to the extent that they exceed
+-11-
+
+Senate Amendments to S.B. 1062
+1 $75,000 and to the extent that the election is made to defer those
+2 expenses not in excess of $75,000.
+3 11. Amortization of costs incurred to install pollution control
+4 devices and deducted pursuant to the internal revenue code or the amount
+5 of deduction for depreciation taken pursuant to the internal revenue code
+6 on pollution control devices for which an election is made pursuant to
+7 section 43-1129.
+8 12. The amount of depreciation or amortization of costs of child
+9 care facilities deducted pursuant to section 167 or 188 of the internal
+10 revenue code for which an election is made to amortize pursuant to section
+11 43-1130.
+12 13. The loss of an insurance company that is exempt under section
+13 43-1201 to the extent that it is included in computing Arizona gross
+14 income on a consolidated return pursuant to section 43-947.
+15 14. The amount by which the depreciation or amortization computed
+16 under the internal revenue code with respect to property for which a
+17 credit was taken under section 43-1170 exceeds the amount of depreciation
+18 or amortization computed pursuant to the internal revenue code on the
+19 Arizona adjusted basis of the property.
+20 15. The amount by which the adjusted basis computed under the
+21 internal revenue code with respect to property for which a credit was
+22 claimed under section 43-1170 and that is sold or otherwise disposed of
+23 during the taxable year exceeds the adjusted basis of the property
+24 computed under section 43-1170.
+25 16. The deduction referred to in section 1341(a)(4) of the internal
+26 revenue code for restoration of a substantial amount held under a claim of
+27 right.
+28 17. The amount by which a capital loss carryover allowable pursuant
+29 to section 1341(b)(5) of the internal revenue code exceeds the capital
+30 loss carryover allowable pursuant to section 43-1130.01, subsection F.
+31 18. Any wage expenses deducted pursuant to the internal revenue
+32 code for which a credit is claimed under section 43-1175 and representing
+33 net increases in qualified employment positions for employment of
+34 temporary assistance for needy families recipients.
+35 19. Any amount of expenses that were deducted pursuant to the
+36 internal revenue code and for which a credit is claimed under section
+37 43-1178.
+38 20. Any amount deducted pursuant to section 170 of the internal
+39 revenue code representing contributions to a school tuition organization
+40 for which a credit is claimed under section 43-1183 or 43-1184.
+41 21. If a subtraction is or has been taken by the taxpayer under
+42 section 43-1124, in the current or a prior taxable year for the full
+43 amount of eligible access expenditures paid or incurred to comply with the
+44 requirements of the Americans with disabilities act of 1990 (P.L. 101-336)
+45 or title 41, chapter 9, article 8, any amount of eligible access
+46 expenditures that is recognized under the internal revenue code, including
+47 any amount that is amortized according to federal amortization schedules,
+-12-
+
+Senate Amendments to S.B. 1062
+1 and that is included in computing Arizona taxable income for the current
+2 taxable year.
+3 22. For taxable years beginning from and after December 31, 2017,
+4 the amount of any net capital loss included in Arizona gross income for
+5 the taxable year that is derived from the exchange of one kind of legal
+6 tender for another kind of legal tender. For the purposes of this
+7 paragraph, :
+8 (a) "legal tender" means a medium of exchange, including specie,
+9 that is authorized by the United States Constitution or Congress to pay
+10 debts, public charges, taxes and dues LEGAL TENDER AS PRESCRIBED IN
+11 SECTION 1-901.
+12 (b) "Specie" means coins having precious metal content.
+13 23. The amount of any deduction that is claimed in computing
+14 Arizona gross income and that represents a donation of a school site for
+15 which a credit is claimed under section 43-1181.
+16 24. The amount of any motion picture production costs that was
+17 deducted pursuant to the internal revenue code for which a tax credit is
+18 claimed under section 43-1165.
+19 Sec. 8. Section 43-1122, Arizona Revised Statutes, is amended to
+20 read:
+21 43-1122. Subtractions from Arizona gross income; corporations
+22 In computing Arizona taxable income for a corporation, the following
+23 amounts shall be subtracted from Arizona gross income:
+24 1. The excess of a partner's share of income required to be
+25 included under section 702(a)(8) of the internal revenue code over the
+26 income required to be included under chapter 14, article 2 of this title.
+27 2. The excess of a partner's share of partnership losses determined
+28 pursuant to chapter 14, article 2 of this title over the losses allowable
+29 under section 702(a)(8) of the internal revenue code.
+30 3. The amount allowed by section 43-1025 for contributions during
+31 the taxable year of agricultural crops to charitable organizations.
+32 4. The portion of any wages or salaries paid or incurred by the
+33 taxpayer for the taxable year that is equal to the amount of the federal
+34 work opportunity credit, the empowerment zone employment credit, the
+35 credit for employer paid social security taxes on employee cash tips and
+36 the Indian employment credit that the taxpayer received under sections
+37 45A, 45B, 51(a) and 1396 of the internal revenue code.
+38 5. With respect to property that is sold or otherwise disposed of
+39 during the taxable year by a taxpayer that complied with section 43-1121,
+40 paragraph 4 with respect to that property, the amount of depreciation that
+41 has been allowed pursuant to section 167(a) of the internal revenue code
+42 to the extent that the amount has not already reduced Arizona taxable
+43 income in the current taxable year or prior taxable years.
+44 6. With respect to a financial institution as defined in section
+45 6-101, expenses and interest relating to tax-exempt income disallowed
+46 pursuant to section 265 of the internal revenue code.
+47 7. Dividends received from another corporation owned or controlled
+48 directly or indirectly by a recipient corporation. For the purposes of
+-13-
+
+Senate Amendments to S.B. 1062
+1 this paragraph, "control" means direct or indirect ownership or control of
+2 fifty percent or more of the voting stock of the payor corporation by the
+3 recipient corporation. Dividends shall have the meaning provided in
+4 section 316 of the internal revenue code. This subtraction shall apply
+5 without regard to section 43-961, paragraph 2 and article 4 of this
+6 chapter.
+7 8. Interest income received on obligations of the United States.
+8 9. The amount of dividend income from foreign corporations. For
+9 the purposes of this paragraph, gross up income as described in section 78
+10 of the internal revenue code, global intangible low-taxed income as
+11 defined in section 951A of the internal revenue code and subpart F income
+12 as defined in section 952 of the internal revenue code shall be considered
+13 foreign dividends.
+14 10. The amount of net operating loss allowed by section 43-1123.
+15 11. The amount of any state income tax refunds received that were
+16 included as income in computing federal taxable income.
+17 12. The amount of expense recapture included in income pursuant to
+18 section 617 of the internal revenue code for mine exploration expenses.
+19 13. The amount of deferred exploration expenses allowed by section
+20 43-1127.
+21 14. The amount of exploration expenses related to the exploration
+22 of oil, gas or geothermal resources, computed in the same manner and on
+23 the same basis as a deduction for mine exploration pursuant to section 617
+24 of the internal revenue code. This computation is subject to the
+25 adjustments contained in section 43-1121, paragraph 10 and paragraphs 12
+26 and 13 of this section relating to exploration expenses.
+27 15. The amortization of pollution control devices allowed by
+28 section 43-1129.
+29 16. The amount of amortization of the cost of child care facilities
+30 pursuant to section 43-1130.
+31 17. The amount of income from a domestic international sales
+32 corporation required to be included in the income of its shareholders
+33 pursuant to section 995 of the internal revenue code.
+34 18. The income of an insurance company that is exempt under section
+35 43-1201 to the extent that it is included in computing Arizona gross
+36 income on a consolidated return pursuant to section 43-947.
+37 19. The amount by which a capital loss carryover allowable pursuant
+38 to section 43-1130.01, subsection F exceeds the capital loss carryover
+39 allowable pursuant to section 1341(b)(5) of the internal revenue code.
+40 20. An amount equal to the depreciation allowable pursuant to
+41 section 167(a) of the internal revenue code for the taxable year computed
+42 as if the election described in section 168(k)(7) of the internal revenue
+43 code had been made for each applicable class of property in the year the
+44 property was placed in service.
+45 21. The amount of eligible access expenditures paid or incurred
+46 during the taxable year to comply with the requirements of the Americans
+47 with disabilities act of 1990 (P.L. 101-336) or title 41, chapter 9,
+48 article 8 as provided by section 43-1124.
+-14-
+
+Senate Amendments to S.B. 1062
+1 22. For taxable years beginning from and after December 31, 2017,
+2 the amount of any net capital gain included in Arizona gross income for
+3 the taxable year that is derived from the exchange of one kind of legal
+4 tender for another kind of legal tender. For the purposes of this
+5 paragraph, :
+6 (a) "legal tender" means a medium of exchange, including specie,
+7 that is authorized by the United States Constitution or Congress to pay
+8 debts, public charges, taxes and dues LEGAL TENDER AS PRESCRIBED IN
+9 SECTION 1-901.
+10 (b) "Specie" means coins having precious metal content.
+11 23. With respect to a public service corporation operating a water
+12 system or sewage disposal facility, the amount of monies or property
+13 received as a contribution in aid of construction. For the purposes of
+14 this paragraph:
+15 (a) "Contribution in aid of construction" means any amount of
+16 monies or other property contributed to a public service corporation that
+17 provides water or sewage disposal services to the extent that the purpose
+18 of the contribution is to provide for expanding, improving or replacing
+19 the public service corporation's water system or sewage disposal
+20 facilities, including any amount of monies or other property contributed
+21 to a public service corporation for a water system or sewage disposal
+22 facility subject to a contingent obligation to repay the amount, in whole
+23 or in part, to the contributor.
+24 (b) "Public service corporation" means a public service corporation
+25 as defined in article XV, section 2, Constitution of Arizona, that is
+26 regulated by the corporation commission.
+27 Enroll and engross to conform
+28 Amend title to conform
+MARK FINCHEM
+1062FINCHEM0854.docx
+02/24/2025
+08:54 AM
+S: MG/slp
+-15-

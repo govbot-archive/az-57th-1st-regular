@@ -1,0 +1,122 @@
+Title: 
+Official Title: 
+Source: versions - HOUSE - Appropriations
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+Fifty-seventh Legislature
+First Regular Session
+COMMITTEE ON APPROPRIATIONS
+HOUSE OF REPRESENTATIVES AMENDMENTS TO S.B. 1297
+(Reference to Senate engrossed bill)
+Amendment instruction key:
+[GREEN UNDERLINING IN BRACKETS] indicates text added to statute or
+previously enacted session law.
+[Green underlining in brackets] indicates text added to new session law
+or text restoring existing law.
+[GREEN STRIKEOUT IN BRACKETS] indicates new text removed from statute
+or previously enacted session law.
+[Green strikeout in brackets] indicates text removed from existing statute,
+previously enacted session law or new session law.
+<<Green carets>> indicate a section added to the bill.
+<<Green strikeout in carets>> indicates a section removed from the bill.
+1 The bill as proposed to be amended is reprinted as follows:
+2 Section 1. Appropriations; department of administration; fire
+3 incident management grant program; annual
+4 report; exemption
+5 A. The sum of [$6,500,000] [$2,200,000] is appropriated from the
+6 state general fund in [each of] fiscal [year] [years] 2025-2026 [and
+7 2026-2027 and the sum of $2,100,000 is appropriated from the state general
+8 fund in fiscal year 2027-2028] to the department of administration for a
+9 fire incident management grant program. Not more than $250,000 of monies
+10 appropriated may be used by the department of administration to administer
+11 the program, including conducting audits of grant recipients. The
+12 remaining monies shall be used to provide grants to municipal fire
+13 departments and fire districts for hardware and software that:
+14 1. Enable the statewide deployment of a secure incident management
+15 platform to fire and law enforcement agencies.
+16 2. Provide a standardized incident command and management platform
+17 based on federal emergency management agency standards that enable diverse
+18 incident management and support entities to work together and ensure the
+19 following:
+20 (a) A clearly defined chain of command.
+21 (b) The use of common terminology.
+22 (c) The safety of first responders and others.
+23 (d) The achievement of response objectives.
+24 (e) The efficient use of resources.
+25 3. Provide a collaboration and communications solution that does
+26 the following:
+27 (a) Identifies the location, status and assignment of assigned
+28 resources.
+
+House Amendments to S.B. 1297
+1 (b) Allows status updates, tracking and management of an incident.
+2 (c) Allows secure messaging and file sharing to all users involved
+3 in an incident.
+4 (d) Allows the sharing of collaborative maps, building floor plans
+5 and images between public safety agencies.
+6 (e) Allows collaboration and information sharing between disparate
+7 agencies during a mass casualty incident.
+8 (f) Defines a federal emergency management agency or national
+9 incident management systems based organizational structure for the
+10 management of incidents.
+11 (g) Provides the ability to print standard integrated computer
+12 solutions forms for tracking and cost reimbursement.
+13 (h) Provides enhanced telemetry-based firefighter safety
+14 monitoring.
+15 (i) Works in areas without internet access in a disconnected mode.
+16 (j) Provides a seamless and connected platform for notification,
+17 response and rostering.
+18 (k) Provides cross platform functionality.
+19 (l) Provides a smartphone-based application for notification,
+20 accountability and situational awareness.
+21 B. Each municipal fire department or fire district in this state
+22 may submit a grant request to the department of administration for the
+23 costs of the secure incident management system that meets all of the
+24 criteria described in subsection A of this section.
+25 C. The department of administration shall award grants on a
+26 first-come, first-served basis. Grants that are awarded:
+27 1. Shall fully fund the costs of the secure incident management
+28 system for each municipal fire department or fire district for three
+29 years.
+30 2. Must contain a requirement that any portion of a grant award
+31 that is not fully encumbered by a municipal fire department or fire
+32 district within one year after the award is made shall be returned to the
+33 department of administration and may be used by the department of
+34 administration to award additional grants pursuant to this section.
+35 D. On or before December 31, 2025 [and each year thereafter], the
+36 department of administration shall submit a report on the grant program to
+37 the president of the senate, the speaker of the house of representatives
+38 and the governor and shall provide a copy of this report to the secretary
+39 of state. The report shall include:
+40 1. The name of each applicant that applied for a grant.
+41 2. The name of each entity that was awarded a grant and the amount
+42 awarded to each entity.
+43 E. The appropriation made in subsection A of this section is exempt
+44 from the provisions of section 35-190, Arizona Revised Statutes, relating
+45 to lapsing of appropriations.
+- 2 -
+
+House Amendments to S.B. 1297
+1 Sec. 2. Fire incident management grant program awards;
+2 encumbrance; return; awards
+3 Any portion of a grant award made with monies appropriated for fire
+4 incident management grants pursuant to Laws 2022, chapter 313, section 5
+5 or Laws 2023, chapter 133, section 6, as amended by Laws 2023, chapter
+6 170, section 11, that is not fully encumbered by a municipal fire
+7 department or fire district within six months after the effective date of
+8 this act shall be returned to the department of administration and may be
+9 used by the department of administration to award additional grants for
+10 the fire incident management grant program pursuant to this act.
+11 Enroll and engross to conform
+12 Amend title to conform
+And, as so amended, it do pass
+DAVID LIVINGSTON
+CHAIRMAN
+1297APPROPRIATIONS.docx
+03/26/2025
+05:31 PM
+C: JR
+- 3 -

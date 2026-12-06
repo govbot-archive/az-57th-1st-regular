@@ -1,0 +1,37 @@
+Title: 
+Official Title: 
+Source: versions - SENATE - Judiciary and Elections - Strike Everything
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+Fifty-seventh Legislature Judiciary and Elections
+First Regular Session H.B. 2256
+COMMITTEE ON JUDICIARY AND ELECTIONS
+SENATE AMENDMENTS TO H.B. 2256
+(Reference to House engrossed bill)
+1 Strike everything after the enacting clause and insert:
+2 "Section 1. Title 25, chapter 4, article 1, Arizona Revised
+3 Statutes, is amended by adding section 25-419, to read:
+4 25-419. Therapeutic intervention; payment; prohibition;
+5 definition
+6 A. NOTWITHSTANDING ANY OTHER LAW, IN ANY LEGAL
+7 DECISION-MAKING OR PARENTING TIME PROCEEDING, A COURT SHALL NOT
+8 ORDER A PARTY TO PAY FOR ANY TYPE OF THERAPEUTIC INTERVENTION
+9 WITHOUT THE CONSENT OF THE PARTY.
+10 B. FOR THE PURPOSES OF THIS SECTION, "THERAPEUTIC
+11 INTERVENTION":
+12 1. MEANS ANY THERAPY, TREATMENT OR COUNSELING PROGRAM
+13 DESIGNED TO IMPROVE OR MAINTAIN THE PARENT-CHILD RELATIONSHIP, THE
+14 PARENT-PARENT RELATIONSHIP, OR BOTH.
+15 2. INCLUDES COURT-ORDERED BEHAVIORAL INTERVENTION."
+16 Amend title to conform
+2256FINCHEM.docx
+03/20/2025
+10:02 AM
+C: LAT
+2256JUDE.docx
+03/24/2025
+1:40 PM
+S: ZD/ci

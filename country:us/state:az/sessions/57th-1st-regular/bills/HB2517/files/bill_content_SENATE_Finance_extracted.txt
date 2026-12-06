@@ -1,0 +1,268 @@
+Title: 
+Official Title: 
+Source: versions - SENATE - Finance
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+Fifty-seventh Legislature Finance
+First Regular Session H.B. 2517
+COMMITTEE ON FINANCE
+SENATE AMENDMENTS TO H.B. 2517
+(Reference to House engrossed bill)
+Amendment instruction key:
+[GREEN UNDERLINING IN BRACKETS] indicates text added to statute or
+previously enacted session law.
+[Green underlining in brackets] indicates text added to new session law
+or text restoring existing law.
+[GREEN STRIKEOUT IN BRACKETS] indicates new text removed from statute
+or previously enacted session law.
+[Green strikeout in brackets] indicates text removed from existing statute,
+previously enacted session law or new session law.
+<<Green carets>> indicate a section added to the bill.
+<<Green strikeout in carets>> indicates a section removed from the bill.
+1 The bill as proposed to be amended is reprinted as follows:
+2 Section 1. Section 44-315, Arizona Revised Statutes, is amended to
+3 read:
+4 44-315. Confidentiality; violation; classification;
+5 definitions
+6 A. The department may disclose confidential information relating to
+7 an item of property to the claimant or relating to reports of abandoned
+8 property to the holder, a successor in interest to the claimant or holder
+9 or a designee of the claimant or holder who is authorized in writing by
+10 the claimant or holder.
+11 B. The department also may disclose confidential information to:
+12 1. Any employee of the department whose official duties involve tax
+13 or unclaimed property administration.
+14 2. The office of the attorney general for its use in providing
+15 counsel relating to unclaimed property administration or in preparation
+16 for any proceeding involving unclaimed property before the department or
+17 any other agency or board of this state or before any grand jury or any
+18 state or federal court.
+19 3. Pursuant to a written agreement between the department and
+20 another state or an organization of states that operates an information
+21 exchange for unclaimed property administration purposes, a state unclaimed
+22 property official from the other state if the other state or organization
+23 grants substantially similar privileges to the department for the same
+24 type of information.
+25 4. The auditor general, in connection with any audit of the
+26 department subject to the restrictions in section 42-2002, subsection D.
+27 5. Any person to the extent necessary for effective unclaimed
+28 property administration in connection with the processing, storage,
+29 transmission and reproduction of the information and the programming,
+
+Senate Amendments to H.B. 2517
+1 maintenance, repair, testing and procurement of equipment for purposes of
+2 unclaimed property administration.
+3 C. Except as provided in section 42-2002, subsection D, the
+4 department may disclose confidential information in any state or federal
+5 judicial or administrative proceeding relating to unclaimed property
+6 administration if:
+7 1. The claimant or holder is a party to the proceeding.
+8 2. The treatment of an item reflected in the information is
+9 directly related to the resolution of an issue in the proceeding.
+10 3. The information directly relates to a transactional relationship
+11 between a person who is a party to the proceeding and the claimant or
+12 holder and the information directly affects the resolution of an issue in
+13 the proceeding.
+14 D. The department may disclose identity information for purposes of
+15 notifying persons who appear to be entitled to unclaimed property in the
+16 manner described in [section][SECTIONS] [44-309] [AND] 44-327.01.
+17 E. The department may disclose statistical information gathered
+18 from confidential information if it does not disclose confidential
+19 information attributable to a claimant or holder.
+20 F. A court may order the department to disclose confidential
+21 information pertaining to a party to an action. An order shall be made
+22 only on a showing of good cause and that the party who seeks the
+23 information has demanded the information from the claimant or holder.
+24 G. If the department is required or permitted ALLOWED to disclose
+25 confidential information, it may charge the person or agency that requests
+26 the information for the reasonable cost of the department's services.
+27 H. A disclosure of confidential information in violation of this
+28 section is a class 1 misdemeanor. A knowing disclosure of confidential
+29 information in violation of this section is a class 6 felony.
+30 I. The provisions of this section apply to independent auditors
+31 hired by the department to enforce the provisions of this chapter and
+32 chapter 3.1 of this title.
+33 J. A person, including a former employee, agent or independent
+34 auditor of the department or office of administrative hearings or a person
+35 previously having an administrative duty for the department or the office
+36 of administrative hearings, who has received confidential information
+37 while an employee, agent or independent auditor of the department or the
+38 office of administrative hearings, shall not disclose that information
+39 except as provided in this section.
+40 K. For the purposes of this section:
+41 1. "Claimant" means a person or entity that claims to have a
+42 property interest in the item of property that is presumed abandoned
+43 pursuant to this chapter.
+44 2. "Confidential information"[:] [includes][:]
+45 [(A)][Reports filed by holders of property presumed abandoned under
+46 this chapter, a claimant's application and documents submitted to support
+-2-
+
+Senate Amendments to H.B. 2517
+1 a claim and information discovered by the department concerning claims,
+2 and claimants, holder reports or holders.] Confidential information also
+3 [(a) MEANS A SOCIAL SECURITY NUMBER, TAX IDENTIFICATION NUMBER,
+4 DATE OF BIRTH AND HOLDER ACCOUNT NUMBER IN A REPORT THAT IS FILED BY THE
+5 HOLDER OF PROPERTY PRESUMED ABANDONED UNDER THIS CHAPTER.]
+6 (b) [Includes]Information supplied at the special request of the
+7 department which THAT the claimant or holder requests to be held
+8 confidential, whether a holder or report was, is being or will be subject
+9 to examination, investigation or collection and data received by, recorded
+10 by, prepared by, furnished to or collected by the department with respect
+11 to the existence or possible existence of a liability of any holder for
+12 unclaimed property.
+13 Sec. 2. Section 44-327, Arizona Revised Statutes, is amended to
+14 read:
+15 44-327. Agreement to locate property
+16 A. The following are void and unenforceable:
+17 1. A. An agreement TO RECOVER PROPERTY THAT IS entered into by
+18 an owner A CLAIMANT with another person if the primary purpose of that
+19 agreement is to locate, deliver, recover or assist in the recovery of
+20 property that is presumed abandoned, if the agreement was entered into
+21 during the period commencing on the date the property was presumed
+22 abandoned and extending to a time that is twenty-four months after the
+23 date that the property is paid or delivered to the department. This
+24 paragraph does not apply to an owner's agreement with an attorney to file
+25 a claim relating to identified property or to contest the department's
+26 denial of a claim. IS ENFORCEABLE IF ALL OF THE FOLLOWING APPLY:
+27 1. THE AGREEMENT IS IN WRITING IN AT LEAST TEN-POINT FONT.
+28 2. THE AGREEMENT LISTS THE UNCLAIMED PROPERTY ACCOUNT NUMBERS THAT
+29 ARE BEING CLAIMED.
+30 3. THE AGREEMENT DESCRIBES THE SERVICES TO BE PERFORMED.
+31 4. THE AGREEMENT IS SIGNED BY THE CLAIMANT.
+32 5. THE AGREEMENT STATES THE VALUE OF THE PROPERTY, IF AVAILABLE,
+33 BEFORE AND AFTER THE FEE OR OTHER COMPENSATION IS DEDUCTED.
+34 B. THE FEE OR PAYMENT AGREED ON MAY NOT BE MORE THAN
+35 [THIRTY][TWENTY] PERCENT OF THE VALUE OF THE RECOVERABLE PROPERTY THAT IS
+36 REPORTED TO THE DEPARTMENT. THIS SUBSECTION DOES NOT APPLY TO THE
+37 RECOVERY OF ACCOUNTS THAT REQUIRE JUDICIAL DETERMINATION OF OWNERSHIP TO
+38 ESTABLISH ENTITLEMENT.
+39 2. C. A provision in an agreement that requires an owner A
+40 CLAIMANT to pay compensation that includes a portion of mineral proceeds
+41 that are not presumed abandoned or the underlying minerals, if the primary
+42 purpose of the agreement is to locate, deliver, recover or assist in the
+43 recovery of mineral proceeds that are presumed abandoned, IS VOID.
+44 B. If an owner enters into an agreement that is not void pursuant
+45 to this section and the primary purpose of that agreement is to locate,
+46 deliver, recover or assist in the recovery of property reported to the
+47 department, the agreement is:
+-3-
+
+Senate Amendments to H.B. 2517
+1 1. Enforceable if the agreement is in writing, clearly states the
+2 nature of the property and the services to be performed, is signed by the
+3 apparent owner and states the value of the property before and after the
+4 fee or other compensation has been deducted. The fee or payment agreed on
+5 shall not be more than thirty per cent of the value of the recoverable
+6 property reported to the department.
+7 2. D. AN AGREEMENT THAT IS SUBJECT TO SUBSECTION B OF THIS SECTION
+8 IS unenforceable except by the owner CLAIMANT if the agreement provides
+9 for compensation that is more than [thirty] per cent [TWENTY] PERCENT of
+10 the value of the recoverable property reported to the department. THIS
+11 SUBSECTION DOES NOT APPLY TO THE RECOVERY OF ACCOUNTS THAT REQUIRE A
+12 JUDICIAL DETERMINATION OF OWNERSHIP TO ESTABLISH ENTITLEMENT.
+13 C. E. An owner who A CLAIMANT OR THE DEPARTMENT ON THE CLAIMANT'S
+14 BEHALF MAY MAINTAIN AN ACTION TO REDUCE COMPENSATION IF BOTH OF THE
+15 FOLLOWING APPLY:
+16 1. THE CLAIMANT has agreed to pay compensation that is more than
+17 [thirty] per cent [TWENTY] PERCENT of the value of the recoverable
+18 property reported to the department, or the department on behalf of the
+19 owner, may maintain an action to reduce the compensation. THIS PARAGRAPH
+20 DOES NOT APPLY TO THE RECOVERY OF ACCOUNTS THAT REQUIRE A JUDICIAL
+21 DETERMINATION OF OWNERSHIP TO ESTABLISH ENTITLEMENT.
+22 2. THE AGREEMENT IS SUBJECT TO SUBSECTION B OF THIS SECTION.
+23 F. The court may award reasonable attorney fees to an owner A
+24 CLAIMANT who prevails in the action BROUGHT UNDER SUBSECTION B OF THIS
+25 SECTION. This section does not prohibit an owner A CLAIMANT from
+26 asserting that an agreement is invalid on grounds other than compensation.
+27 Sec. 3. Title 44, chapter 3, article 1, Arizona Revised Statutes,
+28 is amended by adding section 44-327.01, to read:
+29 44-327.01. Unclaimed property account information database;
+30 locators; registration; fees; filing of written
+31 agreement; locator registration; fund;
+32 violation; classification
+33 A. THE FOLLOWING UNCLAIMED PROPERTY ACCOUNT INFORMATION SHALL BE
+34 MADE AVAILABLE TO THE PUBLIC IN A DATABASE:
+35 1. THE NAME OF THE APPARENT OWNER.
+36 2. THE COMPLETE LAST KNOWN ADDRESS OF THE APPARENT OWNER AS
+37 REPORTED BY THE HOLDER.
+38 3. THE RELATIONSHIP CODE, IF ANY.
+39 4. THE TYPE OF PROPERTY.
+40 5. THE CASH VALUE OF THE PROPERTY.
+41 6. IF THE PROPERTY IS SECURITIES OR MUTUAL FUNDS SHARES, THE NUMBER
+42 OF SHARES OR ITEMS AND THE EXCHANGE TICKER SYMBOL OR FUND NAME, IF
+43 REPORTED.
+44 7. THE YEAR THAT THE PROPERTY WAS REPORTED TO THE DEPARTMENT.
+45 8. THE NAME AND CONTACT INFORMATION OF THE HOLDER.
+46 9. A GENERAL DESCRIPTION OF THE SAFE DEPOSIT BOX CONTENTS AND THE
+47 LIQUIDATION AMOUNT, IF APPLICABLE.
+-4-
+
+Senate Amendments to H.B. 2517
+1 10. THE LAST CONTACT DATE WITH THE APPARENT OWNER.
+2 B. A LOCATOR SHALL REGISTER WITH THE DEPARTMENT IN A FORM AND
+3 MANNER DETERMINED BY THE DEPARTMENT AND PAY A REGISTRATION FEE TO THE
+4 DEPARTMENT IN AN AMOUNT TO BE DETERMINED BY THE DIRECTOR. ON THE
+5 REGISTRATION APPLICATION, AN APPLICANT SHALL PROVIDE THE APPLICANT'S
+6 PRIMARY BUSINESS ADDRESS AND TELEPHONE NUMBER AND THE NAME, TELEPHONE
+7 NUMBER AND EMAIL ADDRESS OF THE INDIVIDUAL WHO WILL BE THE PRIMARY POINT
+8 OF CONTACT WITH THE DEPARTMENT. AN APPLICANT IS INELIGIBLE FOR
+9 REGISTRATION IF, WITHIN THE IMMEDIATELY PRECEDING TEN-YEAR PERIOD, THE
+10 APPLICANT WAS CONVICTED OF A FELONY INVOLVING DISHONESTY, DECEIT, FRAUD OR
+11 A BREACH OF FIDUCIARY DUTY. THE DEPARTMENT SHALL ENGAGE IN PROMOTIONAL
+12 AND INFORMATIONAL ACTIVITIES RELATING TO UNCLAIMED PROPERTY TO RAISE
+13 AWARENESS OF UNCLAIMED PROPERTY THROUGHOUT THIS STATE.
+14 C. LOCATOR REGISTRATION IS VALID FOR FOUR YEARS. THE LOCATOR MAY
+15 RENEW THE LOCATOR'S REGISTRATION BY SUBMITTING A RENEWAL APPLICATION IN A
+16 MANNER THAT IS PRESCRIBED BY THE DEPARTMENT AND BY SUBMITTING A RENEWAL
+17 FEE IN AN AMOUNT TO BE DETERMINED BY THE DIRECTOR. THE DEPARTMENT SHALL
+18 DEPOSIT, PURSUANT TO SECTIONS 35-146 AND 35-147, ALL REGISTRATION AND
+19 RENEWAL FEES COLLECTED PURSUANT TO THIS SECTION IN THE LOCATOR
+20 REGISTRATION FUND ESTABLISHED BY THIS SECTION.
+21 D. A LOCATOR THAT RECEIVES UNCLAIMED PROPERTY ACCOUNT INFORMATION
+22 FROM THE DEPARTMENT UNDER THIS SECTION MAY NOT DISTRIBUTE THAT INFORMATION
+23 TO OTHER LOCATORS OR PERSONS, OTHER THAN THE OWNER, FOR COMPENSATION.
+24 [E. WHEN A LOCATOR INITIALLY COMMUNICATES WITH A POTENTIAL CUSTOMER,
+25 THE LOCATOR SHALL DISCLOSE THAT THE FEE ANY LOCATOR CHARGES IS A
+26 NEGOTIABLE RATE AND IS CAPPED AT TWENTY PERCENT PURSUANT TO THIS SECTION.
+27 F. AN AGREEMENT BETWEEN A LOCATOR AND A CUSTOMER MUST INCLUDE A
+28 DISCLOSURE AGREEMENT THAT IS SIGNED BY THE CUSTOMER AND THAT IS IN ITS OWN
+29 DOCUMENT WITHOUT ANYTHING ELSE ON THE DOCUMENT. THE DISCLOSURE AGREEMENT
+30 MUST STATE THE FOLLOWING IN AT LEAST TWENTY-FOUR POINT FONT:
+31 THE FEE THAT ANY LOCATOR CHARGES IS A NEGOTIABLE RATE
+32 THAT IS CAPPED AT TWENTY PERCENT PURSUANT TO SECTION 44-327,
+33 ARIZONA REVISED STATUTES.]
+34 [E.][G.] IF AN OWNER HAS ENTERED INTO A WRITTEN AGREEMENT THAT
+35 AUTHORIZES A REGISTERED LOCATOR TO CLAIM THE UNCLAIMED PROPERTY ON THE
+36 OWNER'S BEHALF OR IF THE OWNER HAS SOLD THE RIGHT TO CLAIM THE UNCLAIMED
+37 PROPERTY TO A LOCATOR, THE DEPARTMENT SHALL DISTRIBUTE THE PROPERTY OR
+38 MONIES IN ACCORDANCE WITH THE WRITTEN AGREEMENT. THE OWNER SHALL EXECUTE
+39 THE AGREEMENT AND THE LOCATOR SHALL FILE THE AGREEMENT WITH THE DEPARTMENT
+40 WHEN A LOCATOR FILES A CLAIM ON THE OWNER'S BEHALF.
+41 [F.][H.] THE LOCATOR REGISTRATION FUND IS ESTABLISHED CONSISTING OF
+42 MONIES RECEIVED FROM LOCATOR REGISTRATION AND RENEWAL FEES COLLECTED
+43 PURSUANT TO THIS SECTION. THE DEPARTMENT SHALL ADMINISTER THE FUND. THE
+44 MONIES IN THE FUND SHALL BE USED TO MONITOR LOCATORS AS PROVIDED UNDER
+45 THIS CHAPTER. MONIES IN THE FUND ARE CONTINUOUSLY APPROPRIATED.
+46 [I. A PERSON WHO DISCLOSES CONFIDENTIAL INFORMATION IN VIOLATION OF
+47 THIS SECTION IS GUILTY OF A CLASS 1 MISDEMEANOR. A PERSON WHO KNOWINGLY
+-5-
+
+Senate Amendments to H.B. 2517
+1 DISCLOSES CONFIDENTIAL INFORMATION IN VIOLATION OF THIS SECTION IS GUILTY
+2 OF A CLASS 5 FELONY.]
+3 <<Sec. 4 Legislative Intent
+4 [The legislature intends that the initial registration fee and the
+5 registration renewal fee for a locator pursuant to section 44-327.01,
+6 Arizona Revised Statutes, as added by this act, not exceed $100 for each
+7 registration and for each renewal.]>>
+8 Enroll and engross to conform
+9 Amend title to conform
+2517FIN.docx
+03/07/2025
+09:48 AM
+S: MG/ci
+-6-

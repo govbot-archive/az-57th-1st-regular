@@ -1,0 +1,537 @@
+Title: 
+Official Title: 
+Source: versions - SENATE - Dunn flr amend (ref NR) adopted
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+Bill Number: H.B. 2570
+Dunn Floor Amendment
+Reference to: NATURAL RESOURCES
+Committee amendment
+Amendment drafted by: Leg Council
+FLOOR AMENDMENT EXPLANATION
+1. Prohibits a person that withdraws groundwater from a non-exempt well for an
+irrigation use, if a temporary non-expansion area (TNA) is established, from
+withdrawing more than five acre-feet of groundwater per acre of land that the
+person irrigates per year.
+2. Requires each person that withdraws groundwater from a non-exempt well for an
+irrigation use and each person that withdraws more than 10 acre-feet of
+groundwater per year from a non-exempt well for a non-irrigation use, if a TNA is
+established, to use a water measuring device approved by the Director of the
+Arizona Department of Water Resources (ADWR).
+3. Requires each person that withdraws groundwater from a non-exempt well, if a TNA
+is established, to file a report on a calendar year basis with the Director of ADWR
+on a form provided by the Director of ADWR by March 31 of the following year.
+4. Requires the report to include an outline of the area on which the person uses
+groundwater.
+5. Allows a person, in filing a report, if the person withdraws 10 or fewer acre-feet of
+groundwater per year from a non-exempt well, to provide an estimate of the
+person's withdrawals.
+6. Requires the geographic area of groundwater use to be:
+a) the area of the property for an industrial user; and
+b) the service area of the provider for a municipal provider.
+7. Requires the Director of ADWR, not earlier than one year before completion of the
+10-year moratorium period or any subsequent moratorium period, to conduct a
+hydrological analysis of the groundwater basin or subbasin.
+8. Replaces the outlined report on the groundwater levels in the TNA with the
+hydrological analysis of the groundwater basin or subbasin in the TNA.
+9. Requires the analysis to include an estimate of any change in groundwater levels
+in the area.
+Amendment explanation prepared by Sawyer Bessler
+04/22/2025
+
+10. Requires the Director of ADWR, by 90 days before the end of the 10-year
+moratorium period, to submit a report of the analysis findings to the Governor, the
+President of the Senate and the Speaker of the House of Representatives and
+provide a copy of this report to the Secretary of State.
+11. Allows the Director of ADWR, by 60 days before the completion of the 10-year
+moratorium period and after completion of the hydrological analysis, to continue
+the TNA or allow the TNA designation to lapse.
+12. Deems land that was not irrigated at any time during the 10-year period before
+designation, rather than the 10-year period after the date that the TNA is
+established, to have been in irrigation if the Director of ADWR finds that outlined
+substantial capital investment has been made for the subjugation of the land for an
+irrigation use.
+13. Makes technical and conforming changes.
+- 2 -
+
+Fifty-seventh Legislature Dunn
+First Regular Session H.B. 2570
+DUNN FLOOR AMENDMENT
+SENATE AMENDMENTS TO H.B. 2570
+(Reference to NATURAL RESOURCES Committee amendment)
+Amendment instruction key:
+[GREEN UPPERCASE UNDERLINING IN BRACKETS] indicates that the amendment is adding text to
+statute or previously enacted session law.
+[Green lowercase underlining in brackets] indicates that the amendment is adding text to new
+session law or is restoring previously stricken text to existing statute.
+[GREEN UPPERCASE STRIKEOUT IN BRACKETS] indicates that the amendment is removing new text from
+statute or previously enacted session law.
+[Green lowercase strikeout in brackets] indicates that the amendment is removing text from
+existing statute, previously enacted session law or new session law.
+<<Double green carets enclosing an entire section>> indicates that the amendment is adding the
+section to the bill.
+<<Green strikeout with double green carets enclosing an entire section>> indicates that the
+amendment is removing the section to the bill.
+{{ORANGE UPPERCASE UNDERLINING IN DOUBLE CURLY BRACKETS}} indicates that the amendment to an
+amendment is adding text to statute or previously enacted session law.
+{{Orange lowercase underlining in double curly brackets}} indicates that the amendment to an
+amendment is adding text to new session law or is restoring previously stricken text to
+existing statute.
+{{ORANGE UPPERCASE STRIKEOUT IN DOUBLE CURLY BRACKETS}} indicates that the amendment to an
+amendment is removing new text from statute or previously enacted session law.
+{{Orange lowercase strikeout in double curly brackets}} indicates that the amendment to an
+amendment is removing text from existing statute, previously enacted session law or new
+session law.
+≤≤Double orange underlined carets enclosing an entire section≥≥ indicate that the amendment to
+an amendment is adding the section to the bill.
+≤≤Orange strikeout with double orange underlined carets enclosing an entire section≥≥
+indicates that the amendment to an amendment is removing the section from the bill.
+1 The bill as proposed to be amended is reprinted as follows:
+2 Section 1. Title 45, chapter 2, Arizona Revised Statutes, is
+3 amended by adding article 3.1, to read:
+4 ARTICLE 3.1. TEMPORARY NON-EXPANSION AREAS
+5 45-445. Temporary non-expansion areas; initiation procedures;
+6 petition; definition
+7 A. THE DESIGNATION OF A TEMPORARY NON-EXPANSION AREA IN ANY
+8 LOCATION NOT INCLUDED IN AN ACTIVE MANAGEMENT AREA OR AN IRRIGATION
+9 NON-EXPANSION AREA MAY BE INITIATED BY PETITION TO THE DIRECTOR SIGNED BY
+10 BOTH:
+11 1. AT LEAST ONE-HALF OF THE NUMBER OF IRRIGATION USERS OF
+12 GROUNDWATER WITHIN THE BOUNDARIES OF THE GROUNDWATER BASIN OR SUBBASIN
+13 SPECIFIED IN THE PETITION.
+14 2. AT LEAST TEN PERCENT OF THE REGISTERED VOTERS RESIDING WITHIN
+15 THE BOUNDARIES OF THE GROUNDWATER BASIN OR SUBBASIN SPECIFIED IN THE
+16 PETITION AS OF THE MOST RECENT REPORT COMPILED BY THE COUNTY RECORDER IN
+17 COMPLIANCE WITH SECTION 16-168, SUBSECTION H. IF A GROUNDWATER BASIN OR
+
+Senate Amendments to H.B. 2570
+1 SUBBASIN IS LOCATED IN TWO OR MORE COUNTIES, THE NUMBER OF REGISTERED
+2 VOTERS REQUIRED TO SIGN THE PETITION SHALL BE AT LEAST TEN PERCENT OF THE
+3 REGISTERED VOTERS RESIDING WITHIN THE BOUNDARIES OF THE GROUNDWATER BASIN
+4 OR SUBBASIN, AS OF THE MOST RECENT REPORT COMPILED BY THE COUNTY RECORDER
+5 IN COMPLIANCE WITH SECTION 16-168, SUBSECTION H, WITHIN THE COUNTY IN
+6 WHICH THE PLURALITY OF THE REGISTERED VOTERS IN THE GROUNDWATER BASIN OR
+7 SUBBASIN RESIDES.
+8 B. THE FORM OF THE PETITION SHALL BE SUBSTANTIALLY SIMILAR TO AN
+9 INITIATIVE PETITION, AND THE APPLICANT FOR SUCH PETITION SHALL COMPLY WITH
+10 SECTION 19-111, SUBSECTIONS A, B AND E, EXCEPT THAT THE DUTIES REQUIRED OF
+11 THE SECRETARY OF STATE SHALL BE PERFORMED BY THE COUNTY RECORDER OF THE
+12 COUNTY IN WHICH THE PLURALITY OF REGISTERED VOTERS IN THE GROUNDWATER
+13 BASIN OR SUBBASIN RESIDES. A PETITION MAY NOT BE ACCEPTED MORE THAN ONE
+14 HUNDRED EIGHTY DAYS AFTER THE DATE OF SUBMISSION OF THE APPLICATION FOR
+15 PETITION.
+16 C. AFTER RECEIVING A PETITION SIGNED BY REGISTERED VOTERS PURSUANT
+17 TO SUBSECTION A, PARAGRAPH 2 OF THIS SECTION, THE DIRECTOR SHALL TRANSMIT
+18 THE PETITION TO THE COUNTY RECORDER OF EACH COUNTY IN WHICH THE
+19 GROUNDWATER BASIN OR SUBBASIN IS LOCATED FOR VERIFICATION OF
+20 SIGNATURES. IN ADDITION, THE DIRECTOR SHALL TRANSMIT A MAP OF THE
+21 GROUNDWATER BASIN OR SUBBASIN TO THE COUNTY RECORDER OF EACH SUCH COUNTY
+22 INCLUDED. THE MAP SHALL BE ON A SCALE ADEQUATE TO SHOW WITH SUBSTANTIAL
+23 ACCURACY WHERE THE BOUNDARIES OF THE GROUNDWATER BASIN OR SUBBASIN CROSS
+24 THE BOUNDARIES OF COUNTY VOTING PRECINCTS. THE DIRECTOR SHALL ALSO
+25 TRANSMIT TO THE COUNTY RECORDER ALL OTHER FACTUAL DATA CONCERNING THE
+26 BOUNDARIES OF THE GROUNDWATER BASIN OR SUBBASIN THAT MAY AID THE COUNTY
+27 RECORDER IN DETERMINING WHICH REGISTERED VOTERS OF THE COUNTY ARE
+28 RESIDENTS OF THE GROUNDWATER BASIN OR SUBBASIN.
+29 D. ON VERIFICATION THAT A SUFFICIENT NUMBER OF PERSONS SIGNED THE
+30 PETITION IN SUPPORT OF ESTABLISHING A TEMPORARY NON-EXPANSION AREA, THE
+31 DEPARTMENT SHALL HOLD A MEETING AS PRESCRIBED IN SECTION 45-445.01.
+32 E. IF PROCEDURES ARE INITIATED FOR DESIGNATING A TEMPORARY
+33 NON-EXPANSION AREA, AN IRRIGATION USER MAY IRRIGATE WITHIN THE PROPOSED
+34 TEMPORARY NON-EXPANSION AREA ONLY ACRES OF LAND THAT WERE IRRIGATED AT ANY
+35 TIME DURING THE TEN YEARS PRECEDING THE DATE OF THE NOTICE OF THE
+36 INITIATION OF DESIGNATION PROCEDURES.
+37 F. THE LIMITATION ON THE ACRES THAT MAY BE IRRIGATED SHALL CONTINUE
+38 IN EFFECT UNTIL AN ELECTION IS HELD PURSUANT TO SECTION 45-445.02.
+39 G. FOR THE PURPOSES OF THIS SECTION, "IRRIGATION USER OF
+40 GROUNDWATER" MEANS ANY PERSON WHO HAS WITHDRAWN GROUNDWATER TO IRRIGATE
+41 ACRES WITHIN THE PROPOSED TEMPORARY NON-EXPANSION AREA AT ANY TIME IN THE
+42 TEN YEARS PRECEDING WHEN THE PETITION IS SUBMITTED TO INITIATE DESIGNATION
+43 PROCEDURES.
+44 45-445.01. Meetings; boundaries; notice
+45 A. IF A PETITION IS FILED PURSUANT TO SECTION 45-445 WITH A
+46 SUFFICIENT NUMBER OF SIGNATURES, THE DIRECTOR SHALL HOLD A PUBLIC MEETING
+47 TO DESCRIBE THE BOUNDARIES OF THE PROPOSED TEMPORARY NON-EXPANSION AREA
+48 AND TO DESCRIBE THE EFFECT OF A TEMPORARY NON-EXPANSION AREA IF
+49 ESTABLISHED.
+-2-
+
+Senate Amendments to H.B. 2570
+1 B. THE DIRECTOR SHALL GIVE REASONABLE NOTICE OF THE MEETING,
+2 INCLUDING PUBLISHING THE NOTICE ONCE EACH WEEK FOR TWO CONSECUTIVE WEEKS
+3 IN A NEWSPAPER OF GENERAL CIRCULATION IN EACH COUNTY IN WHICH THE PROPOSED
+4 TEMPORARY NON-EXPANSION AREA IS LOCATED. THE NOTICE SHALL CONTAIN THE
+5 TIME AND PLACE OF THE MEETING, THE LEGAL DESCRIPTION AND A MAP CLEARLY
+6 IDENTIFYING AND DESCRIBING ALL LANDS TO BE INCLUDED IN THE PROPOSED
+7 TEMPORARY NON-EXPANSION AREA AND ANY OTHER INFORMATION THE DIRECTOR DEEMS
+8 NECESSARY.
+9 C. THE MEETING SHALL BE HELD AT A LOCATION IN THE COUNTY IN WHICH
+10 THE MAJOR PORTION OF THE PROPOSED TEMPORARY NON-EXPANSION AREA IS LOCATED
+11 NOT MORE THAN SIXTY DAYS AFTER THE FIRST PUBLICATION OF THE NOTICE OF THE
+12 MEETING. AT THE MEETING, THE DIRECTOR SHALL PRESENT ANY DATA ON
+13 GROUNDWATER LEVELS FOR THE PROPOSED TEMPORARY NON-EXPANSION AREA FROM THE
+14 DEPARTMENT AND SHALL DESCRIBE THE EFFECTS OF THE PROPOSED FORMATION OF THE
+15 TEMPORARY NON-EXPANSION AREA. ANY PERSON MAY APPEAR AT THE MEETING,
+16 EITHER IN PERSON OR BY REPRESENTATIVE AND SUBMIT ORAL OR DOCUMENTARY
+17 INFORMATION REGARDING THE PROPOSED ACTION.
+18 45-445.02. Election; eligible voters; map
+19 A. THE DEPARTMENT SHALL NOTIFY THE COUNTY RECORDER OF EACH COUNTY
+20 IN WHICH A PROPOSED TEMPORARY NON-EXPANSION AREA IS LOCATED WHEN THE
+21 MEETING PRESCRIBED IN SECTION 45-445.01 IS COMPLETED, AND THE COUNTY
+22 RECORDER SHALL PROVIDE NOTICE TO THE COUNTY BOARD OF SUPERVISORS. THE
+23 BOARD SHALL CALL FOR AN ELECTION ON THE QUESTION OF DESIGNATING A
+24 TEMPORARY NON-EXPANSION AREA WITH BOUNDARIES THAT ARE COTERMINOUS WITH THE
+25 BOUNDARIES OF THE GROUNDWATER BASIN OR SUBBASIN SPECIFIED IN THE PETITION.
+26 IF THE PROPOSED TEMPORARY NON-EXPANSION AREA IS LOCATED IN MORE THAN ONE
+27 COUNTY, THE RESPECTIVE COUNTIES SHALL COOPERATE TO ADMINISTER THE
+28 ELECTION. NOTWITHSTANDING ANY OTHER LAW, THE ELECTION SHALL BE CONDUCTED
+29 AS PRESCRIBED IN TITLE 16, CHAPTER 4, ARTICLE 8.1, EXCEPT THAT THE
+30 ELECTION SHALL INCLUDE ONLY REGISTERED VOTERS WHO RESIDE INSIDE THE
+31 BOUNDARIES OF THE PROPOSED TEMPORARY NON-EXPANSION AREA AS ELIGIBLE
+32 VOTERS.
+33 B. IF A MAJORITY OF THE PERSONS VOTING ON THE QUESTION APPROVE THE
+34 FORMATION OF THE TEMPORARY NON-EXPANSION AREA, THE TEMPORARY NON-EXPANSION
+35 AREA IS ESTABLISHED, AND THE DIRECTOR SHALL FILE A TRUE COPY OF THE MAP OF
+36 THE TEMPORARY NON-EXPANSION AREA IN THE OFFICE OF THE COUNTY RECORDER OF
+37 THE COUNTY OR COUNTIES IN WHICH THE TEMPORARY NON-EXPANSION AREA IS
+38 LOCATED.
+39 C. A TEMPORARY NON-EXPANSION AREA ESTABLISHED PURSUANT TO THIS
+40 SECTION MAY INCLUDE MORE THAN ONE GROUNDWATER SUBBASIN BUT MAY NOT BE
+41 SMALLER THAN A GROUNDWATER SUBBASIN OR INCLUDE ONLY A PORTION OF A
+42 GROUNDWATER SUBBASIN.
+43 45-445.03. Temporary non-expansion areas; irrigation
+44 expansion moratorium; reporting requirement;
+45 continuation; report
+46 A. IF A TEMPORARY NON-EXPANSION AREA IS ESTABLISHED PURSUANT TO
+47 SECTION 45-445.02:
+48 1. ONLY ACRES OF LAND THAT WERE IRRIGATED AT ANY TIME DURING THE
+49 TEN YEARS PRECEDING THE DATE OF THE NOTICE OF THE INITIATION OF
+-3-
+
+Senate Amendments to H.B. 2570
+1 DESIGNATION PROCEDURES MAY BE IRRIGATED WITH GROUNDWATER. NO ADDITIONAL
+2 LANDS MAY BE IRRIGATED WITH GROUNDWATER FOR A PERIOD OF TEN YEARS AFTER
+3 THE DATE THAT THE TEMPORARY NON-EXPANSION AREA IS ESTABLISHED {{OR
+4 CONTINUED}}. LAND THAT WAS NOT IRRIGATED AT ANY TIME DURING {{THIS}}
+5 {{THE}} TEN-YEAR PERIOD {{BEFORE DESIGNATION}} IS DEEMED TO HAVE BEEN IN
+6 IRRIGATION IF THE DIRECTOR FINDS THAT SUBSTANTIAL CAPITAL INVESTMENT HAS
+7 BEEN MADE FOR THE SUBJUGATION OF THE LAND FOR AN IRRIGATION USE, INCLUDING
+8 ON-SITE IRRIGATION DISTRIBUTION FACILITIES AND A WELL OR WELLS THE
+9 DRILLING AND CONSTRUCTION OF WHICH WERE SUBSTANTIALLY COMMENCED BEFORE THE
+10 DATE OF THE NOTICE OF THE INITIATION OF DESIGNATION PROCEDURES.
+11 2. A PERSON MAY NOT WITHDRAW GROUNDWATER FROM A NON-EXEMPT WELL IN
+12 AN AMOUNT GREATER THAN THE PERSON'S HIGHEST LEVEL OF ANNUAL WITHDRAWAL IN
+13 ANY ONE OF THE TEN YEARS PRECEDING THE DATE OF THE NOTICE OF THE
+14 INITIATION OF THE DESIGNATION PROCEDURES.
+15 3. THE DEPARTMENT MAY NOT ISSUE A DRILLING CARD THAT AUTHORIZES THE
+16 DRILLING OF A WELL IN THE TEMPORARY NON-EXPANSION AREA, EXCEPT THAT A
+17 PERSON MAY DEEPEN AN EXISTING WELL OR DRILL OR CAUSE TO BE DRILLED A
+18 REPLACEMENT WELL [IN APPROXIMATELY THE SAME LOCATION], A NEW WELL THAT
+19 WILL BE USED AS A RECOVERY WELL PURSUANT TO SECTION 45-834.01 OR AN EXEMPT
+20 WELL IN THE TEMPORARY NON-EXPANSION AREA IF A NOTICE OF INTENTION TO DRILL
+21 IS FIRST FILED PURSUANT TO SECTION 45-596, SUBSECTION C.
+22 {{4. A PERSON THAT WITHDRAWS GROUNDWATER FROM A NON-EXEMPT WELL FOR
+23 AN IRRIGATION USE MAY NOT WITHDRAW MORE THAN FIVE ACRE-FEET OF GROUNDWATER
+24 PER ACRE OF LAND THAT THE PERSON IRRIGATES PER YEAR.
+25 5. EACH PERSON THAT WITHDRAWS GROUNDWATER FROM A NON-EXEMPT WELL
+26 FOR AN IRRIGATION USE AND EACH PERSON THAT WITHDRAWS MORE THAN TEN
+27 ACRE-FEET OF GROUNDWATER PER YEAR FROM A NON-EXEMPT WELL FOR A
+28 NON-IRRIGATION USE SHALL USE A WATER MEASURING DEVICE APPROVED BY THE
+29 DIRECTOR.
+30 6. EACH PERSON THAT WITHDRAWS GROUNDWATER FROM A NON-EXEMPT WELL
+31 SHALL FILE A REPORT ON A CALENDAR YEAR BASIS WITH THE DIRECTOR ON A FORM
+32 PROVIDED BY THE DIRECTOR NOT LATER THAN MARCH 31 OF THE FOLLOWING YEAR.
+33 THE REPORT SHALL INCLUDE AN OUTLINE OF THE AREA ON WHICH THE PERSON USES
+34 GROUNDWATER. IN FILING A REPORT, IF A PERSON WITHDRAWS TEN OR FEWER
+35 ACRE-FEET OF GROUNDWATER PER YEAR FROM A NON-EXEMPT WELL, THE PERSON MAY
+36 PROVIDE AN ESTIMATE OF THE PERSON'S WITHDRAWALS. FOR THE PURPOSES OF THIS
+37 PARAGRAPH, THE GEOGRAPHIC AREA OF GROUNDWATER USE SHALL BE AS FOLLOWS:
+38 (a) FOR AN INDUSTRIAL USER, THE AREA OF THE PROPERTY.
+39 (b) FOR A MUNICIPAL PROVIDER, THE SERVICE AREA OF THE PROVIDER.
+40 B. NOT EARLIER THAN ONE YEAR BEFORE COMPLETION OF THE INITIAL
+41 TEN-YEAR MORATORIUM PERIOD OR ANY SUBSEQUENT MORATORIUM PERIOD, THE
+42 DIRECTOR SHALL CONDUCT A HYDROLOGICAL ANALYSIS OF THE GROUNDWATER BASIN OR
+43 SUBBASIN. THE ANALYSIS SHALL INCLUDE AN ESTIMATE OF ANY CHANGE IN
+44 GROUNDWATER LEVELS IN THE AREA. NOT LESS THAN NINETY DAYS BEFORE THE END
+45 OF THE TEN-YEAR MORATORIUM PERIOD, THE DIRECTOR SHALL SUBMIT A REPORT OF
+46 THE ANALYSIS FINDINGS TO THE GOVERNOR, THE PRESIDENT OF THE SENATE AND THE
+47 SPEAKER OF THE HOUSE OF REPRESENTATIVES AND SHALL PROVIDE A COPY OF THIS
+48 REPORT TO THE SECRETARY OF STATE.}}
+-4-
+
+Senate Amendments to H.B. 2570
+1 {{B.}} {{C.}} {{ON}} {{NOT LESS THAN SIXTY DAYS BEFORE THE}}
+2 COMPLETION OF THE TEN-YEAR {{MORATORIUM}} PERIOD {{AND AFTER COMPLETION OF
+3 THE HYDROLOGICAL ANALYSIS, THE DIRECTOR MAY CONTINUE THE TEMPORARY
+4 NON-EXPANSION AREA OR ALLOW THE TEMPORARY NON-EXPANSION AREA DESIGNATION
+5 TO LAPSE.
+6 C. IF THE DIRECTOR ALLOWS THE TEMPORARY NON-EXPANSION AREA
+7 DESIGNATION TO LAPSE}}:
+8 1. SUBSECTION A OF THIS SECTION NO LONGER APPLIES.
+9 2. A PERSON MAY WITHDRAW GROUNDWATER CONSISTENT WITH THE LAWS OF
+10 THIS STATE FOR A GROUNDWATER BASIN OR SUBBASIN NOT LOCATED IN AN ACTIVE
+11 MANAGEMENT AREA OR IRRIGATION NON-EXPANSION AREA.
+12 3. THE DEPARTMENT MAY ISSUE A DRILLING CARD THAT AUTHORIZES THE
+13 DRILLING OF A WELL IN THE {{FORMER}} TEMPORARY NON-EXPANSION AREA.
+14 {{4. THE DEPARTMENT SHALL REVIEW THE STATUS OF GROUNDWATER IN THE
+15 TEMPORARY NON-EXPANSION AREA, SHALL ESTIMATE THE AMOUNT OF ANY CHANGE IN
+16 GROUNDWATER LEVELS IN THE AREA, SHALL SUBMIT A REPORT ON THE DEPARTMENT'S
+17 FINDINGS TO THE GOVERNOR, THE PRESIDENT OF THE SENATE AND THE SPEAKER OF
+18 THE HOUSE OF REPRESENTATIVES AND SHALL PROVIDE A COPY OF THIS REPORT TO
+19 THE SECRETARY OF STATE.}}
+20 Sec. 2. Section 45-596, Arizona Revised Statutes, is amended to
+21 read:
+22 45-596. Notice of intention to drill; fee
+23 A. In an area not subject to active management, a person may not
+24 drill or cause to be drilled any well or deepen an existing well without
+25 first filing notice of intention to drill pursuant to subsection C of this
+26 section or obtaining a permit pursuant to section 45-834.01. Only one
+27 notice of intention to drill is required for all wells that are drilled by
+28 or for the same person to obtain geophysical, mineralogical or
+29 geotechnical data within a single section of land.
+30 B. In an active management area, a person may not drill or cause to
+31 be drilled an exempt well, a replacement well in approximately the same
+32 location or any other well for which a permit is not required under this
+33 article, article 7 of this chapter or section 45-834.01 or deepen an
+34 existing well without first filing a notice of intention to drill pursuant
+35 to subsection C of this section. Only one notice of intention to drill is
+36 required for all wells that are drilled by or for the same person to
+37 obtain geophysical, mineralogical or geotechnical data within a single
+38 section of land.
+39 C. A notice of intention to drill shall be filed with the director
+40 on a form that is prescribed and furnished by the director and that shall
+41 include:
+42 1. The name and mailing address of the person filing the notice.
+43 2. The legal description of the land on which the well is proposed
+44 to be drilled and the name and mailing address of the owner of the land.
+45 3. The legal description of the location of the well on the land.
+46 4. The depth, diameter and type of casing of the proposed well.
+47 5. Such legal description of the land on which the groundwater is
+48 proposed to be used as may be required by the director to administer this
+49 chapter.
+-5-
+
+Senate Amendments to H.B. 2570
+1 6. When construction is to begin.
+2 7. The proposed uses to which the groundwater will be applied.
+3 8. The name and well driller's license number of the well driller
+4 who is to construct the well.
+5 9. The design pumping capacity of the well.
+6 10. If for a replacement well, the maximum capacity of the original
+7 well and the distance of the replacement well from the original well.
+8 11. Proof that the director determines to be satisfactory that the
+9 person proposing to construct the well holds a valid license issued by the
+10 registrar of contractors pursuant to title 32, chapter 10 and that the
+11 license is of the type necessary to construct the well described in the
+12 notice of intention to drill. If the proposed well driller does not hold
+13 a valid license, the director may accept proof that the proposed well
+14 driller is exempt from licensing as prescribed by section 32-1121.
+15 12. If any water from the proposed well will be used for domestic
+16 purposes as defined in section 45-454, evidence of compliance with the
+17 requirements of subsection F of this section.
+18 13. If for a second exempt well at the same location for the same
+19 use pursuant to section 45-454, subsection I, proof that the requirements
+20 of that subsection are met.
+21 14. If for a well to obtain geophysical, mineralogical or
+22 geotechnical data within a single section of land, the information
+23 prescribed by this subsection for each well that will be included in that
+24 section of land before each well is drilled.
+25 15. Such other information as the director may require.
+26 D. On receiving a notice of intention to drill and the fee required
+27 by subsection L of this section, the director shall endorse on the notice
+28 the date of its receipt. The director shall then determine whether all
+29 information that is required has been submitted and whether the
+30 requirements of subsection C, paragraphs 11 and 12 and subsection I of
+31 this section have been met. If so, within fifteen days of AFTER receipt
+32 of the notice, or such A longer time as provided in subsection J of this
+33 section, the director shall record the notice, mail a drilling card that
+34 authorizes the drilling of the well to the well driller identified in the
+35 notice and mail written notice of the issuance of the drilling card to the
+36 person filing the notice of intention to drill at the address stated in
+37 the notice. IF THE WELL TO BE DRILLED IS LOCATED IN A TEMPORARY
+38 NON-EXPANSION AREA, THE DIRECTOR MAY ONLY RECORD THE NOTICE, MAIL THE
+39 DRILLING CARD THAT AUTHORIZES THE DRILLING OF THE WELL AND MAIL WRITTEN
+40 NOTICE OF THE ISSUANCE OF THE DRILLING CARD IF THE WELL IS DRILLED
+41 PURSUANT TO SECTION 45-445.03, SUBSECTION A, PARAGRAPH 3. On receipt of
+42 the drilling card, the well driller may proceed to drill or deepen the
+43 well as described in the notice of intention to drill. If the director
+44 determines that the required information has not been submitted or that
+45 the requirements of subsection C, paragraphs 11 and 12 or subsection I of
+46 this section have not been met, the director shall mail a statement of the
+47 determination to the person giving the notice to the address stated in the
+48 notice, and the person giving the notice may not proceed to drill or
+49 deepen the well.
+-6-
+
+Senate Amendments to H.B. 2570
+1 E. The well shall be completed within one year after the date of
+2 the notice unless the director approves a longer period of time pursuant
+3 to this subsection. If the well is not completed within one year or
+4 within the time approved by the director pursuant to this subsection, the
+5 person shall file a new notice before proceeding with further
+6 construction. At the time the drilling card for the well is issued, the
+7 director may provide for and approve a completion period that is greater
+8 than one year but not to exceed five years from the date of the notice if
+9 both of the following apply:
+10 1. The proposed well is a nonexempt well within an active
+11 management area and qualifies as a replacement well in approximately the
+12 same location as prescribed in rules adopted by the director pursuant to
+13 section 45-597.
+14 2. The applicant has submitted evidence that demonstrates one of
+15 the following:
+16 (a) This state or a political subdivision of this state has
+17 acquired or has begun a condemnation action to acquire the land on which
+18 the original well is located.
+19 (b) The original well has been rendered inoperable due to flooding,
+20 subsidence or other extraordinary physical circumstances that are beyond
+21 the control of the well owner.
+22 F. If any water from a proposed well will be used for domestic
+23 purposes as defined in section 45-454 on a parcel of land of five or fewer
+24 acres, the applicant shall submit a well site plan of the property with
+25 the notice of intention to drill. The site plan shall:
+26 1. Include the county assessor's parcel identification number.
+27 2. Show the proposed well location and the location of any septic
+28 tank or sewer system that is either located on the property or within one
+29 hundred feet of the proposed well site.
+30 3. Show written approval by the county health authority that
+31 controls the installation of septic tanks or sewer systems in the county,
+32 or by the local health authority in areas where the authority to control
+33 installation of septic tanks or sewer systems has been delegated to a
+34 local authority. In areas where there is no local or county authority
+35 that controls the installation of septic tanks or sewer systems, the
+36 applicant shall apply for approval directly to the department of water
+37 resources.
+38 G. Before approving a well site plan submitted pursuant to
+39 subsection F of this section, the county or local health authority or the
+40 department of water resources, as applicable, pursuant to subsection F of
+41 this section, shall review the well site plan and determine whether the
+42 proposed well location complies with applicable local laws, ordinances and
+43 regulations and any laws or rules adopted under this title and title 49
+44 regarding the placement of wells and the proximity of wells to septic
+45 tanks or sewer systems. If the health authority or the department of
+46 water resources, as applicable, pursuant to subsection F of this section,
+47 finds that the proposed well location complies with this title and title
+48 49 and with local requirements, it shall endorse the site plan and the
+49 proposed well placement in a manner indicating approval. On endorsement,
+-7-
+
+Senate Amendments to H.B. 2570
+1 the director of water resources shall approve the construction of the
+2 well, if all remaining requirements have been met. If the health
+3 authority is unable to determine whether the proposed well location
+4 complies with this title and title 49 and local requirements, it shall
+5 indicate this on the site plan and the decision to approve or reject the
+6 proposed construction rests with the director of water resources. If
+7 parcel size, geology or location of improvements on the property prevents
+8 the well from being drilled in accordance with this title and title 49 or
+9 local requirements, the property owner may apply for a variance. The
+10 property owner shall make the request for a variance to the county or
+11 local authority if a county or local law, ordinance or regulation prevents
+12 the proposed construction. If a law or rule adopted under this title or
+13 title 49 prevents the proposed construction, the property owner shall make
+14 the request for a variance directly to the department of water resources.
+15 The request for a variance shall be in the form and shall contain the
+16 information that the department of water resources, county or local
+17 authority may require. The department of water resources, or the county
+18 or local authority whose law, ordinance or regulation prevents the
+19 proposed construction, may expressly require that a particular variance
+20 shall include certification by a registered professional engineer or
+21 geologist that the location of the well will not pose a health hazard to
+22 the applicant or surrounding property or inhabitants. If all necessary
+23 variances are obtained, the director of water resources shall approve the
+24 construction of the well if all remaining requirements have been met.
+25 H. If a well that was originally drilled as an exploration well, a
+26 monitor well or a piezometer well or for any use other than domestic use
+27 is later proposed to be converted to use for domestic purposes as defined
+28 in section 45-454, the well owner shall file a notice of intention to
+29 drill and shall comply with this section before the well is converted and
+30 any water from that well is used for domestic purposes.
+31 I. Except as prescribed in subsection K of this section, the
+32 director shall not approve the drilling of the well if the director
+33 determines that the well will likely cause the migration of contaminated
+34 groundwater from a remedial action site to another well, resulting in
+35 unreasonably increasing damage to the owner of the well or persons using
+36 water from the well. In making this determination, the director of water
+37 resources shall follow the applicable criteria in the rules adopted by the
+38 director of water resources pursuant to section 45-598, subsection A and
+39 shall consult with the director of environmental quality. For the
+40 purposes of this subsection:
+41 1. "Contaminated groundwater" means groundwater that has been
+42 contaminated by a release of a hazardous substance, as defined in section
+43 49-201, or a pollutant, as defined in section 49-201.
+44 2. "Remedial action site" means any of the following:
+45 (a) The site of a remedial action undertaken pursuant to the
+46 comprehensive environmental response, compensation, and liability act of
+47 1980, as amended (P.L. 96-510; 94 Stat. 2767; 42 United States Code
+48 sections 9601 through 9657), commonly known as "superfund".
+-8-
+
+Senate Amendments to H.B. 2570
+1 (b) The site of a corrective action undertaken pursuant to title
+2 49, chapter 6.
+3 (c) The site of a voluntary remediation action undertaken pursuant
+4 to title 49, chapter 1, article 5.
+5 (d) The site of a remedial action undertaken pursuant to title 49,
+6 chapter 2, article 5, including mitigation of a nonhazardous release
+7 undertaken pursuant to an order issued by the department of environmental
+8 quality pursuant to section 49-286.
+9 (e) The site of a remedial action undertaken pursuant to the
+10 resource conservation and recovery act of 1976 (P.L. 94-580; 90 Stat.
+11 2795; 42 United States Code sections 6901 through 6992).
+12 (f) The site of remedial action undertaken pursuant to the
+13 department of defense environmental restoration program (P.L. 99-499; 100
+14 Stat. 1719; 10 United States Code section 2701).
+15 J. Except as prescribed in subsection K of this section, the
+16 director shall approve or deny the drilling of a well within forty-five
+17 days after receipt of the notice of intention to drill if one of the
+18 following applies:
+19 1. The proposed well is located within a remedial action site.
+20 2. The proposed well is located within one mile of any of the
+21 following remedial action sites:
+22 (a) A remedial action undertaken pursuant to title 49, chapter 2,
+23 article 5, including mitigation of a nonhazardous release undertaken
+24 pursuant to an order issued by the department of environmental quality
+25 pursuant to section 49-286.
+26 (b) A remedial action undertaken pursuant to the comprehensive
+27 environmental response, compensation, and liability act of 1980, as
+28 amended (P.L. 96-510; 94 Stat. 2767; 42 United States Code sections 9601
+29 through 9657), commonly known as "superfund".
+30 (c) A remedial action undertaken pursuant to the department of
+31 defense environmental restoration program (P.L. 99-499; 100 Stat. 1719; 10
+32 United States Code section 2701).
+33 3. The proposed well is located within one-half mile of either of
+34 the following remedial action sites:
+35 (a) A remedial action undertaken pursuant to title 49, chapter 1,
+36 article 5.
+37 (b) A remedial action undertaken pursuant to the resource
+38 conservation and recovery act of 1976 (P.L. 94-580; 90 Stat. 2795; 42
+39 United States Code sections 6901 through 6992).
+40 4. The proposed well is located within five hundred feet of the
+41 site of a corrective action undertaken pursuant to title 49, chapter 6.
+42 K. Subsections I and J of this section do not apply to the
+43 deepening of a well or to the drilling of a replacement well in
+44 approximately the same location.
+45 L. A notice of intention to drill filed under this section shall be
+46 accompanied by a filing fee of one hundred fifty dollars $150, except that
+47 a notice filed for a proposed well that will not be located within an
+48 active management area or an irrigation nonexpansion area, that will be
+49 used solely for domestic purposes as defined in section 45-454 and that
+-9-
+
+Senate Amendments to H.B. 2570
+1 will have a pump with a maximum capacity of not more than thirty-five
+2 gallons per minute shall be accompanied by a filing fee of one hundred
+3 dollars $100. The director shall deposit, pursuant to sections 35-146 and
+4 35-147, all fees collected pursuant to this subsection in the well
+5 administration and enforcement fund established by section 45-606.
+6 Enroll and engross to conform
+7 Amend title to conform
+TIMOTHY "TIM" DUNN
+2570FloorDUNN.docx
+04/17/2025
+1:46 PM
+C: CT
+-10-

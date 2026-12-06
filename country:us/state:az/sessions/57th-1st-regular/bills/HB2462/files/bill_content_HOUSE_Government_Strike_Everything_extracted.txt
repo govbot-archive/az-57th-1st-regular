@@ -1,0 +1,321 @@
+Title: 
+Official Title: 
+Source: versions - HOUSE - Government - Strike Everything
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+Fifty-seventh Legislature
+First Regular Session
+COMMITTEE ON GOVERNMENT
+HOUSE OF REPRESENTATIVES AMENDMENTS TO H.B. 2462
+(Reference to printed bill)
+1 Strike everything after the enacting clause and insert:
+2 "Section 1. Section 8-201, Arizona Revised Statutes, is amended to
+3 read:
+4 8-201. Definitions
+5 In this title, unless the context otherwise requires:
+6 1. "Abandoned" means the failure of the parent to provide reasonable
+7 support and to maintain regular contact with the child, including providing
+8 normal supervision. Abandoned includes a judicial finding that a parent
+9 has made only minimal efforts to support and communicate with the
+10 child. Failure to maintain a normal parental relationship with the child
+11 without just cause for a period of six months constitutes prima facie
+12 evidence of abandonment.
+13 2. "Abuse":
+14 (a) Means the infliction or allowing of physical injury, impairment
+15 of bodily function or disfigurement or the infliction of or allowing
+16 another person to cause serious emotional damage as evidenced by severe
+17 anxiety, depression, withdrawal or untoward aggressive behavior and which
+18 emotional damage is diagnosed by a medical doctor or psychologist and is
+19 caused by the acts or omissions of an individual who has the care, custody
+20 and control of a child, including an employee of a child welfare agency
+21 where a child is placed that is licensed by and contracted with the
+22 department.
+
+House Amendments to H.B. 2462
+1 (b) Includes:
+2 (i) Inflicting or allowing sexual abuse pursuant to section 13-1404,
+3 sexual conduct with a minor pursuant to section 13-1405, sexual assault
+4 pursuant to section 13-1406, molestation of a child pursuant to section
+5 13-1410, commercial sexual exploitation of a minor pursuant to section
+6 13-3552, sexual exploitation of a minor pursuant to section 13-3553, incest
+7 pursuant to section 13-3608 or child sex trafficking pursuant to section
+8 13-3212.
+9 (ii) Physical injury that results from allowing a child to enter or
+10 remain in any structure or vehicle in which volatile, toxic or flammable
+11 chemicals are found or equipment is possessed by any person for the purpose
+12 of manufacturing a dangerous drug as defined in section 13-3401.
+13 (iii) Unreasonable confinement of a child.
+14 3. "Adult" means a person who is eighteen years of age or older.
+15 4. "Adult court" means the appropriate justice court, municipal
+16 court or criminal division of the superior court that has jurisdiction to
+17 hear proceedings concerning offenses committed by juveniles as provided in
+18 sections 8-327 and 13-501.
+19 5. "Award" or "commit" means to assign legal custody.
+20 6. "Child", "youth" or "juvenile" means an individual who is under
+21 eighteen years of age.
+22 7. "Complaint" means a written statement of the essential facts
+23 constituting a public offense that is any of the following:
+24 (a) Made on an oath before a judge or commissioner of the superior
+25 court or an authorized juvenile hearing officer.
+26 (b) Made pursuant to section 13-3903.
+27 (c) Accompanied by an affidavit of a law enforcement officer or
+28 employee that swears on information and belief to the accuracy of the
+29 complaint pursuant to section 13-4261.
+30 8. "Criminal conduct allegation" means an allegation of conduct by a
+31 parent, guardian or custodian of a child or an adult member of the victim's
+32 household that, if true, would constitute any of the following:
+33 (a) A violation of section 13-3623 involving child abuse.
+-2-
+
+House Amendments to H.B. 2462
+1 (b) A felony offense that constitutes domestic violence as defined
+2 in section 13-3601.
+3 (c) A violation of section 13-1404 or 13-1406 involving a minor.
+4 (d) A violation of section 13-1405, 13-1410 or 13-1417.
+5 (e) Any other act of abuse that is classified as a felony.
+6 (f) An offense that constitutes domestic violence as defined in
+7 section 13-3601 and that involves a minor who is a victim of or was in
+8 imminent danger during the domestic violence.
+9 9. "Custodian" means a person, other than a parent or legal
+10 guardian, who stands in loco parentis to the child or a person to whom
+11 legal custody of the child has been given by order of the juvenile court.
+12 10. "DCS report" means a communication received by the centralized
+13 intake hotline that alleges child abuse or neglect and that meets the
+14 criteria for a report as prescribed in section 8-455.
+15 11. "Delinquency hearing" means a proceeding in the juvenile court
+16 to determine whether a juvenile has committed a specific delinquent act as
+17 set forth in a petition.
+18 12. "Delinquent act" means an act by a juvenile that if committed by
+19 an adult would be a criminal offense or a petty offense, a violation of any
+20 law of this state, or of another state if the act occurred in that state,
+21 or a law of the United States, or a violation of any law that can only be
+22 violated by a minor and that has been designated as a delinquent offense,
+23 or any ordinance of a city, county or political subdivision of this state
+24 defining crime. Delinquent act does not include an offense under section
+25 13-501, subsection A or B if the offense is filed in adult court. Any
+26 juvenile who is prosecuted as an adult or who is remanded for prosecution
+27 as an adult shall not be adjudicated as a delinquent juvenile for the same
+28 offense.
+29 13. "Delinquent juvenile" means a child who is adjudicated to have
+30 committed a delinquent act.
+31 14. "Department" means the department of child safety.
+-3-
+
+House Amendments to H.B. 2462
+1 15. "Dependent child":
+2 (a) Means a child who is adjudicated to be:
+3 (i) In need of proper and effective parental care and control and
+4 who has no parent or guardian, or one who has no parent or guardian willing
+5 to exercise or capable of exercising such care and control.
+6 (ii) Destitute or who is not provided with the necessities of life,
+7 including adequate food, clothing, shelter or medical care.
+8 (iii) A child whose home is unfit by reason of abuse, neglect,
+9 cruelty or depravity by a parent, a guardian or any other person having
+10 custody or care of the child.
+11 (iv) Under eight years of age and who is found to have committed an
+12 act that would result in adjudication as a delinquent juvenile or
+13 incorrigible child if committed by an older juvenile or child.
+14 (v) Incompetent or not restorable to competency and who is alleged
+15 to have committed a serious offense as defined in section 13-706.
+16 (b) Does not include a child who in good faith is being furnished
+17 Christian Science treatment by a duly accredited practitioner if none of
+18 the circumstances described in subdivision (a) of this paragraph exists.
+19 16. "Detention" means the temporary confinement of a juvenile who
+20 requires secure care in a physically restricting facility that is
+21 completely surrounded by a locked and physically secure barrier with
+22 restricted ingress and egress for the protection of the juvenile or the
+23 community pending court disposition or as a condition of probation.
+24 17. "Director" means the director of the department.
+25 18. "Health professional" has the same meaning prescribed in section
+26 32-3201.
+27 19. "Incorrigible child" means a child who:
+28 (a) Is adjudicated as a child who refuses to obey the reasonable and
+29 proper orders or directions of a parent, guardian or custodian and who is
+30 beyond the control of that person.
+31 (b) Is habitually truant from school as defined in section 15-803,
+32 subsection C.
+-4-
+
+House Amendments to H.B. 2462
+1 (c) Is a runaway from the child's home or parent, guardian or
+2 custodian.
+3 (d) Habitually behaves in such a manner as to injure or endanger the
+4 morals or health of self or others.
+5 (e) Commits any act constituting an offense that can only be
+6 committed by a minor and that is not designated as a delinquent act.
+7 (f) Fails to obey any lawful order of a court of competent
+8 jurisdiction given in a noncriminal action.
+9 20. "Independent living program" includes a residential program with
+10 supervision of less than twenty-four hours a day.
+11 21. "Juvenile court" means the juvenile division of the superior
+12 court when exercising its jurisdiction over children in any proceeding
+13 relating to delinquency, dependency or incorrigibility.
+14 22. "Law enforcement officer" means a peace officer, sheriff, deputy
+15 sheriff, municipal police officer or constable.
+16 23. "Medical director of a mental health agency":
+17 (a) Means a psychiatrist, or licensed physician experienced in
+18 psychiatric matters, who is designated in writing by the governing body of
+19 the agency as the person in charge of the medical services of the agency,
+20 or a psychiatrist designated by the governing body to act for the
+21 director.
+22 (b) Includes the superintendent of the state hospital.
+23 24. "Mental health agency" means any private or public facility that
+24 is licensed by this state as a mental health treatment agency, a
+25 psychiatric hospital, a psychiatric unit of a general hospital or a
+26 residential treatment center for emotionally disturbed children and that
+27 uses secure settings or mechanical restraints.
+28 25. "Neglect" or "neglected" means:
+29 (a) The inability or unwillingness of a parent, guardian or
+30 custodian of a child to provide that child with supervision, food,
+31 clothing, shelter or medical care if that inability or unwillingness causes
+32 substantial risk of SERIOUS harm to the child's health or welfare, except
+33 if the inability of a parent, guardian or custodian to provide services to
+-5-
+
+House Amendments to H.B. 2462
+1 meet the needs of a child with a disability or chronic illness is solely
+2 the result of the unavailability of reasonable services.
+3 (b) Allowing a child to enter or remain in any structure or vehicle
+4 in which volatile, toxic or flammable chemicals are found or equipment is
+5 possessed by any person with the intent and for the purpose of
+6 manufacturing a dangerous drug as defined in section 13-3401.
+7 (c) A determination by a health professional that a newborn infant
+8 was exposed prenatally to a drug or substance listed in section 13-3401 and
+9 that this exposure was not the result of a medical treatment administered
+10 to the mother or the newborn infant by a health professional. This
+11 subdivision does not expand a health professional's duty to report neglect
+12 based on prenatal exposure to a drug or substance listed in section 13-3401
+13 beyond the requirements prescribed pursuant to section 13-3620, subsection
+14 E. The determination by the health professional shall be based on one or
+15 more of the following:
+16 (i) Clinical indicators in the prenatal period including maternal
+17 and newborn presentation.
+18 (ii) History of substance use or abuse.
+19 (iii) Medical history.
+20 (iv) Results of a toxicology or other laboratory test on the mother
+21 or the newborn infant.
+22 (d) Diagnosis by a health professional of an infant under one year
+23 of age with clinical findings consistent with fetal alcohol syndrome or
+24 fetal alcohol effects.
+25 (e) Deliberate exposure of a child by a parent, guardian or
+26 custodian to sexual conduct as defined in section 13-3551 or to sexual
+27 contact, oral sexual contact or sexual intercourse as defined in section
+28 13-1401, bestiality as prescribed in section 13-1411 or explicit sexual
+29 materials as defined in section 13-3507.
+30 (f) Any of the following acts committed by the child's parent,
+31 guardian or custodian with reckless disregard as to whether the child is
+32 physically present:
+33 (i) Sexual contact as defined in section 13-1401.
+-6-
+
+House Amendments to H.B. 2462
+1 (ii) Oral sexual contact as defined in section 13-1401.
+2 (iii) Sexual intercourse as defined in section 13-1401.
+3 (iv) Bestiality as prescribed in section 13-1411.
+4 26. "Newborn infant" means a child who is under thirty days of age.
+5 27. "Petition" means a written statement of the essential facts that
+6 allege delinquency, incorrigibility or dependency.
+7 28. "Prevention" means the creation of conditions, opportunities and
+8 experiences that encourage and develop healthy, self-sufficient children
+9 and that occur before the onset of problems.
+10 29. "Protective supervision" means supervision that is ordered by
+11 the juvenile court of children who are found to be dependent or
+12 incorrigible.
+13 30. "Qualified young adult" means a former dependent child who is at
+14 least eighteen years of age and not over twenty-one years of age, who meets
+15 the criteria for an extended foster care program pursuant to section
+16 8-521.02 and who signs a voluntary agreement to participate in the program.
+17 31. "Referral" means a report that is submitted to the juvenile
+18 court and that alleges that a child is dependent or incorrigible or that a
+19 juvenile has committed a delinquent or criminal act.
+20 32. "Secure care" means confinement in a facility that is completely
+21 surrounded by a locked and physically secure barrier with restricted
+22 ingress and egress.
+23 33. "Serious emotional injury" means an injury that is diagnosed by
+24 a medical doctor or a psychologist and that does any one or a combination
+25 of the following:
+26 (a) Seriously impairs mental faculties.
+27 (b) Causes serious anxiety, depression, withdrawal or social
+28 dysfunction behavior to the extent that the child suffers dysfunction that
+29 requires treatment.
+30 (c) Is the result of sexual abuse pursuant to section 13-1404,
+31 sexual conduct with a minor pursuant to section 13-1405, sexual assault
+32 pursuant to section 13-1406, molestation of a child pursuant to section
+33 13-1410, child sex trafficking pursuant to section 13-3212, commercial
+-7-
+
+House Amendments to H.B. 2462
+1 sexual exploitation of a minor pursuant to section 13-3552, sexual
+2 exploitation of a minor pursuant to section 13-3553 or incest pursuant to
+3 section 13-3608.
+4 34. "Serious physical injury" means an injury that is diagnosed by a
+5 medical doctor and that does any one or a combination of the following:
+6 (a) Creates a reasonable risk of death.
+7 (b) Causes serious or permanent disfigurement.
+8 (c) Causes significant physical pain.
+9 (d) Causes serious impairment of health.
+10 (e) Causes the loss or protracted impairment of an organ or limb.
+11 (f) Is the result of sexual abuse pursuant to section 13-1404,
+12 sexual conduct with a minor pursuant to section 13-1405, sexual assault
+13 pursuant to section 13-1406, molestation of a child pursuant to section
+14 13-1410, child sex trafficking pursuant to section 13-3212, commercial
+15 sexual exploitation of a minor pursuant to section 13-3552, sexual
+16 exploitation of a minor pursuant to section 13-3553 or incest pursuant to
+17 section 13-3608.
+18 35. "Shelter care" means the temporary care of a child in any public
+19 or private facility or home that is licensed by this state and that offers
+20 a physically nonsecure environment that is characterized by the absence of
+21 physically restricting construction or hardware and that provides the child
+22 access to the surrounding community.
+23 36. "Standardized hotline assessment tool" means any written tool
+24 used to make a determination that the allegation of abuse or neglect that
+25 is the subject of a report received pursuant to section 8-455 involves
+26 conduct that warrants investigation by the department pursuant to section
+27 8-456 or 8-471.
+28 37. "Young adult administrative review" means an administrative
+29 review of a voluntary extended foster care case plan with the qualified
+30 young adult, the department's case specialist or designee, an independent
+31 party who is not responsible for the case management of or the delivery of
+32 services to the qualified young adult and any other individual the young
+33 adult invites.
+-8-
+
+House Amendments to H.B. 2462
+1 Sec. 2. Section 8-201.01, Arizona Revised Statutes, is amended to
+2 read:
+3 8-201.01. Prohibitions
+4 A. Notwithstanding any other provision of this chapter or chapter 4,
+5 articles 8, 9, 10, 11, 12, 13 and 14 of this title:
+6 1. A child who in good faith is being furnished Christian Science
+7 treatment by a duly accredited practitioner shall not, for that reason
+8 alone, be considered to be an abused, neglected or dependent child.
+9 2. A child whose parent, guardian or custodian refuses to put the
+10 child on a psychiatric medication or questions the use of a psychiatric
+11 medication shall not be considered to be an abused, neglected or dependent
+12 child for that reason alone.
+13 B. A parent may not be considered as having abused, neglected or
+14 abandoned or BE charged with abuse, neglect or abandonment of a biological,
+15 foster or adoptive child solely for seeking inpatient treatment or an
+16 out-of-home placement if the child's behavioral health needs pose a risk to
+17 the safety and welfare of the family.
+18 C. A parent may not be considered as having abused or neglected or
+19 BE charged with abuse or neglect of a child solely for bringing into the
+20 home a biological, foster or adoptive child whose behavioral health needs
+21 pose a risk to the safety and welfare of the family.
+22 D. A PARENT, GUARDIAN OR CUSTODIAN MAY NOT BE CONSIDERED AS HAVING
+23 NEGLECTED A CHILD IF THE PARENT, GUARDIAN OR CUSTODIAN IS UNABLE TO PROVIDE
+24 THE CHILD WITH SUPERVISION, FOOD, CLOTHING, SHELTER OR MEDICAL CARE SOLELY
+25 DUE TO A LACK OF FINANCIAL RESOURCES AVAILABLE TO THE PARENT, GUARDIAN OR
+26 CUSTODIAN."
+27 Amend title to conform
+And, as so amended, it do pass
+WALT BLACKMAN
+CHAIRMAN
+2462GOVERNMENT.docx
+02/19/2025
+08:47 AM
+H: LAT
+-9-

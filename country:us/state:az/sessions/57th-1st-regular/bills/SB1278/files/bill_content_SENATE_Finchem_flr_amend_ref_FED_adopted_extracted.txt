@@ -1,0 +1,217 @@
+Title: 
+Official Title: 
+Source: versions - SENATE - Finchem flr amend (ref FED) adopted
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+Bill Number: S.B. 1278
+Finchem Floor Amendment
+Reference to: Federalism Committee Amendment
+Amendment drafted by: Leg Council
+FLOOR AMENDMENT EXPLANATION
+1. Removes the Department of Natural Resources’ right of first refusal to purchase
+private real property that the Federal Government is contracting to acquire.
+2. Modifies the membership of the Commission on Natural Resources by requiring
+three members who are appointed by the Governor, one member who is appointed
+by the President of the Senate and one member who is appointed by the Speaker
+of the House of Representatives.
+3. Makes conforming changes.
+Amendment explanation prepared by Anna Nguyen
+03/05/2025
+
+Fifty-seventh Legislature Finchem
+First Regular Session S.B. 1278
+FINCHEM FLOOR AMENDMENT
+SENATE AMENDMENTS TO S.B. 1278
+(Reference to FEDERALISM S/E Committee amendment)
+Amendment instruction key:
+[GREEN UNDERLINING IN BRACKETS] indicates text added to statute or
+previously enacted session law.
+[Green underlining in brackets] indicates text added to new session law
+or text restoring existing law.
+[GREEN STRIKEOUT IN BRACKETS] indicates new text removed from statute
+or previously enacted session law.
+[Green strikeout in brackets] indicates text removed from existing statute,
+previously enacted session law or new session law.
+<<Green carets>> indicate a section added to the bill.
+<<Green strikeout in carets>> indicates a section removed from the bill.
+1 The bill as proposed to be amended is reprinted as follows:
+2 Strike everything after the enacting clause and insert:
+3 "Section 1. Section 37-101, Arizona Revised Statutes, is amended to
+4 read:
+5 37-101. Definitions
+6 In this title, unless the context otherwise requires:
+7 1. "Agricultural lands" means lands which THAT are used or can be
+8 used principally for:
+9 (a) Raising crops, fruits, grains and similar farm products.
+10 (b) Algaculture. For the purposes of this subdivision
+11 "algaculture" means the controlled propagation, growth and harvest of
+12 algae.
+13 2. "Amortized value" means the value for improvements established
+14 pursuant to section 37-281.02, subsection G.
+15 3. "Commercial lands" means lands which THAT can be used
+16 principally for business, institutional, religious, charitable,
+17 governmental or recreational purposes, or any general purpose other than
+18 agricultural, grazing, mining, oil, homesite or rights-of-way.
+19 4. "Commissioner" means the state land commissioner.
+20 5. "Community identity package" means a design theme including such
+21 elements as architecture, landscape, lighting, street furniture, walls and
+22 signage.
+23 6. "Department" means the state land department.
+24 7. "Grazing lands" means lands which THAT can be used only for the
+25 ranging of livestock.
+26 8. "Holding lease" means a commercial lease issued solely to grant
+27 a limited use leasehold interest in state land in anticipation of future
+28 development.
+29 9. "Homesite lands" means lands which THAT are suitable for
+30 residential purposes.
+
+Senate Amendments to S.B. 1278
+1 10. "Improvements" means anything permanent in character which THAT
+2 is the result of labor or capital expended by the lessee or his THE
+3 LESSEE'S predecessors in interest on state land in its reclamation or
+4 development, and the appropriation of water thereon ON THE STATE LAND, and
+5 which THAT has enhanced the value of the land.
+6 11. "Infrastructure" means facilities or amenities, such as streets,
+7 utilities, landscaping and open space, which THAT are constructed or
+8 located on state lands and which THAT are intended to benefit more than
+9 the land on which they are immediately located by enhancing the
+10 development potential and value of the state lands impacted by the
+11 facility or amenities.
+12 12. "Leapfrog development" means the development of lands in a
+13 manner requiring the extension of public facilities and services from
+14 their existing terminal point through intervening undeveloped areas that
+15 are scheduled for development at a later time, according to the plans of
+16 the local governing body having jurisdiction for the area and which THAT
+17 is responsible for the provision of these facilities and services.
+18 13. "Leased school or university land" means school or university
+19 land for which a lease has been issued by the THIS state, or the territory
+20 of Arizona, under which the lessee retains rights.
+21 14. "Master developer" means a person who assumes, as a condition of
+22 a land disposition, the responsibilities prescribed by the department for
+23 infrastructure or community identity package amenities, or both, or for
+24 implementing a development plan containing a master plan area.
+25 15. "Participation contract" means a contract arising out of a sale
+26 together with other rights and obligations in trust lands whereby the
+27 department receives a share of the revenues generated by subsequent sales
+28 or leases.
+29 16. "Section of land" means an area of land consisting of six
+30 hundred forty acres.
+31 17. "State lands":
+32 (a) Means any land owned or held in trust, or otherwise, by the THIS
+33 state, including leased school or university land.
+34 (b) DOES NOT INCLUDE LANDS THAT ARE NOT HELD IN TRUST AND THAT ARE
+35 ACQUIRED AFTER THE EFFECTIVE DATE OF THIS AMENDMENT TO THIS SECTION.
+36 18. "Sublease" means an agreement in which the lessee relinquishes
+37 control of the leased land to another party for the purposes authorized in
+38 the lease.
+39 19. "Urban lands" means any state lands which THAT are adjoining
+40 existing commercially or homesite developed lands and which THAT are
+41 either:
+42 (a) Within the corporate boundaries of a city or town.
+43 (b) Adjacent to the corporate boundaries of a city or town.
+44 (c) Lands for which the designation as urban lands is requested
+45 pursuant to section 37-331.01.
+46 20. "Urban sprawl" means the development of lands in a manner
+47 requiring the extension of public facilities and services on the periphery
+48 of an existing urbanized area where such extension is not provided for in
+49 the existing plans of the local governing body having the responsibility
+-2-
+
+Senate Amendments to S.B. 1278
+1 for the provision of these facilities and services to the lands in
+2 question.
+3 Sec. 2. Title 41, chapter 4, Arizona Revised Statutes, is amended
+4 by adding article 8, to read:
+5 ARTICLE 8. DEPARTMENT OF NATURAL RESOURCES
+6 41-811. Definitions
+7 FOR THE PURPOSES OF THIS ARTICLE, UNLESS THE CONTEXT OTHERWISE
+8 REQUIRES:
+9 1. "COMMISSION" MEANS THE COMMISSION ON NATURAL RESOURCES
+10 ESTABLISHED PURSUANT TO SECTION 41-812.
+11 2. "DEPARTMENT" MEANS THE DEPARTMENT OF NATURAL RESOURCES.
+12 3. "DIRECTOR" MEANS THE EXECUTIVE OFFICER OF THE DEPARTMENT OF
+13 NATURAL RESOURCES WHO IS APPOINTED BY THE COMMISSION PURSUANT TO
+14 SECTION 41-812.
+15 4. "STATE LANDS":
+16 (a) MEANS ALL LANDS THAT ARE OWNED BY THIS STATE THAT ARE NOT STATE
+17 TRUST LANDS AND THAT ARE ACQUIRED AFTER THE EFFECTIVE DATE OF THIS
+18 SECTION.
+19 (b) DOES NOT INCLUDE LANDS ACQUIRED BY:
+20 (i) A UNIVERSITY UNDER THE ARIZONA BOARD OF REGENTS.
+21 (ii) THE DEPARTMENT OF TRANSPORTATION.
+22 41-812. Commission on natural resources; appointment;
+23 removal; meetings
+24 A. THE LAWS OF THIS STATE RELATING TO NATURAL RESOURCES SHALL BE
+25 ADMINISTERED BY THE DEPARTMENT OF NATURAL RESOURCES. CONTROL OF THE
+26 DEPARTMENT IS VESTED IN THE COMMISSION ON NATURAL RESOURCES. THE
+27 COMMISSION IS ESTABLISHED AND SHALL APPOINT A DIRECTOR TO ASSIST IN
+28 FULFILLING THE PURPOSES OF THIS ARTICLE. THE COMMISSION SHALL CONSIST OF
+29 FIVE MEMBERS APPOINTED AS PROVIDED IN SUBSECTION B OF THIS SECTION.
+30 APPOINTMENTS SHALL BE FOR A TERM OF FIVE YEARS AND EXPIRE ON THE THIRD
+31 MONDAY IN JANUARY OF THE APPROPRIATE YEAR.
+32 B. THE COMMISSION SHALL CONSIST OF THE FOLLOWING MEMBERS:
+33 [1. TWO MEMBERS WHO ARE APPOINTED BY THE GOVERNOR FROM A LIST OF
+34 SIX NAMES THE PRESIDENT OF THE SENATE PROVIDES TO THE GOVERNOR.
+35 2. TWO MEMBERS WHO ARE APPOINTED BY THE GOVERNOR FROM A LIST OF SIX
+36 NAMES THE SPEAKER OF THE HOUSE OF REPRESENTATIVES PROVIDES TO THE
+37 GOVERNOR.]
+38 [1. THREE MEMBERS WHO ARE APPOINTED BY THE GOVERNOR.
+39 2. ONE MEMBER WHO IS APPOINTED BY THE PRESIDENT OF THE SENATE.]
+40 3. ONE MEMBER WHO IS APPOINTED BY THE [GOVERNOR] [SPEAKER OF THE
+41 HOUSE OF REPRESENTATIVES].
+42 C. THE GOVERNOR, AFTER PUBLIC HEARING, MAY REMOVE A MEMBER FOR
+43 INEFFICIENCY, NEGLECT OF DUTY OR MISCONDUCT IN OFFICE. ON REMOVAL OF A
+44 MEMBER, THE GOVERNOR SHALL FILE IN THE OFFICE OF THE SECRETARY OF STATE A
+45 COMPLETE STATEMENT OF ALL CHARGES MADE AGAINST THE MEMBER AND THE FINDINGS
+46 ON THOSE CHARGES, TOGETHER WITH A COMPLETE RECORD OF THE PROCEEDINGS.
+47 D. EACH MEMBER OF THE COMMISSION, WHILE ATTENDING GENERAL OR
+48 SPECIFIC MEETINGS OF THE COMMISSION OR WHILE PERFORMING OFFICIAL DUTIES
+49 FOR THE COMMISSION, SHALL RECEIVE COMPENSATION AS DETERMINED PURSUANT TO
+-3-
+
+Senate Amendments to S.B. 1278
+1 SECTION 38-611. A COMMISSION MEMBER WHO IS OTHERWISE EMPLOYED AS A PUBLIC
+2 OFFICER MAY NOT RECEIVE SUCH PAYMENT IF IT IS PROHIBITED BY LAW.
+3 COMPENSATION AND EXPENSES SHALL BE PAID FROM THE STATE GENERAL FUND.
+4 E. THE COMMISSION SHALL HAVE ITS PRINCIPAL OFFICE AT THE STATE
+5 CAPITOL BUT MEETINGS MAY BE HELD AT ANY TIME OR PLACE WITHIN THIS STATE.
+6 THE COMMISSION SHALL MEET AT LEAST ONCE QUARTERLY. MEETINGS MAY BE HELD AT
+7 THE CALL OF THE CHAIRPERSON OR MAJORITY OF THE COMMISSION. A MAJORITY OF
+8 THE COMMISSION SHALL CONSTITUTE A QUORUM TO TRANSACT BUSINESS.
+9 41-813. Department of natural resources; establishment; land
+10 acquisition and management; powers and duties;
+11 definition
+12 A. THE DEPARTMENT OF NATURAL RESOURCES IS ESTABLISHED.
+13 B. NOTWITHSTANDING ANY OTHER LAW, INCLUDING SECTIONS 37-104 AND
+14 37-203, THE DEPARTMENT SHALL OVERSEE THE ACQUISITION AND MANAGEMENT OF ALL
+15 STATE LANDS. THE DEPARTMENT MAY HOLD OR CONVEY STATE LANDS AS OTHERWISE
+16 PROVIDED BY THE LAWS OF THIS STATE. THE DEPARTMENT MAY OPEN STATE LANDS
+17 FOR RECREATION, AGRICULTURE, RESOURCE EXTRACTION OR FOR OTHER PURPOSES AS
+18 DETERMINED BY THE DEPARTMENT.
+19 [C. THE DEPARTMENT SHALL HAVE THE RIGHT OF FIRST REFUSAL TO
+20 PURCHASE PRIVATE REAL PROPERTY THAT THE FEDERAL GOVERNMENT IS CONTRACTING
+21 TO ACQUIRE THROUGH A SALE, GIFT OR GRANT OR ANY OTHER TRANSFER OF AN
+22 OWNERSHIP INTEREST. ANY PRIVATE REAL PROPERTY OWNER THAT RECEIVES A
+23 PROPOSED CONTRACT OR HAS REAL PROPERTY UNDER CONTRACT PURSUANT TO THIS
+24 SUBSECTION SHALL FORWARD THE CONTRACT OR PROPOSED CONTRACT TO THE
+25 DEPARTMENT. IF THE DEPARTMENT CHOOSES NOT TO EXERCISE THE RIGHT OF FIRST
+26 REFUSAL, THE RIGHT IS PERMANENTLY EXTINGUISHED FOR THE PRIVATE REAL
+27 PROPERTY. IF THE DEPARTMENT'S RIGHT OF FIRST REFUSAL IS EXTINGUISHED, THE
+28 PRIVATE REAL PROPERTY OWNER IS EXEMPT FROM THE REQUIREMENT TO PROVIDE
+29 NOTICE TO THE DEPARTMENT AS OTHERWISE PROVIDED BY THIS SUBSECTION.
+30 D.] [C.] NOTWITHSTANDING ANY OTHER LAW, THE DIRECTOR MAY ISSUE,
+31 DENY OR MODIFY ANY PERMIT OR PERMITTING DECISION MADE BY AN AGENCY OF THIS
+32 STATE REGARDING THE EXTRACTION OF NATURAL RESOURCES.
+33 [E.] [D.] FOR THE PURPOSES OF THIS SECTION, "AGENCY" HAS THE SAME
+34 MEANING PRESCRIBED IN SECTION 41-1001."
+35 Enroll and engross to conform
+36 Amend title to conform
+MARK FINCHEM
+1278FloorFINCHEM.docx
+03/03/2025
+05:17 PM
+C: CT
+-4-
