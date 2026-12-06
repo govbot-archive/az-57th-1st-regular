@@ -1,0 +1,148 @@
+Title: 
+Official Title: 
+Source: versions - SENATE - Natural Resources - Strike Everything
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+Fifty-seventh Legislature Natural Resources
+First Regular Session S.B. 1236
+COMMITTEE ON NATURAL RESOURCES
+SENATE AMENDMENTS TO S.B. 1236
+(Reference to printed bill)
+1 Strike everything after the enacting clause and insert:
+2 "Section 1. Section 45-831.01, Arizona Revised Statutes, is amended
+3 to read:
+4 45-831.01. Water storage permits
+5 A. A person may apply to the director for a water storage permit and
+6 may store water at a storage facility only pursuant to a water storage
+7 permit.
+8 B. The director may issue a water storage permit to store water at a
+9 storage facility if the director determines that all of the following apply:
+10 1. The applicant has a right to use the proposed source of water OR
+11 THE PROPOSED SOURCE OF WATER IS STORMWATER THAT WILL BE RECHARGED FOR AQUIFER
+12 REPLENISHMENT IN A CONSTRUCTED UNDERGROUND STORAGE FACILITY PURSUANT TO
+13 SECTION 45-837.01. Any determination made by the director for purposes of
+14 this subsection regarding the validity, nature, extent or relative priority
+15 of a water right claimed by the applicant or another person is not binding
+16 in any other administration proceeding or in any judicial proceeding.
+17 2. The applicant has applied for any water quality permit required by
+18 the department of environmental quality under title 49, chapter 2, article
+19 3 and by federal law.
+20 3. The water storage will occur at a permitted storage facility.
+21 C. In addition to the requirements of subsection B of this section,
+22 if the applicant has applied for a water storage permit to store water at a
+23 groundwater savings facility, the director shall not issue the water storage
+24 permit unless the applicant has agreed in writing to comply with the plan by
+25 which the quantity of groundwater saved at the facility will be proved each
+26 year.
+27 D. If the director issues a water storage permit, the director may
+28 make, if possible, the following determinations:
+29 1. Whether the water to be stored is water that cannot reasonably be
+30 used directly by the applicant and otherwise meets the requirements of
+31 section 45-852.01 for long-term storage credits.
+32 2. If use of the water to be stored is appurtenant to a particular
+33 location, and if so, where the water may be legally used after recovery. Any
+34 determination made by the director for purposes of this subsection regarding
+35 the validity, nature, extent or relative priority of a water right claimed
+36 by the applicant or another person is not binding in any other administrative
+37 proceeding or in any judicial proceeding.
+38 E. The director may issue a water storage permit for a period of not
+39 more than fifty years, except that:
+40 1. On request of the holder of the permit, the director may renew the
+41 permit if the director determines that the requirements of subsection B of
+42 this section apply and, if the requirement of subsection C of this section
+
+Senate Amendments to S.B. 1236
+1 applied at the time of issuance, that the requirement of subsection C of
+2 this section applies at the time of renewal.
+3 2. Subject to the provisions of this chapter, the holder of long-term
+4 storage credits earned pursuant to the permit may recover the water over a
+5 period longer than the duration of the permit.
+6 F. The holder of a water storage permit may apply to the director for
+7 approval to convey the permit to another person. The director may approve
+8 the conveyance if the director determines that the person to whom the permit
+9 is to be conveyed and the water storage will continue to meet the applicable
+10 requirements of this section. If long-term storage credits accrued pursuant
+11 to the water storage permit are being assigned pursuant to section 45-854.01
+12 with the water storage permit, the director shall be given notice of the
+13 impending assignment of long-term storage credits at the time the holder of
+14 the water storage permit applies to convey the permit.
+15 G. A person who holds a water storage permit may apply to the director
+16 on a form approved by the director for a modification of that water storage
+17 permit. The director may modify the permit within twenty days of AFTER
+18 receiving the application without complying with section 45-871.01 if all of
+19 the following apply:
+20 1. The holder of the storage facility permit with which the water
+21 storage permit is affiliated has consented to the modification.
+22 2. The modification to the water storage permit does not require a
+23 modification of the affiliated water storage facility permit.
+24 3. The only modification requested is to add an amount of Colorado
+25 river water as a type of water to be stored under the water storage permit.
+26 4. Water storage of Colorado river water has previously been permitted
+27 at the affiliated storage facility.
+28 5. The person requesting the modification has the right to use the
+29 Colorado river water.
+30 H. A water storage permit shall include the following information:
+31 1. The name and mailing address of the person to whom the permit is
+32 issued.
+33 2. The storage facility where the water storage will occur and the
+34 name of the active management area, irrigation non-expansion area,
+35 groundwater basin or groundwater sub-basin SUBBASIN, as applicable, in which
+36 that facility is located.
+37 3. The maximum annual amount of water that may be stored.
+38 4. If the applicable finding of subsection D of this section has been
+39 made, whether the water to be stored is water that cannot reasonably be used
+40 directly by the applicant.
+41 5. If the applicable finding of subsection D of this section has been
+42 made, any restrictions on where the water to be stored may legally be used.
+43 6. Other conditions consistent with this chapter.
+44 7. The duration of the permit.
+45 I. If the water storage will occur at a groundwater savings facility,
+46 the water storage permit shall include, in addition to the information
+47 required by subsection H of this section, the requirements of the plan by
+48 which the quantity of groundwater saved at the storage facility will be
+49 proved each year.
+-2-
+
+Senate Amendments to S.B. 1236
+1 J. If the director of the department of water resources decides to
+2 issue a water storage permit and the applicant has not received a water
+3 quality permit required by the department of environmental quality under
+4 title 49, chapter 2, article 3 and by federal law, the director of the
+5 department of water resources shall make receipt of the water quality permit
+6 a condition of the water storage permit and the holder of the water storage
+7 permit shall not store water until receiving the water quality permit.
+8 Sec. 2. Title 45, chapter 3.1, article 3, Arizona Revised Statutes,
+9 is amended by adding section 45-837.01, to read:
+10 45-837.01. Stormwater storage; replenishment credits
+11 A. A STORER MAY RECHARGE STORMWATER WITHIN A CONSTRUCTED UNDERGROUND
+12 STORAGE FACILITY PURSUANT TO THE OPERATIONAL TERMS OF THE WATER STORAGE AND
+13 CONSTRUCTED UNDERGROUND STORAGE FACILITY PERMITS AND IN COMPLIANCE WITH ALL
+14 APPLICABLE WATER QUALITY PERMITS AND RECEIVE A REPLENISHMENT CREDIT.
+15 B. THE DIRECTOR SHALL ANNUALLY DETERMINE THE QUANTITY OF STORMWATER
+16 RECHARGED BY A STORER AND SHALL CREDIT THE STORER'S REPLENISHMENT CREDIT
+17 ACCOUNT WITH NINETY-FIVE PERCENT OF THE TOTAL VOLUME OF RECHARGED STORMWATER
+18 IN THE PREVIOUS CALENDAR YEAR. THE DIRECTOR SHALL MAINTAIN A RECORD OF
+19 EARNED AND TRANSFERRED REPLENISHMENT CREDITS FOR EACH CREDIT HOLDER AND SHALL
+20 DEBIT CREDITS FROM THE HOLDER'S ACCOUNT EQUAL TO THE AMOUNT OF CREDITS USED.
+21 C. A STORER MAY USE REPLENISHMENT CREDITS OR TRANSFER THE CREDITS TO
+22 ANY OTHER ELIGIBLE ENTITY AND OFFSET AN EQUAL AMOUNT OF THE STORER'S
+23 REPLENISHMENT OBLIGATION WITHIN THE SAME SUBBASIN FOR ANY YEAR. A STORER
+24 MAY USE REPLENISHMENT CREDITS TO OFFSET THE STORER'S REPLENISHMENT IF THE
+25 OFFSET IS FOR EITHER:
+26 1. GROUNDWATER WITHDRAWN FROM A WELL WITHIN TWO MILES OF THE
+27 CONSTRUCTED UNDERGROUND STORAGE FACILITY WHERE REPLENISHMENT OCCURRED.
+28 2. GROUNDWATER WITHDRAWN AND SERVED BY A WATER PROVIDER WITHIN THE
+29 WATER PROVIDER'S SERVICE AREA AND A PORTION OF THE SERVICE AREA IS LOCATED
+30 WITHIN TWO MILES OF THE CONSTRUCTED UNDERGROUND STORAGE FACILITY WHERE THE
+31 REPLENISHMENT OCCURRED.
+32 D. THE DIRECTOR SHALL TREAT REPLENISHMENT CREDITS AS GROUNDWATER AND
+33 NOT AS STORED WATER."
+34 Amend title to conform
+1236NR.docx
+02/13/2025
+1:59 PM
+C: CT
+-3-

@@ -1,0 +1,185 @@
+Title: 
+Official Title: 
+Source: versions - SENATE - Mesnard flr amend (ref FIN) adopted
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+Bill Number: H.B. 2370
+Mesnard Floor Amendment
+Reference to: Finance Committee Amendment
+Amendment drafted by: Molly Graver
+FLOOR AMENDMENT EXPLANATION
+1. Exempts, from the requirement for a life care facility to provide sequential entrance
+fee refunds to residents:
+a) life care contracts executed before January 1, 2026; or
+b) life care contracts that provide for the payment of a refundable portion of an
+entrance fee, with a maximum waiting period which may not exceed three years
+from when the resident vacates the unit.
+2. Requires a life care facility to pay a required entrance fee refund to the resident,
+the resident’s estate, other resident-designated institutional or personal payees or
+other payees, if:
+a) the refund is owed pursuant to the contract between the facility and the
+resident;
+b) the resident’s residential unit is next in line to receive a refund based on the
+sequential numbering system; and
+c) sufficient monies are available from new resident entrance fees to provide the
+full amount of the refund.
+3. Applies the sequential refund requirement, associated exemptions and conditions
+of refund release to life care contracts entered into on or after December 31, 2025.
+4. Makes technical and conforming changes.
+Amendment explanation prepared by Anastasia Lobo
+05/06/2025
+
+Fifty-seventh Legislature Mesnard
+First Regular Session H.B. 2370
+MESNARD FLOOR AMENDMENT
+SENATE AMENDMENTS TO H.B. 2370
+(Reference to FINANCE Committee amendment)
+Amendment instruction key:
+[GREEN UPPERCASE UNDERLINING IN BRACKETS] indicates that the amendment is adding text to
+statute or previously enacted session law.
+[Green lowercase underlining in brackets] indicates that the amendment is adding text to new
+session law or is restoring previously stricken text to existing statute.
+[GREEN UPPERCASE STRIKEOUT IN BRACKETS] indicates that the amendment is removing new text from
+statute or previously enacted session law.
+[Green lowercase strikeout in brackets] indicates that the amendment is removing text from
+existing statute, previously enacted session law or new session law.
+<<Double green carets enclosing an entire section>> indicates that the amendment is adding the
+section to the bill.
+<<Green strikeout with double green carets enclosing an entire section>> indicates that the
+amendment is removing the section to the bill.
+{{ORANGE UPPERCASE UNDERLINING IN DOUBLE CURLY BRACKETS}} indicates that the amendment to an
+amendment is adding text to statute or previously enacted session law.
+{{Orange lowercase underlining in double curly brackets}} indicates that the amendment to an
+amendment is adding text to new session law or is restoring previously stricken text to
+existing statute.
+{{ORANGE UPPERCASE STRIKEOUT IN DOUBLE CURLY BRACKETS}} indicates that the amendment to an
+amendment is removing new text from statute or previously enacted session law.
+{{Orange lowercase strikeout in double curly brackets}} indicates that the amendment to an
+amendment is removing text from existing statute, previously enacted session law or new
+session law.
+≤≤Double orange underlined carets enclosing an entire section≥≥ indicate that the amendment to
+an amendment is adding the section to the bill.
+≤≤Orange strikeout with double orange underlined carets enclosing an entire section≥≥
+indicates that the amendment to an amendment is removing the section from the bill.
+1 The bill as proposed to be amended is reprinted as follows:
+2 Section 1. Section 20-1804, Arizona Revised Statutes, is amended to
+3 read:
+4 20-1804. Entrance fee escrow; refundable fee
+5 A. As a condition for the issuance of a permit pursuant to section
+6 20-1803, the director shall require that the provider establish an escrow
+7 account with a licensed agent which provides that all of any entrance fee
+8 received by the provider prior to BEFORE the date the resident is
+9 permitted ALLOWED to occupy his or her living unit in the facility or the
+10 date the contract holder is to begin receiving services in his or her
+11 private residence be placed in escrow with a bank, trust company or other
+12 escrow agent approved by the director, subject to the condition that such
+13 funds may be released only as follows:
+14 1. If the entrance fee applies to a contract holder who will be
+15 receiving services in his or her private residence, the entrance fee shall
+16 be released to the provider at such time as the life care contract
+17 commences.
+
+Senate Amendments to H.B. 2370
+1 2. If the entrance fee applies to a living unit which THAT has been
+2 previously occupied in the facility, the entrance fee shall be released to
+3 the provider at such time as the living unit becomes available for
+4 occupancy by the new resident.
+5 3. If the entrance fee applies to a living unit which THAT has not
+6 previously been occupied by any resident, the entrance fee, or that
+7 portion of the entrance fee not to be held in escrow pursuant to section
+8 20-1806, shall be released to the provider at such time as the director is
+9 satisfied that all of the following conditions exist:
+10 (a) Construction or purchase of the facility has been substantially
+11 completed and an occupancy permit covering the living unit has been issued
+12 by the local government having authority to issue such permits.
+13 (b) A commitment has been received by the provider for any
+14 permanent mortgage loan or other long-term financing described in the
+15 statement of anticipated source and application of funds submitted by the
+16 provider as part of its permit application, and any conditions of the
+17 commitment prior to BEFORE disbursement of funds thereunder have been
+18 substantially satisfied.
+19 (c) Aggregate entrance fees received or receivable by the provider
+20 pursuant to binding life care contracts, plus the anticipated proceeds of
+21 any first mortgage loan or other long-term financing commitment are equal
+22 to not less than ninety per cent PERCENT of the aggregate cost of
+23 constructing or purchasing, equipping and furnishing the facility plus not
+24 less than ninety per cent PERCENT of the funds estimated in the statement
+25 of anticipated source and application of funds submitted by the provider
+26 as part of its permit application, to be necessary to fund start-up losses
+27 and assure full performance of the obligations of the provider pursuant to
+28 life care contracts.
+29 B. If the funds in an escrow account required to be established
+30 under subsection A OF THIS SUBSECTION are not released within such time as
+31 provided by rules and regulations issued by the director, then such funds
+32 shall be returned by the escrow agent to the persons who had made payment
+33 to the provider.
+34 C. An entrance fee held in escrow may be returned by the escrow
+35 agent to the person or persons who had made payment to the provider at any
+36 time upon ON receipt by the escrow agent of notice from the provider that
+37 such person is entitled to a refund of the entrance fee.
+38 D. WITHIN SIXTY DAYS AFTER A FACILITY RECEIVES A RESIDENT'S NOTICE
+39 TO VACATE, THE FACILITY SHALL ASSIGN THE VACATED UNIT A SEQUENTIAL REFUND
+40 NUMBER AMONG ALL THE AVAILABLE UNITS WITH REFUNDABLE ENTRANCE FEES AND
+41 PROVIDE REFUNDS IN ORDER BASED ON THE SEQUENTIAL REFUND NUMBER{{, SUBJECT
+42 TO SUBSECTIONS E AND F OF THIS SECTION.}} {{IF:
+43 1. THE LIFE CARE CONTRACT PROVIDES FOR A REFUNDABLE ENTRANCE FEE.
+44 2. THE TERMS UNDER A LIFE CARE CONTRACT FOR ISSUING A SEQUENTIAL
+45 REFUND NUMBER ARE FULFILLED.}}
+46 [3. THE UNIT IS RESTORED PURSUANT TO SUBSECTION F OF THIS SECTION.]
+47 E. SUBSECTION D OF THIS SECTION DOES NOT APPLY TO A LIFE CARE
+48 CONTRACT [THAT SPECIFICALLY PROVIDES FOR A TWO-YEAR WAITING PERIOD BEFORE
+49 A FACILITY IS REQUIRED TO PROVIDE A REFUND.
+50 F. AFTER A UNIT IS VACATED, A FACILITY MAY RESTORE THE UNIT TO ITS
+51 ORIGINAL CONDITION. THE FACILITY MAY IMPOSE MONTHLY FEES UNTIL ALL
+-2-
+
+Senate Amendments to H.B. 2370
+1 PERSONAL PROPERTY IS REMOVED, AND THE FACILITY MAY REMOVE ANY PERSONAL
+2 PROPERTY BEGINNING ON THE TWENTY-FIRST DAY AFTER THE FACILITY RECEIVES THE
+3 RESIDENT'S NOTICE TO VACATE.] [IF EITHER OF THE FOLLOWING APPLIES:
+4 1. THE LIFE CARE CONTRACT IS EXECUTED BEFORE] {{THE EFFECTIVE DATE
+5 OF THIS AMENDMENT TO THIS SECTION.}}{{JANUARY 1, 2026.}}
+6 [2. THE LIFE CARE CONTRACT] {{ESTABLISHES A MAXIMUM WAITING PERIOD
+7 OF NOT MORE THAN TWO YEARS BEFORE A FACILITY IS REQUIRED TO PROVIDE A
+8 REFUND.}} {{PROVIDES FOR THE PAYMENT OF A REFUNDABLE PORTION OF THE
+9 ENTRANCE FEE, WITH A MAXIMUM WAITING PERIOD WHICH MAY NOT EXCEED THREE
+10 YEARS FROM WHEN THE RESIDENT VACATES THE UNIT.}}
+11 {{F. A FACILITY THAT IS REQUIRED TO PAY A REFUNDABLE ENTRANCE FEE
+12 PURSUANT TO SUBSECTION D OF THIS SECTION SHALL PAY A REFUND TO THE
+13 RESIDENT, THE RESIDENT'S ESTATE, OTHER INSTITUTIONAL OR PERSONAL PAYEES
+14 DESIGNATED BY THE RESIDENT OR OTHER PAYEES AS PER APPLICABLE LAW IN
+15 CONNECTION WITH THE RESIDENT VACATING THE RESIDENTIAL UNIT IF ALL OF THE
+16 FOLLOWING ARE SATISFIED:
+17 1. THE REFUND IS OWED PURSUANT TO THE CONTRACT BETWEEN THE FACILITY
+18 AND THE RESIDENT.
+19 2. THE RESIDENT'S RESIDENTIAL UNIT IS NEXT IN LINE BASED ON THE
+20 SEQUENTIAL NUMBERING SYSTEM TO RECEIVE A REFUND.
+21 3. SUFFICIENT MONIES ARE AVAILABLE FROM NEW RESIDENT ENTRANCE FEES
+22 TO PROVIDE THE FULL AMOUNT OF THE REFUND.}}
+23 D. [G.] [{{F.}}] {{G.}} Nothing in This section shall be
+24 interpreted as requiring DOES NOT REQUIRE the escrow of any nonrefundable
+25 application fee, designated as such in the permit application required by
+26 section 20-1802, received by the provider from a prospective resident or
+27 contract holder.
+28 ≤≤Sec. 2. Applicability
+29 Section 20-1804, Arizona Revised Statutes, as amended by this act,
+30 applies to contracts that are entered into on or after December 31,
+31 2025.≥≥
+32 Sec. 3. Effective date
+33 Section 20-1804, Arizona Revised Statutes, as amended by this act,
+34 is effective from and after December 31, 2025.
+35 Enroll and engross to conform
+36 Amend title to conform
+J.D. MESNARD
+2370FloorMESNARD.docx
+04/28/2025
+5:31 PM
+C: SK
+2370FloorMESNARD.docx
+05/06/2025
+1:23 PM
+S: MG/ci
+-3-

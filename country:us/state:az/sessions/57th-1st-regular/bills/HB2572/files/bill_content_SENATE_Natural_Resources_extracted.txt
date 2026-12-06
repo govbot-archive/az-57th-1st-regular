@@ -1,0 +1,2077 @@
+Title: 
+Official Title: 
+Source: versions - SENATE - Natural Resources
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+Fifty-seventh Legislature Natural Resources
+First Regular Session H.B. 2572
+COMMITTEE ON NATURAL RESOURCES
+SENATE AMENDMENTS TO H.B. 2572
+(Reference to House engrossed bill)
+Amendment instruction key:
+[GREEN UNDERLINING IN BRACKETS] indicates text added to statute or
+previously enacted session law.
+[Green underlining in brackets] indicates text added to new session law
+or text restoring existing law.
+[GREEN STRIKEOUT IN BRACKETS] indicates new text removed from statute
+or previously enacted session law.
+[Green strikeout in brackets] indicates text removed from existing statute,
+previously enacted session law or new session law.
+<<Green carets>> indicate a section added to the bill.
+<<Green strikeout in carets>> indicates a section removed from the bill.
+1 The bill as proposed to be amended is reprinted as follows:
+2 Section 1. Section 9-463.01, Arizona Revised Statutes, is amended
+3 to read:
+4 9-463.01. Authority
+5 A. Pursuant to this article, the legislative body of every
+6 municipality shall regulate the subdivision of all lands within its
+7 corporate limits.
+8 B. The legislative body of a municipality shall exercise the
+9 authority granted in subsection A of this section by ordinance
+10 prescribing:
+11 1. Procedures to be followed in the preparation, submission, review
+12 and approval or rejection of all final plats.
+13 2. Standards governing the design of subdivision plats.
+14 3. Minimum requirements and standards for the installation of
+15 subdivision streets, sewer and water utilities and improvements as a
+16 condition of final plat approval.
+17 C. By ordinance, the legislative body of any municipality shall:
+18 1. Require the preparation, submission and approval of a
+19 preliminary plat as a condition precedent to submission of a final plat.
+20 2. Establish the procedures to be followed in the preparation,
+21 submission, review and approval of preliminary plats.
+22 3. Make requirements as to the form and content of preliminary
+23 plats.
+24 4. Either determine that certain lands may not be subdivided, by
+25 reason of adverse topography, periodic inundation, adverse soils,
+26 subsidence of the earth's surface, high water table, lack of water or
+27 other natural or man-made hazard to life or property, or control the lot
+28 size, establish special grading and drainage requirements and impose other
+29 regulations deemed reasonable and necessary for the public health, safety
+30 or general welfare on any lands to be subdivided affected by such
+31 characteristics.
+
+Senate Amendments to H.B. 2572
+1 5. Require payment of a proper and reasonable fee by the subdivider
+2 based upon ON the number of lots or parcels on the surface of the land to
+3 defray municipal costs of plat review and site inspection.
+4 6. Require the dedication of public streets, sewer and water
+5 utility easements or rights-of-way, within the proposed subdivision.
+6 7. Require the preparation and submission of acceptable engineering
+7 plans and specifications for the installation of required street, sewer,
+8 electric and water utilities, drainage, flood control, adequacy of water
+9 and improvements as a condition precedent to recordation of an approved
+10 final plat.
+11 8. Require the posting of performance bonds, assurances or such
+12 other security as may be appropriate and necessary to assure the
+13 installation of required street, sewer, electric and water utilities,
+14 drainage, flood control and improvements meeting established minimum
+15 standards of design and construction.
+16 D. The legislative body of any municipality may require by
+17 ordinance that land areas within a subdivision be reserved for parks,
+18 recreational facilities, school sites and fire stations subject to the
+19 following conditions:
+20 1. The requirement may only be made upon ON preliminary plats filed
+21 at least thirty days after the adoption of a general or specific plan
+22 affecting the land area to be reserved.
+23 2. The required reservations are in accordance with definite
+24 principles and standards adopted by the legislative body.
+25 3. The land area reserved shall be of such a size and shape as to
+26 permit ALLOW the remainder of the land area of the subdivision within
+27 which the reservation is located to develop in an orderly and efficient
+28 manner.
+29 4. The land area reserved shall be in such multiples of streets and
+30 parcels as to permit ALLOW an efficient division of the reserved area in
+31 the event that it is not acquired within the prescribed period.
+32 E. The public agency for whose benefit an area has been reserved
+33 shall have a period of one year after recording the final subdivision plat
+34 to enter into an agreement to acquire such reserved land area. The
+35 purchase price shall be the fair market value of the reserved land area at
+36 the time of the filing of the preliminary subdivision plat plus the taxes
+37 against such reserved area from the date of the reservation and any other
+38 costs incurred by the subdivider in the maintenance of such reserved area,
+39 including the interest cost incurred on any loan covering such reserved
+40 area.
+41 F. If the public agency for whose benefit an area has been reserved
+42 does not exercise the reservation agreement set forth in subsection E of
+43 this section within such one year ONE-YEAR period or such extended period
+44 as may be mutually agreed upon ON by such public agency and the
+45 subdivider, the reservation of such area shall terminate.
+- 2 -
+
+Senate Amendments to H.B. 2572
+1 G. The legislative body of every municipality shall comply with
+2 this article and applicable state statutes pertaining to the hearing,
+3 approval or rejection, and recordation of:
+4 1. Final subdivision plats.
+5 2. Plats filed for the purpose of reverting to acreage of land
+6 previously subdivided.
+7 3. Plats filed for the purpose of vacating streets or easements
+8 previously dedicated to the public.
+9 4. Plats filed for the purpose of vacating or redescribing lot or
+10 parcel boundaries previously recorded.
+11 H. Approval of every preliminary and final plat by a legislative
+12 body is conditioned upon ON compliance by the subdivider with:
+13 1. Rules as may be established by the department of transportation
+14 relating to provisions for the safety of entrance upon ON and departure
+15 from abutting state primary highways.
+16 2. Rules as may be established by a county flood control district
+17 relating to the construction or prevention of construction of streets in
+18 land established as being subject to periodic inundation.
+19 3. Rules as may be established by the department of health services
+20 or a county health department relating to the provision of domestic water
+21 supply and sanitary sewage disposal.
+22 I. If the subdivision is comprised COMPOSED of subdivided lands, as
+23 defined in section 32-2101, and is within an active management area, as
+24 defined in section 45-402, the final plat shall not be approved unless it
+25 is accompanied by a certificate of assured water supply issued by the
+26 director of water resources, or unless the subdivider has obtained a
+27 written commitment of water service for the subdivision from a city, town
+28 or private water company designated as having an assured water supply by
+29 the director of water resources pursuant to section 45-576 or is exempt
+30 from the requirement pursuant to section 45-576. The legislative body of
+31 the municipality shall note on the face of the final plat that a
+32 certificate of assured water supply has been submitted with the plat or
+33 that the subdivider has obtained a written commitment of water service for
+34 the proposed subdivision from a city, town or private water company
+35 designated as having an assured water supply, pursuant to section 45-576,
+36 or is exempt from the requirement pursuant to section 45-576.
+37 J. Except as provided in subsections K and P of this section, if
+38 the subdivision is composed of subdivided lands as defined in section
+39 32-2101 outside of an INITIAL active management area and the director of
+40 water resources has given written notice to the municipality pursuant to
+41 section 45-108, subsection H, the final plat shall not be approved unless
+42 one of the following applies:
+43 1. The director of water resources has determined that there is an
+44 adequate water supply for the subdivision pursuant to section 45-108 and
+45 the subdivider has included the report with the plat.
+- 3 -
+
+Senate Amendments to H.B. 2572
+1 2. The subdivider has obtained a written commitment of water
+2 service for the subdivision from a city, town or private water company
+3 designated as having an adequate water supply by the director of water
+4 resources pursuant to section 45-108.
+5 K. The legislative body of a municipality that has received written
+6 notice from the director of water resources pursuant to section 45-108,
+7 subsection H or that has adopted an ordinance pursuant to subsection O of
+8 this section may provide by ordinance an exemption from the requirement in
+9 subsection J or O of this section for a subdivision that the director of
+10 water resources has determined will have an inadequate water supply
+11 because the water supply will be transported to the subdivision by motor
+12 vehicle or train if all of the following apply:
+13 1. The legislative body determines that there is no feasible
+14 alternative water supply for the subdivision and that the transportation
+15 of water to the subdivision will not constitute a significant risk to the
+16 health and safety of the residents of the subdivision.
+17 2. If the water to be transported to the subdivision will be
+18 withdrawn or diverted in the service area of a municipal provider as
+19 defined in section 45-561, the municipal provider has consented to the
+20 withdrawal or diversion.
+21 3. If the water to be transported is groundwater, the
+22 transportation complies with the provisions governing the transportation
+23 of groundwater in title 45, chapter 2, article 8.
+24 4. The transportation of water to the subdivision meets any
+25 additional conditions imposed by the legislative body.
+26 L. A municipality that adopts the exemption authorized by
+27 subsection K of this section shall give written notice of the adoption of
+28 the exemption, including a certified copy of the ordinance containing the
+29 exemption, to the director of water resources, the director of
+30 environmental quality and the state real estate commissioner. If the
+31 municipality later rescinds the exemption, the municipality shall give
+32 written notice of the rescission to the director of water resources, the
+33 director of environmental quality and the state real estate
+34 commissioner. A municipality that rescinds an exemption adopted pursuant
+35 to subsection K of this section shall not readopt the exemption for at
+36 least five years after the rescission becomes effective.
+37 M. If the legislative body of a municipality approves a subdivision
+38 plat pursuant to subsection J, paragraph 1 or 2 or subsection O of this
+39 section, the legislative body shall note on the face of the plat that the
+40 director of water resources has reported that the subdivision has an
+41 adequate water supply or that the subdivider has obtained a commitment of
+42 water service for the proposed subdivision from a city, town or private
+43 water company designated as having an adequate water supply pursuant to
+44 section 45-108.
+- 4 -
+
+Senate Amendments to H.B. 2572
+1 N. If the legislative body of a municipality approves a subdivision
+2 plat pursuant to an exemption authorized by subsection K of this section
+3 or granted by the director of water resources pursuant to section
+4 45-108.02 or 45-108.03:
+5 1. The legislative body shall give written notice of the approval
+6 to the director of water resources and the director of environmental
+7 quality.
+8 2. The legislative body shall include on the face of the plat a
+9 statement that the director of water resources has determined that the
+10 water supply for the subdivision is inadequate SUFFICIENT GROUNDWATER,
+11 SURFACE WATER OR EFFLUENT OF ADEQUATE QUALITY MIGHT NOT BE CONTINUOUSLY,
+12 LEGALLY OR PHYSICALLY AVAILABLE TO SATISFY THE WATER NEEDS OF THE
+13 SUBDIVISION FOR ONE HUNDRED YEARS and a statement describing the exemption
+14 under which the plat was approved, including a statement that the
+15 legislative body or the director of water resources, whichever applies,
+16 has determined that the specific conditions of the exemption were met. If
+17 the director subsequently informs the legislative body that the
+18 subdivision is being served by a water provider that has been designated
+19 by the director as having an adequate water supply pursuant to section
+20 45-108, the legislative body shall record in the county recorder's office
+21 a statement disclosing that fact.
+22 O. If a municipality has not been given written notice by the
+23 director of water resources pursuant to section 45-108, subsection H, the
+24 legislative body of the municipality, to protect the public health and
+25 safety, may provide by ordinance that, except as provided in subsections K
+26 and P of this section, the final plat of a subdivision located in the
+27 municipality and outside of an INITIAL active management area will not be
+28 approved by the legislative body unless the director of water resources
+29 has determined that there is an adequate water supply for the subdivision
+30 pursuant to section 45-108 or the subdivider has obtained a written
+31 commitment of water service for the subdivision from a city, town or
+32 private water company designated as having an adequate water supply by the
+33 director of water resources pursuant to section 45-108. Before holding a
+34 public hearing to consider whether to enact an ordinance pursuant to this
+35 subsection, a municipality shall provide written notice of the hearing to
+36 the board of supervisors of the county in which the municipality is
+37 located. A municipality that enacts an ordinance pursuant to this
+38 subsection shall give written notice of the enactment of the ordinance,
+39 including a certified copy of the ordinance, to the director of water
+40 resources, the director of environmental quality, the state real estate
+41 commissioner and the board of supervisors of the county in which the
+42 municipality is located. If a municipality enacts an ordinance pursuant
+43 to this subsection, water providers may be eligible to receive monies in a
+44 water supply development fund, as otherwise provided by law.
+45 P. Subsections J and O of this section do not apply to:
+- 5 -
+
+Senate Amendments to H.B. 2572
+1 1. A proposed subdivision that the director of water resources has
+2 determined will have an inadequate water supply pursuant to section 45-108
+3 if the director grants an exemption for the subdivision pursuant to
+4 section 45-108.02 and the exemption has not expired or if the director
+5 grants an exemption pursuant to section 45-108.03.
+6 2. A proposed subdivision that received final plat approval from
+7 the municipality before the requirement for an adequate water supply
+8 became effective in the municipality if the plat has not been materially
+9 changed since it received the final plat approval. If changes were made
+10 to the plat after the plat received the final plat approval, the director
+11 of water resources shall determine whether the changes are material
+12 pursuant to the rules adopted by the director to implement section
+13 45-108. If the municipality approves a plat pursuant to this paragraph
+14 and the director of water resources has determined that there is an
+15 inadequate water supply for the subdivision pursuant to section 45-108,
+16 the municipality shall note this on the face of the plat THAT THE DIRECTOR
+17 OF WATER RESOURCES HAS DETERMINED THAT SUFFICIENT GROUNDWATER, SURFACE
+18 WATER OR EFFLUENT OF ADEQUATE QUALITY MIGHT NOT BE CONTINUOUSLY, LEGALLY
+19 OR PHYSICALLY AVAILABLE TO SATISFY THE WATER NEEDS OF THE SUBDIVISION FOR
+20 ONE HUNDRED YEARS.
+21 Q. If the subdivision is composed of subdivided lands as defined in
+22 section 32-2101 outside of an INITIAL active management area and the
+23 municipality has not received written notice pursuant to section 45-108,
+24 subsection H and has not adopted an ordinance pursuant to subsection O of
+25 this section:
+26 1. If the director of water resources has determined that there is
+27 an adequate water supply for the subdivision pursuant to section 45-108 or
+28 if the subdivider has obtained a written commitment of water service for
+29 the subdivision from a city, town or private water company designated as
+30 having an adequate water supply by the director of water resources
+31 pursuant to section 45-108, the municipality shall note this on the face
+32 of the plat if the plat is approved.
+33 2. If the PLAT IS APPROVED AND THE director of water resources has
+34 determined that there is an inadequate water supply for the subdivision
+35 pursuant to section 45-108, the municipality shall note this THAT THE
+36 DIRECTOR OF WATER RESOURCES HAS DETERMINED THAT SUFFICIENT GROUNDWATER,
+37 SURFACE WATER OR EFFLUENT OF ADEQUATE QUALITY MIGHT NOT BE CONTINUOUSLY,
+38 LEGALLY OR PHYSICALLY AVAILABLE TO SATISFY THE WATER NEEDS OF THE
+39 SUBDIVISION FOR ONE HUNDRED YEARS on the face of the plat if the plat is
+40 approved.
+41 R. Every municipality is responsible for the recordation of all
+42 final plats approved by the legislative body and shall receive from the
+43 subdivider and transmit to the county recorder the recordation fee
+44 established by the county recorder.
+- 6 -
+
+Senate Amendments to H.B. 2572
+1 S. Pursuant to provisions of applicable state statutes, the
+2 legislative body of any municipality may itself prepare or have prepared a
+3 plat for the subdivision of land under municipal ownership.
+4 T. The legislative bodies of cities and towns may regulate by
+5 ordinance land splits within their corporate limits. Authority granted
+6 under this section refers to the determination of division lines, area and
+7 shape of the tracts or parcels and does not include authority to regulate
+8 the terms or condition of the sale or lease nor does it include the
+9 authority to regulate the sale or lease of tracts or parcels that are not
+10 the result of land splits as defined in section 9-463.
+11 U. For any subdivision that consists of ten or fewer lots, tracts
+12 or parcels, each of which is of a size as prescribed by the legislative
+13 body, the legislative body of each municipality may expedite the
+14 processing of or waive the requirement to prepare, submit and receive
+15 approval of a preliminary plat as a condition precedent to submitting a
+16 final plat and may waive or reduce infrastructure standards or
+17 requirements proportional to the impact of the subdivision. Requirements
+18 for dust-controlled access and drainage improvements shall not be waived.
+19 Sec. 2. Section 11-823, Arizona Revised Statutes, is amended to
+20 read:
+21 11-823. Water supply; adequacy; exemptions
+22 A. To protect the public health and safety, the general regulations
+23 adopted by the board pursuant to section 11-821, subsection B, if approved
+24 by unanimous vote of the board of supervisors, may provide that, except as
+25 provided in subsection C and subsection D, paragraph 1 of this section,
+26 the board shall not approve a final plat for a subdivision composed of
+27 subdivided lands, as defined in section 32-2101, located outside of an
+28 INITIAL active management area, as defined in section 45-402, OR LOCATED
+29 WITHIN A SUBSEQUENT ACTIVE MANAGEMENT AREA, AS DEFINED IN SECTION 45-402,
+30 unless one of the following applies:
+31 1. The director of water resources has determined that there is an
+32 adequate water supply for the subdivision pursuant to section 45-108 and
+33 the subdivider has included the report with the plat.
+34 2. The subdivider has obtained a written commitment of water
+35 service for the subdivision from a city, town or private water company
+36 designated as having an adequate water supply by the director of water
+37 resources pursuant to section 45-108.
+38 B. If the board unanimously adopts the provision authorized by
+39 subsection A of this section:
+40 1. The board may include in the general regulations an exemption
+41 from the provision for a subdivision that the director of water resources
+42 has determined will have an inadequate water supply because the water
+43 supply will be transported to the subdivision by motor vehicle or train if
+44 all of the following apply:
+- 7 -
+
+Senate Amendments to H.B. 2572
+1 (a) The board determines that there is no feasible alternative
+2 water supply for the subdivision and that the transportation of water to
+3 the subdivision will not constitute a significant risk to the health and
+4 safety of the residents of the subdivision.
+5 (b) If the water to be transported to the subdivision will be
+6 withdrawn or diverted in the service area of a municipal provider as
+7 defined in section 45-561, the municipal provider has consented to the
+8 withdrawal or diversion.
+9 (c) If the water to be transported is groundwater, the
+10 transportation complies with the provisions governing the transportation
+11 of groundwater in title 45, chapter 2, article 8.
+12 (d) The transportation of water to the subdivision meets any
+13 additional conditions imposed by the county.
+14 2. The board shall promptly give written notice of the adoption of
+15 the provision to the director of water resources, the director of
+16 environmental quality and the state real estate commissioner. The notice
+17 shall include a certified copy of the provision, and any exemptions
+18 adopted pursuant to paragraph 1 of this subsection AND SPECIFY WHETHER THE
+19 PROVISION AND EXCEPTIONS APPLY TO ALL AREAS OF THE COUNTY THAT ARE LOCATED
+20 OUTSIDE OF AN INITIAL ACTIVE MANAGEMENT AREA, AS DEFINED IN SECTION
+21 45-402, OR TO ONLY AREAS OF THE COUNTY THAT ARE LOCATED WITHIN A
+22 SUBSEQUENT ACTIVE MANAGEMENT AREA, AS DEFINED IN SECTION 45-402. Water
+23 providers may be eligible to receive monies in a water supply development
+24 fund, as otherwise provided by law.
+25 3. The board shall not rescind the provision or amend it in a
+26 manner that is inconsistent with subsection A of this section. If the
+27 board amends the provision, it shall give written notice of the amendment
+28 to the director of water resources, the director of environmental quality
+29 and the state real estate commissioner. The board may rescind an
+30 exemption adopted pursuant to paragraph 1 of this subsection. If the
+31 board rescinds the exemption, it shall give written notice of the
+32 rescission to the director of water resources, the director of
+33 environmental quality and the state real estate commissioner, and the
+34 board shall not readopt the exemption for at least five years after the
+35 rescission becomes effective.
+36 4. If the board approves a subdivision plat pursuant to subsection
+37 A, paragraph 1 or 2 of this section, the board shall note on the face of
+38 the plat that the director of water resources has reported that the
+39 subdivision has an adequate water supply or that the subdivider has
+40 obtained a commitment of water service for the proposed subdivision from a
+41 city, town or private water company designated as having an adequate water
+42 supply pursuant to section 45-108.
+43 5. If the board approves a subdivision plat pursuant to an
+44 exemption authorized by paragraph 1 of this subsection or granted by the
+45 director of water resources pursuant to section 45-108.02 or 45-108.03:
+- 8 -
+
+Senate Amendments to H.B. 2572
+1 (a) The board shall give written notice of the approval to the
+2 director of water resources and the director of environmental quality.
+3 (b) The board shall include on the face of the plat a statement
+4 that the director of water resources has determined that the water supply
+5 for the subdivision is inadequate SUFFICIENT GROUNDWATER, SURFACE WATER OR
+6 EFFLUENT OF ADEQUATE QUALITY MIGHT NOT BE CONTINUOUSLY, LEGALLY OR
+7 PHYSICALLY AVAILABLE TO SATISFY THE WATER NEEDS OF THE SUBDIVISION FOR ONE
+8 HUNDRED YEARS and a statement describing the exemption under which the
+9 plat was approved, including a statement that the board or the director of
+10 water resources, whichever applies, has determined that the specific
+11 conditions of the exemption were met. If the director of water resources
+12 subsequently informs the board that the subdivision is being served by a
+13 water provider that has been designated by the director as having an
+14 adequate water supply pursuant to section 45-108, the board shall record
+15 in the county recorder's office a statement disclosing that fact.
+16 C. Subsection A of this section does not apply to:
+17 1. A proposed subdivision that the director of water resources has
+18 determined will have an inadequate water supply pursuant to section 45-108
+19 if the director grants an exemption for the subdivision pursuant to
+20 section 45-108.02 and the exemption has not expired or the director grants
+21 an exemption pursuant to section 45-108.03.
+22 2. A proposed subdivision that received final plat approval from
+23 the county before the requirement for an adequate water supply became
+24 effective in the county if the plat has not been materially changed since
+25 it received the final plat approval. If changes were made to the plat
+26 after the plat received the final plat approval, the director of water
+27 resources shall determine whether the changes are material pursuant to the
+28 rules adopted by the director to implement section 45-108. If the county
+29 approves a plat pursuant to this paragraph and the director of water
+30 resources has determined that there is an inadequate water supply for the
+31 subdivision pursuant to section 45-108, the county shall note this on the
+32 face of the plat THAT THE DIRECTOR OF WATER RESOURCES HAS DETERMINED THAT
+33 SUFFICIENT GROUNDWATER, SURFACE WATER OR EFFLUENT OF ADEQUATE QUALITY
+34 MIGHT NOT BE CONTINUOUSLY, LEGALLY OR PHYSICALLY AVAILABLE TO SATISFY THE
+35 WATER NEEDS OF THE SUBDIVISION FOR ONE HUNDRED YEARS.
+36 D. If the subdivision is composed of subdivided lands as defined in
+37 section 32-2101 outside of an INITIAL active management area and the board
+38 has not adopted a provision pursuant to subsection A of this section:
+39 1. If the director of water resources has determined that there is
+40 an adequate water supply for the subdivision pursuant to section 45-108 or
+41 if the subdivider has obtained a written commitment of water service for
+42 the subdivision from a city, town or private water company designated as
+43 having an adequate water supply by the director of water resources
+44 pursuant to section 45-108, the board shall note this on the face of the
+45 plat if the plat is approved.
+- 9 -
+
+Senate Amendments to H.B. 2572
+1 2. If the PLAT IS APPROVED AND THE director of water resources has
+2 determined that there is an inadequate water supply for the subdivision
+3 pursuant to section 45-108, the board shall note this on the face of the
+4 plat if the plat is approved THAT THE DIRECTOR OF WATER RESOURCES HAS
+5 DETERMINED THAT SUFFICIENT GROUNDWATER, SURFACE WATER OR EFFLUENT OF
+6 ADEQUATE QUALITY MIGHT NOT BE CONTINUOUSLY, LEGALLY OR PHYSICALLY
+7 AVAILABLE TO SATISFY THE WATER NEEDS OF THE SUBDIVISION FOR ONE HUNDRED
+8 YEARS.
+9 Sec. 3. Section 32-2181, Arizona Revised Statutes, is amended to
+10 read:
+11 32-2181. Notice to commissioner of intention to subdivide
+12 lands; unlawful acting in concert; exceptions; deed
+13 restrictions; definition
+14 A. Before offering subdivided lands for sale or lease, the
+15 subdivider shall notify the commissioner in writing of the subdivider's
+16 intention. The notice shall contain:
+17 1. The name and address of the owner. If the holder of any
+18 ownership interest in the land is other than an individual, such as a
+19 corporation, partnership or trust, THE NOTICE SHALL CONTAIN a statement
+20 naming the type of legal entity and listing the interest and the extent of
+21 any interest of each principal in the entity. For the purposes of this
+22 section, "principal" means any person or entity having a ten per cent
+23 PERCENT or more financial interest or, if the legal entity is a trust,
+24 each beneficiary of the trust holding a ten per cent PERCENT or more
+25 beneficial interest.
+26 2. The name and address of the subdivider.
+27 3. The legal description and area of the land.
+28 4. A true statement of the condition of the title to the land,
+29 including all encumbrances on the land, and a statement of the provisions
+30 agreed to by the holder of any blanket encumbrance enabling a purchaser to
+31 acquire title to a lot or parcel free of the lien of the blanket
+32 encumbrance on completion of all payments and performance of all of the
+33 terms and provisions required to be made or performed by the purchaser
+34 under the real estate sales contract by which the purchaser has acquired
+35 the lot or parcel. The subdivider shall file copies of documents
+36 acceptable to the department containing these provisions with the
+37 commissioner before the sale of any subdivision lot or parcel subject to a
+38 blanket encumbrance.
+39 5. The terms and conditions on which it is intended to dispose of
+40 the land, together with copies of any real estate sales contract,
+41 conveyance, lease, assignment or other instrument intended to be used, and
+42 any other information the owner or the owner's agent or subdivider desires
+43 to present.
+44 6. A map of the subdivision that has been filed in the office of
+45 the county recorder in the county in which the subdivision is located.
+- 10 -
+
+Senate Amendments to H.B. 2572
+1 7. A brief but comprehensive statement describing the land on and
+2 the locality in which the subdivision is located.
+3 8. A statement of the provisions that have been made for permanent
+4 access and provisions, if any, for health department approved sewage and
+5 solid waste collection and disposal and public utilities in the proposed
+6 subdivision, including water, electricity, gas and telephone facilities.
+7 9. A statement as to the location of the nearest public common and
+8 high schools available for the attendance of school age SCHOOL-AGE pupils
+9 residing on the subdivision property.
+10 10. A statement of the use or uses for which the proposed
+11 subdivision will be offered.
+12 11. A statement of the provisions, if any, limiting the use or
+13 occupancy of the parcels in the subdivision, together with copies of any
+14 restrictive covenants affecting all or part of the subdivision.
+15 12. The name and business address of the principal broker selling or
+16 leasing, within this state, lots or parcels in the subdivision.
+17 13. A true statement of the approximate amount of indebtedness that
+18 is a lien on the subdivision or any part of the subdivision and that was
+19 incurred to pay for the construction of any on-site or off-site
+20 improvement, or any community or recreational facility.
+21 14. A true statement or reasonable estimate, if applicable, of the
+22 amount of any indebtedness that has been or is proposed to be incurred by
+23 an existing or proposed special district, entity, taxing area or
+24 assessment district, within the boundaries of which the subdivision, or
+25 any part of the subdivision, is located, and that is to pay for the
+26 construction or installation of any improvement or to furnish community or
+27 recreational facilities to the subdivision, and which amounts are to be
+28 obtained by ad valorem tax or assessment, or by a special assessment or
+29 tax upon ON the subdivision or any part of the subdivision.
+30 15. A true statement as to the approximate amount of annual taxes,
+31 special assessments or fees to be paid by the buyer for the proposed
+32 annual maintenance of common facilities in the subdivision.
+33 16. A statement of the provisions for easements for permanent access
+34 for irrigation water where IF applicable.
+35 17. A true statement of assurances for the completion of off-site
+36 improvements, such as roads, utilities, community or recreational
+37 facilities and other improvements to be included in the offering or
+38 represented as being in the offering, and approval of the offering by the
+39 political subdivision with authority. This statement shall include a
+40 trust agreement or any other evidence of assurances for delivery of the
+41 improvements and a statement of the provisions, if any, for the continued
+42 maintenance of the improvements.
+43 18. A true statement of the nature of any improvements to be
+44 installed by the subdivider, the estimated schedule for completion and the
+- 11 -
+
+Senate Amendments to H.B. 2572
+1 estimated costs related to the improvements that will be borne by
+2 purchasers of lots in the subdivision.
+3 19. A true statement of the availability of sewage disposal
+4 facilities and other public utilities, including water, electricity, gas
+5 and telephone facilities in the subdivision, the estimated schedule for
+6 their installation, and the estimated costs related to the facilities and
+7 utilities that will be borne by purchasers of lots in the subdivision.
+8 20. A true statement as to whether all or any portion of the
+9 subdivision is located in an open range or area in which livestock may
+10 roam at large under the laws of this state and what provisions, if any,
+11 have been made for the fencing of the subdivision to preclude livestock
+12 from roaming within the subdivided lands.
+13 21. If the subdivider is a subsidiary corporation, a true statement
+14 identifying the parent corporation and any of the following in which the
+15 parent or any of its subsidiaries is or has been involved within the past
+16 five years:
+17 (a) Any subdivision in this state.
+18 (b) Any subdivision, wherever located, for which registration is
+19 required pursuant to the federal interstate land sales full disclosure
+20 act.
+21 (c) Any subdivision, wherever located, for which registration would
+22 have been required pursuant to the federal interstate land sales full
+23 disclosure act but for the exemption for subdivisions whose lots are all
+24 twenty acres or more in size.
+25 22. A true statement identifying all other subdivisions, designated
+26 in paragraph 21 of this subsection, in which any of the following is or,
+27 within the last five years, has been directly or indirectly involved:
+28 (a) The holder of any ownership interest in the land.
+29 (b) The subdivider.
+30 (c) Any principal or officer in the holder or subdivider.
+31 23. A true statement as to whether all or any portion of the
+32 subdivision is located in territory in the vicinity of a military airport
+33 or ancillary military facility as defined in section 28-8461, in territory
+34 in the vicinity of a public airport as defined in section 28-8486, on or
+35 after July 1, 2001, in a high noise or accident potential zone as defined
+36 in section 28-8461 or on or after July 1 of the year in which the
+37 subdivision becomes located in a high noise or accident potential
+38 zone. The statement required pursuant to this paragraph does not require
+39 the amendment or refiling of any notice filed before July 1, 2001 or
+40 before July 1 of the year in which the subdivision becomes located in a
+41 high noise or accident potential zone.
+42 24. If the subdivision is a conversion from multifamily rental to
+43 condominiums as defined in section 33-1202, a true statement as to the
+44 following:
+- 12 -
+
+Senate Amendments to H.B. 2572
+1 (a) That the property is a conversion from multifamily rental to
+2 condominiums.
+3 (b) The date original construction was completed.
+4 25. Other information and documents and certifications as the
+5 commissioner may reasonably require, provided EXCEPT that the subdivider
+6 shall not be required to disclose any critical infrastructure information
+7 as defined in section 41-1801 or any information contained in a report
+8 issued pursuant to section 41-4273.
+9 B. The commissioner, on application, may grant a subdivider of lots
+10 or parcels within a subdivision for which a public report was previously
+11 issued by the commissioner an exemption from all or part of the
+12 notification requirements of subsection A of this section. The subdivider
+13 shall file a statement with the commissioner indicating the change of
+14 ownership in the lots or parcels together with any material changes
+15 occurring subsequent to the original approval of the subdivision within
+16 which the lots or parcels are located. The statement shall further refer
+17 to the original approval by the commissioner.
+18 C. If the subdivision is within an INITIAL active management area,
+19 as defined in section 45-402, the subdivider shall accompany the notice
+20 with a certificate of assured water supply issued by the director of water
+21 resources along with proof that all applicable fees have been paid
+22 pursuant to sections 48-3772 and 48-3774.01, unless the subdivider has
+23 obtained a written commitment of water service for the subdivision from a
+24 city, town or private water company designated as having an assured water
+25 supply by the director of water resources pursuant to section 45-576 or is
+26 exempt from the requirement pursuant to section 45-576. If the subdivider
+27 has submitted a certificate of assured water supply to a city, town or
+28 county prior to BEFORE approval of the plat by the city, town or county
+29 and this has been noted on the face of the plat, the submission
+30 constitutes compliance with this subsection if the subdivider provides
+31 proof to the commissioner that all applicable fees have been paid pursuant
+32 to sections 48-3772 and 48-3774.01.
+33 D. It is unlawful for a person or group of persons acting in
+34 concert to attempt to avoid this article by acting in concert to divide a
+35 parcel of land or sell subdivision lots by using a series of owners or
+36 conveyances or by any other method that ultimately results in the division
+37 of the lands into a subdivision or the sale of subdivided land. The plan
+38 or offering is subject to this article. Unlawful acting in concert
+39 pursuant to this subsection with respect to the sale or lease of
+40 subdivision lots requires proof that the real estate licensee or other
+41 licensed professional knew or with the exercise of reasonable diligence
+42 should have known that property which THAT the licensee listed or for
+43 which the licensee acted in any capacity as agent was subdivided land
+44 subject to this article. A familial relationship alone is not sufficient
+45 to constitute unlawful acting in concert.
+- 13 -
+
+Senate Amendments to H.B. 2572
+1 E. A creation of six or more lots, parcels or fractional interests
+2 in improved or unimproved land, lots or parcels of any size is subject to
+3 this article except when:
+4 1. Each of the lots, parcels or fractional interests represents, on
+5 a partition basis, thirty-six acres or more in area of land located in
+6 this state, including to the centerline of dedicated roads or easements,
+7 if any, contiguous to the land in which the interests are held.
+8 2. The lots, parcels or fractional interests are the result of a
+9 foreclosure sale, the exercise by a trustee under a deed of trust of a
+10 power of sale or the grant of a deed in lieu of foreclosure. This
+11 paragraph does not allow circumvention of the requirements of this
+12 article.
+13 3. The lots, parcels or fractional interests are created by a valid
+14 order or decree of a court pursuant to and through compliance with title
+15 12, chapter 8, article 7 or by operation of law. This paragraph does not
+16 allow circumvention of the requirements of this article.
+17 4. The lots, parcels or fractional interests consist of interests
+18 in any oil, gas or mineral lease, permit, claim or right therein and such
+19 interests are regulated as securities by the United States or by this
+20 state.
+21 5. The lots, parcels or fractional interests are registered as
+22 securities under the laws of the United States or the laws of this state
+23 or are exempt transactions under section 44-1844, 44-1845 or 44-1846.
+24 6. The commissioner by special order exempts offerings or
+25 dispositions of any lots, parcels or fractional interests from compliance
+26 with this article on written petition and on a showing satisfactory to the
+27 commissioner that compliance is not essential to the public interest or
+28 for the protection of buyers.
+29 7. A sale or lease of a lot, parcel or fractional interest occurs
+30 ten or more years after the sale or lease of another lot, parcel or
+31 fractional interest and the other lot, parcel or fractional interest is
+32 not subject to this article and is treated as an independent parcel
+33 unless, upon ON investigation by the commissioner, there is evidence of
+34 intent to subdivide.
+35 F. In areas outside of INITIAL active management areas established
+36 pursuant to title 45, chapter 2, article 2:
+37 1. If the subdivision is located in a county that has adopted the
+38 provision authorized by section 11-823, subsection A, or in a city or town
+39 that has enacted an ordinance pursuant to section 9-463.01, subsection O,
+40 the subdivider shall accompany the notice with a report issued by the
+41 director of water resources pursuant to section 45-108 stating that the
+42 subdivision has an adequate water supply, unless one of the following
+43 applies:
+- 14 -
+
+Senate Amendments to H.B. 2572
+1 (a) The subdivider submitted the report to a city, town or county
+2 before approval of the plat by the city, town or county and this has been
+3 noted on the face of the plat.
+4 (b) The subdivider has obtained a written commitment of water
+5 service for the subdivision from a city, town or private water company
+6 designated as having an adequate water supply by the director of water
+7 resources pursuant to section 45-108.
+8 (c) The plat was approved pursuant to an exemption authorized by
+9 section 9-463.01, subsection K, pursuant to an exemption authorized by
+10 section 11-823, subsection B, paragraph 1, pursuant to an exemption
+11 granted by the director of water resources under section 45-108.02 and the
+12 exemption has not expired or pursuant to an exemption granted by the
+13 director under section 45-108.03. If the plat was approved pursuant to an
+14 authorized exemption, the state real estate commissioner shall require
+15 that all promotional material and contracts for the sale of lots in the
+16 subdivision adequately display the following:
+17 (i) The director of water resources' report or the developer's
+18 brief summary of the report as approved by the commissioner on the
+19 proposed water supply for the subdivision.
+20 (ii) A statement describing the exemption under which the
+21 subdivision was approved, including the specific conditions of the
+22 exemption that were met. If the plat was approved by the legislative body
+23 of a city or town pursuant to an exemption authorized by section 9-463.01,
+24 subsection K or by the board of supervisors of a county pursuant to an
+25 exemption authorized by section 11-823, subsection B, paragraph 1, the
+26 subdivider shall record the document required by section 33-406.
+27 (d) The subdivision received final plat approval from the city,
+28 town or county before the requirement for an adequate water supply became
+29 effective in the city, town or county, and there have been no material
+30 changes to the plat since the final plat approval. If changes were made
+31 to the plat after the final plat approval, the director of water resources
+32 shall determine whether the changes are material pursuant to the rules
+33 adopted by the director to implement section 45-108. If this subdivision
+34 applies, the state real estate commissioner shall require that all
+35 promotional materials and contracts for the sale of lots in the
+36 subdivision adequately display the director of water resources' report or
+37 the developer's brief summary of the report as approved by the
+38 commissioner on the proposed water supply for the subdivision.
+39 2. If the subdivision is not located in a county that has adopted
+40 the provision authorized by section 11-823, subsection A or in a city or
+41 town that has enacted an ordinance pursuant to section 9-463.01,
+42 subsection O, and if the director of water resources, pursuant to section
+43 45-108, reports an inadequate on-site supply of water to meet the needs
+44 projected by the developer or if no water is available, the state real
+45 estate commissioner shall require that all promotional material and
+- 15 -
+
+Senate Amendments to H.B. 2572
+1 contracts for the sale of lots in subdivisions approved by the
+2 commissioner adequately display the director of water resources' report or
+3 the developer's brief summary of the report as approved by the
+4 commissioner on the proposed water supply for the subdivision.
+5 G. The commissioner may require the subdivider to supplement the
+6 notice of intention to subdivide lands and may require the filing of
+7 periodic reports to update the information contained in the original
+8 notice of intention to subdivide lands.
+9 H. The commissioner may authorize the subdivider to file as the
+10 notice of intention to subdivide lands, in lieu of some or all of the
+11 requirements of subsection A of this section, a copy of the statement of
+12 record filed with respect to the subdivision pursuant to the federal
+13 interstate land sales full disclosure act if the statement complies with
+14 the requirements of the act and the regulations pertinent to the act.
+15 I. Neither A real estate sales contract, conveyance, lease,
+16 assignment or other instrument to transfer any interest in subdivided land
+17 nor AND any covenant or restriction affecting real property shall NOT
+18 contain any provision limiting the right of any party to appear or testify
+19 in support of or opposition to zoning changes, building permits or any
+20 other official acts affecting real property before a governmental body or
+21 official considering zoning changes, building permits or any other
+22 official acts affecting real property, whether the property is located
+23 within or outside of the boundaries of the subdivision. All contractual
+24 provisions that conflict with this subsection are declared to be contrary
+25 to public policy. Nothing contained in This subsection shall DOES NOT
+26 prohibit private restrictions on the use of any real property.
+27 J. Before offering subdivided lands for lease or sale, the
+28 subdivider who makes any promises through any form of advertising media
+29 that the subdivided lands will be exclusively a retirement community or
+30 one that is limited to the residency of adults or senior citizens shall
+31 include the promises in the deed restrictions affecting any interest in
+32 real property within the subdivided lands.
+33 K. Except as otherwise provided in this section, a subdivider shall
+34 IS not be required to disclose items that are over one mile from the
+35 subdivision boundaries. The existence of foreign nations or tribal lands
+36 shall also be disclosed if located within the one mile ONE-MILE radius of
+37 the subdivision boundaries.
+38 Sec. 4. Section 32-2183, Arizona Revised Statutes, is amended to
+39 read:
+40 32-2183. Subdivision public reports; denial of issuance;
+41 unlawful sales; voidable sale or lease; order
+42 prohibiting sale or lease; investigations;
+43 hearings; summary orders
+44 A. On examination of a subdivision, the commissioner, unless there
+45 are grounds for denial, shall issue to the subdivider a public report
+- 16 -
+
+Senate Amendments to H.B. 2572
+1 authorizing the sale or lease in this state of the lots, parcels or
+2 fractional interests within the subdivision. The report shall contain the
+3 data obtained in accordance with section 32-2181 and any other information
+4 that the commissioner determines is necessary to implement the purposes of
+5 this article. If any of the lots, parcels or fractional interests within
+6 the subdivision are located within territory in the vicinity of a military
+7 airport or ancillary military facility as defined in section 28-8461,
+8 under a military training route as delineated in the military training
+9 route map prepared pursuant to section 37-102, in a military installation
+10 or range or Arizona national guard site influence area as delineated in
+11 the maps prepared pursuant to section 37-102, subsection H, paragraph 4,
+12 under restricted air space as delineated in the restricted air space map
+13 prepared pursuant to section 37-102 or contained in the military
+14 electronics range as delineated in the military electronics range map
+15 prepared pursuant to section 37-102, the report shall include, in bold
+16 twelve-point font block letters on the first page of the report, the
+17 statements required pursuant to section 28-8484, subsection A, section
+18 32-2183.05 or section 32-2183.06 and, if the department has been provided
+19 a map prepared pursuant to section 28-8484, subsection B or section
+20 37-102, the report shall include a copy of the map. The military airport
+21 report requirements do not require the amendment or reissuance of any
+22 public report issued on or before December 31, 2001 or on or before
+23 December 31 of the year in which the lots, parcels or fractional interests
+24 within a subdivision become territory in the vicinity of a military
+25 airport or ancillary military facility. The military training route
+26 report requirements do not require the amendment or reissuance of any
+27 public report issued on or before December 31, 2004. The restricted air
+28 space report requirements do not require the amendment or reissuance of
+29 any public report issued on or before December 31, 2006. The military
+30 electronics range report requirements do not require the amendment or
+31 reissuance of any public report issued on or before December 31, 2008.
+32 A Military installation or range or Arizona national guard site report
+33 requirements do not require the amendment or reissuance of any public
+34 report issued on or before December 31, 2024. The commissioner shall
+35 require the subdivider to reproduce the report, make the report available
+36 to each initial prospective customer and furnish each initial buyer or
+37 lessee with a copy before the buyer or lessee signs any offer to purchase
+38 or lease, taking a receipt therefor.
+39 B. This section does not require a public report issued sixty or
+40 fewer days before the filing of the military electronics range map or the
+41 military installation or range or Arizona national guard site influence
+42 area map prepared pursuant to section 37-102 to meet the military
+43 electronics range or military installation or range or Arizona national
+44 guard site notification requirements of this section.
+- 17 -
+
+Senate Amendments to H.B. 2572
+1 C. A public report issued sixty-one or more days after the filing
+2 of the military electronics range map or the military installation or
+3 range or Arizona national guard site influence area map prepared pursuant
+4 to section 37-102 shall meet all of the requirements of subsection A of
+5 this section.
+6 D. Notwithstanding subsection A of this section, a subdivider may
+7 elect to prepare a final public report for use in the sale of improved
+8 lots as defined in section 32-2101, as follows:
+9 1. The subdivider shall prepare the public report and provide a
+10 copy of the report to the commissioner with the submission of the
+11 notification required by sections 32-2181 and 32-2184 and shall comply
+12 with all other requirements of this article.
+13 2. An initial filing fee of $500 or an amended filing fee of $250
+14 shall accompany the notification required by paragraph 1 of this
+15 subsection.
+16 3. The department shall assign a registration number to each
+17 notification and public report submitted pursuant to this subsection and
+18 shall maintain a database of all of these submissions. The subdivider
+19 shall place the number on each public report.
+20 4. On receipt of the notification and public report, the department
+21 shall review and issue within ten business days either a certification
+22 that the notification and public report are administratively complete or a
+23 denial letter if it appears that the application or project is not in
+24 compliance with all legal requirements, that the applicant has a
+25 background of violations of state or federal law or that the applicant or
+26 project presents an unnecessary risk of harm to the public. If the
+27 commissioner has received the notification and public report but has not
+28 issued a certification or a denial letter within ten business days
+29 pursuant to this paragraph, the notification and public report are
+30 administratively complete.
+31 5. A subdivider may commence sales or leasing activities as
+32 permitted ALLOWED under this article after obtaining a certificate of
+33 administrative completeness from the commissioner.
+34 6. Before or after the commissioner issues a certificate of
+35 administrative completeness or, if applicable, after the notification and
+36 public report are deemed to be administratively complete pursuant to
+37 paragraph 4 of this subsection, the department may examine any public
+38 report, subdivision or applicant that has applied for or received the
+39 certificate. If the commissioner determines that the subdivider or
+40 subdivision is not in compliance with any requirement of state law or that
+41 grounds exist under this chapter to suspend, deny or revoke a public
+42 report, the commissioner may commence an administrative action under
+43 section 32-2154 or 32-2157. If the subdivider immediately corrects the
+44 deficiency and comes into full compliance with state law, the commissioner
+- 18 -
+
+Senate Amendments to H.B. 2572
+1 shall vacate any action that the commissioner may have commenced pursuant
+2 to section 32-2154 or 32-2157.
+3 7. The department shall provide forms and guidelines for the
+4 submission of the notification and public report pursuant to this section.
+5 E. The commissioner may suspend, revoke or deny issuance of a
+6 public report on any of the following grounds:
+7 1. Failure to comply with this article or the rules of the
+8 commissioner pertaining to this article.
+9 2. The sale or lease would constitute misrepresentation to or
+10 deceit or fraud of the purchasers or lessees.
+11 3. Inability to deliver title or other interest contracted for.
+12 4. Inability to demonstrate that adequate financial or other
+13 arrangements acceptable to the commissioner have been made for completion
+14 of all streets, sewers, electric, gas and water utilities, drainage and
+15 flood control facilities, community and recreational facilities and other
+16 improvements included in the offering.
+17 5. Failure to make a showing that the lots, parcels or fractional
+18 interests can be used for the purpose for which they are offered.
+19 6. The owner, agent, subdivider, officer, director or partner,
+20 subdivider trust beneficiary holding ten percent or more direct or
+21 indirect beneficial interest or, if a corporation, any stockholder owning
+22 ten percent or more of the stock in the corporation has:
+23 (a) Been convicted of a felony or misdemeanor involving fraud or
+24 dishonesty or involving conduct of any business or a transaction in real
+25 estate, cemetery property, timeshare intervals or membership camping
+26 campgrounds or contracts.
+27 (b) Been permanently or temporarily enjoined by order, judgment or
+28 decree from engaging in or continuing any conduct or practice in
+29 connection with the sale or purchase of real estate or cemetery property,
+30 timeshare intervals, membership camping contracts or campgrounds, or
+31 securities or involving consumer fraud or the racketeering laws of this
+32 state.
+33 (c) Had an administrative order entered against the person by a
+34 real estate regulatory agency or security regulatory agency.
+35 (d) Had an adverse decision or judgment entered against the person
+36 involving fraud or dishonesty or involving the conduct of any business or
+37 transaction in real estate, cemetery property, timeshare intervals or
+38 membership camping campgrounds or contracts.
+39 (e) Disregarded or violated this chapter or the rules of the
+40 commissioner pertaining to this chapter.
+41 (f) Controlled an entity to which subdivision (b), (c), (d) or (e)
+42 OF THIS PARAGRAPH applies.
+43 7. Procurement or an attempt to procure a public report by fraud,
+44 misrepresentation or deceit or by filing an application for a public
+45 report that is materially false or misleading.
+- 19 -
+
+Senate Amendments to H.B. 2572
+1 8. Failure of the declaration for a condominium created pursuant to
+2 title 33, chapter 9, article 2 to comply with the requirements of section
+3 33-1215 or failure of the plat for the condominium to comply with the
+4 requirements of section 33-1219. The commissioner may require an
+5 applicant for a public report to submit a notarized statement signed by
+6 the subdivider or an engineer or attorney licensed to practice in this
+7 state certifying that the condominium plat and declaration of condominium
+8 are in compliance with the requirements of sections 33-1215 and
+9 33-1219. If the notarized statement is provided, the commissioner is
+10 entitled to rely on this statement.
+11 9. Failure of any blanket encumbrance or valid supplementary
+12 agreement executed by the holder of the blanket encumbrance to contain
+13 provisions that enable the purchaser to acquire title to a lot or parcel
+14 free of the lien of the blanket encumbrance, on completion of all payments
+15 and performance of all of the terms and provisions required to be made or
+16 performed by the purchaser under the real estate sales contract by which
+17 the purchaser has acquired the lot or parcel. The subdivider shall file
+18 copies of documents acceptable to the commissioner containing these
+19 provisions with the commissioner before the sale of any subdivision lot or
+20 parcel subject to a blanket encumbrance.
+21 10. Failure to demonstrate permanent access to the subdivision lots
+22 or parcels.
+23 11. The use of the lots presents an unreasonable health risk.
+24 F. It is unlawful for a subdivider to sell any lot in a subdivision
+25 unless one of the following occurs:
+26 1. All proposed or promised subdivision improvements are completed.
+27 2. The completion of all proposed or promised subdivision
+28 improvements is assured by financial arrangements acceptable to the
+29 commissioner. The financial arrangements may be made in phases for common
+30 community and recreation facilities required by a municipality or county
+31 as a stipulation for approval of a plan for a master planned community.
+32 3. The municipal or county government agrees to prohibit occupancy
+33 and the subdivider agrees not to close escrow for lots in the subdivision
+34 until all proposed or promised subdivision improvements are completed.
+35 4. The municipal or county government enters into an assurance
+36 agreement with any trustee not to convey lots until improvements are
+37 completed within the portion of the subdivision containing these lots, if
+38 the improvements can be used and maintained separately from the
+39 improvements required for the entire subdivision plat. The agreement
+40 shall be recorded in the county in which the subdivision is located.
+41 G. If the subdivision is within an active management area, as
+42 defined in section 45-402, the commissioner shall deny issuance of a
+43 public report or the use of any exemption pursuant to section 32-2181.02,
+44 subsection B unless the subdivider has been issued a certificate of
+45 assured water supply by the director of water resources and has paid all
+- 20 -
+
+Senate Amendments to H.B. 2572
+1 applicable fees pursuant to sections 48-3772 and 48-3774.01, or unless the
+2 subdivider has obtained a written commitment of water service for the
+3 subdivision from a city, town or private water company designated as
+4 having an assured water supply by the director of water resources pursuant
+5 to section 45-576 or is exempt from the requirement pursuant to section
+6 45-576.
+7 H. In areas outside of INITIAL active management areas, if the
+8 subdivision is located in a county that has adopted the provision
+9 authorized by section 11-823, subsection A or in a city or town that has
+10 enacted an ordinance pursuant to section 9-463.01, subsection O, the
+11 commissioner shall deny issuance of a public report or the use of any
+12 exemption pursuant to section 32-2181.02, subsection B unless one of the
+13 following applies:
+14 1. The director of water resources has reported pursuant to section
+15 45-108 that the subdivision has an adequate water supply.
+16 2. The subdivider has obtained a written commitment of water
+17 service for the subdivision from a city, town or private water company
+18 designated as having an adequate water supply by the director of water
+19 resources pursuant to section 45-108.
+20 3. The plat was approved pursuant to an exemption authorized by
+21 section 9-463.01, subsection K, pursuant to an exemption authorized by
+22 section 11-823, subsection B, paragraph 1, pursuant to an exemption
+23 granted by the director of water resources under section 45-108.02 and the
+24 exemption has not expired or pursuant to an exemption granted by the
+25 director of water resources under section 45-108.03.
+26 4. The subdivision received final plat approval from the city, town
+27 or county before the requirement for an adequate water supply became
+28 effective in the city, town or county, and there have been no material
+29 changes to the plat since the final plat approval. If changes were made
+30 to the plat after the final plat approval, the director of water resources
+31 shall determine whether the changes are material pursuant to the rules
+32 adopted by the director to implement section 45-108.
+33 I. A subdivider shall not sell or lease or offer for sale or lease
+34 in this state any lots, parcels or fractional interests in a subdivision
+35 without first obtaining a public report from the commissioner except as
+36 provided in section 32-2181.01 or 32-2181.02, and a certificate of
+37 administrative completeness issued pursuant to this section. Unless
+38 exempt, the sale or lease of subdivided lands before issuance of the
+39 public report or failure to deliver the public report to the purchaser or
+40 lessee shall render the sale or lease rescindable by the purchaser or
+41 lessee. An action by the purchaser or lessee to rescind the transaction
+42 shall be brought within three years after the date of execution of the
+43 purchase or lease agreement by the purchaser or lessee. In any rescission
+44 action, the prevailing party is entitled to reasonable attorney fees as
+45 determined by the court.
+- 21 -
+
+Senate Amendments to H.B. 2572
+1 J. On a print advertisement in a magazine or newspaper or on an
+2 internet advertisement that advertises a specific lot or parcel of a
+3 subdivider, the subdivider shall include a disclosure stating that "a
+4 public report is available on the state real estate department's website".
+5 K. Any applicant objecting to the denial of a public report, within
+6 thirty days after receipt of the order of denial, may file a written
+7 request for a hearing. The commissioner shall hold the hearing within
+8 twenty days after receipt of the request for a hearing unless the party
+9 requesting the hearing has requested a postponement. If the hearing is
+10 not held within twenty days after a request for a hearing is received,
+11 plus the period of any postponement, or if a proposed decision is not
+12 rendered within forty-five days after submission, the order of denial
+13 shall be rescinded and a public report issued.
+14 L. On the commissioner's own motion, or when the commissioner has
+15 received a complaint and has satisfactory evidence that the subdivider or
+16 the subdivider's agent is violating this article or the rules of the
+17 commissioner or has engaged in any unlawful practice as defined in section
+18 44-1522 with respect to the sale of subdivided lands or deviated from the
+19 provisions of the public report, the commissioner may investigate the
+20 subdivision project and examine the books and records of the
+21 subdivider. For the purpose of examination, the subdivider shall keep and
+22 maintain records of all sales transactions and funds received by the
+23 subdivider pursuant to the sales transactions and shall make them
+24 accessible to the commissioner on reasonable notice and demand.
+25 M. On the commissioner's own motion, or when the commissioner has
+26 received a complaint and has satisfactory evidence that any person has
+27 violated this article or the rules of the commissioner or has engaged in
+28 any unlawful practice as defined in section 44-1522 with respect to the
+29 sale of subdivided lands or deviated from the provisions of the public
+30 report or special order of exemption, or has been indicted for fraud or
+31 against whom an information for fraud has been filed or has been convicted
+32 of a felony, before or after the commissioner issues the public report as
+33 provided in subsection A of this section, the commissioner may conduct an
+34 investigation of the matter, issue a summary order as provided in section
+35 32-2157, or provide notice and hold a public hearing and, after the
+36 hearing, may issue the order or orders the commissioner deems necessary to
+37 protect the public interest and ensure compliance with the law, rules or
+38 public report or the commissioner may bring action in any court of
+39 competent jurisdiction against the person to enjoin the person from
+40 continuing the violation or engaging in or doing any act or acts in
+41 furtherance of the violation. The court may make orders or judgments,
+42 including the appointment of a receiver, THAT ARE necessary to prevent the
+43 use or employment by a person of any unlawful practices, or which THAT may
+44 be necessary to restore to any person in interest any monies or property,
+- 22 -
+
+Senate Amendments to H.B. 2572
+1 real or personal, that may have been acquired by means of any practice in
+2 this article declared to be unlawful.
+3 N. When it appears to the commissioner that a person has engaged in
+4 or is engaging in a practice declared to be unlawful by this article and
+5 that the person is concealing assets or self or has made arrangements to
+6 conceal assets or is about to leave the state, the commissioner may apply
+7 to the superior court, ex parte, for an order appointing a receiver of the
+8 assets of the person or for a writ of ne exeat, or both.
+9 O. The court, on receipt of an application for the appointment of a
+10 receiver or for a writ of ne exeat, or both, shall examine the verified
+11 application of the commissioner and other evidence that the commissioner
+12 may present the court. If satisfied that the interests of the public
+13 require the appointment of a receiver or the issuance of a writ of ne
+14 exeat without notice, the court shall issue an order appointing the
+15 receiver or issue the writ, or both. If the court determines that the
+16 interests of the public will not be harmed by the giving of notice, the
+17 court shall set a time for a hearing and require notice be given as the
+18 court deems satisfactory.
+19 P. If the court appoints a receiver without notice, the court shall
+20 further direct that a copy of the order appointing a receiver be served on
+21 the person engaged in or engaging in a practice declared to be unlawful
+22 under this article by delivering the order to the last address of the
+23 person that is on file with the state real estate department. The order
+24 shall inform the person that the person has the right to request a hearing
+25 within ten days after the date of the order and, if requested, the hearing
+26 shall be held within thirty days after the date of the order.
+27 Sec. 5. Section 32-2197.08, Arizona Revised Statutes, is amended to
+28 read:
+29 32-2197.08. Issuance of public report and amended public
+30 report by commissioner on timeshare plan;
+31 denial of issuance; additional information; use
+32 of another state's public report
+33 A. On examination of a timeshare plan, the commissioner, unless
+34 there are grounds for denial, shall approve for use by the developer a
+35 public report authorizing the sale or lease of the timeshare interests
+36 within the timeshare plan. For all timeshare interests sold in this
+37 state, the commissioner shall require the developer to reproduce the
+38 public report and furnish each prospective customer with a copy, taking a
+39 receipt for each copy. The public report shall be made available to each
+40 prospective purchaser in written format either by electronic means or in
+41 hard copy. The public report shall include the following:
+42 1. The name and principal address of the owner and developer.
+43 2. A description of the type of timeshare interests being offered.
+- 23 -
+
+Senate Amendments to H.B. 2572
+1 3. A description of the existing and proposed accommodations and
+2 amenities of the timeshare plan, including type and number, any use
+3 restrictions and any required fees for use.
+4 4. A description of any accommodations and amenities that are
+5 committed to be built, including:
+6 (a) The developer's schedule of commencement and completion of all
+7 accommodations and amenities.
+8 (b) The estimated number of accommodations per site that may become
+9 subject to the timeshare plan.
+10 5. A brief description of the duration, phases and operation of the
+11 timeshare plan.
+12 6. The current annual budget if available or the projected annual
+13 budget for the timeshare plan. The budget shall include:
+14 (a) A statement of the amount or a statement that there is no
+15 amount included in the budget as a reserve for repairs and replacement.
+16 (b) The projected common expense liability, if any, by category of
+17 expenditures for the timeshare plan.
+18 (c) A statement of any services or expenses that are not reflected
+19 in the budget and that the developer provides or pays.
+20 7. A description of any liens, defects or encumbrances on or
+21 affecting the title to the timeshare interests.
+22 8. A statement that by midnight of the tenth calendar day after
+23 execution of the purchase agreement a purchaser may cancel any purchase
+24 agreement for a timeshare interest from a developer together with a
+25 statement providing the name and street address where the purchaser should
+26 mail any notice of cancellation. If, by agreement of the parties through
+27 the purchase agreement, the purchase agreement allows for cancellation of
+28 the purchase agreement for a period of time exceeding ten calendar days,
+29 the public report shall include a statement that the cancellation of the
+30 purchase agreement is allowed for that period of time exceeding ten
+31 calendar days.
+32 9. A description of any bankruptcies, pending suits, adjudications
+33 or disciplinary actions material to the timeshare interests of which the
+34 developer has knowledge.
+35 10. Any restrictions on alienation of any number or portion of any
+36 timeshare interests.
+37 11. Any current or expected fees or charges to be paid by timeshare
+38 purchasers for the use of any amenities related to the timeshare plan.
+39 12. The extent to which financial arrangements have been provided
+40 for completion of all promised improvements.
+41 13. If the timeshare plan provides purchasers with the opportunity
+42 to participate in any exchange programs, a description of the name and
+43 address of the exchange companies and the method by which a purchaser
+44 accesses the exchange programs.
+- 24 -
+
+Senate Amendments to H.B. 2572
+1 14. Any other information that the developer, with the approval of
+2 the commissioner, desires to include in the public report.
+3 15. If the developer is offering a multisite timeshare plan, the
+4 following information, which may be disclosed in a written, graphic or
+5 tabular form:
+6 (a) A description of each component site, including the name and
+7 address of each component site.
+8 (b) The number of accommodations and timeshare periods, expressed
+9 in periods of use availability, committed to the multisite timeshare plan
+10 and available for use by purchasers.
+11 (c) Each type of accommodation in terms of the number of bedrooms,
+12 bathrooms and sleeping capacity and a statement of whether or not the
+13 accommodation contains a full kitchen. For the purposes of this
+14 subdivision, "full kitchen" means a kitchen having a minimum of a
+15 dishwasher, range, oven, sink and refrigerator.
+16 (d) A description of amenities available for use by the purchaser
+17 at each component site.
+18 (e) A description of the reservation system, including the
+19 following:
+20 (i) The entity responsible for operating the reservation system.
+21 (ii) A summary of the rules governing access to and use of the
+22 reservation system.
+23 (iii) The existence of and an explanation regarding any priority
+24 reservation features that affect a purchaser's ability to make
+25 reservations for the use of a given accommodation on a first-reserved,
+26 first-served basis.
+27 (f) A description of any right to make any additions, substitutions
+28 or deletions of accommodations or amenities and a description of the basis
+29 on which accommodations and amenities may be added to, substituted in or
+30 deleted from the multisite timeshare plan.
+31 (g) A description of the purchaser's liability for any fees
+32 associated with the multisite timeshare plan.
+33 (h) The location and the anticipated relative use demand of each
+34 component site in a multisite timeshare plan as well as any periodic
+35 adjustment or amendment to the reservation system that may be needed in
+36 order to respond to actual purchaser use patterns and changes in purchaser
+37 use demand for the accommodations existing at the time within the
+38 multisite timeshare plan.
+39 (i) Any other information reasonably required by the commissioner
+40 or established by rule that is necessary for the protection of purchasers
+41 of timeshare interests in timeshare plans.
+42 (j) Any other information that the developer, with the approval of
+43 the commissioner, desires to include in the public report.
+- 25 -
+
+Senate Amendments to H.B. 2572
+1 16. If a developer offers a nonspecific timeshare interest in a
+2 multisite timeshare plan, the information set forth in paragraphs 1
+3 through 14 of this subsection as to each component site.
+4 17. Any other information that the commissioner determines or
+5 establishes by rule is necessary to implement the purpose of this article.
+6 B. Except as otherwise provided in this subsection, the
+7 requirements prescribed by subsection A of this section apply to a
+8 developer's application for approval to use an amended public report for
+9 the sale of timeshare interests in a timeshare plan, including an amended
+10 public report to disclose and address a material change under section
+11 32-2197.04. A developer may elect to prepare an amended public report for
+12 use in the sale of timeshare interests as follows:
+13 1. The developer shall prepare the amended public report and
+14 provide a copy of the report to the commissioner with the submission of
+15 the application for an amended public report, including any notification
+16 required by section 32-2197.04, and shall comply with all other
+17 requirements of this article.
+18 2. An amendment filing fee established pursuant to section
+19 32-2197.07 shall accompany the application prescribed by paragraph 1 of
+20 this subsection.
+21 3. On receipt of the application and amended public report, the
+22 department shall review and, within fifteen business days if the amendment
+23 adds less than six new component sites to the timeshare plan or within
+24 thirty calendar days if the amendment adds six or more new component sites
+25 to the timeshare plan, issue either a certification that the application
+26 and amended public report are administratively complete or a denial letter
+27 if it appears that the application, amended public report or timeshare
+28 plan is not in compliance with all legal requirements, that the applicant
+29 has a background of violations of state or federal law or that the
+30 applicant or timeshare plan presents an unnecessary risk of harm to the
+31 public. If the commissioner has received the application and amended
+32 public report but has not issued a certification or a denial letter within
+33 the required time period, the application and amended public report are
+34 deemed administratively complete.
+35 4. The developer may commence sales or leasing activities as
+36 allowed under this article using an amended public report when the
+37 commissioner issues a certification of administrative completeness or as
+38 of the date the application and amended public report are deemed
+39 administratively complete pursuant to paragraph 3 of this subsection. The
+40 certification may be issued on paper or electronically.
+41 5. Before or after the commissioner issues a certification of
+42 administrative completeness or, if applicable, after the application and
+43 amended public report are deemed to be administratively complete pursuant
+44 to paragraph 3 of this subsection, the department may examine any public
+45 report, timeshare plan or applicant that has applied for or received the
+- 26 -
+
+Senate Amendments to H.B. 2572
+1 certification. If the commissioner determines that the public report,
+2 timeshare plan or applicant is not in compliance with any requirement of
+3 state law or that grounds exist under this chapter to suspend, deny or
+4 revoke a public report, the commissioner may commence an administrative
+5 action under section 32-2154, 32-2157 or 32-2197.14. If the developer
+6 immediately corrects the deficiency and fully complies with state law, the
+7 commissioner shall promptly vacate any action that the commissioner may
+8 have commenced pursuant to section 32-2154, 32-2157 or 32-2197.14.
+9 6. The department shall provide forms and guidelines for the
+10 submission of the application and amended public report pursuant to this
+11 subsection.
+12 C. In the event of denial, suspension or revocation, grounds shall
+13 be set forth in writing at the time of denial, suspension or
+14 revocation. The commissioner may deny, suspend or revoke the public
+15 report on any of the following grounds:
+16 1. Failure to comply with this article or the rules of the
+17 commissioner pertaining to this article.
+18 2. The sale or lease would constitute misrepresentation to or
+19 deceit or fraud of the purchasers or lessees.
+20 3. Inability to demonstrate that adequate financial or other
+21 arrangements acceptable to the commissioner have been made for completion
+22 of the timeshare property, installation of all streets, sewers, electric,
+23 gas and water utilities, drainage, flood control and other similar
+24 improvements included in the offering.
+25 4. The developer, including if an entity, an officer, director,
+26 member, manager, partner, owner, trust beneficiary holding ten percent or
+27 more beneficial interest, stockholder owning ten percent or more of the
+28 stock or other person exercising control of the entity, has:
+29 (a) Been convicted of a felony or misdemeanor involving theft,
+30 fraud or dishonesty or involving the conduct of any business or a
+31 transaction in real estate, cemetery property, timeshare interests or
+32 membership camping campgrounds or contracts.
+33 (b) Been permanently or temporarily enjoined by order, judgment or
+34 decree from engaging in or continuing any conduct or practice in
+35 connection with the sale or purchase of real estate, cemetery property,
+36 timeshare interests, membership camping campgrounds or contracts, or
+37 securities or involving consumer fraud or the Arizona racketeering laws OF
+38 THIS STATE.
+39 (c) Had an administrative order entered against him by a real
+40 estate regulatory agency or securities regulatory agency.
+41 (d) Had an adverse decision or judgment entered against him
+42 involving fraud or dishonesty or involving the conduct of any business in
+43 or a transaction in real estate, cemetery property, timeshare interests or
+44 membership camping campgrounds or contracts.
+- 27 -
+
+Senate Amendments to H.B. 2572
+1 (e) Disregarded or violated this chapter or the rules of the
+2 commissioner pertaining to this chapter.
+3 (f) Participated in, operated or held an interest in any entity to
+4 which subdivision (b), (c), (d), or (e) of this paragraph applies.
+5 5. If within this state, the timeshare property is incompatible
+6 with the existing neighborhood and would introduce into a neighborhood a
+7 character of property or use that would clearly be detrimental to property
+8 values in that neighborhood.
+9 D. If the timeshare property is within an active management area,
+10 as defined in section 45-402, the commissioner shall deny issuance of a
+11 public report unless the developer has been issued a certificate of
+12 assured water supply by the director of water resources and has paid all
+13 applicable fees pursuant to sections 48-3772 and 48-3774.01, or unless the
+14 developer has obtained a written commitment of water service for the
+15 timeshare property from a city, town or private water company designated
+16 as having an assured water supply by the director of water resources
+17 pursuant to section 45-576.
+18 E. In areas outside of INITIAL active management areas, if the
+19 timeshare property is located in a county that has adopted the provision
+20 authorized by section 11-823, subsection A or in a city or town that has
+21 enacted an ordinance pursuant to section 9-463.01, subsection O, the
+22 commissioner shall deny issuance of a public report unless one of the
+23 following applies:
+24 1. The director of water resources has reported pursuant to section
+25 45-108 that the timeshare property has an adequate water supply.
+26 2. The developer has obtained a written commitment of water service
+27 for the timeshare property from a city, town or private water company
+28 designated as having an adequate water supply by the director of water
+29 resources pursuant to section 45-108.
+30 3. The timeshare property was approved pursuant to an exemption
+31 authorized by section 9-463.01, subsection K, pursuant to an exemption
+32 authorized by section 11-823, subsection B, paragraph 1, pursuant to an
+33 exemption granted by the director of water resources under section
+34 45-108.02 and the exemption has not expired or pursuant to an exemption
+35 granted by the director of water resources under section 45-108.03.
+36 4. The subdivision received final plat approval from the city, town
+37 or county before the requirement for an adequate water supply became
+38 effective in the city, town or county, and there have been no material
+39 changes to the plat since the final plat approval. If changes were made
+40 to the plat after the final plat approval, the director of water resources
+41 shall determine whether the changes are material pursuant to the rules
+42 adopted by the director to implement section 45-108.
+43 F. In addition to providing to each prospective customer a copy of
+44 the public report as required in subsection A of this section, the
+45 developer shall also provide to each customer before the close of any
+- 28 -
+
+Senate Amendments to H.B. 2572
+1 transaction information and materials that identify any timeshare exchange
+2 companies currently under contract and disclosure statements regarding the
+3 use of the timeshare exchange companies, as well as any additional
+4 information the commissioner deems appropriate.
+5 G. The commissioner may authorize for use in this state by a
+6 developer of a timeshare plan in which all accommodations are located
+7 outside of this state a current public report that is issued by another
+8 jurisdiction or an equivalent registration and disclosure document that is
+9 required before offering a timeshare plan for sale, lease or use and that
+10 is issued by another jurisdiction. This authorization does not constitute
+11 an exemption from other applicable requirements of this article.
+12 Sec. 6. Section 45-108, Arizona Revised Statutes, is amended to
+13 read:
+14 45-108. Evaluation of subdivision water supply; definition
+15 A. In areas outside of INITIAL active management areas established
+16 pursuant to chapter 2, article 2 of this title, the developer of a
+17 proposed subdivision including dry lot subdivisions, regardless of
+18 subdivided lot size, prior to recordation of BEFORE RECORDING the plat,
+19 shall submit plans for the water supply for the subdivision and
+20 demonstrate the adequacy of the water supply to meet the needs projected
+21 by the developer to the director. The director shall evaluate the plans
+22 and issue a report on the plans.
+23 B. The director shall evaluate the proposed source of water for the
+24 subdivision to determine whether there is an adequate water supply for the
+25 subdivision, and shall forward a copy of the director's report to the
+26 state real estate commissioner and the city, town or county responsible
+27 for platting the subdivision.
+28 C. The director may designate cities, towns and private water
+29 companies as having an adequate water supply by reporting that designation
+30 to the water department of the city or town or private water company and
+31 the state real estate commissioner.
+32 D. As an alternative to designation under subsection C of this
+33 section, the director may designate a city or town that has entered into a
+34 contract with the United States secretary of the interior or a county
+35 water authority established pursuant to chapter 13 of this title for
+36 permanent supplies of Colorado river water for municipal and industrial
+37 use as having an adequate water supply if all of the following apply:
+38 1. The city or town has entered into a contract with each private
+39 water company that serves water within the city or town to provide
+40 Colorado river water to those private water companies.
+41 2. The Colorado river water for which the city or town has
+42 contracted is sufficient together with other water supplies available to
+43 the city or town and the private water companies that serve water within
+44 that city or town to provide an adequate supply of water for the city or
+45 town.
+- 29 -
+
+Senate Amendments to H.B. 2572
+1 3. The director finds that new subdivisions within the city or town
+2 will be served primarily with Colorado river water by the city or town or
+3 one of the private water companies that serve water within that city or
+4 town.
+5 E. The director shall not require a developer to submit plans for
+6 the water supply pursuant to subsection A of this section if either:
+7 1. Both of the following apply:
+8 (a) The developer has obtained a written commitment of water
+9 service from cities, towns or private water companies that have been
+10 designated as having an adequate water supply.
+11 (b) That city, town or private water company has been designated as
+12 having an adequate water supply pursuant to subsection C of this section.
+13 2. All of the following apply:
+14 (a) The city or town has been designated as having an adequate
+15 water supply pursuant to subsection D of this section.
+16 (b) The developer has obtained a written commitment of water
+17 service from the city or town or a private water company that serves water
+18 within that city or town.
+19 (c) The developer has obtained the written concurrence of the city
+20 or town that has been designated.
+21 F. The director may revoke a designation made pursuant to this
+22 section when the director finds that the water supply may become
+23 inadequate.
+24 G. The THIS state of Arizona and the director or department shall
+25 not be liable for any report, designation or evaluation prepared in good
+26 faith pursuant to this section.
+27 H. If the director receives written notice from the board of
+28 supervisors of a county that it has adopted the provision authorized by
+29 section 11-823, subsection A, the director shall give written notice of
+30 the provision to the mayors of all cities and towns in the county. A city
+31 or town that receives the notice shall comply with section 9-463.01,
+32 subsections J, K, L, M and N.
+33 I. For the purposes of this section, "adequate water supply" means
+34 both of the following:
+35 1. Sufficient groundwater, surface water or effluent of adequate
+36 quality will be continuously, legally and physically available to satisfy
+37 the water needs of the proposed use for at least one hundred years.
+38 2. The financial capability has been demonstrated to construct the
+39 water facilities necessary to make the supply of water available for the
+40 proposed use, including a delivery system and any storage facilities or
+41 treatment works. The director may accept evidence of the construction
+42 assurances required by section 9-463.01, 11-823 11-822 or 32-2181 to
+43 satisfy this requirement.
+- 30 -
+
+Senate Amendments to H.B. 2572
+1 <<Sec. 7. Section 45-420, Arizona Revised Statutes, is amended to
+2 read:
+3 45-420. Groundwater users advisory councils; appointment;
+4 representation of water users; term; removal;
+5 recall; compensation
+6 A. There shall be a groundwater users advisory council in each
+7 active management area consisting of five members.
+8 [B. IN AN INITIAL ACTIVE MANAGEMENT AREA], members of the council
+9 shall be appointed by the governor to represent the users of groundwater
+10 in the active management area and on the basis of their knowledge of,
+11 interest in and experience with problems relating to the development, use
+12 and conservation of water.
+13 [C. IN A SUBSEQUENT ACTIVE MANAGEMENT AREA, MEMBERS OF THE COUNCIL
+14 SHALL BE:
+15 1. GROUNDWATER USERS IN THE SUBSEQUENT ACTIVE MANAGEMENT AREA.
+16 2. RESIDENTS OF THIS STATE.
+17 3. APPOINTED BY THE UNANIMOUS VOTE OF THE COUNTY BOARD OF
+18 SUPERVISORS OF THE COUNTY WHERE THE MAJORITY OF THE ACRES IN THE
+19 SUBSEQUENT ACTIVE MANAGEMENT AREA ARE LOCATED TO REPRESENT THE USERS OF
+20 GROUNDWATER IN THE SUBSEQUENT ACTIVE MANAGEMENT AREA AND ON THE BASIS OF
+21 THEIR KNOWLEDGE OF, INTEREST IN AND EXPERIENCE WITH PROBLEMS RELATING TO
+22 THE DEVELOPMENT, USE AND CONSERVATION OF WATER.]
+23 [B.] [D.] The term of office of each member is six years. The
+24 terms of two members shall expire on the third Monday of January each
+25 [even numbered] [EVEN-NUMBERED] year, except that each third [even
+26 numbered] [EVEN-NUMBERED] year the term of one member shall expire.
+27 [C.] [E.] Members of the council shall serve without compensation,
+28 except that each member shall be reimbursed for travel and subsistence
+29 while engaged in business of the council in the same manner as is provided
+30 by law for state officers.
+31 [F. IF A COUNCIL MEMBER POSITION IS VACATED, THE APPOINTING
+32 AUTHORITY SHALL APPOINT A NEW MEMBER. IN AN INITIAL ACTIVE MANAGEMENT AREA
+33 A COUNCIL MEMBER MAY BE REMOVED ONLY FOR CAUSE. IN A SUBSEQUENT ACTIVE
+34 MANAGEMENT AREA A COUNCIL MEMBER MAY BE REMOVED FOR CAUSE OR BY RECALL
+35 ELECTION AS PROVIDED IN SUBSECTION G OF THIS SECTION. A COUNCIL MEMBER WHO
+36 IS REMOVED OR RECALLED FROM OFFICE IS NOT ELIGIBLE FOR APPOINTMENT ON ANY
+37 GROUNDWATER USERS ADVISORY COUNCIL.
+38 G. IN A SUBSEQUENT ACTIVE MANAGEMENT AREA A COUNCIL MEMBER SHALL BE
+39 SUBJECT TO RECALL CONSISTENT WITH THE PROCEDURE PRESCRIBED IN TITLE 19,
+40 CHAPTER 2. THE NUMBER OF QUALIFIED ELECTORS NECESSARY TO PETITION TO HOLD
+41 A RECALL ELECTION SHALL BE EQUAL TO TWENTY-FIVE PERCENT OF THE VOTES CAST
+42 FOR ALL CANDIDATES FOR GOVERNOR IN THE SUBSEQUENT ACTIVE MANAGEMENT AT THE
+43 GENERAL ELECTION LAST PRECEDING THE FILING OF ANY RECALL PETITION. IF A
+44 RECALL ELECTION IS HELD AND ONE OR MORE OTHER CANDIDATES FILE A NOMINATION
+45 PETITION FOR THE COUNCIL MEMBER POSITION AS PRESCRIBED BY SECTION 19-212,
+- 31 -
+
+Senate Amendments to H.B. 2572
+1 THE CANDIDATE THAT RECEIVES THE LARGEST NUMBER OF VOTES SHALL SERVE THE
+2 REMAINDER OF THE TERM, AND THE COUNCIL MEMBER POSITION REMAINS AS AN
+3 APPOINTED OFFICE, SUBJECT TO REMOVAL FOR CAUSE.]>>
+4 <<Sec. 8. Section 45-421, Arizona Revised Statutes, is amended to
+5 read:
+6 45-421. Administrative duties of the groundwater users
+7 advisory councils
+8 [The] [EACH] groundwater users advisory council shall:
+9 1. Advise the area director for the active management area, make
+10 recommendations on groundwater management programs and policies for the
+11 active management area and comment to the area director and to the
+12 director on draft management plans for the active management area before
+13 they are [promulgated] [ADOPTED] by the director.
+14 2. Keep the minutes of its meetings and all records, reports and
+15 other information relative to its work and programs in permanent form
+16 indexed and systematically filed.
+17 3. Elect from its members a [chairman] [CHAIRPERSON] and
+18 [vice-chairman] [VICE CHAIRPERSON] for terms of two years expiring on the
+19 third Monday of January of each [even numbered] [EVEN-NUMBERED] year.
+20 4. Designate the person or persons who shall execute all documents
+21 and instruments on behalf of the council.
+22 5. Manifest and record its actions by motion, resolution or other
+23 appropriate means.
+24 6. Make a complete record of its proceedings which shall be open to
+25 public inspection during regular business hours in the branch office of
+26 the department in the active management area.
+27 7. Provide comment to the Arizona water banking authority with
+28 regard to draft plans for additional storage facilities and draft plans of
+29 operation in accordance with sections 45-2453 and 45-2456.
+30 [8. IN A SUBSEQUENT ACTIVE MANAGEMENT AREA, ADOPT A MANAGEMENT GOAL
+31 AND MANAGEMENT PLAN PURSUANT TO SECTION 45-569.]>>
+32 <<Sec. 9. Section 45-452, Arizona Revised Statutes, is amended to
+33 read:
+34 45-452. No new irrigated acreage in active management areas;
+35 central Arizona project water; exemption
+36 A. In an initial active management area, except as provided in
+37 subsections B, H, I and J of this section and sections 45-172, 45-465.01
+38 and 45-465.02, only acres of land which were legally irrigated at any time
+39 from January 1, 1975 through January 1, 1980, which are capable of being
+40 irrigated, which have not been retired from irrigation for a
+41 non-irrigation use pursuant to section 45-463 or 45-469 and for which the
+42 irrigation grandfathered right has not been conveyed for a non-irrigation
+43 use[, ] may be irrigated with any groundwater, effluent, diffused water on
+44 the surface or surface water, except that this does not prohibit
+45 irrigation with surface water used pursuant to decreed or appropriative
+- 32 -
+
+Senate Amendments to H.B. 2572
+1 rights established before June 12, 1980. In an initial active management
+2 area, land which was not irrigated at any time from January 1, 1975
+3 through January 1, 1980 is deemed to have been in irrigation if the
+4 director finds that either of the following applies:
+5 1. In areas of an initial active management area not designated as
+6 critical groundwater areas under prior statutory law [prior to] [BEFORE]
+7 the date of the designation of the active management area, land is deemed
+8 to have been in irrigation if substantial capital investment has been made
+9 for the subjugation of such land for an irrigation use including on-site
+10 irrigation distribution facilities and a well or wells the drilling and
+11 construction of which were substantially commenced [prior to] [BEFORE] the
+12 date of the designation of the active management area.
+13 2. In areas of an initial active management area which were
+14 designated as critical groundwater areas under prior statutory law, land
+15 is deemed to have been in irrigation if substantial capital investment has
+16 been made in the twelve months before June 12, 1980 for the improvement of
+17 the land and on-site irrigation distribution facilities, including the
+18 drilling of wells, for an irrigation use. This paragraph does not allow
+19 irrigation of land which could not have been legally irrigated under prior
+20 statutory law.
+21 B. In an initial active management area, a person who owns acres of
+22 land which may be irrigated pursuant to subsection A of this section may
+23 apply to the director to permanently retire all or a portion of such acres
+24 from irrigation and to irrigate conjunctively with central Arizona project
+25 water the same number of substitute acres. The director may approve the
+26 substitution of acres if the director determines that all of the following
+27 exist:
+28 1. The substitute acres were legally irrigated during the period of
+29 September 30, 1958 to September 30, 1968, or such other period as the
+30 United States secretary of the interior may designate.
+31 2. The acres to be retired from irrigation and the substitute acres
+32 are located outside of the exterior boundaries of the service area of a
+33 city, town or private water company and such acres are located within the
+34 same irrigation district and the same [sub-basin] [SUBBASIN].
+35 3. The substitution of acres is necessary to enable the irrigation
+36 district within which the acres are located to more efficiently deliver
+37 central Arizona project water.
+38 4. Central Arizona project water available to the irrigation
+39 district within which the acres are located will be adequate to supply the
+40 substitute acres.
+41 5. The substitution of acres will benefit the management of the
+42 active management area in which the acres are located.
+43 C. Any acres permanently retired from irrigation pursuant to
+44 subsection B of this section relinquish their irrigation grandfathered
+45 rights, and such rights are deemed to be appurtenant to the substitute
+- 33 -
+
+Senate Amendments to H.B. 2572
+1 acres. Groundwater withdrawn or received for the irrigation of the
+2 substitute acres pursuant to an irrigation grandfathered right shall be
+3 reduced by the amount of central Arizona project water received for such
+4 acres.
+5 D. The service area of the irrigation district in which the acres
+6 are located shall be modified to permanently delete the acres permanently
+7 retired from irrigation and include the substitute acres.
+8 E. If a person retires land from irrigation pursuant to subsection
+9 B of this section, groundwater shall not be withdrawn from such retired
+10 land for any purpose unless pursuant to a groundwater withdrawal permit or
+11 unless withdrawn by a city, town or private water company within the
+12 service area of such city, town or private water company.
+13 F. The director may reverse the substitution of irrigated acres as
+14 provided by subsections B through E of this section under the following
+15 conditions and procedures:
+16 1. Title to the retired acres and substitute acres has reverted
+17 involuntarily, or voluntarily in lieu of foreclosure or forfeiture, to a
+18 previous owner or owners of the retired and substitute acres.
+19 2. The current owner of the retired acres must apply to the
+20 director in writing stating:
+21 (a) The history of the original substitution of acres under
+22 subsections B through E of this section.
+23 (b) The circumstances regarding the reversion of title to the
+24 current owner or owners.
+25 (c) Why reversal of the substitution of acres is necessary.
+26 3. The director must find that reversing the substitution of acres:
+27 (a) Will benefit the management of the active management area.
+28 (b) Is necessary to prevent unreasonable hardship to the current
+29 owner of the retired acres.
+30 (c) Will not cause unreasonable hardship to the current owner of
+31 the substitute acres, if owned separately from the retired acres.
+32 4. If the director decides to reverse the substitution of acres:
+33 (a) The originally retired irrigation acres regain their original
+34 irrigation grandfathered rights, but groundwater withdrawn or received for
+35 the irrigation of those acres pursuant to an irrigation grandfathered
+36 right shall be reduced by any amount of central Arizona project water
+37 received for such acres.
+38 (b) The substitute acres relinquish all irrigation grandfathered
+39 rights that were transferred to them under the original substitution of
+40 acres.
+41 (c) The service area of the irrigation district in which the acres
+42 are located shall be modified to delete the substitute acres and include
+43 the originally retired irrigation acres.
+44 (d) Groundwater may not thereafter be withdrawn from the substitute
+45 acres for any purpose unless pursuant to a groundwater withdrawal permit
+- 34 -
+
+Senate Amendments to H.B. 2572
+1 or unless withdrawn by a city, town or private water company within its
+2 service area.
+3 G. In a subsequent active management area, except as provided in
+4 subsections H, I and J of this section or section 45-172, only acres of
+5 land which were legally irrigated at any time during the five years
+6 preceding the date of the notice of the initiation of designation
+7 procedures or the call for the election, which are capable of being
+8 irrigated, which have not been retired from irrigation for a non-
+9 irrigation use pursuant to section 45-463 or 45-469 and for which the
+10 irrigation grandfathered right has not been conveyed for a non-irrigation
+11 use[, ] may be irrigated with groundwater, effluent, diffused water on the
+12 surface or surface water, except that this does not prohibit irrigation
+13 with surface water used pursuant to decreed or appropriative rights
+14 established before the date of the notice or the call. In a subsequent
+15 active management area, land is deemed to have been in irrigation if the
+16 director finds that [either] [ONE] of the following applies:
+17 1. In areas of a subsequent active management area which were not
+18 irrigation non-expansion areas, land [GREATER THAN THREE HUNDRED TWENTY
+19 ACRES] is deemed to have been in irrigation if substantial capital
+20 investment has been made for the subjugation of such land for an
+21 irrigation use including on-site irrigation distribution facilities and a
+22 well or wells the drilling and construction of which were substantially
+23 commenced before the date of the notice of the initiation of designation
+24 procedures or the call for the election.
+25 2. In areas of a subsequent active management area which were
+26 irrigation non-expansion areas, land [GREATER THAN THREE HUNDRED TWENTY
+27 ACRES] is deemed to have been in irrigation if the director finds that
+28 substantial capital investment has been made in the twelve months before
+29 the date of the notice of the initiation of designation procedures or the
+30 call for the election, for the improvement of the land and on-site
+31 irrigation distribution facilities, including the drilling of wells, for
+32 an irrigation use. This paragraph does not allow irrigation of land which
+33 could not have been legally irrigated under section 45-437.
+34 [3. IN A SUBSEQUENT ACTIVE MANAGEMENT AREA, LAND EQUAL TO OR LESS
+35 THAN THREE HUNDRED TWENTY ACRES IS DEEMED TO HAVE BEEN IN IRRIGATION IF
+36 THE DIRECTOR FINDS THAT SUBSTANTIAL CAPITAL INVESTMENT HAS BEEN MADE IN
+37 THE FIVE YEARS BEFORE THE DATE OF THE NOTICE OF THE INITIATION OF
+38 DESIGNATION PROCEDURES OR THE CALL FOR THE ELECTION, OR THE SUBJUGATION OR
+39 IMPROVEMENT OF SUCH LAND FOR AN IRRIGATION USE, INCLUDING ON-SITE
+40 IRRIGATION DISTRIBUTION FACILITIES AND DRILLING OF WELLS. THIS PARAGRAPH
+41 DOES NOT ALLOW IRRIGATION OF LAND THAT COULD NOT HAVE BEEN LEGALLY
+42 IRRIGATED UNDER SECTION 45-437.]
+43 H. In an active management area, a state university engaged in the
+44 teaching and study of and experimentation in the science of agriculture
+45 may irrigate not more than three hundred twenty acres of land for such
+- 35 -
+
+Senate Amendments to H.B. 2572
+1 purposes with not more than five acre-feet of groundwater per acre per
+2 year. Water produced from any well pursuant to this subsection shall not
+3 be leased, sold or transported off the irrigated land operated by the
+4 state university. The right to withdraw and use groundwater pursuant to
+5 this subsection does not require a withdrawal permit, is not a
+6 grandfathered right, shall not give rise to a grandfathered right and may
+7 not be conveyed to any other user.
+8 I. In an active management area, a correctional facility under the
+9 jurisdiction of the state department of corrections may irrigate with
+10 groundwater, effluent, diffused water on the surface or surface water up
+11 to a total of ten acres of land that otherwise may not be irrigated
+12 pursuant to subsection A or G of this section if the irrigation is for the
+13 purpose of producing plants or parts of plants for consumption by inmates
+14 at the correctional facility as part of a prisoner work program and if the
+15 correctional facility notifies the director of water resources in writing
+16 of the location of the acres of land to be irrigated [prior to] [BEFORE]
+17 their irrigation. The actual number of acres of land that a correctional
+18 facility may irrigate pursuant to this subsection shall be calculated by
+19 subtracting the number of acres of land the correctional facility may
+20 already irrigate under subsection A or G of this section from ten. The
+21 amount of water that a correctional facility may use during a year to
+22 irrigate acres of land pursuant to this subsection shall not exceed an
+23 amount calculated by multiplying the number of acres of land that are
+24 actually irrigated by the correctional facility during the year pursuant
+25 to this subsection[, ] by four and one-half acre-feet of water. The right
+26 to withdraw and use groundwater pursuant to this subsection does not
+27 require an irrigation grandfathered right, is not a grandfathered right,
+28 shall not give rise to a grandfathered right[, ] and may not be conveyed
+29 to any other user.
+30 J. During the second management period, acres of land in an active
+31 management area which have been retired from irrigation for a
+32 non-irrigation use pursuant to section 45-463 or 45-469 or for which the
+33 irrigation grandfathered right has been conveyed for a non-irrigation use
+34 pursuant to section 45-472 may be irrigated with effluent, other than
+35 effluent recovered pursuant to a recovery well permit issued under chapter
+36 3.1 of this title or effluent given or received pursuant to a water
+37 exchange under chapter 4 of this title, and shall retain its appurtenant
+38 type 1 non-irrigation grandfathered right where the following conditions
+39 are met:
+40 1. The land to be irrigated lies within the boundaries of an
+41 incorporated city or town.
+42 2. The governing body or manager of the city or town has consented
+43 in writing to the irrigation of the land with effluent.
+44 3. The effluent proposed for irrigation of the land cannot be
+45 reasonably beneficially used otherwise.
+- 36 -
+
+Senate Amendments to H.B. 2572
+1 4. The owner of the land gives written notice to the director of
+2 intention to irrigate the land with effluent and receives written approval
+3 from the director before commencing irrigation. The notice shall set
+4 forth the legal description of the land to be irrigated, the certificate
+5 number of the type 1 non-irrigation grandfathered right appurtenant to the
+6 land, the source of effluent and the reasons the effluent cannot be
+7 reasonably beneficially used otherwise[, ] and shall be accompanied by a
+8 copy of the written consent of the city or town in which the land to be
+9 irrigated is located.
+10 K. A person who may irrigate with effluent land to which a type 1
+11 non-irrigation right is appurtenant under subsection J of this section may
+12 relinquish the right to irrigate all or a portion of the land by giving
+13 the director written notice that the person relinquishes the right. The
+14 notice shall include a legal description of the acres to be
+15 relinquished. The relinquishment is effective upon receipt of the notice
+16 by the director.
+17 L. If a person who may irrigate with effluent land to which a type
+18 1 non-irrigation grandfathered right is appurtenant under subsection J of
+19 this section conveys all or a portion of the land to a successor owner,
+20 the successor owner shall not irrigate the land prior to providing written
+21 notification to the director of the successor owner's intention to
+22 irrigate the land and receiving approval from the director pursuant to
+23 subsection J of this section.
+24 M. Section 45-114, subsections A and B govern administrative
+25 proceedings, rehearing or review and judicial review of final decisions of
+26 the director under this section. If an administrative hearing is held, it
+27 shall be conducted in the active management area in which the use is
+28 located.>>
+29 Sec. 10. Title 45, chapter 2, article 5, Arizona Revised Statutes,
+30 is amended by adding sections 45-465.05, 45-465.06, 45-465.07 and
+31 45-465.08, to read:
+32 45-465.05. Addition of acres; subsequent active management
+33 areas; definition
+34 A. A PERSON THAT OWNS ACRES OF LAND WITHIN A SUBSEQUENT ACTIVE
+35 MANAGEMENT AREA DESCRIBED ON A CERTIFICATE OF IRRIGATION GRANDFATHERED
+36 RIGHT THAT HAVE NOT BEEN RETIRED FROM IRRIGATION FOR A NON-IRRIGATION USE
+37 PURSUANT TO SECTION 45-463 OR 45-469 MAY APPLY TO THE DIRECTOR TO ADD
+38 ACRES OF LAND WITHIN THE SAME GROUNDWATER BASIN OR SUBBASIN TO THE
+39 PERSON'S CERTIFICATE OF IRRIGATION GRANDFATHERED RIGHT. THE OWNER OR
+40 LESSEE OF THE ADDITIONAL ACRES SHALL HAVE THE RIGHT TO USE GROUNDWATER TO
+41 IRRIGATE THE ADDITIONAL ACRES.
+42 B. IF A PERSON ADDS ACRES TO A CERTIFICATE OF IRRIGATION
+43 GRANDFATHERED RIGHT PURSUANT TO THIS SECTION, THE IRRIGATION GRANDFATHERED
+44 RIGHTS ARE APPURTENANT TO THE ORIGINAL CERTIFICATED ACRES AND THE
+45 ADDITIONAL ACRES. THE MAXIMUM AMOUNT OF GROUNDWATER A PERSON MAY USE TO
+- 37 -
+
+Senate Amendments to H.B. 2572
+1 IRRIGATE THE ORIGINAL CERTIFICATED ACRES AND THE ADDITIONAL ACRES MAY NOT
+2 EXCEED THE MAXIMUM AMOUNT OF GROUNDWATER AS DETERMINED FOR THE ORIGINAL
+3 CERTIFICATED ACRES PURSUANT TO SECTION 45-465.
+4 C. FOR THE PURPOSES OF THIS SECTION, "ORIGINAL CERTIFICATED ACRES"
+5 MEANS THE ACRES DESCRIBED ON A CERTIFICATE OF IRRIGATION GRANDFATHERED
+6 RIGHT BEFORE THE ADDITION OF ACRES AS DETERMINED PURSUANT TO SECTION
+7 45-465.
+8 45-465.06. Substitution of acres; subsequent active
+9 management areas
+10 A. A PERSON THAT OWNS ACRES OF LAND WITHIN A SUBSEQUENT ACTIVE
+11 MANAGEMENT AREA DESCRIBED ON A CERTIFICATE OF IRRIGATION GRANDFATHERED
+12 RIGHT THAT HAVE NOT BEEN RETIRED FROM IRRIGATION FOR A NON-IRRIGATION USE
+13 PURSUANT TO SECTION 45-463 OR 45-469 MAY APPLY TO THE DIRECTOR TO RETIRE
+14 ALL OR A PORTION OF THE PERSON'S ACRES FROM IRRIGATION AND SUBSTITUTE THE
+15 RETIRED ACRES FOR OTHER ACRES WITHIN THE SAME GROUNDWATER BASIN OR
+16 SUBBASIN.
+17 B. ANY PERSON THAT RETIRES ACRES FROM IRRIGATION PURSUANT TO THIS
+18 SECTION SHALL RELINQUISH THE IRRIGATION GRANDFATHERED RIGHTS FOR THE
+19 RETIRED ACRES. IRRIGATION GRANDFATHERED RIGHTS GAINED THROUGH
+20 SUBSTITUTION AS PRESCRIBED BY THIS SECTION ARE APPURTENANT TO THE
+21 SUBSTITUTE ACRES. THE OWNER OR LESSEE OF THE SUBSTITUTE ACRES SHALL HAVE
+22 THE RIGHT TO USE GROUNDWATER TO IRRIGATE THE SUBSTITUTE ACRES BASED ON THE
+23 CALCULATION OF THE IRRIGATION GRANDFATHERED RIGHTS FOR THE RETIRED ACRES
+24 AS DETERMINED PURSUANT TO SECTION 45-465.
+25 45-465.07. Conveyance of irrigation grandfathered rights;
+26 subsequent active managements areas
+27 A. THE OWNER OF AN IRRIGATION GRANDFATHERED RIGHT IN A SUBSEQUENT
+28 ACTIVE MANAGEMENT AREA MAY RETIRE FROM IRRIGATION ALL OR A PORTION OF THE
+29 ACRES THAT THE RIGHT IS APPURTENANT AND CONVEY THE RIGHT FOR IRRIGATION
+30 USE ON OTHER LAND IN THE SAME GROUNDWATER BASIN OR SUBBASIN.
+31 B. THE OWNER OF AN IRRIGATION GRANDFATHERED RIGHT THAT RETIRES ANY
+32 ACRES FROM IRRIGATION PURSUANT TO THIS SECTION SHALL RELINQUISH THEIR
+33 IRRIGATION GRANDFATHERED RIGHTS FOR THE RETIRED ACRES. ONCE A PERSON
+34 RETIRES AND CONVEYS AN IRRIGATION GRANDFATHERED RIGHT AS PROVIDED IN THIS
+35 SECTION, THE IRRIGATION GRANDFATHERED RIGHT IS APPURTENANT TO THE LAND TO
+36 WHERE THE RIGHT IS CONVEYED. THE AMOUNT OF AN IRRIGATION GRANDFATHERED
+37 RIGHT THAT IS CONVEYED SHALL BE THE CURRENT MAXIMUM AMOUNT OF GROUNDWATER
+38 THAT AN IRRIGATION GRANDFATHER MAY USE PURSUANT TO THE ACRES ATTACHED TO
+39 THE RETIRED ACRES AS DETERMINED PURSUANT TO SECTION 45-465.
+40 45-465.08. Combination of irrigation grandfathered rights;
+41 subsequent active management areas
+42 A. THE OWNER OF MORE THAN ONE IRRIGATION GRANDFATHERED RIGHT IN A
+43 SUBSEQUENT ACTIVE MANAGEMENT AREA MAY APPLY TO THE DIRECTOR TO COMBINE
+44 MULTIPLE IRRIGATION GRANDFATHERED RIGHTS IN THE SAME GROUNDWATER BASIN OR
+- 38 -
+
+Senate Amendments to H.B. 2572
+1 SUBBASIN THAT ARE FARMED BY THE SAME OWNER OR BY ANY PERSON ENTITLED TO
+2 USE GROUNDWATER PURSUANT TO THE PERSON'S IRRIGATION GRANDFATHERED RIGHTS.
+3 B. THE IRRIGATION GRANDFATHERED RIGHT IS APPURTENANT TO THE
+4 CERTIFICATED ACRES DESCRIBED IN THE PERSON'S IRRIGATION GRANDFATHERED
+5 RIGHTS THAT ARE COMBINED. THE MAXIMUM AMOUNT OF GROUNDWATER THAT A PERSON
+6 MAY USE TO IRRIGATE THE COMBINED CERTIFICATED ACRES IS THE SUM OF THE
+7 MAXIMUM AMOUNT OF GROUNDWATER THAT A PERSON MAY USE TO IRRIGATE THE
+8 CERTIFICATED ACRES FOR EACH INDIVIDUAL IRRIGATION GRANDFATHERED RIGHT THAT
+9 IS COMBINED AS DETERMINED PURSUANT TO SECTION 45-465.
+10 <<Sec. 11. Section 45-569, Arizona Revised Statutes, is amended to
+11 read:
+12 45-569. Management goals and management plans for subsequent
+13 active management areas; definition
+14 A. Within thirty days [of] [AFTER] the designation of a subsequent
+15 active management area pursuant to article 2 of this chapter, the [COUNCIL
+16 IN CONSULTATION WITH THE] director shall establish a management goal for
+17 the active management area and the number of years in which the goal is to
+18 be achieved. [THE DIRECTOR SHALL PROVIDE TECHNICAL AND LEGAL SUPPORT TO
+19 THE COUNCIL ON REQUEST. IF THE SUBSEQUENT ACTIVE MANAGEMENT AREA IS
+20 LOCATED IN A BASIN OR SUBBASIN WHERE THERE IS NO FEASIBLE ALTERNATIVE
+21 WATER SUPPLY, THE MANAGEMENT GOAL OF THE ACTIVE MANAGEMENT AREA MAY NOT BE
+22 SAFE YIELD.]
+23 B. Not later than two years after the designation of a subsequent
+24 active management area, the [COUNCIL IN CONSULTATION WITH THE] director
+25 shall [promulgate] [ADOPT] an initial management plan for the active
+26 management area and may provide for subsequent management plans to be
+27 promulgated during the time set for achieving the management goal. If the
+28 [director] [COUNCIL] determines that active management is necessary to
+29 preserve the existing supply of groundwater for future needs or that land
+30 subsidence or fissuring is endangering property or potential groundwater
+31 storage capacity, the [director] [COUNCIL], in developing the plan or
+32 plans, shall include measures for reducing groundwater withdrawals [which]
+33 [THAT] follow as closely as practicable the program set forth in sections
+34 45-564 through 45-568. If the [director] [COUNCIL] determines that active
+35 management is necessary because the use of groundwater is resulting in
+36 actual or threatened groundwater quality degradation, the [director shall]
+37 [COUNCIL], in cooperation with the department of environmental quality,
+38 [SHALL] include in the plan or plans a program for prevention or
+39 amelioration of groundwater quality problems and a schedule for
+40 implementation of the proposed solutions. The [director] [COUNCIL] shall
+41 submit such program to the legislature for any necessary enabling
+42 legislation or coordination with existing programs of the department of
+43 environmental quality.
+44 C. All management plans, including the management goal, for a
+45 subsequent active management area, shall be adopted only after public
+- 39 -
+
+Senate Amendments to H.B. 2572
+1 hearings pursuant to sections 45-570 and 45-571 [AND REVIEW BY THE
+2 DIRECTOR FOR TECHNICAL, ECONOMIC AND LEGAL FEASIBILITY].
+3 [D. FOR THE PURPOSES OF THIS SECTION, "COUNCIL" MEANS THE
+4 GROUNDWATER USERS ADVISORY COUNCIL FOR A SUBSEQUENT ACTIVE MANAGEMENT AREA
+5 ESTABLISHED PURSUANT TO SECTION 45-420.]>>
+6 Sec. 12. Section 45-576, Arizona Revised Statutes, is amended to
+7 read:
+8 45-576. Certificate of assured water supply; designated
+9 cities, towns and private water companies;
+10 exemptions; definition
+11 A. Except as provided in subsections G and J of this section, a
+12 person who proposes to offer subdivided lands, as defined in section
+13 32-2101, for sale or lease in an INITIAL active management area shall
+14 apply for and obtain a certificate of assured water supply from the
+15 director before presenting the plat for approval to the city, town or
+16 county in which the land is located, where such is required, and before
+17 filing with the state real estate commissioner a notice of intention to
+18 offer such lands for sale or lease, pursuant to section 32-2181, unless
+19 the subdivider has obtained a written commitment of water service for the
+20 subdivision from a city, town or private water company designated as
+21 having an assured water supply pursuant to this section.
+22 B. Except as provided in subsections G and J of this section, a
+23 city, town or county may approve a subdivision plat only if the subdivider
+24 has obtained a certificate of assured water supply from the director or
+25 the subdivider has obtained a written commitment of water service for the
+26 subdivision from a city, town or private water company designated as
+27 having an assured water supply pursuant to this section. The city, town
+28 or county shall note on the face of the approved plat that a certificate
+29 of assured water supply has been submitted with the plat or that the
+30 subdivider has obtained a written commitment of water service for the
+31 proposed subdivision from a city, town or private water company designated
+32 as having an assured water supply pursuant to this section.
+33 C. Except as provided in subsections G and J of this section, the
+34 state real estate commissioner may issue a public report authorizing the
+35 sale or lease of subdivided lands only on compliance with either of the
+36 following:
+37 1. The subdivider, owner or agent has paid any activation fee
+38 required under section 48-3772, subsection A, paragraph 7 and any
+39 replenishment reserve fee required under section 48-3774.01, subsection A,
+40 paragraph 2 and has obtained a certificate of assured water supply from
+41 the director.
+42 2. The subdivider has obtained a written commitment of water
+43 service for the lands from a city, town or private water company
+44 designated as having an assured water supply pursuant to this section and
+- 40 -
+
+Senate Amendments to H.B. 2572
+1 the subdivider, owner or agent has paid any activation fee required under
+2 section 48-3772, subsection A, paragraph 7.
+3 D. The director shall designate private water companies in INITIAL
+4 active management areas that have an assured water supply. If a city or
+5 town acquires a private water company that has contracted for central
+6 Arizona project water, the city or town shall assume the private water
+7 company's contract for central Arizona project water.
+8 E. The director shall designate cities and towns in INITIAL active
+9 management areas where an assured water supply exists. If a city or town
+10 has entered into a contract for central Arizona project water, the city or
+11 town is deemed to continue to have an assured water supply until December
+12 31, 1997. Commencing on January 1, 1998, the determination that the city
+13 or town has an assured water supply is subject to review by the director
+14 and the director may determine that a city or town does not have an
+15 assured water supply.
+16 F. The director shall notify the mayors of all cities and towns in
+17 active management areas and the chairmen of the boards of supervisors of
+18 counties in which active management areas are located of the cities, towns
+19 and private water companies designated as having an assured water supply
+20 and any modification of that designation within thirty days of AFTER the
+21 designation or modification. If the service area of the city, town or
+22 private water company has qualified as a member service area pursuant to
+23 title 48, chapter 22, article 4, the director shall also notify the
+24 conservation district of the designation or modification and shall report
+25 the projected average annual replenishment obligation for the member
+26 service area based on the projected and committed average annual demand
+27 for water within the service area during the effective term of the
+28 designation or modification subject to any limitation in an agreement
+29 between the conservation district and the city, town or private water
+30 company. For each city, town or private water company that qualified as a
+31 member service area under title 48, chapter 22 and THAT was designated as
+32 having an assured water supply before January 1, 2004, the director shall
+33 report to the conservation district on or before January 1, 2005 the
+34 projected average annual replenishment obligation based on the projected
+35 and committed average annual demand for water within the service area
+36 during the effective term of the designation subject to any limitation in
+37 an agreement between the conservation district and the city, town or
+38 private water company. Persons proposing to offer subdivided lands served
+39 by those designated cities, towns and private water companies for sale or
+40 lease are exempt from applying for and obtaining a certificate of assured
+41 water supply.
+42 G. This section does not apply in the case of the sale of lands for
+43 developments that are subject to a mineral extraction and METALLURGICAL
+44 processing permit or an industrial use permit pursuant to sections 45-514
+45 and 45-515.
+- 41 -
+
+Senate Amendments to H.B. 2572
+1 H. The director shall adopt rules to carry out the purposes of this
+2 section. On or before January 1, 2008, The rules shall provide for a
+3 reduction in water demand for an application for a designation of assured
+4 water supply or a certificate of assured water supply if a gray water
+5 reuse system will be installed that meets the requirements of the rules
+6 adopted by the department of environmental quality for gray water systems
+7 and if the application is for a certificate of assured water supply, the
+8 land for which the certificate is sought must qualify as a member land in
+9 a conservation district pursuant to title 48, chapter 22, article 4. For
+10 the purposes of this subsection, "gray water" has the same meaning
+11 prescribed in section 49-201.
+12 I. If the director designates a municipal provider as having an
+13 assured water supply under this section and the designation lapses or
+14 otherwise terminates while the municipal provider's service area is a
+15 member service area of a conservation district, the municipal provider or
+16 its successor shall continue to comply with the consistency with
+17 management goal requirements in the rules adopted by the director under
+18 subsection H of this section as if the designation was still in effect
+19 with respect to the municipal provider's designation uses. When
+20 determining compliance by the municipal provider or its successor with the
+21 consistency with management goal requirements in the rules, the director
+22 shall consider only water delivered by the municipal provider or its
+23 successor to the municipal provider's designation uses. A person is the
+24 successor of a municipal provider if the person commences water service to
+25 uses that were previously designation uses of the municipal provider. Any
+26 groundwater delivered by the municipal provider or its successor to the
+27 municipal provider's designation uses in excess of the amount allowed
+28 under the consistency with management goal requirements in the rules shall
+29 be considered excess groundwater for purposes of title 48, chapter 22.
+30 For the purposes of this subsection, "designation uses" means all water
+31 uses served by a municipal provider on the date the municipal provider's
+32 designation of assured water supply lapses or otherwise terminates and all
+33 recorded lots within the municipal provider's service area that were not
+34 being served by the municipal provider on that date but that received
+35 final plat approval from a city, town or county on or before that date.
+36 Designation uses do not include industrial uses served by an irrigation
+37 district under section 45-497.
+38 J. Subsections A, B and C of this section do not apply to a person
+39 who proposes to offer subdivided land for sale or lease in an INITIAL
+40 active management area if all the following apply:
+41 1. The director issued a certificate of assured water supply for
+42 the land to a previous owner of the land and the certificate was
+43 classified as a type A certificate under rules adopted by the director
+44 pursuant to subsection H of this section.
+- 42 -
+
+Senate Amendments to H.B. 2572
+1 2. The director has not revoked the certificate of assured water
+2 supply described in paragraph 1 of this subsection, and proceedings to
+3 revoke the certificate are not pending before the department or a court.
+4 The department shall post on its website a list of all certificates of
+5 assured water supply that have been revoked or for which proceedings are
+6 pending before the department or a court.
+7 3. The plat submitted to the department in the application for the
+8 certificate of assured water supply described in paragraph 1 of this
+9 subsection has not changed.
+10 4. Water service is currently available to each lot within the
+11 subdivided land and the water provider listed on the certificate of
+12 assured water supply described in paragraph 1 of this subsection has not
+13 changed.
+14 5. The subdivided land qualifies as a member land under title 48,
+15 chapter 22 and the subdivider has paid any activation fee required under
+16 section 48-3772, subsection A, paragraph 7 and any replenishment reserve
+17 fee required under section 48-3774.01, subsection A, paragraph 2.
+18 6. The plat is submitted for approval to a city, town or county
+19 that is listed on the department's website as a qualified platting
+20 authority.
+21 K. Subsection J of this section does not affect the assignment of a
+22 certificate of assured water supply as prescribed by section 45-579.
+23 L. On or before December 31, 2023, the director shall study and
+24 submit to the governor, president of the senate and speaker of the house
+25 of representatives a report on whether and how a person that seeks a
+26 building permit for six or more residences within an active management
+27 area, without regard to any proposed lease term for those residences,
+28 should apply for and obtain a certificate of assured water supply from the
+29 director before presenting the permit application for approval to the
+30 county in which the land is located, unless the applicant has obtained a
+31 written commitment of water service for the residences from a city, town
+32 or private water company designated as having an assured water supply
+33 pursuant to this section.
+34 M. For the purposes of this section, "assured water supply" means
+35 all of the following:
+36 1. Sufficient groundwater, surface water or effluent of adequate
+37 quality will be continuously available to satisfy the water needs of the
+38 proposed use for at least one hundred years. Beginning January 1 of the
+39 calendar year following the year in which a groundwater replenishment
+40 district is required to submit its preliminary plan pursuant to section
+41 45-576.02, subsection A, paragraph 1, with respect to an applicant that is
+42 a member of the district, "sufficient groundwater" for the purposes of
+43 this paragraph means that the proposed groundwater withdrawals that the
+44 applicant will cause over a period of one hundred years will be of
+45 adequate quality and will not exceed, in combination with other
+- 43 -
+
+Senate Amendments to H.B. 2572
+1 withdrawals from land in the replenishment district, a depth to water of
+2 one thousand feet or the depth of the bottom of the aquifer, whichever is
+3 less. In determining depth to water for the purposes of this paragraph,
+4 the director shall consider the combination of:
+5 (a) The existing rate of decline.
+6 (b) The proposed withdrawals.
+7 (c) The expected water requirements of all recorded lots that are
+8 not yet served water and that are located in the service area of a
+9 municipal provider.
+10 2. The projected groundwater use is consistent with the management
+11 plan and achievement of the management goal for the active management
+12 area.
+13 3. The financial capability has been demonstrated to construct the
+14 water facilities necessary to make the supply of water available for the
+15 proposed use, including a delivery system and any storage facilities or
+16 treatment works. The director may accept evidence of the construction
+17 assurances required by section 9-463.01, 11-823 11-822 or 32-2181 to
+18 satisfy this requirement.
+19 Enroll and engross to conform
+20 Amend title to conform
+2572NR.docx
+03/24/2025
+10:52 AM
+C: CT
+- 44 -

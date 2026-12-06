@@ -1,0 +1,133 @@
+Title: 
+Official Title: 
+Source: versions - SENATE - Judiciary and Elections
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+Fifty-seventh Legislature Judiciary and Elections
+First Regular Session S.B. 1006
+COMMITTEE ON JUDICIARY AND ELECTIONS
+SENATE AMENDMENTS TO S.B. 1006
+(Reference to printed bill)
+Amendment instruction key:
+[GREEN UNDERLINING IN BRACKETS] indicates text added to statute or
+previously enacted session law.
+[Green underlining in brackets] indicates text added to new session law
+or text restoring existing law.
+[GREEN STRIKEOUT IN BRACKETS] indicates new text removed from statute
+or previously enacted session law.
+[Green strikeout in brackets] indicates text removed from existing statute,
+previously enacted session law or new session law.
+<<Green carets>> indicate a section added to the bill.
+<<Green strikeout in carets>> indicates a section removed from the bill.
+1 The bill as proposed to be amended is reprinted as follows:
+2 Section 1. Section 12-115, Arizona Revised Statutes, is amended to
+3 read:
+4 12-115. Additional filing, appearance and answer or response
+5 fees; deposit
+6 A. In addition to any other assessment authorized by law, the
+7 supreme court shall establish an additional fee on each filing, appearance
+8 and answer or response fee charged by a clerk of the superior court.
+9 B. The clerk shall collect the additional fee and monthly remit the
+10 additional fees to the county treasurer. The county treasurer shall
+11 transmit the fees to the state treasurer on or before the fifteenth day of
+12 each month for deposit, pursuant to sections 35-146 and 35-147, in the
+13 Arizona trial and digital evidence FAIR JURY IMPROVEMENT fund established
+14 by section 21-222. The state treasurer shall invest and divest monies in
+15 the fund as provided by section 35-313, and monies earned from investment
+16 shall be credited to the fund.
+17 C. The additional fee may be deferred or waived pursuant to
+18 sections 12-302 and 12-304.
+19 D. In establishing the additional fees under subsection A of this
+20 section, the supreme court may designate by rule that the additional fees
+21 not be imposed on filings in types of cases that involve minimal use of
+22 court resources, that are not afforded the opportunity for a trial by jury
+23 or that do not involve the use of digital evidence.
+24 Sec. 2. Section 21-222, Arizona Revised Statutes, is amended to
+25 read:
+26 21-222. Fair jury improvement fund
+27 A. The Arizona trial and digital evidence FAIR JURY IMPROVEMENT
+28 fund is established consisting of monies received from the additional fees
+29 paid on all filings, appearances, responses and answers pursuant to
+
+Senate Amendments to S.B. 1006
+1 section 12-115 and monies appropriated by the legislature. The monies in
+2 the fund shall not be used for any purpose other than as prescribed in
+3 this section.
+4 B. The supreme court shall administer the fund and shall adopt
+5 rules for administering the fund. Not more than three percent of the
+6 monies in the fund shall be used for the reasonable and necessary costs of
+7 administering the fund. On or before the fifteenth day of each month, on
+8 receipt of a request for reimbursement the supreme court shall transmit
+9 monies from the fund to a jury commissioner for monies paid to a juror
+10 under this section, together with a fee of not less than the amount
+11 prescribed in section 12-284, subsection A, class E for each application
+12 for payment of replacement or supplemental earnings by a juror.
+13 C. Subject to the availability of monies, monies in the fund shall
+14 be used to:
+15 1. Pay full or partial earnings replacement or supplementation to
+16 jurors who serve as petit jurors in the superior court and who receive
+17 less than full compensation. The amount of replacement or supplemental
+18 earnings shall be at least $40 but not more than $300 per day per juror
+19 beginning on the first day of jury service.
+20 2. If monies are available in the fund after paying jurors pursuant
+21 to paragraph 1 of this subsection, pay for the management and storage of
+22 digital evidence and to facilitate the display of the evidence to the jury
+23 and court at a trial and related proceedings.
+24 D. A person who serves as a petit juror in the superior court may
+25 submit a request for payment from the fund. The amount a juror receives
+26 from the fund is limited to the difference between the jury fee prescribed
+27 in section 21-221 and the actual amount of earnings a juror earns, not
+28 less than $40, up to the maximum level payable under subsection C,
+29 paragraph 1 of this section, minus any amount the juror actually received
+30 from the juror's employer during the same time period. A juror who
+31 requests payment from the fund:
+32 1. Shall disclose on the form the juror's regular earnings, the
+33 amount the juror's employer will pay during the term of jury service
+34 starting on the first day and thereafter, the amount of replacement or
+35 supplemental earnings being requested and any other information that the
+36 jury commissioner deems necessary.
+37 2. Before receiving payment from the fund, shall submit
+38 verification from the juror's employer, if any, regarding the earnings
+39 information that is provided under paragraph 1 of this subsection. This
+40 verification may include the employee's most recent earnings statement or
+41 a similar document.
+42 3. In order to verify the weekly income if the juror is
+43 self-employed or receives compensation other than wages, shall provide a
+44 sworn affidavit attesting to the juror's approximate gross weekly income,
+45 together with any other information that the supreme court requires.
+46 E. Jurors who are unemployed and are not eligible for payment
+47 pursuant to subsection C, paragraph 1 and subsection D of this section are
+-2-
+
+Senate Amendments to S.B. 1006
+1 eligible to be paid $40 per day, even if they receive income in the form
+2 of spousal maintenance, pensions, retirement, unemployment compensation,
+3 disability benefits or other similar income. Commissioners shall not
+4 deduct these other forms of income in calculating the amount these jurors
+5 are to be paid from the fund.
+6 <<Sec. 3. Repeal
+7 A. Laws 2003, chapter 200, section 13, as amended by Laws 2014,
+8 chapter 77, section 3 and Laws 2017, chapter 141, section 1, is repealed.
+9 B. Laws 2014, chapter 77, section 4, as amended by Laws 2017,
+10 chapter 141, section 2, is repealed.>>
+11 <<Sec. 3. Laws 2003, chapter 200, section 13, as amended by Laws
+12 2014, chapter 77, section 3 and Laws 2017, chapter 141, section 1, is
+13 amended to read:
+14 Sec. 13. Delayed repeal
+15 Section 21-222, Arizona Revised Statutes, is repealed from and after
+16 June 30, [2027] [2031].>>
+17 <<Sec. 4. Laws 2014, chapter 77, section 4, as amended by Laws
+18 2017, chapter 141, section 2, is amended to read:
+19 Sec. 4. Delayed repeal
+20 Section 12-115, Arizona Revised Statutes, is repealed from and after
+21 December 31, [2026] [2030].>>
+22 Enroll and engross to conform
+23 Amend title to conform
+1006JUDE.docx
+02/12/2025
+12:56 PM
+C: JB
+-3-

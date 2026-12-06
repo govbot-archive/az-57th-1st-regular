@@ -1,0 +1,217 @@
+Title: 
+Official Title: 
+Source: versions - SENATE - Health and Human Services - Strike Everything
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+Fifty-seventh Legislature Health and Human Services
+First Regular Session S.B. 1291
+COMMITTEE ON HEALTH AND HUMAN SERVICES
+SENATE AMENDMENTS TO S.B. 1291
+(Reference to printed bill)
+1 Strike everything after the enacting clause and insert:
+2 "Section 1. Section 20-3451, Arizona Revised Statutes, is amended to
+3 read:
+4 20-3451. Definitions
+5 In this chapter, unless the context otherwise requires:
+6 1. "Applicant" means a provider that submits a credentialing
+7 application to a health insurer to become a participating provider in the
+8 health insurer's network.
+9 2. "Application" means an applicant's initial application to be
+10 credentialed as a participating provider.
+11 3. "COMPLETE credentialing APPLICATION":
+12 (a) Means to collect, verify and assess whether a provider meets
+13 relevant licensing, education and training requirements to become or remain
+14 a participating provider AN APPLICATION THAT INCLUDES ALL THE INFORMATION,
+15 ANY REQUIRED SUPPORTING DOCUMENTATION AND A CURRENT AUTHORIZATION TO ACCESS
+16 ELECTRONIC DOCUMENTATION THAT A HEALTH INSURER NEEDS IN ORDER TO PROCESS
+17 THE CREDENTIALING REQUEST THROUGH A CREDENTIALING SYSTEM THAT IS DEVELOPED
+18 BY A NATIONALLY RECOGNIZED, NONPROFIT ALLIANCE OF HEALTH PLANS AND TRADE
+19 ASSOCIATIONS.
+20 (b) INCLUDES A NONPROFIT ORGANIZATION THAT IS INCORPORATED AS A
+21 MUTUAL HEALTH CORPORATION AND THAT IS WORKING TO STREAMLINE THE BUSINESS OF
+22 HEALTH CARE.
+23 4. "Designee" means a third party to whom the health insurer has
+24 delegated credentialing activities or responsibilities.
+25 5. "Health insurer" means a disability insurer, group disability
+26 insurer, blanket disability insurer, health care services organization,
+27 hospital service corporation, medical service corporation or a hospital,
+28 medical, dental and optometric service corporation and includes the health
+29 insurer's designee. Health insurer does not include a pharmacy benefits
+30 manager as defined in section 20-3321.
+31 6. "Loading" means to input a participating provider's information
+32 into a health insurer's billing system for the purpose of processing claims
+33 and submitting reimbursement for covered services.
+34 7. "Participating provider" means a provider that has been
+35 credentialed AND CONTRACTED by a health insurer or its designee to provide
+36 health care items or services to subscribers in at least one of the health
+37 insurer's provider networks.
+
+Senate Amendments to S.B. 1291
+1 8. "Provider" means a physician, hospital or other person that is
+2 licensed in this state or that is otherwise authorized to furnish health
+3 care services in this state.
+4 9. "Recredentialing RECREDENTIAL" means to confirm that a
+5 participating provider is in good standing by a health insurer or its
+6 designee and does not require submitting an application or going through a
+7 contracting and loading process.
+8 10. "Subscriber" means a person who is eligible to receive health
+9 care benefits pursuant to a health insurance policy or coverage issued or
+10 provided by a health insurer.
+11 Sec. 2. Section 20-3453, Arizona Revised Statutes, is amended to
+12 read:
+13 20-3453. Credentialing; loading; timelines; exception
+14 A. Except as provided in subsection C of this section, the health
+15 insurer shall conclude the process of credentialing WITHIN SIXTY CALENDAR
+16 DAYS and loading the applicant's information into the health insurer's
+17 billing system within one hundred THIRTY calendar days after the date the
+18 health insurer receives a complete CREDENTIALING application.
+19 B. A health insurer shall provide written or electronic notice of
+20 the approval or denial of a credentialing application to an applicant
+21 within seven calendar days after the conclusion of the credentialing
+22 process.
+23 C. If a licensed health care facility has a delegated credentialing
+24 agreement with a health insurer, the health insurer is not responsible for
+25 compliance with the timeline prescribed in subsection A of this section for
+26 an applicant who works for that facility, but shall conclude the loading
+27 process for that applicant within ten calendar days after the health
+28 insurer receives a roster of demographic changes related to newly
+29 credentialed, terminated or suspended participating providers.
+30 Sec. 3. Section 20-3454, Arizona Revised Statutes, is amended to
+31 read:
+32 20-3454. Acknowledgement of receipt of an application;
+33 notification of incomplete applications
+34 A. WHEN SUBMITTING A CREDENTIALING APPLICATION, a health insurer
+35 shall provide written or electronic acknowledgement to an applicant within
+36 seven calendar days after the health insurer's receipt of the applicant's
+37 application. The applicant shall include in the application a contact
+38 name, telephone number and e-mail EMAIL address to OF AN INDIVIDUAL WHO CAN
+39 address discrepancies in the application.
+40 B. On receipt of an application, a health insurer shall promptly
+41 review the application to determine if the application is complete.
+42 C. If the NOT LATER THAN SEVEN CALENDAR DAYS AFTER RECEIPT OF A
+43 CREDENTIALING APPLICATION, A health insurer determines that the application
+44 is incomplete, the health insurer shall notify CONTACT the applicant in
+45 writing or by electronic means that TO ACKNOWLEDGE RECEIPT OF THE
+46 APPLICATION AND INFORM THE APPLICANT WHETHER the application is incomplete
+47 within seven calendar days after the date the health insurer received the
+48 application A COMPLETE CREDENTIALING APPLICATION. IF THE APPLICATION IS
+49 NOT A COMPLETE CREDENTIALING APPLICATION, the notice shall include a
+-2-
+
+Senate Amendments to S.B. 1291
+1 detailed list of all of the items required to complete the application. A
+2 health insurer may request supplemental information to complete the
+3 credentialing process.
+4 D. If the health insurer does not send the notice to the applicant
+5 within the required time frame specified in this section, the application
+6 is deemed complete for the purposes of section 20-3453.
+7 E. If the health insurer notifies the applicant of an incomplete
+8 PURSUANT TO SUBSECTION C OF THIS SECTION THAT THE application in compliance
+9 with subsection C of this section IS NOT A COMPLETE CREDENTIALING
+10 APPLICATION, the time periods specified under section 20-3453 are tolled,
+11 and the application is suspended from the date the notification was sent to
+12 the applicant until the date on which the health insurer receives the
+13 information from the applicant to complete the application. NOT LATER THAN
+14 SEVEN CALENDAR DAYS AFTER THE APPLICANT SUBMITS INFORMATION TO COMPLETE THE
+15 APPLICATION, THE HEALTH INSURER SHALL CONTACT THE APPLICANT TO ACKNOWLEDGE
+16 RECEIPT OF THE ADDITIONAL INFORMATION AND INFORM THE APPLICANT WHETHER THE
+17 APPLICATION IS A COMPLETE CREDENTIALING APPLICATION. If the health insurer
+18 has not received any response providing the requested information in
+19 subsection C of this section from the applicant after thirty calendar days,
+20 the HEALTH insurer may deem the application withdrawn AND COMMUNICATE THE
+21 WITHDRAWAL OF THE APPLICATION TO THE APPLICANT WITHIN SEVEN CALENDAR DAYS.
+22 F. IF AT ANY TIME DURING THE APPLICATION PROCESS THE HEALTH INSURER
+23 TOLLS THE TIME PERIOD SPECIFIED IN SECTION 20-3453 WHILE WAITING FOR
+24 ADDITIONAL INFORMATION FROM THE APPLICANT, THE HEALTH INSURER SHALL
+25 ACKNOWLEDGE RECEIPT OF THE ADDITIONAL INFORMATION NOT LATER THAN SEVEN
+26 CALENDAR DAYS AFTER THE HEALTH INSURER RECEIVES THE ADDITIONAL
+27 INFORMATION. THE HEALTH INSURER SHALL PROVIDE ALL NOTIFICATIONS TO THE
+28 APPLICANT IN THIS SUBSECTION IN WRITING OR BY ELECTRONIC MEANS.
+29 G. A HEALTH INSURER MAY NOT TOLL THE TIME PERIOD SPECIFIED IN
+30 SECTION 20-3453 MORE THAN THREE TIMES. IF, AFTER THE THIRD TOLL, A HEALTH
+31 INSURER HAS NOT RECEIVED A RESPONSE FROM THE APPLICANT THAT INCLUDES THE
+32 REQUESTED INFORMATION AS PRESCRIBED IN SUBSECTION C OF THIS SECTION WITHIN
+33 THIRTY CALENDAR DAYS, THE HEALTH INSURER MAY DEEM THE APPLICATION WITHDRAWN
+34 AND SHALL INFORM THE APPLICANT OF THE WITHDRAWAL WITHIN SEVEN CALENDAR
+35 DAYS.
+36 F. H. On receipt of a complete CREDENTIALING application, a health
+37 insurer must send the applicant a proposed contract that is complete and
+38 ready for execution by the parties.
+39 G. I. A health insurer that enters into a delegated credentialing
+40 agreement with a licensed health care facility or that participates in a
+41 health insurer credentialing alliance with equivalent or higher standards
+42 than as prescribed in this section is deemed to be in compliance with the
+43 requirements of this section.
+44 Sec. 4. Repeal
+45 Section 20-3456, Arizona Revised Statutes, is repealed.
+46 Sec. 5. Title 20, chapter 27, article 1, Arizona Revised Statutes,
+47 is amended by adding a new section 20-3456, to read:
+48 20-3456. Covered services; claims; payment; liability; notice
+-3-
+
+Senate Amendments to S.B. 1291
+1 A. A PROVIDER MAY RECEIVE PAYMENT FROM A HEALTH INSURER PURSUANT TO
+2 THIS SECTION FOR SERVICES THAT WERE PROVIDED FROM THE DATE THAT WAS
+3 INCLUDED ON THE NOTICE OF COMPLETE CREDENTIALING APPLICATION TO THE DATE
+4 THE PROVIDER'S NETWORK PARTICIPATION CONTRACT IS EXECUTED. A HEALTH
+5 INSURER SHALL PROCESS A PROVIDER'S CLAIM AS AN IN-NETWORK CLAIM AND PAY THE
+6 CLAIM IF ALL OF THE FOLLOWING APPLY:
+7 1. THE PROVIDER HAS APPLIED FOR CREDENTIALING WITH THE HEALTH
+8 INSURER AND RENDERS A COVERED SERVICE TO AN INDIVIDUAL WHO IS AN ELIGIBLE
+9 HEALTH PLAN MEMBER ON THE DATE OF SERVICE.
+10 2. THE PROVIDER RENDERS THE SERVICE ON OR AFTER THE DATE ON WHICH
+11 THE HEALTH INSURER NOTIFIED THE PROVIDER THAT THE APPLICATION WAS A
+12 COMPLETE CREDENTIALING APPLICATION.
+13 3. THE PROVIDER DOES NOT SUBMIT THE CLAIM UNTIL AFTER THE PROVIDER
+14 HAS A FULLY EXECUTED NETWORK PARTICIPATION CONTRACT WITH THE HEALTH INSURER
+15 FOR THE MEMBER'S HEALTH PLAN NETWORK AND THE HEALTH INSURER HAS APPROVED
+16 THE PROVIDER'S CREDENTIALS.
+17 B. IF A CLAIM IS SUBMITTED WITHIN ONE YEAR AFTER THE DATE OF
+18 SERVICE, A HEALTH INSURER MAY NOT DENY A PROVIDER'S CLAIM THAT IS SUBMITTED
+19 IN COMPLIANCE WITH THIS SECTION ON THE BASIS THAT THE CLAIM WAS NOT
+20 SUBMITTED WITHIN THE CONTRACTUALLY REQUIRED TIME PERIOD.
+21 C. THIS SECTION DOES NOT REQUIRE A HEALTH INSURER TO REIMBURSE THE
+22 APPLICANT AT THE IN-NETWORK RATE FOR ANY COVERED MEDICAL SERVICES PROVIDED
+23 BY THE APPLICANT IF THE APPLICANT'S CREDENTIALING APPLICATION IS NOT
+24 APPROVED OR THE HEALTH CARE PROVIDER IS UNWILLING TO CONTRACT WITH THE
+25 INSURER ON MUTUALLY ACCEPTABLE TERMS.
+26 D. WITHIN A REASONABLE PERIOD BEFORE A HEALTH CARE PROVIDER PROVIDES
+27 SERVICE TO A PATIENT IN A NETWORK FACILITY, A HEALTH CARE PROVIDER OR THE
+28 HEALTH CARE PROVIDER'S REPRESENTATIVE SHALL PROVIDE A WRITTEN, DATED
+29 DISCLOSURE THAT INFORMS THE PATIENT OF ALL OF THE FOLLOWING:
+30 1. THE NAME OF THE BILLING HEALTH CARE PROVIDER.
+31 2. THE TOTAL ESTIMATED COST TO BE BILLED BY THE HEALTH CARE PROVIDER
+32 OR THE HEALTH CARE PROVIDER'S REPRESENTATIVE.
+33 3. A STATEMENT THAT THE HEALTH CARE PROVIDER IS NOT CREDENTIALED AND
+34 IS NOT A CONTRACT PROVIDER.
+35 Sec. 6. Section 20-3459, Arizona Revised Statutes, is amended to
+36 read:
+37 20-3459. Civil immunity; enforcement; civil penalty
+38 A. A health insurer that complies in good faith with the
+39 requirements of this chapter is immune from civil liability for the
+40 purposes of reviewing and approving a credentialing application.
+41 B. A HEALTH INSURER THAT DOES NOT CREDENTIAL A PROVIDER IS NOT
+42 SUBJECT TO CIVIL LIABILITY FOR ANY ACT OR OMISSION OF THE PROVIDER IN
+43 RENDERING SERVICES TO A HEALTH INSURER'S MEMBER.
+44 B. C. The director shall enforce this chapter. A health insurer
+45 that fails to comply with this chapter or with any rules adopted pursuant
+46 to this chapter is subject to the civil penalties prescribed in section
+47 20-456.
+48 C. D. On receipt of multiple complaints of violations of this
+49 chapter by a health insurer from applicants or participating providers, the
+-4-
+
+Senate Amendments to S.B. 1291
+1 director shall conduct an examination of the health insurer pursuant to
+2 section 20-156, 20-831 or 20-1058, as applicable to the specific insurer.
+3 Sec. 7. Effective date
+4 This act is effective from and after March 31, 2026."
+5 Amend title to conform
+1291HHS.docx
+02/14/2025
+4:20 PM
+C: SK
+-5-

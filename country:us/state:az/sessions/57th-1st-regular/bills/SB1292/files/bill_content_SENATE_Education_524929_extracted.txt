@@ -1,0 +1,1032 @@
+Title: 
+Official Title: 
+Source: versions - SENATE - Education (524929)
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+Fifty-seventh Legislature Education
+First Regular Session S.B. 1292
+PROPOSED
+SENATE AMENDMENTS TO S.B. 1292
+(Reference to printed bill)
+Amendment instruction key:
+[GREEN UNDERLINING IN BRACKETS] indicates text added to statute or
+previously enacted session law.
+[Green underlining in brackets] indicates text added to new session law
+or text restoring existing law.
+[GREEN STRIKEOUT IN BRACKETS] indicates new text removed from statute
+or previously enacted session law.
+[Green strikeout in brackets] indicates text removed from existing statute,
+previously enacted session law or new session law.
+<<Green carets>> indicate a section added to the bill.
+<<Green strikeout in carets>> indicates a section removed from the bill.
+1 The bill as proposed to be amended is reprinted as follows:
+2 Section 1. Section 15-106, Arizona Revised Statutes, is amended to
+3 read:
+4 15-106. Identity verified fingerprints
+5 An applicant who applies for a new teaching certificate in order to
+6 teach in a school district, a participant in field experience or student
+7 teaching in this state, an applicant who applies for a renewal of an
+8 existing teaching certificate in order to continue teaching in a school
+9 district, an applicant who is required for the first time to be
+10 fingerprinted in order to teach in a charter school and an applicant who
+11 is required to renew fingerprints in order to continue teaching in a
+12 charter school pursuant to section 15-183, an applicant who is required to
+13 be fingerprinted OR TO OBTAIN A FINGERPRINT CLEARANCE CARD pursuant to
+14 section 15-512 and any person who is contracted by this state, by a school
+15 district or by a charter school to provide tutoring services shall submit
+16 for an identity verified fingerprint card that will be used by the
+17 department of public safety to process the fingerprint clearance card
+18 pursuant to title 41, chapter 12, article 3.1 as follows:
+19 1. The applicant shall submit a request for an application packet
+20 from the department of public safety.
+21 2. The application packet shall be contained in an envelope
+22 specified by the department of public safety and shall include the
+23 following:
+24 (a) A blank applicant fingerprint card.
+25 (b) An application for a fingerprint clearance card.
+26 (c) Instructions for the return of RETURNING the application
+27 packet.
+
+Senate Amendments to S.B. 1292
+1 3. A school district or charter school may contract for
+2 fingerprinting services through an entity or entities and shall provide a
+3 copy of the instructions to the entity or entities as provided by the
+4 department of public safety regarding the submission of identity verified
+5 fingerprints. If a school district or charter school elects to provide
+6 fingerprinting services, the school district or charter school shall
+7 authorize an individual employed by the school district or charter school
+8 to administer the services.
+9 4. The department of public safety shall provide instructions to
+10 law enforcement agencies and public schools regarding the submission of
+11 identity verified fingerprints. The department of public safety shall
+12 reject the application for a fingerprint clearance card if the application
+13 is not correct or is not submitted according to the instructions provided
+14 by the department of public safety.
+15 5. The applicant, at the time that identity verified fingerprints
+16 are taken, shall provide the law enforcement agency, school district,
+17 charter school or other entity with a completed application form for a
+18 fingerprint clearance card, the fingerprint card with the requisite
+19 demographic information and the required fee in the form of a money order
+20 or cashier's check made out to the department of public safety. The law
+21 enforcement agency, school district, charter school or other entity shall
+22 verify the identity of the applicant through recognized means of
+23 photographic identification and a comparison of the demographic
+24 information on the photographic identification against the demographic
+25 information on the application form and the fingerprint card. The
+26 authorized person taking the fingerprints shall enter on the application
+27 form a description of the photographic identification presented by the
+28 applicant. The law enforcement agency, school district, charter school or
+29 other entity shall place the completed fingerprint card, the completed
+30 application form or any other form required by the department of public
+31 safety and the fee provided by the applicant in the postage prepaid
+32 envelope provided by the department of public safety and mail it to the
+33 fingerprinting division in the department of public safety. A law
+34 enforcement agency, school district, charter school or other entity may
+35 charge the applicant a reasonable fee for services provided pursuant to
+36 this section.
+37 6. Fingerprints submitted electronically or through an
+38 internet-based system pursuant to section 41-1758.01 shall include a
+39 completed application for a fingerprint clearance card, the requisite
+40 applicant demographic information and the required fee, and shall be
+41 identity verified in accordance with instructions provided by the
+42 department of public safety. The department shall reject the application
+43 for a fingerprint clearance card if the application is not correct or is
+44 not submitted according to the department's instructions. The entity or
+45 entities contracted by the department shall comply with:
+46 (a) All information privacy and security measures and submission
+47 standards established by the department.
+-2-
+
+Senate Amendments to S.B. 1292
+1 (b) The information technology security policy approved by the
+2 department.
+3 7. The department of public safety shall process the application
+4 packet in the same manner prescribed for fingerprint clearance cards
+5 issued pursuant to title 41, chapter 12, article 3.1.
+6 8. The department of public safety shall provide for digital
+7 storage and retrieval of identity verified fingerprints taken pursuant to
+8 this section. The fingerprints taken pursuant to this section shall be
+9 digitally designated in the fingerprint archive as identity verified
+10 fingerprint records.
+11 9. A person who has a set of identity verified fingerprints on file
+12 with the department of public safety pursuant to this section shall IS not
+13 be required to submit a new set of fingerprints to the department of
+14 public safety to renew the person's fingerprint clearance card. On
+15 receipt of the required application form and fee for a renewal fingerprint
+16 clearance card from a person required to submit identity verified
+17 fingerprints, the department of public safety shall attempt to use the
+18 electronic copy of the applicant's identity verified fingerprints that are
+19 retained pursuant to this section to conduct the state and national
+20 criminal records checks. The department of public safety may require the
+21 applicant to submit a new set of identity verified fingerprints if the
+22 department of public safety determines that the original fingerprints
+23 submitted have been lost or damaged or are found to be otherwise of
+24 insufficient quality to conduct a valid technical fingerprint search
+25 either by the department of public safety or the federal bureau of
+26 investigation.
+27 10. A person who participates in a teacher preparation program that
+28 is approved by the state board of education and who does not participate
+29 in field experience or student teaching in this state shall IS not be
+30 required to obtain a fingerprint clearance card pursuant to this section.
+31 Sec. 2. Section 15-183, Arizona Revised Statutes, is amended to
+32 read:
+33 15-183. Charter schools; application; requirements; immunity;
+34 exemptions; renewal of application; reprisal; fee;
+35 funds; annual reports
+36 A. An applicant seeking to establish a charter school shall apply
+37 in writing to a proposed sponsor as prescribed in subsection C of this
+38 section. The application, application process and application time frames
+39 shall be posted on the sponsor's website and shall include the following,
+40 as specified in the application adopted by the sponsor:
+41 1. A detailed educational plan.
+42 2. A detailed business plan.
+43 3. A detailed operational plan.
+44 4. Any other materials required by the sponsor.
+45 B. The sponsor of a charter school may contract with a public body,
+46 private person or private organization for the purpose of establishing a
+47 charter school pursuant to this article.
+-3-
+
+Senate Amendments to S.B. 1292
+1 C. The sponsor of a charter school may be either the state board of
+2 education, the state board for charter schools, a university under the
+3 jurisdiction of the Arizona board of regents, a community college district
+4 or a group of community college districts, subject to the following
+5 requirements:
+6 1. An applicant may not apply for sponsorship to any person or
+7 entity other than those prescribed in this subsection.
+8 2. The applicant may apply to the state board of education or the
+9 state board for charter schools. Notwithstanding any other law, neither
+10 the state board for charter schools nor the state board of education shall
+11 grant a charter to a school district governing board for a new charter
+12 school or for the conversion of an existing district public school to a
+13 charter school. The state board of education or the state board for
+14 charter schools may approve the application if the application meets the
+15 requirements of this article and may approve the charter if the proposed
+16 sponsor determines, within its sole discretion, that the applicant is
+17 sufficiently qualified to operate a charter school and that the applicant
+18 is applying to operate as a separate charter holder by considering factors
+19 such as whether:
+20 (a) The schools have separate governing bodies, governing body
+21 membership, staff, facilities and student population.
+22 (b) Daily operations are carried out by different administrators.
+23 (c) The applicant intends to have an affiliation agreement for the
+24 purpose of providing enrollment preferences.
+25 (d) The applicant's charter management organization has multiple
+26 charter holders serving varied grade configurations on one physical site
+27 or nearby sites serving one community.
+28 (e) The applicant is reconstituting an existing school site
+29 population at the same or new site.
+30 (f) The applicant is reconstituting an existing grade configuration
+31 from a prior charter holder with at least one grade remaining on the
+32 original site with the other grade or grades moving to a new site. The
+33 state board of education or the state board for charter schools may
+34 approve any charter schools transferring charters. If the state board of
+35 education or the state board for charter schools rejects the preliminary
+36 application, the state board of education or the state board for charter
+37 schools shall notify the applicant in writing of the reasons for the
+38 rejection and of suggestions for improving the application. An applicant
+39 may submit a revised application for reconsideration by the state board of
+40 education or the state board for charter schools. The applicant may
+41 request, and the state board of education or the state board for charter
+42 schools may provide, technical assistance to improve the application.
+43 3. The applicant may submit the application to a university under
+44 the jurisdiction of the Arizona board of regents, a community college
+45 district or a group of community college districts. A university, a
+46 community college district or a group of community college districts shall
+47 not grant a charter to a school district governing board for a new charter
+-4-
+
+Senate Amendments to S.B. 1292
+1 school or for the conversion of an existing district public school to a
+2 charter school. A university, a community college district or a group of
+3 community college districts may approve the application if it meets the
+4 requirements of this article and if the proposed sponsor determines, in
+5 its sole discretion, that the applicant is sufficiently qualified to
+6 operate a charter school.
+7 4. Each applicant seeking to establish a charter school shall
+8 submit a full set of fingerprints to the approving agency for the purpose
+9 of obtaining a state and federal criminal records check pursuant to
+10 section 41-1750 and Public Law 92-544. If an applicant will have direct
+11 contact with students, the applicant shall possess a valid fingerprint
+12 clearance card that is issued pursuant to title 41, chapter 12,
+13 article 3.1. The department of public safety may exchange this
+14 fingerprint data with the federal bureau of investigation. The criminal
+15 records check shall be completed before the issuance of a charter.
+16 5. All persons engaged in instructional work directly as a
+17 classroom, laboratory or other teacher or indirectly as a supervisory
+18 teacher, speech therapist or principal and all charter representatives,
+19 charter school governing body members and officers, directors, members and
+20 partners of the charter holder shall have a valid fingerprint clearance
+21 card that is issued pursuant to title 41, chapter 12, article 3.1, unless
+22 the person is a volunteer or guest speaker who is accompanied in the
+23 classroom by a person with a valid fingerprint clearance card. A charter
+24 school shall not employ in any position that requires a valid fingerprint
+25 clearance card a person against whom the state board of education has
+26 taken disciplinary action as prescribed in section 15-505 or whose
+27 certificate has been suspended, surrendered or revoked, unless the
+28 person's certificate has been subsequently reinstated by the state board
+29 of education. All other personnel shall be fingerprint checked pursuant
+30 to ARE SUBJECT TO THE FINGERPRINT CHECK OR FINGERPRINT CLEARANCE CARD
+31 REQUIREMENTS PRESCRIBED BY section 15-512. , or The charter school may
+32 require those personnel WHO ARE NOT SUBJECT TO FINGERPRINT CHECK
+33 REQUIREMENTS PURSUANT TO SECTION 15-512 to obtain a fingerprint clearance
+34 card issued pursuant to title 41, chapter 12, article 3.1. Before
+35 employment, the charter school shall make documented, good faith efforts
+36 to contact previous employers of a person to obtain information and
+37 recommendations that may be relevant to the person's fitness for
+38 employment as prescribed in section 15-512, subsection F, including
+39 checking the educator information system that is maintained by the
+40 department of education pursuant to section 15-505. The charter school
+41 shall notify the department of public safety if the charter school or
+42 sponsor receives credible evidence that a person who possesses a valid
+43 fingerprint clearance card is arrested for or is charged with an offense
+44 listed in section 41-1758.03, subsection B. A person who is employed at a
+45 charter school that has met the requirements of this paragraph is not
+46 required to meet any additional requirements that are established by the
+47 department of education or that may be established by rule by the state
+-5-
+
+Senate Amendments to S.B. 1292
+1 board of education. The state board of education may not adopt rules that
+2 exceed the requirements for persons who are qualified to teach in charter
+3 schools prescribed in title I of the every student succeeds act
+4 (P.L. 114-95) or the individuals with disabilities education improvement
+5 act of 2004 (P.L. 108-446). Charter schools may hire personnel who have
+6 not yet received BEFORE THE RESULTS OF A FINGERPRINT CHECK ARE RECEIVED OR
+7 a fingerprint clearance card IS ISSUED if proof is provided of the
+8 submission of an application to the department of public safety for a
+9 FINGERPRINT CHECK OR A fingerprint clearance card and if the charter
+10 school that is seeking to hire the applicant does all of the following:
+11 (a) Documents in the applicant's file the necessity for hiring and
+12 placing the applicant before the applicant receives RESULTS OF A
+13 FINGERPRINT CHECK ARE RECEIVED OR a fingerprint clearance card IS ISSUED.
+14 (b) Ensures that the department of public safety completes a
+15 statewide AND FEDERAL criminal records check on the applicant. A
+16 statewide criminal records check shall be completed by the department of
+17 public safety every one hundred twenty days until the date that the
+18 fingerprint check is completed or the fingerprint clearance card is issued
+19 or denied.
+20 (c) Obtains references from the applicant's current employer and
+21 the two most recent previous employers, except for applicants who have
+22 been employed for at least five years by the applicant's most recent
+23 employer.
+24 (d) Provides general supervision of the applicant until the date
+25 that the RESULTS OF THE FINGERPRINT CHECK ARE RECEIVED OR THE fingerprint
+26 card is obtained.
+27 (e) Completes a search of criminal records in all local
+28 jurisdictions outside of this state in which the applicant has lived in
+29 the previous five years.
+30 (f) Verifies the fingerprint status of the applicant with the
+31 department of public safety.
+32 6. A charter school that complies with the fingerprinting
+33 requirements of this section shall be deemed to have complied with section
+34 15-512 and is entitled to the same rights and protections provided to
+35 school districts by section 15-512.
+36 7. If a charter school operator is not already subject to a public
+37 meeting or hearing by the municipality in which the charter school is
+38 located, the operator of a charter school shall conduct a public meeting
+39 at least thirty days before the charter school operator opens a site or
+40 sites for the charter school. The charter school operator shall post
+41 notices of the public meeting in at least three different locations that
+42 are within three hundred feet of the proposed charter school site.
+43 8. A person who is employed by a charter school or who is an
+44 applicant for employment with a charter school, who is arrested for or
+45 charged with a nonappealable offense listed in section 41-1758.03,
+46 subsection B and who does not immediately report the arrest or charge to
+47 the person's supervisor or potential employer is guilty of unprofessional
+-6-
+
+Senate Amendments to S.B. 1292
+1 conduct and the person shall be immediately dismissed from employment with
+2 the charter school or immediately excluded from potential employment with
+3 the charter school.
+4 9. A person who is employed by a charter school and who is
+5 convicted of any nonappealable offense listed in section 41-1758.03,
+6 subsection B or is convicted of any nonappealable offense that amounts to
+7 unprofessional conduct under section 15-550 shall immediately do all of
+8 the following:
+9 (a) Surrender any certificates issued by the department of
+10 education.
+11 (b) Notify the person's employer or potential employer of the
+12 conviction.
+13 (c) Notify the department of public safety of the conviction.
+14 (d) Surrender the person's fingerprint clearance card.
+15 D. An entity that is authorized to sponsor charter schools pursuant
+16 to this article has no legal authority over or responsibility for a
+17 charter school sponsored by a different entity. This subsection does not
+18 apply to the state board of education's duty to exercise general
+19 supervision over the public school system pursuant to section 15-203,
+20 subsection A, paragraph 1.
+21 E. The charter of a charter school shall do all of the following:
+22 1. Ensure compliance with federal, state and local rules,
+23 regulations and statutes relating to health, safety, civil rights and
+24 insurance. The department of education shall publish a list of relevant
+25 rules, regulations and statutes to notify charter schools of their
+26 responsibilities under this paragraph.
+27 2. Ensure that it is nonsectarian in its programs, admission
+28 policies and employment practices and all other operations.
+29 3. Ensure that it provides a comprehensive program of instruction
+30 for at least a kindergarten program or any grade between grades one and
+31 twelve, except that a school may offer this curriculum with an emphasis on
+32 a specific learning philosophy or style or certain subject areas such as
+33 mathematics, science, fine arts, performance arts or foreign language.
+34 4. Ensure that it designs a method to measure pupil progress toward
+35 the pupil outcomes adopted by the state board of education pursuant to
+36 section 15-741.01, including participation in the statewide assessment and
+37 the nationally standardized norm-referenced achievement test as designated
+38 by the state board and the completion and distribution of an annual report
+39 card as prescribed in chapter 7, article 3 of this title.
+40 5. Ensure that, except as provided in this article and in its
+41 charter, it is exempt from all statutes and rules relating to schools,
+42 governing boards and school districts.
+43 6. Ensure that, except as provided in this article, it is subject
+44 to the same financial and electronic data submission requirements as a
+45 school district, including the uniform system of financial records as
+46 prescribed in chapter 2, article 4 of this title, procurement rules as
+47 prescribed in section 15-213 and audit requirements. The auditor general
+-7-
+
+Senate Amendments to S.B. 1292
+1 shall conduct a comprehensive review and revision of the uniform system of
+2 financial records to ensure that the provisions of the uniform system of
+3 financial records that relate to charter schools are in accordance with
+4 commonly accepted accounting principles used by private business. A
+5 school's charter may include exceptions to the requirements of this
+6 paragraph that are necessary as determined by the university, the
+7 community college district, the group of community college districts, the
+8 state board of education or the state board for charter schools. The
+9 department of education or the office of the auditor general may conduct
+10 financial, program or compliance audits.
+11 7. Ensure compliance with all federal and state laws relating to
+12 the education of children with disabilities in the same manner as a school
+13 district.
+14 8. Ensure that it provides for a governing body for the charter
+15 school that is responsible for the policy decisions of the charter school.
+16 Notwithstanding section 1-216, if there is a vacancy or vacancies on the
+17 governing body, a majority of the remaining members of the governing body
+18 constitute a quorum for the transaction of business, unless that quorum is
+19 prohibited by the charter school's operating agreement.
+20 9. Ensure that it provides a minimum of one hundred eighty
+21 instructional days before June 30 of each fiscal year unless it is
+22 operating on an alternative calendar approved by its sponsor. The
+23 superintendent of public instruction shall adjust the apportionment
+24 schedule accordingly to accommodate a charter school utilizing an
+25 alternative calendar.
+26 F. A charter school shall collect and maintain information about
+27 each teacher's educational and teaching background and experience in a
+28 particular academic content subject area. A charter school shall either
+29 post the information on the charter school's website or make the
+30 information available for inspection on request of parents and guardians
+31 of pupils enrolled at the charter school. This subsection does not
+32 require any charter school to release personally identifiable information
+33 in relation to any teacher, including the teacher's address, salary,
+34 social security number or telephone number.
+35 G. The charter of a charter school may be amended at the request of
+36 the governing body of the charter school and on the approval of the
+37 sponsor.
+38 H. Charter schools may contract, sue and be sued.
+39 I. The charter is effective for fifteen years from the first day of
+40 the fiscal year as specified in the charter, subject to the following:
+41 1. At least eighteen months before the charter expires, the sponsor
+42 shall notify the charter school that the charter school may apply for
+43 renewal and shall make the renewal application available to the charter
+44 school. A charter school that elects to apply for renewal shall file a
+45 complete renewal application at least fifteen months before the charter
+46 expires. A sponsor shall give written notice of its intent not to renew
+47 the charter school's request for renewal to the charter school at least
+-8-
+
+Senate Amendments to S.B. 1292
+1 twelve months before the expiration of the charter. The sponsor shall
+2 make data used in making renewal decisions available to the school and the
+3 public and shall provide a public report summarizing the evidence basis
+4 for each decision. The sponsor may deny the request for renewal if, in
+5 its judgment, the charter holder has failed to do any of the following:
+6 (a) Meet or make sufficient progress toward the academic
+7 performance expectations set forth in the performance framework.
+8 (b) Meet the operational performance expectations set forth in the
+9 performance framework or any improvement plans.
+10 (c) Meet the financial performance expectations set forth in the
+11 performance framework or any improvement plans.
+12 (d) Complete the obligations of the contract.
+13 (e) Comply with this article or any provision of law from which the
+14 charter school is not exempt.
+15 2. A charter operator may apply for early renewal. At least nine
+16 months before the charter school's intended renewal consideration, the
+17 operator of the charter school shall submit a letter of intent to the
+18 sponsor to apply for early renewal. The sponsor shall review fiscal
+19 audits and academic performance data for the charter school that are
+20 annually collected by the sponsor, review the current contract between the
+21 sponsor and the charter school and provide the qualifying charter school
+22 with a renewal application. On submission of a complete application, the
+23 sponsor shall give written notice of its consideration of the renewal
+24 application. The sponsor may deny the request for early renewal if, in
+25 the sponsor's judgment, the charter holder has failed to do any of the
+26 following:
+27 (a) Meet or make sufficient progress toward the academic
+28 performance expectations set forth in the performance framework.
+29 (b) Meet the operational performance expectations set forth in the
+30 performance framework or any improvement plans.
+31 (c) Meet the financial performance expectations set forth in the
+32 performance framework or any improvement plans.
+33 (d) Complete the obligations of the contract.
+34 (e) Comply with this article or any provision of law from which the
+35 charter school is not exempt.
+36 3. A sponsor shall review a charter at five-year intervals using a
+37 performance framework adopted by the sponsor and may revoke a charter at
+38 any time if the charter school breaches one or more provisions of its
+39 charter or if the sponsor determines that the charter holder has failed to
+40 do any of the following:
+41 (a) Meet or make sufficient progress toward the academic
+42 performance expectations set forth in the performance framework.
+43 (b) Meet the operational performance expectations set forth in the
+44 performance framework or any improvement plans.
+45 (c) Meet the financial performance expectations set forth in the
+46 performance framework or any improvement plans.
+-9-
+
+Senate Amendments to S.B. 1292
+1 (d) Comply with this article or any provision of law from which the
+2 charter school is not exempt.
+3 4. In determining whether to renew or revoke a charter holder, the
+4 sponsor must consider making sufficient progress toward the academic
+5 performance expectations set forth in the sponsor's performance framework
+6 as one of the most important factors.
+7 5. Before the sponsor adopts a determination of intent to revoke a
+8 charter, the charter holder shall have at least thirty days to address the
+9 problems, as necessary or applicable, associated with the reason or
+10 reasons for the determination of intent to revoke. The sponsor is not
+11 required to provide the charter holder with thirty days to correct the
+12 problems associated with the reason or reasons for adopting a
+13 determination of intent to revoke if the reason or reasons cannot be
+14 remedied, including a failure to submit required financial audits pursuant
+15 to subsection E, paragraph 6 of this section and section 15-914, or for a
+16 matter of health or safety, or both. Before the sponsor adopts a
+17 determination of intent to revoke a charter, the sponsor shall give
+18 written notice to the charter holder that includes the reason or reasons
+19 for the sponsor's consideration to revoke the charter. Notice may be
+20 provided by electronic means or by United States mail and is effective on
+21 the date of email or, if sent by United States mail, the earlier of the
+22 date of receipt by the charter holder or within five days after the notice
+23 is mailed. The determination of whether to proceed to revocation shall be
+24 made at a public meeting called for that purpose.
+25 J. The charter may be renewed for successive periods of twenty
+26 years.
+27 K. A charter school that is sponsored by the state board of
+28 education, the state board for charter schools, a university, a community
+29 college district or a group of community college districts may not be
+30 located on the property of a school district unless the district governing
+31 board grants this authority.
+32 L. A governing board or a school district employee who has control
+33 over personnel actions shall not take unlawful reprisal against another
+34 employee of the school district because the employee is directly or
+35 indirectly involved in an application to establish a charter school. A
+36 governing board or a school district employee shall not take unlawful
+37 reprisal against an educational program of the school or the school
+38 district because an application to establish a charter school proposes to
+39 convert all or a portion of the educational program to a charter school.
+40 For the purposes of this subsection, "unlawful reprisal" means an action
+41 that is taken by a governing board or a school district employee as a
+42 direct result of a lawful application to establish a charter school and
+43 that is adverse to another employee or an education program and:
+44 1. With respect to a school district employee, results in one or
+45 more of the following:
+46 (a) Disciplinary or corrective action.
+47 (b) Detail, transfer or reassignment.
+-10-
+
+Senate Amendments to S.B. 1292
+1 (c) Suspension, demotion or dismissal.
+2 (d) An unfavorable performance evaluation.
+3 (e) A reduction in pay, benefits or awards.
+4 (f) Elimination of the employee's position without a reduction in
+5 force by reason of lack of monies or work.
+6 (g) Other significant changes in duties or responsibilities that
+7 are inconsistent with the employee's salary or employment classification.
+8 2. With respect to an educational program, results in one or more
+9 of the following:
+10 (a) Suspension or termination of the program.
+11 (b) Transfer or reassignment of the program to a less favorable
+12 department.
+13 (c) Relocation of the program to a less favorable site within the
+14 school or school district.
+15 (d) Significant reduction or termination of funding for the
+16 program.
+17 M. Charter schools shall secure insurance for liability and
+18 property loss. The governing body of a charter school that is sponsored
+19 by the state board of education or the state board for charter schools may
+20 enter into an intergovernmental agreement or otherwise contract to
+21 participate in an insurance program offered by a risk retention pool
+22 established pursuant to section 11-952.01 or 41-621.01 or the charter
+23 school may secure its own insurance coverage. The pool may charge the
+24 requesting charter school reasonable fees for any services it performs in
+25 connection with the insurance program.
+26 N. Charter schools do not have the authority to acquire property by
+27 eminent domain.
+28 O. A sponsor, including members, officers and employees of the
+29 sponsor, is immune from personal liability for all acts done and actions
+30 taken in good faith within the scope of its authority.
+31 P. Charter school sponsors and this state are not liable for the
+32 debts or financial obligations of a charter school or persons who operate
+33 charter schools.
+34 Q. The sponsor of a charter school shall establish procedures to
+35 conduct administrative hearings on determination by the sponsor that
+36 grounds exist to revoke a charter. Procedures for administrative hearings
+37 shall be similar to procedures prescribed for adjudicative proceedings in
+38 title 41, chapter 6, article 10. Except as provided in section
+39 41-1092.08, subsection H, final decisions of the state board of education
+40 and the state board for charter schools from hearings conducted pursuant
+41 to this subsection are subject to judicial review pursuant to title 12,
+42 chapter 7, article 6.
+43 R. The sponsoring entity of a charter school shall have oversight
+44 and administrative responsibility for the charter schools that it
+45 sponsors. In implementing its oversight and administrative
+46 responsibilities, the sponsor shall ground its actions in evidence of the
+47 charter holder's performance in accordance with the performance framework
+-11-
+
+Senate Amendments to S.B. 1292
+1 adopted by the sponsor. The performance framework shall be publicly
+2 available, shall be placed on the sponsoring entity's website and shall
+3 include:
+4 1. The academic performance expectations of the charter school and
+5 the measurement of sufficient progress toward the academic performance
+6 expectations.
+7 2. The operational expectations of the charter school, including
+8 adherence to all applicable laws and obligations of the charter contract.
+9 3. The financial expectations of the charter school.
+10 4. Intervention and improvement policies.
+11 S. Charter schools may pledge, assign or encumber their assets to
+12 be used as collateral for loans or extensions of credit.
+13 T. All property accumulated by a charter school shall remain the
+14 property of the charter school.
+15 U. Charter schools may not locate a school on property that is less
+16 than one-fourth mile from agricultural land regulated pursuant to section
+17 3-365, except that the owner of the agricultural land may agree to comply
+18 with the buffer zone requirements of section 3-365. If the owner agrees
+19 in writing to comply with the buffer zone requirements and records the
+20 agreement in the office of the county recorder as a restrictive covenant
+21 running with the title to the land, the charter school may locate a school
+22 within the affected buffer zone. The agreement may include any
+23 stipulations regarding the charter school, including conditions for future
+24 expansion of the school and changes in the operational status of the
+25 school that will result in a breach of the agreement.
+26 V. A transfer of a charter to another sponsor, a transfer of a
+27 charter school site to another sponsor or a transfer of a charter school
+28 site to a different charter shall be completed before the beginning of the
+29 fiscal year that the transfer is scheduled to become effective. An entity
+30 that sponsors charter schools may accept a transferring school after the
+31 beginning of the fiscal year if the transfer is approved by the
+32 superintendent of public instruction. The superintendent of public
+33 instruction shall have the discretion to consider each transfer during the
+34 fiscal year on a case-by-case basis. A charter holder seeking to transfer
+35 sponsors shall comply with the current charter terms regarding assignment
+36 of the charter. A charter holder transferring sponsors shall notify the
+37 current sponsor that the transfer has been approved by the new sponsor.
+38 W. Notwithstanding subsection V of this section, a charter holder
+39 on an improvement plan must notify parents or guardians of registered
+40 students of the intent to transfer the charter and the timing of the
+41 proposed transfer. On the approved transfer, the new sponsor shall
+42 enforce the improvement plan but may modify the plan based on performance.
+43 X. Notwithstanding subsection Y of this section, the state board
+44 for charter schools shall charge a processing fee to any charter school
+45 that amends its contract to participate in Arizona online instruction
+46 pursuant to section 15-808. The charter Arizona online instruction
+47 processing fund is established consisting of fees collected and
+-12-
+
+Senate Amendments to S.B. 1292
+1 administered by the state board for charter schools. The state board for
+2 charter schools shall use monies in the fund only for processing contract
+3 amendments for charter schools participating in Arizona online
+4 instruction. Monies in the fund are continuously appropriated.
+5 Y. The sponsoring entity may not charge any fees to a charter
+6 school that it sponsors unless the sponsor has provided services to the
+7 charter school and the fees represent the full value of those services
+8 provided by the sponsor. On request, the value of the services provided
+9 by the sponsor to the charter school shall be demonstrated to the
+10 department of education.
+11 Z. Charter schools may enter into an intergovernmental agreement
+12 with a presiding judge of the juvenile court to implement a law-related
+13 education program as defined in section 15-154. The presiding judge of
+14 the juvenile court may assign juvenile probation officers to participate
+15 in a law-related education program in any charter school in the county.
+16 The cost of juvenile probation officers who participate in the program
+17 implemented pursuant to this subsection shall be funded by the charter
+18 school.
+19 AA. The sponsor of a charter school shall modify previously
+20 approved curriculum requirements for a charter school that wishes to
+21 participate in the board examination system prescribed in chapter 7,
+22 article 6 of this title.
+23 BB. If a charter school decides not to participate in the board
+24 examination system prescribed in chapter 7, article 6 of this title,
+25 pupils enrolled at that charter school may earn a Grand Canyon diploma by
+26 obtaining a passing score on the same board examinations.
+27 CC. Notwithstanding subsection Y of this section, a sponsor of
+28 charter schools may charge a new charter application processing fee to any
+29 applicant. The application fee shall fully cover the cost of application
+30 review and any needed technical assistance. Authorizers may approve
+31 policies that allow a portion of the fee to be returned to the applicant
+32 whose charter is approved.
+33 DD. A charter school may choose to provide a preschool program for
+34 children with disabilities pursuant to section 15-771.
+35 EE. Pursuant to the prescribed graduation requirements adopted by
+36 the state board of education, the governing body of a charter school
+37 operating a high school may approve a rigorous computer science course
+38 that would fulfill a mathematics course required for graduation from high
+39 school. The governing body may approve a rigorous computer science course
+40 only if the rigorous computer science course includes significant
+41 mathematics content and the governing body determines the high school
+42 where the rigorous computer science course is offered has sufficient
+43 capacity, infrastructure and qualified staff, including competent teachers
+44 of computer science.
+45 FF. A charter school may allow the use of school property,
+46 including school buildings, grounds, buses and equipment, by any person,
+47 group or organization for any lawful purpose, including a recreational,
+-13-
+
+Senate Amendments to S.B. 1292
+1 educational, political, economic, artistic, moral, scientific, social,
+2 religious or other civic or governmental purpose. The charter school may
+3 charge a reasonable fee for the use of the school property.
+4 GG. A charter school and its employees, including the governing
+5 body, or chief administrative officer, are immune from civil liability
+6 with respect to all decisions made and actions taken to allow the use of
+7 school property, unless the charter school or its employees are guilty of
+8 gross negligence or intentional misconduct. This subsection does not
+9 limit any other immunity provisions that are prescribed by law.
+10 HH. Sponsors authorized pursuant to this section shall submit an
+11 annual report to the auditor general on or before October 1. The report
+12 shall include:
+13 1. The current number of charters authorized and the number of
+14 schools operated by authorized charter holders.
+15 2. The academic, operational and financial performance of the
+16 sponsor's charter portfolio as measured by the sponsor's adopted
+17 performance framework.
+18 3. For the prior year, the number of new charters approved, the
+19 number of charter schools closed and the reason for the closure.
+20 4. The sponsor's application, amendment, renewal and revocation
+21 processes, charter contract template and current performance framework as
+22 required by this section.
+23 II. The auditor general shall prescribe the format for the annual
+24 report required by subsection HH of this section and may require that the
+25 annual report be submitted electronically. The auditor general shall
+26 review the submitted annual reports to ensure that the reports include the
+27 required items in subsection HH of this section and shall make the annual
+28 reports available on request. If the auditor general finds significant
+29 noncompliance or if a sponsor fails to submit the annual report required
+30 by subsection HH of this section, on or before December 31 of each year
+31 the auditor general shall report to the governor, the president of the
+32 senate, the speaker of the house of representatives and the chairs of the
+33 senate and house education committees or their successor committees, and
+34 the legislature shall consider revoking the sponsor's authority to sponsor
+35 charter schools.
+36 Sec. 3. Section 15-505, Arizona Revised Statutes, is amended to
+37 read:
+38 15-505. Discipline; educator information system; personnel
+39 list; definition
+40 A. [IF SUFFICIENT MONIES ARE AVAILABLE,] Pursuant to the rules and
+41 procedures adopted pursuant to section 15-203, the state board of
+42 education shall investigate written complaints alleging that a
+43 noncertificated person has engaged in immoral or unprofessional conduct.
+44 B. The state board of education may review a complaint and
+45 determine whether to take disciplinary action against a noncertificated
+46 person who has engaged in immoral or unprofessional conduct, including
+47 prohibiting the person's employment at a school district or charter school
+-14-
+
+Senate Amendments to S.B. 1292
+1 for up to five years except as otherwise prescribed in section 15-550.
+2 [IF SUFFICIENT MONIES ARE AVAILABLE,] The state board shall adopt rules
+3 and procedures for disciplinary action of noncertificated persons that are
+4 substantially similar to the rules and procedures for certificated
+5 persons.
+6 C. Before employing a certificated or noncertificated person,
+7 school districts and charter schools shall conduct a search of the
+8 prospective employee on the educator information system that is maintained
+9 by the department of education.
+10 D. A school district or charter school may not employ either of the
+11 following in a position that requires a valid fingerprint clearance card:
+12 1. A certificated person whose certificate has been suspended,
+13 surrendered or revoked, unless the state board of education has
+14 subsequently reinstated the person's certificate.
+15 2. A noncertificated person who has been prohibited from employment
+16 at a school district or charter school by the state board of education
+17 pursuant to subsection B of this section.
+18 E. Each school district and charter school shall annually submit to
+19 the department of education a list of certificated and noncertificated
+20 persons who are employed at the school district or charter school. The
+21 department shall issue guidance to school districts and charter schools
+22 regarding this subsection.
+23 F. For the purposes of this section, :
+24 1. "noncertificated person":
+25 (a) 1. Means a current or prospective employee of a school
+26 district or charter school who both:
+27 (i) (a) Does not possess a certificate issued pursuant to rules
+28 adopted by the state board of education under section 15-203, subsection
+29 A, paragraph 14.
+30 (ii) (b) Is required or allowed to provide services directly to
+31 pupils without being supervised by a certificated employee.
+32 (b) 2. Does not include a person who does not hold a certificate
+33 and who is one of the following at a school district or charter school:
+34 (i) (a) A transportation employee as defined in section 15-513.
+35 (ii) (b) A food service employee or contractor.
+36 (iii) (c) A maintenance worker.
+37 (iv) (d) An employee or contractor of the school district or
+38 charter school that is not required to possess a valid fingerprint
+39 clearance card.
+40 2. "Supervised" means being under the direction of and, except for
+41 brief periods of time during a school day or school activity, within sight
+42 of a certificated employee when providing direct services to pupils.
+-15-
+
+Senate Amendments to S.B. 1292
+1 Sec. 4. Section 15-512, Arizona Revised Statutes, is amended to
+2 read:
+3 15-512. Noncertificated personnel; fingerprinting personnel;
+4 background investigations; affidavit; civil
+5 immunity; violation; classification; definition
+6 A. Noncertificated personnel and personnel who are not paid
+7 employees of the school district and who are not either the parent or the
+8 guardian of a pupil who attends school in the school district but who are
+9 required or allowed to provide services directly to pupils without being
+10 supervised by a certificated employee and who are initially hired by a
+11 school district after January 1, 1990 shall be fingerprinted OBTAIN A
+12 FINGERPRINT CLEARANCE CARD PURSUANT TO SECTION 15-106 as a condition of
+13 employment except for personnel who are required as a condition of
+14 licensing to be fingerprinted if the license is required for employment or
+15 for personnel who were previously employed by a school district and who
+16 reestablished employment with that district within one year after the date
+17 that the employee terminated employment with the district. A school
+18 district may require noncertificated personnel and personnel who are not
+19 paid employees of the school district and who are not either the parent or
+20 the guardian of a pupil who attends school in the school district but who
+21 are required or allowed to provide services directly to pupils without
+22 being supervised by a certificated employee to obtain a fingerprint
+23 clearance card as a condition of employment. Even if the school district
+24 does not require a fingerprint clearance card as a condition of
+25 employment, noncertificated personnel and personnel who are not paid
+26 employees of the school district and who are not either the parent or the
+27 guardian of a pupil who attends school in the school district but who are
+28 required or allowed to provide services directly to pupils without being
+29 supervised by a certificated employee may apply for a fingerprint
+30 clearance card. A school district may release the results of a background
+31 check or communicate whether the person has been issued or denied a
+32 fingerprint clearance card to another school district for employment
+33 purposes. The employee's fingerprints and the form prescribed in
+34 subsection D of this section shall be submitted to the school district
+35 within twenty days after the date an employee begins work. A school
+36 district may terminate an employee if the information on the form provided
+37 under subsection D of this section is inconsistent with the information
+38 received from the fingerprint check or the information received in
+39 connection with a fingerprint clearance card application. The school
+40 district shall develop procedures for fingerprinting employees AND
+41 SUBMITTING IDENTITY VERIFIED FINGERPRINT CARDS PURSUANT TO SECTION
+42 15-106. For the purposes of this subsection, "supervised" means being
+43 under the direction of and, except for brief periods of time during a
+44 school day or school activity, within sight of a certificated employee
+45 when providing direct services to pupils.
+-16-
+
+Senate Amendments to S.B. 1292
+1 B. Fingerprints submitted pursuant to this section shall be used to
+2 conduct a state and federal criminal records check pursuant to section
+3 41-1750 and Public Law 92-544. The department of public safety may
+4 exchange this fingerprint data with the federal bureau of investigation.
+5 C. The school district shall assume the costs of fingerprint checks
+6 and fingerprint clearance cards PURSUANT TO SUBSECTION A OF THIS SECTION
+7 and may charge these costs to its THE SCHOOL DISTRICT'S fingerprinted
+8 employee, except that the school district may not charge the costs of the
+9 fingerprint check or the fingerprint clearance card to personnel of the
+10 school district who are not paid employees. The fees charged for
+11 fingerprinting shall be deposited with the county treasurer who shall
+12 credit the deposit to the fingerprint fund of the school district. The
+13 costs charged to a fingerprinted employee are limited to and the proceeds
+14 in the fund may only be applied to the actual costs, including personnel
+15 costs, incurred as a result of the fingerprint checks or the fingerprint
+16 clearance cards. The fingerprint fund is a continuing fund that is not
+17 subject to reversion.
+18 D. Personnel required to be fingerprinted or obtain a fingerprint
+19 clearance card as prescribed in subsection A of this section shall certify
+20 on forms that are provided by the school and notarized whether they are
+21 awaiting trial on or have ever been convicted of or admitted in open court
+22 or pursuant to a plea agreement committing any of the following criminal
+23 offenses in this state or similar offenses in another jurisdiction,
+24 including a charge or conviction that has been vacated, set aside or
+25 expunged:
+26 1. Sexual abuse of a minor.
+27 2. Incest.
+28 3. First or second degree murder.
+29 4. Kidnapping.
+30 5. Arson.
+31 6. Sexual assault.
+32 7. Sexual exploitation of a minor.
+33 8. Felony offenses involving contributing to the delinquency of a
+34 minor.
+35 9. Commercial sexual exploitation of a minor.
+36 10. Felony offenses involving sale, distribution or transportation
+37 of, offer to sell, transport, or distribute or conspiracy to sell,
+38 transport or distribute marijuana or dangerous or narcotic drugs.
+39 11. Felony offenses involving the possession or use of marijuana,
+40 dangerous drugs or narcotic drugs.
+41 12. Misdemeanor offenses involving the possession or use of
+42 marijuana or dangerous drugs.
+43 13. Burglary in the first degree.
+44 14. Burglary in the second or third degree.
+45 15. Aggravated or armed robbery.
+46 16. Robbery.
+-17-
+
+Senate Amendments to S.B. 1292
+1 17. A dangerous crime against children as defined in section
+2 13-705.
+3 18. Child abuse.
+4 19. Sexual conduct with a minor.
+5 20. Molestation of a child.
+6 21. Manslaughter.
+7 22. Aggravated assault.
+8 23. Assault.
+9 24. Exploitation of minors involving drug offenses.
+10 E. A school district may refuse to hire or may review or terminate
+11 personnel who have been convicted of or admitted committing any of the
+12 criminal offenses prescribed in subsection D of this section or of a
+13 similar offense in another jurisdiction. A school district that is
+14 considering terminating an employee pursuant to this subsection shall hold
+15 a hearing to determine whether a person already employed shall be
+16 terminated. In conducting a review, the governing board shall utilize the
+17 guidelines, including the list of offenses that are not subject to review,
+18 as prescribed by the state board of education pursuant to section 15-534,
+19 subsection C. In considering whether to hire or terminate the employment
+20 of a person, the governing board shall take into account the following
+21 factors:
+22 1. The nature of the crime and the potential for crimes against
+23 children.
+24 2. Offenses committed as a minor for which proceedings were held
+25 under the jurisdiction of a juvenile or an adult court.
+26 3. Offenses that have been expunged by a court of competent
+27 jurisdiction, if the person has been pardoned or if the person's sentence
+28 has been commuted.
+29 4. The employment record of the person since the commission of the
+30 crime if the crime was committed more than ten years before the governing
+31 board's consideration of whether to hire or terminate the person.
+32 5. The reliability of the evidence of an admission of a crime
+33 unless made under oath in a court of competent jurisdiction.
+34 F. Before a person is employed with the school district, the
+35 district shall make documented, good faith efforts to contact previous
+36 employers of the person to obtain information and recommendations that may
+37 be relevant to the person's fitness for employment, including conducting a
+38 search of the educator information system that is maintained by the
+39 department of education pursuant to section 15-505. A school district may
+40 not employ in a position that requires a valid fingerprint clearance card
+41 a person against whom the state board of education has taken disciplinary
+42 action as prescribed in section 15-505 or whose certificate has been
+43 suspended, surrendered or revoked, unless the state board has subsequently
+44 reinstated the person's certificate. A governing board shall adopt
+45 procedures for conducting background investigations required by this
+46 subsection, including one or more standard forms for use by school
+47 district officials to document their efforts to obtain information from
+-18-
+
+Senate Amendments to S.B. 1292
+1 previous employers. A school district may provide information received as
+2 a result of a background investigation required by this section to any
+3 other school district, to any other public school and to any public entity
+4 that agrees pursuant to a contract or intergovernmental agreement to
+5 perform background investigations for school districts or other public
+6 schools. School districts and other public schools may enter into
+7 intergovernmental agreements pursuant to section 11-952 and cooperative
+8 purchasing agreements pursuant to rules adopted in accordance with section
+9 15-213 for the purposes of performing or contracting for the performance
+10 of background investigations and for sharing the results of background
+11 investigations required by this subsection. Information obtained about an
+12 employee or applicant for employment by any school district or other
+13 public school in the performance of a background investigation, including
+14 any records indicating that a current or former employee of a school or
+15 school district was disciplined for violating policies of the school
+16 district governing board pursuant to section 15-153, may be retained by
+17 that school district or the other public school or by any public entity
+18 that agrees pursuant to contract to perform background investigations for
+19 school districts or other public schools and may be provided to any school
+20 district or other public school that is performing a background
+21 investigation required by this subsection.
+22 G. A school district may fingerprint or require any other employee
+23 of the district to obtain a fingerprint clearance card, whether paid or
+24 not, or any other applicant for employment with the school district not
+25 otherwise required by this section to be fingerprinted or obtain a
+26 fingerprint clearance card on the condition that the school district may
+27 not charge the costs of the fingerprint check or fingerprint clearance
+28 card to the fingerprinted applicant or nonpaid employee.
+29 H. A contractor, subcontractor or vendor or any employee of a
+30 contractor, subcontractor or vendor who is contracted to provide services
+31 on a regular basis at an individual school shall obtain a valid
+32 fingerprint clearance card pursuant to title 41, chapter 12, article 3.1.
+33 A school district governing board shall adopt policies to exempt a person
+34 from the requirements of this subsection if the person's normal job duties
+35 are not likely to result in independent access to or unsupervised contact
+36 with pupils. A school district, its governing board members, its school
+37 council members and its employees are exempt from civil liability for the
+38 consequences of adoption and implementation of policies and procedures
+39 pursuant to this subsection unless the school district, its SCHOOL
+40 DISTRICT governing board members, its school council members or its SCHOOL
+41 DISTRICT employees are guilty of gross negligence or intentional
+42 misconduct.
+43 I. Subsection A of this section does not apply to a person who
+44 provides instruction or other education services to a pupil, with the
+45 written consent of the parent or guardian of the pupil, under a work
+46 release program, advance placement course or other education program that
+47 occurs off school property.
+-19-
+
+Senate Amendments to S.B. 1292
+1 J. I. Public entities that agree pursuant to A contract to perform
+2 background investigations, public schools, the department of education,
+3 the state board of education and previous employers who provide
+4 information pursuant to this section are immune from civil liability
+5 unless the information provided is false and is acted on by the school
+6 district to the harm of the employee and the public entity, the public
+7 school, the previous employer, the state board of education or the
+8 department of education knows the information is false or acts with
+9 reckless disregard of the information's truth or falsity. A school
+10 district that relies on information obtained pursuant to this section in
+11 making employment decisions is immune from civil liability for use of the
+12 information unless the information obtained is false and the school
+13 district knows the information is false or acts with reckless disregard of
+14 the information's truth or falsity.
+15 K. J. The superintendent of a school district or chief
+16 administrator of a charter school or the person's designee who is
+17 responsible for implementing the governing board's policy regarding
+18 background investigations required by subsection F of this section and who
+19 fails to carry out that responsibility is guilty of unprofessional conduct
+20 and is subject to disciplinary action by the state board.
+21 L. K. A school district may hire noncertificated personnel before
+22 receiving the results of the fingerprint check or a fingerprint clearance
+23 card but may terminate employment if the information on the form provided
+24 in subsection D of this section is inconsistent with the information
+25 received from the fingerprint check or the fingerprint clearance card. In
+26 addition to any other conditions or requirements deemed necessary by the
+27 superintendent of public instruction to protect the health and safety of
+28 pupils, a school district may hire noncertificated personnel who are
+29 required or allowed unsupervised contact with TO PROVIDE SERVICES DIRECTLY
+30 TO pupils before the results of a fingerprint check are received or a
+31 fingerprint clearance card is issued if the school district does all of
+32 the following:
+33 1. Documents in the applicant's file the necessity for hiring and
+34 placing the applicant before a fingerprint check could be completed or a
+35 fingerprint clearance card could be issued.
+36 2. Ensures that the department of public safety completes a
+37 statewide AND FEDERAL criminal history information check on the applicant
+38 every one hundred twenty days until the date that the fingerprint check is
+39 completed or the fingerprint clearance card is issued or denied.
+40 3. Obtains references from the applicant's current employer and two
+41 most recent previous employers, except for applicants who have been
+42 employed for at least five years by the applicant's most recent employer.
+43 4. Provides general supervision of the applicant until the date
+44 that the fingerprint check is completed or the fingerprint clearance card
+45 is issued or denied.
+-20-
+
+Senate Amendments to S.B. 1292
+1 5. Reports to the superintendent of public instruction on June 30
+2 and December 31 each year the number of applicants hired before the
+3 completion of a fingerprint check or the issuance of a fingerprint
+4 clearance card. In addition, the school district shall report the number
+5 of applicants for whom fingerprint checks were not received or fingerprint
+6 clearance cards were not issued after one hundred twenty days and after
+7 one hundred seventy-five days of hire.
+8 M. L. Notwithstanding any other law, this section does not apply
+9 to pupils who attend school in a school district and who are also employed
+10 by a school district.
+11 N. M. A person who makes a false statement, representation or
+12 certification in any application for employment with the school district
+13 is guilty of a class 3 misdemeanor.
+14 O. N. For the purposes of this section, "background investigation"
+15 means any communication with an employee's or applicant's former employer
+16 that concerns the education, training, experience, qualifications and job
+17 performance of the employee or applicant and that is used for the purpose
+18 of evaluating the employee or applicant for employment. Background
+19 investigation does not include the results of any state or federal
+20 criminal history records check.
+21 Sec. 5. Appropriation; state board of education; intent
+22 A. The sum of $1,200,000 is appropriated from the state general
+23 fund in fiscal year 2025-2026 to the state board of education to implement
+24 section 15-505, Arizona Revised Statutes, as amended by this act.
+25 B. The legislature intends that the appropriation made in
+26 subsection A of this section be considered ongoing funding in future
+27 years.
+28 <<Sec. 6. Conditional enactment
+29 [This act does not become effective unless the sum of $1,200,000 is
+30 appropriated from the state general fund in fiscal year 2025-2026 to the
+31 state board of education to implement section 15-505, Arizona Revised
+32 Statutes, as amended by this act.]>>
+Enroll and engross to conform
+Amend title to conform
+CATHERINE MIRANDA
+1292MIRANDA.1.docx
+02/17/2025
+3:04 PM
+C: VS
+-21-

@@ -1,0 +1,232 @@
+Title: 
+Official Title: 
+Source: versions - HOUSE - Health & Human Services
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+Fifty-seventh Legislature Health & Human Services
+First Regular Session S.B. 1356
+PROPOSED
+HOUSE OF REPRESENTATIVES AMENDMENTS TO S.B. 1356
+(Reference to Senate engrossed bill)
+Amendment instruction key:
+[GREEN UNDERLINING IN BRACKETS] indicates text added to statute or
+previously enacted session law.
+[Green underlining in brackets] indicates text added to new session law
+or text restoring existing law.
+[GREEN STRIKEOUT IN BRACKETS] indicates new text removed from statute
+or previously enacted session law.
+[Green strikeout in brackets] indicates text removed from existing statute,
+previously enacted session law or new session law.
+<<Green carets>> indicate a section added to the bill.
+<<Green strikeout in carets>> indicates a section removed from the bill.
+1 The bill as proposed to be amended is reprinted as follows:
+2 Section 1. Section 36-573, Arizona Revised Statutes, is amended to
+3 read:
+4 36-573. Annual report; group home incident reports; contracts
+5 On or before January 1, 2024 and each year thereafter, the
+6 department of economic security shall provide an annual report to the
+7 chairpersons of the health and human services committees of the senate and
+8 the house of representatives, or their successor committees, the directors
+9 of the Arizona health care cost containment system and the department of
+10 health services and the designated entity conducting the developmental
+11 disabilities group home monitoring pilot program pursuant to section
+12 36-595.03 and shall provide a copy of the report to the secretary of
+13 state. The report shall include at least the following information:
+14 1. The number of incident reports that were received from group
+15 homes in the preceding two years:
+16 (a) Categorized by level of severity.
+17 (b) That resulted in any type of contract sanction.
+18 (c) That involved medication errors. The report shall include the
+19 total number of times medication was distributed to clients.
+20 (d) That resulted in changes to a behavioral treatment plan.
+21 (e) That required additional staff training mandated by the
+22 division after review of the incident report.
+23 (f) That involved law enforcement.
+24 (g) Aggregated by service provider and individual group home
+25 without identifying the specific location or name of the home.
+26 2. With respect to group home contracts and expenditures:
+27 (a) The number of group home contracts by service provider.
+
+House Amendments to S.B. 1356
+1 (b) For each group home contract, the annual amount the division
+2 paid the service provider for the group home services provided.
+3 (c) The cost per client by service provider.
+4 (d) The number of any type of contract sanction broken down by
+5 reason for the sanction.
+6 (e) The number of service providers from whom the division recouped
+7 payments for group home services in the preceding year for medicaid fraud.
+8 3. The number of medicaid fraud investigations of service providers
+9 of group home services.
+10 Sec. 2. Section 36-595.03, Arizona Revised Statutes, is amended to
+11 read:
+12 36-595.03. Developmental disabilities group home monitoring
+13 program; clients with complex needs; designated
+14 entity duties; expedited referral system;
+15 reporting requirements; program review;
+16 definition
+17 A. The developmental disabilities group home monitoring pilot
+18 program is established in the department. SUBJECT TO AVAILABLE
+19 APPROPRIATIONS, the department shall oversee the pilot program for three
+20 years and contract with the entity that has been designated by this state
+21 to operate the protection and advocacy system for persons with
+22 developmental disabilities in this state pursuant to the developmental
+23 disabilities assistance and bill of rights act of 2000 (42 United States
+24 Code sections 15041 through 15045) to conduct the pilot program.
+25 B. The scope of the pilot program shall require the designated
+26 entity, at a minimum, to SHALL do all of the following beginning January
+27 1, 2023 2026:
+28 1. Monitor in person the group homes that provide services to
+29 clients with complex needs to determine, at a minimum, whether:
+30 (a) The client with complex needs receives the services identified
+31 in the client's person-centered service plan OF THE CLIENT WITH COMPLEX
+32 NEEDS, including medication monitoring and habilitation treatment, as
+33 applicable.
+34 (b) The provision of services identified in the person-centered
+35 service plan of the client with complex needs has been effective in
+36 addressing the client's complex needs.
+37 (c) The services have [resulted in a reduction in] A BEHAVIOR
+38 TREATMENT PLAN IS IN PLACE, IS COMPLIANT WITH DEPARTMENT RULES AND HAS
+39 [HAD A POSITIVE IMPACT ON] behaviors that interfered with the ability of
+40 the client with complex needs to live safely in the community.
+41 (d) All physical interventions used by the group home staff have
+42 complied with the behavioral treatment plan of the client with complex
+43 needs and applicable state laws.
+44 2. Investigate quality of care complaints received by the
+45 designated entity pursuant to subsection C of this section concerning any
+46 group home funded by the department.
+- 2 -
+
+House Amendments to S.B. 1356
+1 [2. USE A MONITORING TOOL TO ASSESS WHETHER THE FOLLOWING CRITERIA
+2 WERE SATISFIED:]
+3 [(d)] [(a)] THE CLIENT WITH COMPLEX NEEDS RECEIVED THE PHYSICAL
+4 HEALTH AND BEHAVIORAL HEALTH SERVICES THAT THE CLIENT REQUIRES AS OUTLINED
+5 BY THE CLIENT'S HEALTH CARE PROVIDERS AND PERSON-CENTERED SERVICE PLAN,
+6 INCLUDING REGULAR PHYSICAL ACTIVITY WITH MODIFICATION FOR THE CLIENT'S
+7 PHYSICAL DISABILITY, IF ANY.
+8 [(e)] [(b)] THE CLIENT WITH COMPLEX NEEDS HAD THE CLIENT'S DIETARY
+9 REQUIREMENTS MET, INCLUDING COMPLIANCE WITH ALL DIETARY ORDERS FROM THE
+10 CLIENT'S HEALTH CARE PROVIDERS.
+11 [(f)] [(c)] THE FOOD PROVIDED IN THE GROUP HOME MET GENERALLY
+12 ACCEPTED DIETARY STANDARDS AND GUIDELINES FOR HEALTHY AMERICANS IN
+13 ACCORDANCE WITH THE UNITED STATES DEPARTMENT OF AGRICULTURE DIETARY
+14 GUIDELINES.
+15 [(g)] [(d)] THE GUARDIAN OF THE CLIENT WITH COMPLEX NEEDS AND THE
+16 CLIENT, AS APPLICABLE, WERE INCLUDED IN ALL DECISIONS MADE REGARDING THE
+17 CLIENT AND INFORMED OF ANY CHANGES TO THE CLIENT'S REGULAR ACTIVITIES OR
+18 DAILY ROUTINE.
+19 [(h)] [(e)] GROUP HOME DIRECT CARE STAFF [DEMONSTRATE]
+20 [DEMONSTRATED] THE KNOWLEDGE AND SKILLS REQUIRED TO MEET THE MEDICAL AND
+21 BEHAVIORAL HEALTH CARE NEEDS OF THE CLIENT WITH COMPLEX NEEDS AS OUTLINED
+22 IN THE CLIENT'S PERSON-CENTERED SERVICE PLAN AND BEHAVIOR TREATMENT PLAN,
+23 IF APPLICABLE.
+24 [(i)] [(f)] THE CLIENT WITH COMPLEX NEEDS HAD ACCESS TO AND USED
+25 ALL PRESCRIBED ADAPTIVE EQUIPMENT.
+26 [(j)] [(g)] GROUP HOME DIRECT CARE STAFF WORKED WITH THE
+27 BEHAVIORAL HEALTH PROVIDERS SERVING THE CLIENT WITH COMPLEX NEEDS AS
+28 ALLOWED BY THE CLIENT OR CLIENT'S GUARDIAN AND AS OUTLINED IN THE CLIENT'S
+29 PERSON-CENTERED SERVICE PLAN AND BEHAVIOR TREATMENT PLAN, IF APPLICABLE.
+30 [(k)] [(h)] THE GROUP HOME OF THE CLIENT WITH COMPLEX NEEDS [IS
+31 COMPLIANT] [COMPLIED] WITH APPLICABLE INCIDENT REPORTING POLICIES,
+32 INCLUDING DOCUMENTING AND REPORTING PHYSICAL INTERVENTIONS AND ANY OTHER
+33 EMERGENCY MEASURES TAKEN.
+34 [2.] [3.] COMPLETE FOLLOW-UP MONITORING REVIEWS FOR GROUP HOMES
+35 THAT WERE MONITORED PURSUANT TO PARAGRAPH 1 OF THIS SUBSECTION AND THAT
+36 THE [DESIGNATED] ENTITY [HAS] IDENTIFIED AS HAVING SIGNIFICANT [COMPLIANCE
+37 OR] QUALITY OF CARE CONCERNS. [THE FOLLOW-UP MONITORING REVIEWS SHALL
+38 INCLUDE NOTIFYING THE DEPARTMENT ON ADDITIONAL FOLLOW-UP TO ENSURE THAT
+39 COMPLIANCE STANDARDS ARE MET AND SUSTAINED.]
+40 [3.] [4.] Compile AND COMPLETE BOTH OF THE FOLLOWING:
+41 (a) MONTHLY REPORTS TO THE DEPARTMENT DETAILING THE RESULTS OF ALL
+42 MONITORING FROM THE PREVIOUS MONTH, INCLUDING IDENTIFIED SYSTEMIC ISSUES
+43 AND RECOMMENDATIONS FOR IMPROVEMENT.
+44 (b) A comprehensive ANNUAL report of all observations and outcomes
+45 during the preceding year.
+- 3 -
+
+House Amendments to S.B. 1356
+1 C. On or before January 1, 2023 2026, the department shall
+2 establish an expedited referral system to ensure that copies of all
+3 INCIDENT REPORTS, quality of care complaints, INVESTIGATION RECORDS AND
+4 CLIENT SERVICE REQUESTS FOR EACH GROUP HOME MONITORED PURSUANT TO
+5 SUBSECTION B, PARAGRAPH 1 OF THIS SECTION are forwarded to the designated
+6 entity for investigation REVIEW AND ANALYSIS pursuant to this section.
+7 The department shall identify quality of care complaints related to abuse,
+8 neglect and client safety as priorities for investigation. If the
+9 designated entity substantiates an allegation in a quality of care
+10 complaint IDENTIFIES CONCERNS DURING ITS FOLLOW-UP MONITORING REVIEWS, the
+11 information shall be provided to the department, which shall share the
+12 allegation with the service provider, and the independent oversight
+13 committee on persons with developmental disabilities established by
+14 section 41-3801.
+15 D. The department shall:
+16 1. Educate service providers on the requirements of the
+17 developmental disabilities group home monitoring pilot program and the
+18 role of the designated entity.
+19 2. PROVIDE THE DESIGNATED ENTITY WITH ACCESS TO ALL NECESSARY
+20 INFORMATION TO COMPLETE THE MONITORING REQUIREMENTS PURSUANT TO SUBSECTION
+21 B OF THIS SECTION.
+22 [3. PROVIDE THE DESIGNATED ENTITY WITH A WRITTEN RESPONSE TO ALL
+23 MONTHLY REPORTS COMPLETED BY THE DESIGNATED ENTITY PURSUANT TO SUBSECTION
+24 B, PARAGRAPH 3 OF THIS SECTION.]
+25 [4.] [3.] PROVIDE THE DESIGNATED ENTITY WITH QUARTERLY [WRITTEN]
+26 REPORTS [RESPONDING TO THE ISSUES IDENTIFIED IN THE DESIGNATED ENTITY'S
+27 MONTHLY REPORTS FROM THE PREVIOUS QUARTER, INCLUDING] IDENTIFYING THE
+28 ACTIONS TAKEN IN RESPONSE TO THE IDENTIFIED SYSTEMIC ISSUES AND
+29 RECOMMENDATIONS RECEIVED FROM THE DESIGNATED ENTITY.
+30 [5.] [4.] PUBLISH ON THE DEPARTMENT'S PUBLIC WEBSITE ALL OF THE
+31 FOLLOWING:
+32 (a) ALL OF THE DESIGNATED ENTITY'S MONTHLY AND ANNUAL REPORTS
+33 PURSUANT TO SUBSECTION B, PARAGRAPH [3 ] [4] OF THIS SECTION.
+34 [(b) ALL RESPONSES TO THE DESIGNATED ENTITY'S MONTHLY REPORTS FROM
+35 THE DEPARTMENT PURSUANT TO SUBSECTION B, PARAGRAPH 3 OF THIS SECTION.]
+36 [(c)] [(b)] ALL QUARTERLY REPORTS FROM THE DEPARTMENT PURSUANT TO
+37 PARAGRAPH 4 OF THIS SUBSECTION.
+38 [(d)] [(c)] THE MONITORING TOOL AND RELATED INSTRUCTIONS USED BY
+39 THE DESIGNATED ENTITY TO MONITOR GROUP HOMES PURSUANT TO THIS SECTION.
+40 E. On or before [December 31, 2025] [JANUARY 15, 2026] AND EACH
+41 [DECEMBER 31] [JANUARY 15] THEREAFTER, the designated entity shall report
+42 to the governor, the president of the senate and the speaker of the house
+43 of representatives, and provide a copy of the report to the secretary of
+44 state AND THE INDEPENDENT OVERSIGHT COMMITTEE ON PERSONS WITH
+45 DEVELOPMENTAL DISABILITIES ESTABLISHED BY SECTION 41-3801, regarding the
+46 observations and outcomes of the pilot program, including systemic issues
+- 4 -
+
+House Amendments to S.B. 1356
+1 that were identified, the quality of services provided to persons with
+2 developmental disabilities who have complex needs in this state and any
+3 recommendations for service improvements.
+4 F. ON OR BEFORE JANUARY 1, 2030, THE HEALTH AND HUMAN SERVICES
+5 COMMITTEES, OR THEIR SUCCESSOR COMMITTEES, IN THE SENATE AND THE HOUSE OF
+6 REPRESENTATIVES SHALL:
+7 1. REVIEW THE REPORTS SUBMITTED PURSUANT TO SUBSECTION E OF THIS
+8 SECTION AND THE DEPARTMENT'S RESPONSES PURSUANT TO SUBSECTION D, PARAGRAPH
+9 3 OF THIS SECTION TO THE DESIGNATED ENTITY'S MONTHLY REPORTS, INCLUDING
+10 OBSERVATIONS AND OUTCOMES OF THE PROGRAM, SYSTEMIC ISSUES THAT WERE
+11 IDENTIFIED, THE QUALITY OF SERVICES PROVIDED TO PERSONS WITH DEVELOPMENTAL
+12 DISABILITIES WHO HAVE COMPLEX NEEDS IN THIS STATE, ANY RECOMMENDATIONS FOR
+13 SERVICE IMPROVEMENTS AND ACTIONS TAKEN BY THE DEPARTMENT.
+14 2. DETERMINE WHETHER THE PROGRAM SHOULD BE CONTINUED, MODIFIED OR
+15 DISCONTINUED.
+16 F. G. For the purposes of this section, "client with complex
+17 needs" OR "CLIENT" means a client with dual disorders, including
+18 psychiatric disorders and developmental disabilities, who engages in
+19 behaviors that are disruptive, socially inappropriate or harmful or
+20 dangerous to self or others, that interfere with functioning and quality
+21 of life or that may cause destruction of property.
+22 Sec. 3. Laws 2022, chapter 316, section 4 is amended to read:
+23 Sec. 4. Delayed repeal
+24 Section 36-595.03, Arizona Revised Statutes, as added AMENDED by
+25 this act, is repealed from and after December 31, 2026 2030.
+26 Enroll and engross to conform
+27 Amend title to conform
+SELINA BLISS
+1356BLISS.docx
+03/19/2025
+03:29 PM
+C: MH
+- 5 -

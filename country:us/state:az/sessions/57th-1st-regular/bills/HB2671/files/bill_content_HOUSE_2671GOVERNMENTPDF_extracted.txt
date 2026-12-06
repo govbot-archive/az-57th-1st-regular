@@ -1,0 +1,730 @@
+Title: 
+Official Title: 
+Source: versions - HOUSE - 2671GOVERNMENT.PDF
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+Fifty-seventh Legislature
+First Regular Session
+COMMITTEE ON GOVERNMENT
+HOUSE OF REPRESENTATIVES AMENDMENTS TO H.B. 2671
+(Reference to printed bill)
+Amendment instruction key:
+[GREEN UNDERLINING IN BRACKETS] indicates text added to statute or
+previously enacted session law.
+[Green underlining in brackets] indicates text added to new session law
+or text restoring existing law.
+[GREEN STRIKEOUT IN BRACKETS] indicates new text removed from statute
+or previously enacted session law.
+[Green strikeout in brackets] indicates text removed from existing statute,
+previously enacted session law or new session law.
+<<Green carets>> indicate a section added to the bill.
+<<Green strikeout in carets>> indicates a section removed from the bill.
+1 The bill as proposed to be amended is reprinted as follows:
+2 Section 1. Section 8-501, Arizona Revised Statutes, is amended to
+3 read:
+4 8-501. Definitions
+5 A. In this article, unless the context otherwise requires:
+6 1. "Child developmental certified home" means a regular foster home
+7 that is licensed pursuant to section 8-509 and that is certified by the
+8 department of economic security pursuant to section 36-593.01.
+9 2. "Child welfare agency" or "agency":
+10 (a) Means:
+11 (i) Any agency or institution that is maintained by a person, firm,
+12 corporation, association or organization to receive children for care and
+13 maintenance or for twenty-four hour social, emotional or educational
+14 supervised care or who have been adjudicated as a delinquent or dependent
+15 child.
+16 (ii) Any institution that provides care for unmarried mothers and
+17 their children.
+18 (iii) Any agency that is maintained by this state, a political
+19 subdivision of this state or a person, firm, corporation, association or
+20 organization to place children or unmarried mothers in a foster home.
+21 (b) Does not include state operated institutions or facilities,
+22 detention facilities for children established by law, health care
+23 institutions that are licensed by the department of health services
+24 pursuant to title 36, chapter 4 or private agencies that exclusively
+25 provide children with social enrichment or recreational opportunities and
+26 that do not use restrictive behavior management techniques.
+27 3. "Division" or "department" means the department of child safety.
+
+House Amendments to H.B. 2671
+1 4. "EXTENDED FAMILY MEMBER" MEANS AN ADULT PERSON WHO HAS A
+2 BIOLOGICAL CONNECTION TO THE CHILD BY AN INTACT MARRIAGE OR WHO HAS A
+3 CONNECTION TO THE CHILD BY MARRIAGE TO A BIOLOGICAL FAMILY MEMBER OF THE
+4 CHILD.
+5 4. 5. "Former dependent child" means a person who was previously
+6 adjudicated a dependent child in a dependency proceeding that has been
+7 dismissed by order of the juvenile court.
+8 5. 6. "Foster child" means a child placed in a foster home or
+9 child welfare agency.
+10 6. 7. "Foster home" means a home that is maintained by any
+11 individual or individuals having the care or control of minor children,
+12 other than those related to each other by blood or marriage, or related to
+13 such individuals, or who are legal wards of such individuals.
+14 7. 8. "Foster parent" means any individual or individuals
+15 maintaining a foster home.
+16 8. 9. "Group foster home" means a licensed regular or special
+17 foster home that is suitable for placement of more than five minor
+18 children but not more than ten minor children.
+19 9. 10. "Out-of-home placement" means the placing of a child in the
+20 custody of an individual or agency other than with the child's parent or
+21 legal guardian and includes placement in temporary custody pursuant to
+22 section 8-821, voluntary placement pursuant to section 8-806 or placement
+23 due to dependency actions.
+24 10. 11. "Parent" means the natural or adoptive mother or father of
+25 a child.
+26 11. 12. "Reason for leaving care" means one of the following:
+27 (a) Reunification with a parent or primary caretaker.
+28 (b) Living with another relative.
+29 (c) Adoption by a relative.
+30 (d) Adoption by a foster parent.
+31 (e) Adoption by another person.
+32 (f) Age of majority.
+33 (g) Guardianship by a relative.
+34 (h) Guardianship by another person.
+35 (i) Transfer to another agency.
+36 (j) Runaway.
+37 (k) Death.
+38 12. 13. "Receiving foster home" means a licensed foster home that
+39 is suitable for immediate placement of children when taken into custody or
+40 pending medical examination and court disposition.
+41 13. 14. "Regular foster home" means a licensed foster home that is
+42 suitable for placement of not more than five minor children.
+43 14. 15. "Relative" means a grandparent, great-grandparent, brother
+44 or sister of whole or half blood, aunt, uncle or first cousin.
+45 15. 16. "Restrictive behavior management" means an intervention or
+46 procedure that attempts to guide, redirect, modify or manage behavior
+47 through the use of any of the following:
+-2-
+
+House Amendments to H.B. 2671
+1 (a) Physical force to cause a child to comply with a directive.
+2 Physical force does not include physical escort. For the purposes of this
+3 subdivision, "physical escort" means temporarily touching or holding a
+4 child's hand, wrist, arm, shoulder or back to induce the child to walk to
+5 a safe location.
+6 (b) A device, action or medication to restrict the movement or
+7 normal function of a child in order to control or change the child's
+8 behavior and that includes:
+9 (i) Chemical restraint. For the purposes of this item, "chemical
+10 restraint" means the use of any psychoactive medication as a restraint to
+11 control the child's behavior or to restrict the child's freedom of
+12 movement and that is not a standard treatment for the child's medical or
+13 psychiatric condition.
+14 (ii) Mechanical restraint. For the purposes of this item,
+15 "mechanical restraint" means the use of any physical device to limit a
+16 child's movement and to prevent the child from causing harm to self or to
+17 others. Mechanical restraint does not include devices such as
+18 orthopedically prescribed devices, surgical dressings or bandages,
+19 protective helmets or any other method that involves the physical holding
+20 of a child to conduct a routine physical examination or test or to protect
+21 the child from falling out of bed or to permit ALLOW the child to
+22 participate in activities in order to reduce the risk of physical harm to
+23 the child.
+24 (iii) Physical restraint. For the purposes of this item, "physical
+25 restraint" means applying physical force to reduce or restrict a child's
+26 ability to freely move the child's arms, legs or head. Physical restraint
+27 does not include temporarily holding a child to permit ALLOW the child to
+28 participate in activities of daily living if this holding does not involve
+29 the risk of physical harm to the child.
+30 (iv) Seclusion. For the purposes of this item, "seclusion" means
+31 placing a child against the child's will in a room in which the child is
+32 unable to open the door in order to prevent the child from doing harm to
+33 self or others.
+34 16. 17. "Special foster home" means a licensed foster home that is
+35 capable of handling not more than five minor children who require special
+36 care for physical, mental or emotional reasons or who have been
+37 adjudicated delinquent. Special foster home includes any home handling
+38 foster children aged twelve through seventeen.
+39 B. A foster home or any classification of foster home defined in
+40 subsection A of this section includes a home having the care of persons
+41 who are under twenty-one years of age and the cost of whose care is
+42 provided pursuant to section 8-521.01.
+-3-
+
+House Amendments to H.B. 2671
+1 Sec. 2. Section 8-514.03, Arizona Revised Statutes, is amended to
+2 read:
+3 8-514.03. Kinship foster care; requirements; investigation;
+4 definition
+5 A. The department shall establish kinship foster care services for
+6 a child who has been removed from the child's home and who is in the
+7 custody of the department. The program shall promote REQUIRE the
+8 placement of the child with the child's relative, AN EXTENDED FAMILY
+9 MEMBER or a person with a significant relationship with the child for
+10 kinship foster care.
+11 B. A kinship foster care parent applicant who is not a licensed
+12 foster care parent shall be at least eighteen years of age. The applicant
+13 and each member of the applicant's household who is at least eighteen
+14 years of age shall submit a full set of fingerprints to the department of
+15 child safety for the purpose of obtaining a state and federal criminal
+16 records check pursuant to section 41-1750 and Public Law 92-544. The
+17 department of public safety may exchange this fingerprint data with the
+18 federal bureau of investigation. The department of child safety shall
+19 determine if the applicant is able to meet the child's health and safety
+20 needs by conducting one or more home visits and interviewing the
+21 applicant. The department of child safety may interview other household
+22 members, review the applicant's personal and professional references and
+23 conduct department of child safety central registry checks.
+24 C. If the department determines that a kinship foster care
+25 placement is not in the best interest of the child, the department shall
+26 provide written notification to the applicant within fifteen business
+27 days. The notice shall include the specific reason for denial, the
+28 applicant's right to appeal and the process for reviewing the decision.
+29 D. A kinship foster care parent may be eligible to receive the
+30 following financial services for the child:
+31 1. Full foster care benefits, including payment if the kinship
+32 foster care parent becomes a licensed foster care home or if the kinship
+33 foster care parent obtains a restricted license pursuant to section 8-509,
+34 subsection C.
+35 2. Temporary assistance for needy families cash assistance payments
+36 for a child only case and supplemental financial support.
+37 E. The department shall establish procedures for child welfare
+38 workers to inform kinship foster care families about available financial
+39 and nonfinancial services and eligibility requirements and shall assist
+40 the families in completing the necessary application.
+41 F. If a family declines to apply for financial services, the family
+42 shall sign a statement indicating that the family declined services. The
+43 statement does not prevent the family from making application in the
+44 future. The worker shall provide a copy of the statement to the family.
+45 G. The department shall provide nonfinancial services for a kinship
+46 foster care parent through existing means or referral. Nonfinancial
+47 services may include:
+-4-
+
+House Amendments to H.B. 2671
+1 1. Family assessment.
+2 2. Case management.
+3 3. Child day care.
+4 4. Housing search and relocation.
+5 5. Parenting skills training.
+6 6. Supportive intervention and guidance counseling.
+7 7. Transportation.
+8 8. Emergency services.
+9 9. Parent aid services.
+10 10. Respite services.
+11 11. Additional services that the department determines are
+12 necessary to meet the needs of the child and family.
+13 H. FOR THE PURPOSES OF THIS SECTION, "THE BEST INTEREST OF THE
+14 CHILD" MEANS PLACEMENT WITH AN ADULT RELATIVE OR PERSON WITH A SIGNIFICANT
+15 RELATIONSHIP WITH THE CHILD IF THE ADULT RELATIVE OR PERSON WITH A
+16 SIGNIFICANT RELATIONSHIP WITH THE CHILD HAS NOT BEEN CHARGED WITH OR
+17 CONVICTED OF A DANGEROUS CRIME AGAINST CHILDREN AS DEFINED IN SECTION
+18 13-705.
+19 Sec. 3. Section 8-514.07, Arizona Revised Statutes, is amended to
+20 read:
+21 8-514.07. Kinship foster care; relative identification and
+22 notification; due diligence search
+23 A. If a child is taken into temporary custody, as part of the
+24 ongoing search, the department shall use due diligence in an initial
+25 search to identify and notify adult relatives OR EXTENDED FAMILY MEMBERS
+26 of the child and persons with a significant relationship with the child
+27 within thirty days after the child is taken into temporary custody.
+28 B. The search to identify adult relatives OR EXTENDED FAMILY
+29 MEMBERS of the child or persons with a significant relationship with the
+30 child must include:
+31 1. An interview with the child's parent.
+32 2. An interview with the child.
+33 3. Interviews with identified adult relatives OR EXTENDED FAMILY
+34 MEMBERS.
+35 4. Interviews with other persons who are likely to have information
+36 regarding the location of adult relatives OR EXTENDED FAMILY MEMBERS of
+37 the child or persons with a significant relationship with the child.
+38 5. A comprehensive search of available records that are likely to
+39 help identify and locate a person being sought, including:
+40 (a) Employment records.
+41 (b) Vehicle registration records.
+42 (c) Child support enforcement records.
+43 (d) Utility accounts.
+44 (e) Previous residential addresses.
+45 (f) Law enforcement records.
+46 (g) State department of corrections records.
+-5-
+
+House Amendments to H.B. 2671
+1 6. Thorough inquiries by the court of the parties during case
+2 hearings.
+3 7. Any other means the department deems likely to identify adult
+4 relatives OR EXTENDED FAMILY MEMBERS of the child or persons with a
+5 significant relationship with the child.
+6 C. Within thirty days after the child is taken into temporary
+7 custody and at each subsequent review and report hearing or permanency
+8 planning hearing, the department shall file with the court documentation
+9 regarding attempts made pursuant to this section or as otherwise required
+10 by the court to identify and notify adult relatives OR EXTENDED FAMILY
+11 MEMBERS of the child and persons with a significant relationship with the
+12 child. This documentation shall include a detailed narrative explaining
+13 the department's efforts to consider each potential placement and the
+14 specific outcome.
+15 D. The department shall provide WRITTEN notice to adult relatives
+16 OR EXTENDED FAMILY MEMBERS of the child and persons with a significant
+17 relationship with the child who are identified through the search
+18 requirements of this section. The notice shall do the following:
+19 1. Specify that the child has been or is being removed from the
+20 child's parental custody.
+21 2. Explain the options an adult relative OR EXTENDED FAMILY MEMBER
+22 of the child or a person with a significant relationship with the child
+23 has to participate in the care or placement of the child.
+24 3. Explain that financial assistance and other forms of support are
+25 available to adult relatives OR EXTENDED FAMILY MEMBERS of the child and
+26 persons with a significant relationship with the child with whom the child
+27 is placed.
+28 4. Describe the process for becoming a licensed foster parent and
+29 the additional services and support that are available for children placed
+30 in approved foster homes.
+31 5. Require an adult relative OR EXTENDED FAMILY MEMBER of the child
+32 or a person with a significant relationship with the child to respond
+33 within thirty days after receiving notice that the child has been removed
+34 from the home.
+35 E. If the child is not placed with an adult relative OR EXTENDED
+36 FAMILY MEMBER of the child or person with a significant relationship with
+37 the child or the child is placed with an adult relative OR EXTENDED FAMILY
+38 MEMBER or person with a significant relationship with the child who is
+39 unable or unwilling to provide permanent placement for the child, the
+40 department shall continue to conduct an ongoing search for adult relatives
+41 OR EXTENDED FAMILY MEMBERS of the child or persons with a significant
+42 relationship with the child. The department shall engage in search
+43 efforts if ordered by the court, a change in the child's placement occurs
+44 or a party shows that the search is in the best interest of the child.
+45 F. The department shall file with the court [EVERY THIRTY DAYS FOR
+46 A MINIMUM OF SIX MONTHS] documentation of both of the following:
+-6-
+
+House Amendments to H.B. 2671
+1 1. The completed due diligence search efforts. This documentation
+2 shall include:
+3 (a) The names of and relevant information about adult relatives OR
+4 EXTENDED FAMILY MEMBERS of the child or persons with a significant
+5 relationship with the child.
+6 (b) The steps taken by the department to locate and contact adult
+7 relatives OR EXTENDED FAMILY MEMBERS of the child or persons with a
+8 significant relationship with the child.
+9 (c) The WRITTEN responses received from adult relatives OR EXTENDED
+10 FAMILY MEMBERS of the child or persons with a significant relationship
+11 with the child.
+12 (d) The dates of each attempted or completed contact with an adult
+13 relative OR EXTENDED FAMILY MEMBER of the child or a person with a
+14 significant relationship with the child.
+15 (e) The reasons why an adult relative OR EXTENDED FAMILY MEMBER of
+16 the child or a person with a significant relationship with the child was
+17 not considered for temporary or permanent placement of the child.
+18 2. All efforts for placement of the child through an interstate
+19 compact agreement pursuant to section 8-548. This documentation shall
+20 include:
+21 (a) The names of adult relatives OR EXTENDED FAMILY MEMBERS of the
+22 child or persons with a significant relationship with the child who were
+23 considered for an interstate placement.
+24 (b) Any pending placement of the child through an interstate
+25 compact agreement.
+26 (c) All potential out-of-state placements outside of an interstate
+27 compact agreement and the reasons such placements have not been initiated.
+28 G. If an out-of-state placement option exists and the department
+29 has failed to file a request with the receiving state pursuant to the
+30 requirements of an interstate compact agreement pursuant to section 8-548,
+31 the court shall enter a finding that the department has not made a due
+32 diligence search and shall order the department to file a request with the
+33 receiving state pursuant to the terms of the interstate compact agreement.
+34 Sec. 4. Section 8-529, Arizona Revised Statutes, is amended to
+35 read:
+36 8-529. Children in foster care and kinship foster care;
+37 rights
+38 A. A child in foster care and OR kinship foster care has the
+39 following rights:
+40 1. To appropriate care and treatment in the least restrictive
+41 setting available that can meet the child's needs according to the best
+42 judgment of the foster parent, RELATIVE OR EXTENDED FAMILY MEMBER OF THE
+43 CHILD OR PERSON WITH A SIGNIFICANT RELATIONSHIP WITH THE CHILD.
+44 2. To live in a safe, healthy and comfortable placement where the
+45 child can receive reasonable protection from harm and appropriate privacy
+46 for personal needs and where the child is treated with respect.
+-7-
+
+House Amendments to H.B. 2671
+1 3. To be placed with a relative when such placement is in the best
+2 interest of the child OR EXTENDED FAMILY MEMBER OF THE CHILD OR PERSON
+3 WITH A SIGNIFICANT RELATIONSHIP WITH THE CHILD UNLESS THE PLACEMENT POSES
+4 A RISK TO THE CHILD'S SAFETY OR THE SAFETY OF ANOTHER MEMBER OF THE
+5 HOUSEHOLD.
+6 4. To be placed with or in close proximity to the child's siblings
+7 when possible and to visit and have contact with siblings and family
+8 members when it is in the best interest of the child DOES NOT POSE A RISK
+9 TO THE CHILD'S SAFETY OR THE SAFETY OF THE CHILD'S SIBLINGS.
+10 5. To know why the child is in foster care and what will happen to
+11 the child and to the child's family, including siblings, and case plans.
+12 6. Whenever possible, to be placed with a foster family[, RELATIVE
+13 OR EXTENDED FAMILY MEMBER OF THE CHILD OR A PERSON WITH A SIGNIFICANT
+14 RELATIONSHIP WITH THE CHILD] that can accommodate the child's
+15 communication needs.
+16 7. To be disciplined in a manner that is appropriate to the child's
+17 level of maturity and not be subjected to physical discipline methods.
+18 8. To attend community, school, extracurricular and religious
+19 services and activities of the child's choice to the extent that it is
+20 appropriate for the child, as planned and discussed with the child's
+21 placement worker and caseworker and based on caregiver ability if
+22 transportation is available through a responsible party.
+23 9. To go to school and receive an education that fits the child's
+24 age and individual needs. If remaining in the child's current school is
+25 not in the child's best interest, the child has the right to be enrolled
+26 in the least restrictive school available.
+27 10. To training in personal care, hygiene and grooming.
+28 11. To clothing that fits comfortably and is adequate to protect
+29 the child against natural elements such as rain, snow, wind, cold and sun.
+30 12. To have personal possessions at home and to acquire additional
+31 possessions within reasonable limits, as planned and discussed with the
+32 child's foster parent[, RELATIVE OR EXTENDED FAMILY MEMBER OF THE CHILD OR
+33 A PERSON WITH A SIGNIFICANT RELATIONSHIP WITH THE CHILD], placement worker
+34 and caseworker, and based on caregiver ability.
+35 13. To personal space, preferably in the child's foster home [OR
+36 KINSHIP FOSTER HOME] bedroom for storing clothing and belongings.
+37 14. To healthy foods in healthy portions that are appropriate for
+38 the child's age.
+39 15. To comply with any approved visitation plan, and to have any
+40 restrictions explained to the child in a manner and level of details
+41 deemed age appropriate by the foster parent[, RELATIVE OR EXTENDED FAMILY
+42 MEMBER OF THE CHILD OR A PERSON WITH A SIGNIFICANT RELATIONSHIP WITH THE
+43 CHILD] in agreement with the caseworker and documented in the child's
+44 record.
+45 16. If the child is six years of age or older, to receive contact
+46 information for the child's caseworker, attorney or advocate and to speak
+47 with them in private if necessary.
+-8-
+
+House Amendments to H.B. 2671
+1 17. To be represented by an attorney in all proceedings initiated
+2 pursuant to this title.
+3 18. To participate in age appropriate child's service planning and
+4 permanency planning meetings and to be given a copy or summary of each
+5 service plan and service plan review. The child may request someone to
+6 participate on the child's behalf or to support the child in this
+7 participation.
+8 19. To attend the child's court hearing and speak to the judge.
+9 20. To have the child's records and personal information kept
+10 private and discussed only when it is about the child's care except the
+11 foster parent[, RELATIVE OR EXTENDED FAMILY MEMBER OF THE CHILD OR A
+12 PERSON WITH A SIGNIFICANT RELATIONSHIP WITH THE CHILD] shall have full
+13 access to the records to determine if the child will be successful in the
+14 home. During the foster [OR KINSHIP FOSTER] placement, if the foster
+15 parent[, RELATIVE OR EXTENDED FAMILY MEMBER OF THE CHILD OR A PERSON WITH
+16 A SIGNIFICANT RELATIONSHIP WITH THE CHILD] requests to view the record on
+17 experiencing problems with the child's adjustment, the full record shall
+18 be made available for viewing by the foster parent[, RELATIVE OR EXTENDED
+19 FAMILY MEMBER OF THE CHILD OR A PERSON WITH A SIGNIFICANT RELATIONSHIP
+20 WITH THE CHILD].
+21 21. To receive medical, dental, vision and mental health services
+22 and to be informed about diagnoses and treatment options as is
+23 developmentally appropriate.
+24 22. To be free of unnecessary or excessive medication.
+25 23. To receive emotional, mental health or chemical dependency
+26 treatment separately from adults who are receiving services, as planned
+27 and discussed with the child's placement worker and caseworker, as is
+28 financially reasonable for the foster parent[, RELATIVE OR EXTENDED FAMILY
+29 MEMBER OF THE CHILD OR A PERSON WITH A SIGNIFICANT RELATIONSHIP WITH THE
+30 CHILD].
+31 24. To report a violation of personal rights specified in this
+32 section without fear of punishment, interference, coercion or retaliation,
+33 except that an appropriate level of punishment may be applied if the child
+34 is proven to have maliciously or wrongfully accused the foster parent.
+35 25. To be informed in writing of the name, address, telephone
+36 number and purpose of the Arizona protection and advocacy system for
+37 disability assistance.
+38 26. To understand and have a copy of the rights listed in this
+39 section.
+40 27. TO BE UPDATED AT LEAST EVERY THIRTY DAYS AS TO THE STATUS OF
+41 THE DEPARTMENT'S EFFORTS TO PLACE THE CHILD IN KINSHIP FOSTER CARE OR IN A
+42 CARE SETTING WITH THE CHILD'S SIBLINGS[, IF REQUESTED BY THE CHILD].
+43 B. A child in foster care or kinship foster care who is at least
+44 fourteen years of age has the following rights:
+45 1. To attend preparation for adult living classes and activities as
+46 appropriate to the child's case plan, as is financially reasonable for the
+47 foster parent.
+-9-
+
+House Amendments to H.B. 2671
+1 2. To a transition plan that includes career planning and
+2 assistance with enrolling in an educational or vocational job training
+3 program.
+4 3. To be informed of educational opportunities, including
+5 information regarding assistance and funding for postsecondary and
+6 vocational education.
+7 4. To assistance in obtaining an independent residency when the
+8 child is too old to remain in foster care from the child's caseworker,
+9 attorney or advocate.
+10 5. To request a court hearing for a court to determine if the child
+11 has the capacity to consent to medical care that is directly related to an
+12 illness, disease, deformity or other physical malady.
+13 6. To receive help with obtaining a driver license, social security
+14 number, birth certificate or state identification card and credit reports
+15 with assistance in interpreting the reports and resolving inaccuracies in
+16 the report. The foster parent[, RELATIVE OR EXTENDED FAMILY MEMBER OF THE
+17 CHILD OR A PERSON WITH A SIGNIFICANT RELATIONSHIP WITH THE CHILD] shall
+18 have discretion to determine if the child is responsible and mature enough
+19 to become a licensed driver.
+20 7. To receive necessary personal information within thirty days
+21 after leaving foster care [OR KINSHIP FOSTER CARE], including the child's
+22 birth certificate, immunization records and information contained in the
+23 child's education portfolio and health passport.
+24 8. To participate in or reenter extended foster care when the child
+25 is at least eighteen and under twenty-one years of age pursuant to section
+26 8-521.02.
+27 C. The department shall provide information regarding a child's
+28 rights pursuant to this section and assistance in understanding and
+29 enforcing these rights to each child who enters foster care or kinship
+30 foster care or when there is a change in the child's foster care [OR
+31 KINSHIP FOSTER CARE] plan. The information shall also include the
+32 telephone number and email address of the department, the child's assigned
+33 case manager, the department's office of the ombudsman and the
+34 ombudsman-citizens aide. A copy of these rights shall be posted in a
+35 conspicuous place in all foster care and group homes.
+36 D. If a child who is in foster care or kinship foster care believes
+37 that the child's rights under this section have been violated, the child
+38 or the child's representative may:
+39 1. File a complaint with the department, the department's office of
+40 the ombudsman or the ombudsman-citizens aide pursuant to section 41-1376.
+41 A formal grievance may be initiated with the ombudsman at any time.
+42 2. Notify the juvenile court in the child's ongoing dependency,
+43 severance or adoption proceeding, either orally or in writing, that the
+44 child's rights are being violated and request appropriate equitable
+45 relief. The court shall act on the notification as necessary within its
+46 discretion to promote the best interest of the child.
+-10-
+
+House Amendments to H.B. 2671
+1 [E. The rights provided in this section do not establish an
+2 independent cause of action.]
+3 Sec. 5. Section 8-801, Arizona Revised Statutes, is amended to
+4 read:
+5 8-801. Definitions
+6 In this article and articles 9, 10, 11, 12, 13 and 14 of this
+7 chapter, unless the context otherwise requires:
+8 1. "Child safety services" means a specialized child welfare
+9 program that is administered by the department as provided in this chapter
+10 and that investigates allegations of and seeks to prevent, intervene in
+11 and treat abuse and neglect, to promote the well-being of the child in a
+12 permanent home and to coordinate services to strengthen the family.
+13 2. "Child safety worker" or "worker" means a person who has been
+14 selected by and trained under the requirements prescribed by the
+15 department and who assists in carrying out the provisions of this article.
+16 3. "DCS information":
+17 (a) Includes all information the department gathers during the
+18 course of an investigation conducted under this chapter from the time a
+19 file is opened and until it is closed.
+20 (b) Does not include information that is contained in child welfare
+21 agency licensing records.
+22 4. "EXTENDED FAMILY MEMBER" HAS THE SAME MEANING PRESCRIBED IN
+23 SECTION 8-501.
+24 4. 5. "In-home intervention" means a program of services provided
+25 pursuant to article 14 of this chapter while the child is still in the
+26 custody of the parent, guardian or custodian.
+27 5. 6. "Relative" has the same meaning prescribed in section 8-501.
+28 Sec. 6. Section 8-824, Arizona Revised Statutes, is amended to
+29 read:
+30 8-824. Preliminary protective hearing; probable cause;
+31 appointment of counsel; abuse of judicial discretion
+32 A. The court shall hold a preliminary protective hearing to review
+33 the taking into temporary custody of a child pursuant to section 8-821 not
+34 fewer than five days nor more than seven days after the child is taken
+35 into custody, excluding Saturdays, Sundays and holidays. If clearly
+36 necessary to prevent abuse or neglect, to preserve the rights of a party
+37 or for other good cause shown, the court may grant one continuance that
+38 does not exceed five days.
+39 B. The following persons shall be present at the preliminary
+40 protective hearing:
+41 1. The child's parents or guardian, unless they cannot be located
+42 or they fail to appear in response to the notice.
+43 2. Counsel for the parents if one has been requested or retained.
+44 3. The child's guardian ad litem or attorney.
+45 4. The child safety worker and additional representatives of the
+46 department if requested by the department.
+47 5. Counsel for the child safety worker.
+-11-
+
+House Amendments to H.B. 2671
+1 C. If the court finds that it is in the best interests of the
+2 child, the court may allow the following to be present at the preliminary
+3 protective hearing:
+4 1. The child.
+5 2. Any relative or other interested person with whom the child is
+6 or might be placed as described in section 8-845, subsection A.
+7 3. Witnesses called by the parties.
+8 4. An advocate or interested person as requested by the parent or
+9 guardian.
+10 5. Other persons who have knowledge of or an interest in the
+11 welfare of the child.
+12 D. At the hearing, the court shall advise the parent or guardian of
+13 the following rights:
+14 1. The right to counsel, including appointed counsel if the parent
+15 or guardian is indigent.
+16 2. The right to cross-examine all witnesses who are called to
+17 testify against the parent or guardian.
+18 3. The right to trial by court on the allegations in the petition.
+19 4. The right to use the process of the court to compel the
+20 attendance of witnesses.
+21 E. At the hearing, the court:
+22 1. Shall receive a report of any agreement reached pursuant to
+23 section 8-823, subsection D. The report may be made orally.
+24 2. Shall provide an opportunity for the child's parent or guardian,
+25 if present, and any other person who has relevant knowledge, to provide
+26 relevant testimony.
+27 3. May limit testimony and evidence that is beyond the scope of the
+28 removal of the child, the child's need for continued protection,
+29 placement, visitation and services to be provided to the child and family.
+30 4. May take into consideration as a mitigating factor the
+31 participation of the parent or guardian in the healthy families program
+32 established by section 8-481.
+33 5. Shall take into consideration as a mitigating factor the
+34 availability of reasonable services to the parent or guardian to prevent
+35 or eliminate the need for removal of the child and the effort of the
+36 parent or guardian to obtain and participate in these services.
+37 6. Shall inform the child's parent or guardian that the hearing may
+38 result in further proceedings to terminate parental rights.
+39 7. Shall order the parent or guardian to provide the court with the
+40 names, the type of relationship and all available information necessary to
+41 locate persons who are related to the child or who have a significant
+42 relationship with the child. If there is not sufficient information
+43 available to locate a relative or person with a significant relationship
+44 with the child, the parent or guardian shall inform the court of this
+45 fact. The court shall further order the parent or guardian to inform the
+46 department immediately if the parent or guardian becomes aware of
+-12-
+
+House Amendments to H.B. 2671
+1 information related to the existence or location of a relative or person
+2 with a significant relationship to the child.
+3 8. Shall inform the parent that substantially neglecting or
+4 wilfully refusing to remedy the circumstances that cause the child to be
+5 in an out-of-home placement, including refusing to participate in
+6 reunification services, is grounds for termination of parental rights to a
+7 child.
+8 9. Shall give paramount consideration to the health and safety of
+9 the child.
+10 10. Shall determine whether the department is attempting to
+11 identify and assess placement of the child with a grandparent RELATIVE or
+12 another member of the child's extended family MEMBER OF THE CHILD
+13 including a person who has a significant relationship with the child.
+14 11. Shall inform a foster parent, a preadoptive parent or a member
+15 of the child's extended family with whom the department has placed the
+16 child of the right to be heard in any proceeding to be held with respect
+17 to the child.
+18 F. The petitioner has the burden of presenting evidence as to
+19 whether there is probable cause to believe that continued temporary
+20 custody is clearly necessary to prevent abuse or neglect pending the
+21 hearing on the dependency petition.
+22 G. The department must make reasonable efforts to place a child
+23 with siblings and, if that is not possible, to maintain frequent
+24 visitation or other ongoing contact between all siblings.
+25 H. If the child is in the temporary custody of the department, the
+26 department shall submit not later than the day FIVE DAYS before the
+27 hearing a written report to the court and the parties that states:
+28 1. The reasons the child was removed from the parent's or
+29 guardian's custody.
+30 2. Any services that have been provided to the child or the child's
+31 parent or guardian to prevent removal.
+32 3. The need, if any, for continued temporary custody.
+33 4. The types of service needed to facilitate the return of the
+34 child to the custody of the child's parents or guardian.
+35 5. If the child is not placed with a grandparent RELATIVE OR
+36 EXTENDED FAMILY MEMBER OF THE CHILD OR WITH ANOTHER INTERESTED PARTY,
+37 whether the child has any relatives, EXTENDED FAMILY MEMBERS or other
+38 interested parties as described in section 8-845, subsection A who may be
+39 able and willing to take temporary custody.
+40 6. Any services that are requested by the parent or guardian but
+41 that are not provided and the reasons the services were not provided.
+42 7. What efforts the department has made to place siblings together,
+43 and if they are not placed together, the specific reasons why this did not
+44 occur.
+45 8. If the placement of siblings together was not possible for all
+46 or any of the siblings, efforts the department has made to facilitate
+47 communications among siblings and a proposal for frequent visitation or
+-13-
+
+House Amendments to H.B. 2671
+1 contact pursuant to subsection G of this section. If frequent visitation
+2 or contact with siblings is not recommended, the department shall state
+3 the reasons why this would be contrary to the child's or a sibling's
+4 safety or well-being.
+5 9. A proposal for visitation with the child's parents or guardian
+6 and the results of any visitation that has occurred since the child was
+7 removed. The requirements of this paragraph do not apply to a specific
+8 parent or guardian if there is a court order relating to a criminal case
+9 that prohibits that parent or guardian from contact with the child.
+10 Before the department allows visitation it must first determine that there
+11 are no court orders relating to any superior court criminal case that
+12 prohibit the parent or guardian from contact with the child.
+13 10. A proposed case plan for services to the family.
+14 11. The department's efforts to identify, notify and assess adult
+15 relatives of the child and persons with a significant relationship with
+16 the child pursuant to section 8-514.07.
+17 I. The parent or guardian shall state whether the parent or
+18 guardian admits or denies the allegations in the petition filed pursuant
+19 to section 8-841. If the parent or guardian admits or does not contest
+20 the allegations in the petition, the court shall determine that the parent
+21 or guardian understands the rights described in subsection D of this
+22 section and that the parent or guardian knowingly, intelligently and
+23 voluntarily waives these rights.
+24 J. At the hearing, if the child is not returned to the parent or
+25 guardian, the court shall:
+26 1. Enter orders regarding the placement of the child pending the
+27 determination of the dependency petition and visitation, if any.
+28 2. If a relative is identified as a possible placement for the
+29 child, notify the relative of the right to be heard in any proceeding to
+30 be held with respect to the child.
+31 3. Determine if the tasks and services set forth in the case plan
+32 are reasonable and necessary to carry out the case plan.
+33 K. IT IS AN ABUSE OF JUDICIAL DISCRETION IF THE COURT FAILS TO
+34 ORDER THE PLACEMENT OF A CHILD WITH A RELATIVE OR EXTENDED FAMILY MEMBER
+35 OF THE CHILD, INCLUDING A PERSON WHO HAS A SIGNIFICANT RELATIONSHIP WITH
+36 THE CHILD, PURSUANT TO SECTION 8-529, IF SUCH A PLACEMENT IS AVAILABLE AND
+37 IN THE BEST INTEREST OF THE CHILD.
+38 Sec. 7. Section 8-842, Arizona Revised Statutes, is amended to
+39 read:
+40 8-842. Initial dependency hearing; deadlines; abuse of
+41 judicial discretion
+42 A. Except as provided in section 8-826, the court shall set the
+43 initial dependency hearing within twenty-one days after the petition is
+44 filed. If service by publication is required, the court may set an
+45 initial dependency hearing within a time period to allow for publication
+46 pursuant to the rules of procedure for the juvenile court.
+-14-
+
+House Amendments to H.B. 2671
+1 B. At the initial dependency hearing, the court shall:
+2 1. Determine if WHETHER the parent or guardian is providing the
+3 court and the department with the names, the type of relationship and all
+4 available information necessary to locate persons who are related to the
+5 child or who have a significant relationship with the child.
+6 2. Determine that WHETHER the department is conducting a due
+7 diligence search pursuant to section 8-514.07 and attempting to identify
+8 and assess placement of the child with a grandparent RELATIVE or another
+9 member of the child's extended family MEMBER including a person who has a
+10 significant relationship with the child AND SHALL ORDER THAT THE CHILD BE
+11 PLACED WITH A RELATIVE OR EXTENDED FAMILY OF THE CHILD INCLUDING A PERSON
+12 WHO HAS A SIGNIFICANT RELATIONSHIP WITH THE CHILD IF SUCH A PLACEMENT IS
+13 AVAILABLE AND IN THE BEST INTEREST OF THE CHILD.
+14 3. If the child has siblings, determine that WHETHER the department
+15 is attempting to identify and assess placement of the child with the
+16 child's siblings if this is possible and is in the child's best interests.
+17 4. WITHIN FORTY-EIGHT HOURS AFTER THE INITIAL DEPENDENCY HEARING,
+18 ORDER THAT THE CHILD BE PLACED WITH A RELATIVE OR EXTENDED FAMILY MEMBER
+19 INCLUDING A PERSON WHO HAS A SIGNIFICANT RELATIONSHIP WITH THE CHILD IF
+20 SUCH A PLACEMENT IS AVAILABLE AND IN THE BEST INTEREST OF THE CHILD.
+21 C. Unless the court has ordered in-home intervention, the
+22 dependency adjudication hearing shall be completed within ninety days
+23 after service of the dependency petition.
+24 D. IT IS AN ABUSE OF JUDICIAL DISCRETION IF THE COURT FAILS TO
+25 ORDER THE PLACEMENT OF A CHILD WITH A RELATIVE OR EXTENDED FAMILY MEMBER
+26 OF THE CHILD INCLUDING A PERSON WHO HAS A SIGNIFICANT RELATIONSHIP WITH
+27 THE CHILD IF SUCH A PLACEMENT IS AVAILABLE AND IN THE BEST INTEREST OF THE
+28 CHILD PURSUANT TO SECTION 8-529.
+29 Enroll and engross to conform
+30 Amend title to conform
+And, as so amended, it do pass
+WALT BLACKMAN
+CHAIRMAN
+2671GOVERNMENT.docx
+02/12/2025
+11:53 AM
+C: LAT
+-15-

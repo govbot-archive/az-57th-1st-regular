@@ -1,0 +1,8 @@
+Title: SB1236 - 571R - I Ver
+Official Title: 
+Source: versions - Introduced Version
+Media Type: text/html
+
+================================================================================
+
+SB1236 - 571R - I Ver REFERENCE TITLE: government anti-identification procedures; technical correction State of Arizona Senate Fifty-seventh Legislature First Regular Session 2025 SB 1236 Introduced by Senator Petersen AN ACT amending section 18-522, arizona revised statutes; relating to government network security. (TEXT OF BILL BEGINS ON NEXT PAGE) Be it enacted by the Legislature of the State of Arizona: Section 1. Section 18-522, Arizona Revised Statutes, is amended to read: START_STATUTE18-522. Anti-identification procedures A governmental agency shall develop and establish commercially reasonable procedures to ensure that entity identifying information or personal identifying information that is collected or obtained by the governmental agency is secure and cannot be accessed, viewed or acquired unless authorized by law.  Nothing in This article shall be construed to does not restrict, diminish or otherwise affect the provisions of title 39. END_STATUTE

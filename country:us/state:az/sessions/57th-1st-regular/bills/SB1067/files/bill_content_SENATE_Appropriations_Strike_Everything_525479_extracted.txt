@@ -1,0 +1,28 @@
+Title: 
+Official Title: 
+Source: versions - SENATE - Appropriations - Strike Everything (525479)
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+Fifty-seventh Legislature Appropriations
+First Regular Session S.B. 1067
+PROPOSED
+SENATE AMENDMENTS TO S.B. 1067
+(Reference to printed bill)
+1 Strike everything after the enacting clause and insert:
+2 "Section 1. Appropriation; auditor general; audit software;
+3 exemption
+4 A. The sum of $2,000,000 is appropriated from the state general fund
+5 in fiscal year 2025-2026 to the auditor general for software to be used to
+6 conduct audits of state agencies and school districts.
+7 B. The appropriation made in subsection A of this section is exempt
+8 from the provisions of section 35-190, Arizona Revised Statutes, relating
+9 to lapsing of appropriations."
+10 Amend title to conform
+MARK FINCHEM
+1067FINCHEM.docx
+02/20/2025
+2:40 PM
+C: MEB

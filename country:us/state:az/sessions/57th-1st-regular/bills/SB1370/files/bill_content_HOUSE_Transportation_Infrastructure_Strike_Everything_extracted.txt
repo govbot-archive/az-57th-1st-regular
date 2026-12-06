@@ -1,0 +1,1123 @@
+Title: 
+Official Title: 
+Source: versions - HOUSE - Transportation & Infrastructure - Strike Everything
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+Fifty-seventh Legislature Transportation & Infrastructure
+First Regular Session S.B. 1370
+PROPOSED
+HOUSE OF REPRESENTATIVES AMENDMENTS TO S.B. 1370
+(Reference to Senate engrossed bill)
+1 Strike everything after the enacting clause and insert:
+2 "Section 1. Section 28-101, Arizona Revised Statutes, is amended to
+3 read:
+4 28-101. Definitions
+5 In this title, unless the context otherwise requires:
+6 1. "Alcohol" means any substance containing any form of alcohol,
+7 including ethanol, methanol, propynol and isopropynol.
+8 2. "Alcohol concentration" if expressed as a percentage means
+9 either:
+10 (a) The number of grams of alcohol per one hundred milliliters of
+11 blood.
+12 (b) The number of grams of alcohol per two hundred ten liters of
+13 breath.
+14 3. "All-terrain vehicle" means either of the following:
+15 (a) A motor vehicle that satisfies all of the following:
+16 (i) Is designed primarily for recreational nonhighway all-terrain
+17 travel.
+18 (ii) Is fifty or fewer inches in width.
+19 (iii) Has an unladen weight of one thousand two hundred pounds or
+20 less.
+21 (iv) Travels on three or more nonhighway tires.
+22 (v) Is operated on a public highway.
+23 (b) A recreational off-highway vehicle that satisfies all of the
+24 following:
+25 (i) Is designed primarily for recreational nonhighway all-terrain
+26 travel.
+27 (ii) Is eighty or fewer inches in width.
+28 (iii) Has an unladen weight of two thousand five hundred pounds or
+29 less.
+30 (iv) Travels on four or more nonhighway tires.
+31 (v) Has a steering wheel for steering control.
+32 (vi) Has a rollover protective structure.
+33 (vii) Has an occupant retention system.
+34 4. "Authorized emergency vehicle" means any of the following:
+35 (a) A fire department vehicle.
+36 (b) A police vehicle.
+
+House Amendments to S.B. 1370
+1 (c) An ambulance or emergency vehicle of a municipal department or
+2 public service corporation that is designated or authorized by the
+3 department or a local authority.
+4 (d) Any other ambulance, fire truck or rescue vehicle that is
+5 authorized by the department in its sole discretion and that meets
+6 liability insurance requirements prescribed by the department.
+7 5. "Autocycle" means a three-wheeled motorcycle on which the driver
+8 and passengers ride in a fully or partially enclosed seating area that is
+9 equipped with a roll cage, safety belts for each occupant and antilock
+10 brakes and that is designed to be controlled with a steering wheel and
+11 pedals.
+12 6. "Automated driving system" means the hardware and software that
+13 are collectively capable of performing the entire dynamic driving task on a
+14 sustained basis, regardless of whether it is limited to a specific
+15 operational design domain.
+16 7. "Automotive recycler" means a person that is engaged in the
+17 business of buying or acquiring a motor vehicle solely for the purpose of
+18 dismantling, selling or otherwise disposing of the parts or accessories and
+19 that removes parts for resale from six or more vehicles in a calendar year.
+20 8. "Autonomous vehicle" means a motor vehicle that is equipped with
+21 an automated driving system.
+22 9. "Aviation fuel" means all flammable liquids composed of a mixture
+23 of selected hydrocarbons expressly manufactured and blended for the purpose
+24 of effectively and efficiently operating an internal combustion engine for
+25 use in an aircraft but does not include fuel for jet or turbine powered
+26 aircraft.
+27 10. "Bicycle" means a device, including a racing wheelchair, that is
+28 propelled by human power and on which a person may ride and that has
+29 either:
+30 (a) Two tandem wheels, either of which is more than sixteen inches
+31 in diameter.
+32 (b) Three wheels in contact with the ground, any of which is more
+33 than sixteen inches in diameter.
+34 11. "Board" means the transportation board.
+35 12. "Bus" means a motor vehicle designed for carrying sixteen or
+36 more passengers, including the driver.
+37 13. "Business district" means the territory contiguous to and
+38 including a highway if there are buildings in use for business or
+39 industrial purposes within any six hundred feet along the highway,
+40 including hotels, banks or office buildings, railroad stations and public
+41 buildings that occupy at least three hundred feet of frontage on one side
+42 or three hundred feet collectively on both sides of the highway.
+43 14. "Certificate of ownership" means a paper or an electronic record
+44 that is issued in another state or a foreign jurisdiction and that
+45 indicates ownership of a vehicle.
+-2-
+
+House Amendments to S.B. 1370
+1 15. "Certificate of title" means a paper document or an electronic
+2 record that is issued by the department and that indicates ownership of a
+3 vehicle.
+4 16. "Combination of vehicles" means a truck or truck tractor and
+5 semitrailer and any trailer that it tows but does not include a forklift
+6 designed for the purpose of loading or unloading the truck, trailer or
+7 semitrailer.
+8 17. "Controlled substance" means a substance so classified under
+9 section 102(6) of the controlled substances act (21 United States Code
+10 section 802(6)) and includes all substances listed in schedules I through V
+11 of 21 Code of Federal Regulations part 1308.
+12 18. "Conviction" means:
+13 (a) An unvacated adjudication of guilt or a determination that a
+14 person violated or failed to comply with the law in a court of original
+15 jurisdiction or by an authorized administrative tribunal.
+16 (b) An unvacated forfeiture of bail or collateral deposited to
+17 secure the person's appearance in court.
+18 (c) A plea of guilty or no contest accepted by the court.
+19 (d) The payment of a fine or court costs.
+20 19. "County highway" means a public road that is constructed and
+21 maintained by a county.
+22 20. "Dealer" means a person who is engaged in the business of
+23 buying, selling or exchanging motor vehicles, trailers or semitrailers and
+24 who has an established place of business and has paid fees pursuant to
+25 section 28-4302.
+26 21. "Department" means the department of transportation acting
+27 directly or through its duly authorized officers and agents.
+28 22. "Digital network or software application" has the same meaning
+29 prescribed in section 28-9551.
+30 23. "Director" means the director of the department of
+31 transportation.
+32 24. "Drive" means to operate or be in actual physical control of a
+33 motor vehicle.
+34 25. "Driver" means a person who drives or is in actual physical
+35 control of a vehicle.
+36 26. "Driver license" means a license that is issued by a state to an
+37 individual and that authorizes the individual to drive a motor vehicle.
+38 27. "Dynamic driving task":
+39 (a) Means all of the real-time operational and tactical functions
+40 required to operate a vehicle in on-road traffic.
+41 (b) Includes:
+42 (i) Lateral vehicle motion control by steering.
+43 (ii) Longitudinal motion control by acceleration and deceleration.
+44 (iii) Monitoring the driving environment by object and event
+45 detection, recognition, classification and response preparation.
+46 (iv) Object and event response execution.
+-3-
+
+House Amendments to S.B. 1370
+1 (v) Maneuver planning.
+2 (vi) Enhancing conspicuity by lighting, signaling and gesturing.
+3 (c) Does not include strategic functions such as trip scheduling and
+4 selecting destinations and waypoints.
+5 28. "Electric bicycle" means a bicycle or tricycle that is equipped
+6 with fully operable pedals and an electric motor of less than seven hundred
+7 fifty watts and that meets the requirements of one of the following
+8 classes:
+9 (a) "Class 1 electric bicycle" means a bicycle or tricycle that is
+10 equipped with an electric motor that provides assistance only when the
+11 rider is pedaling and that ceases to provide assistance when the bicycle or
+12 tricycle reaches the speed of twenty miles per hour.
+13 (b) "Class 2 electric bicycle" means a bicycle or tricycle that is
+14 equipped with an electric motor that may be used exclusively to propel the
+15 bicycle or tricycle and that is not capable of providing assistance when
+16 the bicycle or tricycle reaches the speed of twenty miles per hour.
+17 (c) "Class 3 electric bicycle" means a bicycle or tricycle that is
+18 equipped with an electric motor that provides assistance only when the
+19 rider is pedaling and that ceases to provide assistance when the bicycle or
+20 tricycle reaches the speed of twenty-eight miles per hour.
+21 29. "Electric miniature scooter" means a device that:
+22 (a) Weighs less than thirty pounds.
+23 (b) Has two or three wheels.
+24 (c) Has handlebars.
+25 (d) Has a floorboard on which a person may stand while riding.
+26 (e) Is powered by an electric motor or human power, or both.
+27 (f) Has a maximum speed that does not exceed ten miles per hour,
+28 with or without human propulsion, on a paved level surface.
+29 30. "Electric personal assistive mobility device" means a
+30 self-balancing device with one wheel or two nontandem wheels and an
+31 electric propulsion system that limits the maximum speed of the device to
+32 fifteen miles per hour or less and that is designed to transport only one
+33 person.
+34 31. "Electric standup scooter":
+35 (a) Means a device that:
+36 (i) Weighs less than seventy-five pounds.
+37 (ii) Has two or three wheels.
+38 (iii) Has handlebars.
+39 (iv) Has a floorboard on which a person may stand while riding.
+40 (v) Is powered by an electric motor or human power, or both.
+41 (vi) Has a maximum speed that does not exceed twenty miles per hour,
+42 with or without human propulsion, on a paved level surface.
+43 (b) Does not include an electric miniature scooter.
+44 32. "Evidence" includes both of the following:
+45 (a) A display on a wireless communication device of a
+46 department-generated driver license, nonoperating identification license,
+-4-
+
+House Amendments to S.B. 1370
+1 vehicle registration card or other official record of the department that
+2 is presented to a law enforcement officer or in a court or an
+3 administrative proceeding.
+4 (b) An electronic or digital license plate authorized pursuant to
+5 section 28-364.
+6 33. "Farm" means any lands primarily used for agriculture
+7 production.
+8 34. "Farm tractor" means a motor vehicle designed and used primarily
+9 as a farm implement for drawing implements of husbandry.
+10 35. "Foreign vehicle" means a motor vehicle, trailer or semitrailer
+11 that is brought into this state other than in the ordinary course of
+12 business by or through a manufacturer or dealer and that has not been
+13 registered in this state.
+14 36. "Fully autonomous vehicle" means an autonomous vehicle that is
+15 equipped with an automated driving system designed to function as a level
+16 four or five system under SAE J3016 and that may be designed to function
+17 either:
+18 (a) Solely by use of the automated driving system.
+19 (b) By a human driver when the automated driving system is not
+20 engaged.
+21 37. "Golf cart" means a motor vehicle that has not less than three
+22 wheels in contact with the ground, that has an unladen weight of less than
+23 one thousand eight hundred pounds, that is designed to be and is operated
+24 at not more than twenty-five miles per hour and that is designed to carry
+25 not more than four persons including the driver.
+26 38. "GROSS COMBINED WEIGHT RATING" MEANS THE SUM OF THE GROSS
+27 VEHICLE WEIGHT RATING OF A MOTOR VEHICLE AND THE TRAILER OR SEMITRAILER THE
+28 MOTOR VEHICLE TOWS.
+29 39. "GROSS VEHICLE WEIGHT RATING" MEANS THE WEIGHT THAT IS ASSIGNED
+30 BY THE MOTOR VEHICLE MANUFACTURER TO A MOTOR VEHICLE AND THAT REPRESENTS
+31 THE MAXIMUM RECOMMENDED TOTAL WEIGHT, INCLUDING THE VEHICLE AND THE LOAD
+32 FOR THE VEHICLE.
+33 38. 40. "Hazardous material" means a material, and its mixtures or
+34 solutions, that the United States department of transportation determines
+35 under 49 Code of Federal Regulations is, or any quantity of a material
+36 listed as a select agent or toxin under 42 Code of Federal Regulations part
+37 73 that is, capable of posing an unreasonable risk to health, safety and
+38 property if transported in commerce and that is required to be placarded or
+39 marked as required by the department's safety rules prescribed pursuant to
+40 chapter 14 of this title.
+41 39. 41. "Human driver" means a natural person in the vehicle who
+42 performs in real time all or part of the dynamic driving task or who
+43 achieves a minimal risk condition for the vehicle.
+44 40. 42. "Implement of husbandry" means a vehicle that is designed
+45 primarily for agricultural purposes and that is used exclusively in the
+46 conduct of agricultural operations, including an implement or vehicle
+-5-
+
+House Amendments to S.B. 1370
+1 whether self-propelled or otherwise that meets both of the following
+2 conditions:
+3 (a) Is used solely for agricultural purposes including the
+4 preparation or harvesting of cotton, alfalfa, grains and other farm crops.
+5 (b) Is only incidentally operated or moved on a highway whether as a
+6 trailer or self-propelled unit. For the purposes of this subdivision,
+7 "incidentally operated or moved on a highway" means travel between a farm
+8 and another part of the same farm, from one farm to another farm or between
+9 a farm and a place of repair, supply or storage.
+10 41. 43. "Limousine" means a motor vehicle providing prearranged
+11 ground transportation service for an individual passenger, or a group of
+12 passengers, that is arranged in advance or is operated on a regular route
+13 or between specified points and includes ground transportation under a
+14 contract or agreement for services that includes a fixed rate or time and
+15 is provided in a motor vehicle with a seating capacity not exceeding
+16 fifteen passengers including the driver.
+17 42. 44. "Livery vehicle" means a motor vehicle that:
+18 (a) Has a seating capacity not exceeding fifteen passengers
+19 including the driver.
+20 (b) Provides passenger services for a fare determined by a flat rate
+21 or flat hourly rate between geographic zones or within a geographic area.
+22 (c) Is available for hire on an exclusive or shared ride basis.
+23 (d) May do any of the following:
+24 (i) Operate on a regular route or between specified places.
+25 (ii) Offer prearranged ground transportation service as defined in
+26 section 28-141.
+27 (iii) Offer on demand ground transportation service pursuant to a
+28 contract with a public airport, licensed business entity or organization.
+29 43. 45. "Local authority" means any county, municipal or other
+30 local board or body exercising jurisdiction over highways under the
+31 constitution and laws of this state.
+32 44. 46. "Manufacturer" means a person engaged in the business of
+33 manufacturing motor vehicles, trailers or semitrailers.
+34 45. 47. "Minimal risk condition":
+35 (a) Means a condition to which a human driver or an automated
+36 driving system may bring a vehicle in order to reduce the risk of a crash
+37 when a given trip cannot or should not be completed.
+38 (b) Includes bringing the vehicle to a complete stop.
+39 46. 48. "Moped" means a bicycle, not including an electric bicycle,
+40 an electric miniature scooter or an electric standup scooter, that is
+41 equipped with a helper motor if the vehicle has a maximum piston
+42 displacement of fifty cubic centimeters or less, a brake horsepower of one
+43 and one-half or less and a maximum speed of twenty-five miles per hour or
+44 less on a flat surface with less than a one percent grade.
+45 47. 49. "Motorcycle" means a motor vehicle that has a seat or
+46 saddle for the use of the rider and that is designed to travel on not more
+-6-
+
+House Amendments to S.B. 1370
+1 than three wheels in contact with the ground but excludes a tractor, an
+2 electric bicycle, an electric miniature scooter, an electric standup
+3 scooter and a moped.
+4 48. 50. "Motor driven cycle" means a motorcycle, including every
+5 motor scooter, with a motor that produces not more than five horsepower but
+6 does not include an electric bicycle, an electric miniature scooter or an
+7 electric standup scooter.
+8 49. 51. "Motorized quadricycle" means a self-propelled motor
+9 vehicle to which all of the following apply:
+10 (a) The vehicle is self-propelled by an emission-free electric motor
+11 and may include pedals operated by the passengers.
+12 (b) The vehicle has at least four wheels in contact with the ground.
+13 (c) The vehicle seats at least eight passengers, including the
+14 driver.
+15 (d) The vehicle is operable on a flat surface using solely the
+16 electric motor without assistance from the pedals or passengers.
+17 (e) The vehicle is a commercial motor vehicle as defined in section
+18 28-5201.
+19 (f) The vehicle is a limousine operating under a vehicle for hire
+20 company permit issued pursuant to section 28-9503.
+21 (g) The vehicle is manufactured by a motor vehicle manufacturer that
+22 is licensed pursuant to chapter 10 of this title.
+23 (h) The vehicle complies with the definition and standards for
+24 low-speed vehicles set forth in 49 Code of Federal Regulations sections
+25 571.3(b) and 571.500, respectively.
+26 50. 52. "Motor vehicle":
+27 (a) Means either:
+28 (i) A self-propelled vehicle.
+29 (ii) For the purposes of the laws relating to the imposition of a
+30 tax on motor vehicle fuel, a vehicle that is operated on the highways of
+31 this state and that is propelled by the use of motor vehicle fuel.
+32 (b) Does not include a scrap vehicle, a personal delivery device, a
+33 personal mobile cargo carrying device, a motorized wheelchair, an electric
+34 personal assistive mobility device, an electric bicycle, an electric
+35 miniature scooter, an electric standup scooter or a motorized skateboard.
+36 For the purposes of this subdivision:
+37 (i) "Motorized skateboard" means a self-propelled device that does
+38 not have handlebars and that has a motor, a deck on which a person may ride
+39 and at least two tandem wheels in contact with the ground.
+40 (ii) "Motorized wheelchair" means a self-propelled wheelchair that
+41 is used by a person for mobility.
+42 51. 53. "Motor vehicle fuel" includes all products that are
+43 commonly or commercially known or sold as gasoline, including casinghead
+44 gasoline, natural gasoline and all flammable liquids, and that are composed
+45 of a mixture of selected hydrocarbons expressly manufactured and blended
+46 for the purpose of effectively and efficiently operating internal
+-7-
+
+House Amendments to S.B. 1370
+1 combustion engines. Motor vehicle fuel does not include inflammable
+2 liquids that are specifically manufactured for racing motor vehicles and
+3 that are distributed for and used by racing motor vehicles at a racetrack,
+4 use fuel as defined in section 28-5601, aviation fuel, fuel for jet or
+5 turbine powered aircraft or the mixture created at the interface of two
+6 different substances being transported through a pipeline, commonly known
+7 as transmix.
+8 52. 54. "Neighborhood electric shuttle":
+9 (a) Means a self-propelled electrically powered motor vehicle to
+10 which all of the following apply:
+11 (i) The vehicle is emission free.
+12 (ii) The vehicle has at least four wheels in contact with the
+13 ground.
+14 (iii) The vehicle is capable of transporting at least eight
+15 passengers, including the driver.
+16 (iv) The vehicle is a commercial motor vehicle as defined in section
+17 28-5201.
+18 (v) The vehicle is a vehicle for hire as defined in section 28-9501
+19 and operates under a vehicle for hire company permit issued pursuant to
+20 section 28-9503.
+21 (vi) The vehicle complies with the definition and standards for
+22 low-speed vehicles set forth in 49 Code of Federal Regulations sections
+23 571.3(b) and 571.500, respectively.
+24 (b) Includes a vehicle that meets the standards prescribed in
+25 subdivision (a) of this paragraph and that has been modified after market
+26 and not by the manufacturer to transport up to fifteen passengers,
+27 including the driver.
+28 53. 55. "Neighborhood electric vehicle" means a self-propelled
+29 electrically powered motor vehicle to which all of the following apply:
+30 (a) The vehicle is emission free.
+31 (b) The vehicle has at least four wheels in contact with the ground.
+32 (c) The vehicle complies with the definition and standards for
+33 low-speed vehicles, unless excepted or exempted under federal law, set
+34 forth in 49 Code of Federal Regulations sections 571.3(b) and 571.500,
+35 respectively.
+36 54. 56. "Neighborhood occupantless electric vehicle" means a
+37 neighborhood electric vehicle that is not designed, intended or marketed
+38 for human occupancy.
+39 55. 57. "Nonresident" means a person who is not a resident of this
+40 state as defined in section 28-2001.
+41 56. 58. "Off-road recreational motor vehicle" means a motor vehicle
+42 that is designed primarily for recreational nonhighway all-terrain travel
+43 and that is not operated on a public highway. Off-road recreational motor
+44 vehicle does not mean a motor vehicle used for construction, building
+45 trade, mining or agricultural purposes.
+-8-
+
+House Amendments to S.B. 1370
+1 57. 59. "Operational design domain":
+2 (a) Means operating conditions under which a given automated driving
+3 system is specifically designed to function.
+4 (b) Includes roadway types, speed range, environmental conditions,
+5 such as weather or time of day, and other domain constraints.
+6 58. 60. "Operator" means a person who drives a motor vehicle on a
+7 highway, who is in actual physical control of a motor vehicle on a highway
+8 or who is exercising control over or steering a vehicle being towed by a
+9 motor vehicle.
+10 59. 61. "Owner" means:
+11 (a) A person who holds the legal title of a vehicle.
+12 (b) If a vehicle is the subject of an agreement for the conditional
+13 sale or lease with the right of purchase on performance of the conditions
+14 stated in the agreement and with an immediate right of possession vested in
+15 the conditional vendee or lessee, the conditional vendee or lessee.
+16 (c) If a mortgagor of a vehicle is entitled to possession of the
+17 vehicle, the mortgagor.
+18 60. 62. "Pedestrian" means any person afoot. A person who uses an
+19 electric personal assistive mobility device or a manual or motorized
+20 wheelchair is considered a pedestrian unless the manual wheelchair
+21 qualifies as a bicycle. For the purposes of this paragraph, "motorized
+22 wheelchair" means a self-propelled wheelchair that is used by a person for
+23 mobility.
+24 61. 63. "Personal delivery device":
+25 (a) Means a device that is both of the following:
+26 (i) Manufactured for transporting cargo and goods in an area
+27 described in section 28-1225.
+28 (ii) Equipped with automated driving technology, including software
+29 and hardware, that enables the operation of the device with the remote
+30 support and supervision of a human.
+31 (b) Does not include a personal mobile cargo carrying device.
+32 62. 64. "Personal mobile cargo carrying device" means an
+33 electronically powered device that:
+34 (a) Is operated primarily on sidewalks and within crosswalks and
+35 that is designed to transport property.
+36 (b) Weighs less than eighty pounds, excluding cargo.
+37 (c) Operates at a maximum speed of twelve miles per hour.
+38 (d) Is equipped with technology to transport personal property with
+39 the active monitoring of a property owner and that is primarily designed to
+40 remain within twenty-five feet of the property owner.
+41 (e) Is equipped with a braking system that when active or engaged
+42 enables the personal mobile cargo carrying device to come to a controlled
+43 stop.
+44 63. 65. "Power sweeper" means an implement, with or without motive
+45 power, that is only incidentally operated or moved on a street or highway
+46 and that is designed for the removal of debris, dirt, gravel, litter or
+-9-
+
+House Amendments to S.B. 1370
+1 sand whether by broom, vacuum or regenerative air system from asphaltic
+2 concrete or cement concrete surfaces, including parking lots, highways,
+3 streets and warehouses, and a vehicle on which the implement is permanently
+4 mounted.
+5 64. 66. "Public transit" means the transportation of passengers on
+6 scheduled routes by means of a conveyance on an individual passenger
+7 fare-paying basis excluding transportation by a sightseeing bus, school bus
+8 or taxi or a vehicle not operated on a scheduled route basis.
+9 65. 67. "Reconstructed vehicle" means a vehicle that has been
+10 assembled or constructed largely by means of essential parts, new or used,
+11 derived from vehicles or makes of vehicles of various names, models and
+12 types or that, if originally otherwise constructed, has been materially
+13 altered by the removal of essential parts or by the addition or
+14 substitution of essential parts, new or used, derived from other vehicles
+15 or makes of vehicles. For the purposes of this paragraph, "essential
+16 parts" means integral and body parts, the removal, alteration or
+17 substitution of which will tend to conceal the identity or substantially
+18 alter the appearance of the vehicle.
+19 66. 68. "Residence district" means the territory contiguous to and
+20 including a highway not comprising a business district if the property on
+21 the highway for a distance of three hundred feet or more is in the main
+22 improved with residences or residences and buildings in use for business.
+23 67. 69. "Right-of-way" when used within the context of the
+24 regulation of the movement of traffic on a highway means the privilege of
+25 the immediate use of the highway. Right-of-way when used within the
+26 context of the real property on which transportation facilities and
+27 appurtenances to the facilities are constructed or maintained means the
+28 lands or interest in lands within the right-of-way boundaries.
+29 68. 70. "SAE J3016" means surface transportation recommended
+30 practice J3016 taxonomy and definitions for terms related to driving
+31 automation systems for on-road motor vehicles published by SAE
+32 international in June 2018.
+33 69. 71. "School bus" means a motor vehicle that is designed for
+34 carrying more than ten passengers and that is either:
+35 (a) Owned by any public or governmental agency or other institution
+36 and operated for the transportation of children to or from home or school
+37 on a regularly scheduled basis.
+38 (b) Privately owned and operated for compensation for the
+39 transportation of children to or from home or school on a regularly
+40 scheduled basis.
+41 70. 72. "Scrap metal dealer" has the same meaning prescribed in
+42 section 44-1641.
+43 71. 73. "Scrap vehicle" has the same meaning prescribed in section
+44 44-1641.
+45 72. 74. "Semitrailer" means a vehicle that is with or without
+46 motive power, other than a pole trailer or single-axle tow dolly, that is
+-10-
+
+House Amendments to S.B. 1370
+1 designed for carrying persons or property and for being drawn by a motor
+2 vehicle and that is constructed so that some part of its weight and that of
+3 its load rests on or is carried by another vehicle. For the purposes of
+4 this paragraph, "pole trailer" has the same meaning prescribed in section
+5 28-601.
+6 73. 75. "Single-axle tow dolly" means a nonvehicle device that is
+7 drawn by a motor vehicle, that is designed and used exclusively to
+8 transport another motor vehicle and on which the front or rear wheels of
+9 the drawn motor vehicle are mounted on the tow dolly while the other wheels
+10 of the drawn motor vehicle remain in contact with the ground.
+11 74. 76. "State" means a state of the United States and the District
+12 of Columbia.
+13 75. 77. "State highway" means a state route or portion of a state
+14 route that is accepted and designated by the board as a state highway and
+15 that is maintained by the state.
+16 76. 78. "State route" means a right-of-way whether actually used as
+17 a highway or not that is designated by the board as a location for the
+18 construction of a state highway.
+19 77. 79. "Street" or "highway" means the entire width between the
+20 boundary lines of every way if a part of the way is open to the use of the
+21 public for purposes of vehicular travel.
+22 78. 80. "Taxi" means a motor vehicle that has a seating capacity
+23 not exceeding fifteen passengers, including the driver, that provides
+24 passenger services and that:
+25 (a) Does not primarily operate on a regular route or between
+26 specified places.
+27 (b) Offers local transportation for a fare determined on the basis
+28 of the distance traveled or prearranged ground transportation service as
+29 defined in section 28-141 for a predetermined fare.
+30 79. 81. "Title transfer form" means a paper or an electronic form
+31 that is prescribed by the department for the purpose of transferring a
+32 certificate of title from one owner to another owner.
+33 80. 82. "Traffic survival school" means a school that is licensed
+34 pursuant to chapter 8, article 7.1 of this title and that offers
+35 educational sessions that are designed to improve the safety and habits of
+36 drivers and that are approved by the department.
+37 81. 83. "Trailer" means a vehicle that is with or without motive
+38 power, other than a pole trailer or single-axle tow dolly, that is designed
+39 for carrying persons or property and for being drawn by a motor vehicle and
+40 that is constructed so that no part of its weight rests on the towing
+41 vehicle. A semitrailer equipped with an auxiliary front axle commonly
+42 known as a dolly is deemed to be a trailer. For the purposes of this
+43 paragraph, "pole trailer" has the same meaning prescribed in section
+44 28-601.
+45 82. 84. "Transportation network company" has the same meaning
+46 prescribed in section 28-9551.
+-11-
+
+House Amendments to S.B. 1370
+1 83. 85. "Transportation network company vehicle" has the same
+2 meaning prescribed in section 28-9551.
+3 84. 86. "Transportation network service" has the same meaning
+4 prescribed in section 28-9551.
+5 85. 87. "Truck" means a motor vehicle designed or used primarily
+6 for the carrying of property other than the effects of the driver or
+7 passengers and includes a motor vehicle to which has been added a box, a
+8 platform or other equipment for such carrying.
+9 86. 88. "Truck tractor" means a motor vehicle that is designed and
+10 used primarily for drawing other vehicles and that is not constructed to
+11 carry a load other than a part of the weight of the vehicle and load drawn.
+12 87. 89. "Vehicle":
+13 (a) Means a device in, on or by which a person or property is or may
+14 be transported or drawn on a public highway.
+15 (b) Does not include:
+16 (i) Electric bicycles, electric miniature scooters, electric standup
+17 scooters and devices moved by human power.
+18 (ii) Devices used exclusively on stationary rails or tracks.
+19 (iii) Personal delivery devices.
+20 (iv) Scrap vehicles.
+21 (v) Personal mobile cargo carrying devices.
+22 88. 90. "Vehicle transporter" means either:
+23 (a) A truck tractor capable of carrying a load and drawing a
+24 semitrailer.
+25 (b) A truck tractor with a stinger-steered fifth wheel capable of
+26 carrying a load and drawing a semitrailer or a truck tractor with a dolly
+27 mounted fifth wheel that is securely fastened to the truck tractor at two
+28 or more points and that is capable of carrying a load and drawing a
+29 semitrailer.
+30 Sec. 2. Section 28-751, Arizona Revised Statutes, is amended to
+31 read:
+32 28-751. Required position and method of turning
+33 The driver of a vehicle intending to turn shall do so as follows:
+34 1. Right turns. Both the approach for a right turn and a right turn
+35 shall be made as close as practicable to the right-hand curb or edge of the
+36 roadway. THE DRIVER OF A VEHICLE OR COMBINATION OF VEHICLES WITH A TOTAL
+37 LENGTH OF AT LEAST FORTY FEET OR A TOTAL WIDTH OF AT LEAST TEN FEET MAY
+38 DEVIATE TO THE EXTENT NECESSARY FROM THE LANE INTO WHICH THE DRIVER IS
+39 MAKING A RIGHT TURN IN A MANNER THAT AVOIDS CONTACT WITH ANOTHER PERSON OR
+40 VEHICLE.
+41 2. Left turns. The driver of a vehicle intending to turn left shall
+42 approach the turn in the extreme left-hand lane lawfully available to
+43 traffic moving in the direction of travel of the vehicle. If practicable
+44 the driver shall make the left turn from the left of the center of the
+45 intersection and shall make the turn to the left lane immediately available
+46 for the driver's direction of traffic. THE DRIVER OF A VEHICLE OR
+-12-
+
+House Amendments to S.B. 1370
+1 COMBINATION OF VEHICLES WITH A TOTAL LENGTH OF AT LEAST FORTY FEET OR A
+2 TOTAL WIDTH OF AT LEAST TEN FEET MAY DEVIATE TO THE EXTENT NECESSARY FROM
+3 THE LANE INTO WHICH THE DRIVER IS MAKING A LEFT TURN IN A MANNER THAT
+4 AVOIDS CONTACT WITH ANOTHER PERSON OR VEHICLE.
+5 3. The director or local authorities in their respective
+6 jurisdictions may cause markers, buttons or signs to be placed and may
+7 require and direct that a different course from that specified in this
+8 section be traveled by vehicles turning at an intersection. When markers,
+9 buttons or signs are so placed, a driver of a vehicle shall not turn a
+10 vehicle other than as directed and required by the markers, buttons or
+11 signs.
+12 4. Two-way left turn lanes. If a special lane for making left turns
+13 by drivers proceeding in opposite directions has been indicated by official
+14 traffic control devices:
+15 (a) A driver shall not make a left turn from any other lane.
+16 (b) A driver shall not drive a vehicle in the lane except if
+17 preparing for or making a left turn from or into the roadway or if
+18 preparing for or making a u-turn if otherwise permitted by law.
+19 Sec. 3. Section 28-1101, Arizona Revised Statutes, is amended to
+20 read:
+21 28-1101. Weight violations; civil penalty; classification;
+22 procedures; evidence
+23 A. A person who violates section 28-1099, or 28-1100 OR 28-1102 is:
+24 1. Subject to a civil penalty either OF ANY OF THE FOLLOWING:
+25 (a) As prescribed in subsection B of this section.
+26 (b) AS PRESCRIBED IN SECTION 28-1102.
+27 (b) (c) Of one dollar $1 if the excess weight is one thousand
+28 pounds or less.
+29 2. Guilty of a class 3 misdemeanor for a second violation of either
+30 of these sections within six months of the preceding judgment.
+31 3. Guilty of a class 2 misdemeanor for a second conviction for a
+32 violation of either of these sections within one year of the preceding
+33 conviction pursuant to paragraph 2 of this subsection.
+34 B. A court shall impose civil penalties as follows:
+35 If the excess weight is: The minimum civil penalty is:
+36 1,001 to 1,250 pounds $ 100.00
+37 1,251 to 1,500 200.00
+38 1,501 to 2,000 300.00
+39 2,001 to 2,500 400.00
+40 2,501 to 3,000 500.00
+41 3,001 to 3,500 840.00
+42 3,501 to 4,000 980.00
+43 4,001 to 4,500 1120.00
+44 4,501 to 4,750 1260.00
+45 4,751 to 5,000 1400.00
+46 5,001 and over 1400.00 plus an additional
+-13-
+
+House Amendments to S.B. 1370
+1 $100 for each 1000 pounds of excess weight
+2 C. If an officer finds that a person has violated only the axle
+3 weight limitation and not the total weight limitation, the officer shall
+4 request the driver to shift the load, as reasonable under the
+5 circumstances, to comply with the axle weight limitation and
+6 notwithstanding section 28-1521 or this section:
+7 1. If the driver does not comply with the request of the officer to
+8 shift the load, the driver is subject to a civil penalty or a criminal
+9 penalty.
+10 2. If the driver complies with the axle weight limitation after
+11 shifting the load and the excess axle weight was two thousand five hundred
+12 pounds or less:
+13 (a) The officer shall not cite the driver.
+14 (b) The driver is not subject to a civil penalty or a criminal
+15 penalty for a violation of the axle weight limitation.
+16 3. If the driver shifts the load but does not comply with the axle
+17 weight limitation or if the excess axle weight is more than two thousand
+18 five hundred pounds, the driver is subject to a civil penalty or a criminal
+19 penalty for a violation of the axle weight limitation.
+20 D. If a person is arrested for violating section 28-1099 or 28-1100,
+21 the arresting officer may take the person immediately before a magistrate
+22 who is within the county in which the offense charged is alleged to have
+23 been committed and who has jurisdiction of the offense. If the person is
+24 taken before a justice of the peace, the person shall be taken before the
+25 nearest or most accessible justice of the peace with reference to the place
+26 where the arrest is made.
+27 E. The officer or court collecting or receiving a civil penalty,
+28 fee, fine or forfeiture for a violation of section 28-1099, or 28-1100 0R
+29 28-1102 shall deposit, pursuant to sections 35-146 and 35-147, the amount
+30 in the Arizona highway user revenue fund. If a civil penalty, fee or fine
+31 is collected, ten dollars $10 of the civil penalty, fee or fine is
+32 deductible as reimbursement of costs from the amount collected, unless the
+33 fee or fine is less than ten dollars $10. The collecting official shall
+34 deposit the deducted monies with the city, town or county treasury of the
+35 city, town or county prosecuting or processing the violation.
+36 F. A weight certificate or any other document that evidences the
+37 receipt of goods for shipment, that is issued by a person engaged in the
+38 business of transporting or forwarding goods and that states the gross
+39 weight of the vehicle with load that is in excess of the prescribed maximum
+40 weight limitation permitted by PRESCRIBED IN section 28-1099 or 28-1100 is
+41 prima facie evidence that the weight of a vehicle and load is unlawful.
+42 G. If the commodity being carried is sold by weight, a weight
+43 certificate or any other document that evidences the receipt of goods for
+44 shipment, that is issued by a person engaged in the business of
+45 transporting or forwarding goods and that states the gross weight of the
+46 vehicle with load that is not in excess of the prescribed maximum weight
+-14-
+
+House Amendments to S.B. 1370
+1 limitation permitted by section 28-1100 is prima facie evidence that the
+2 gross weight of a vehicle and load is lawful. The presumption that the
+3 weight of the vehicle and load is lawful may be rebutted by the weight of
+4 the vehicle and load as shown by means of the department's stationary scale
+5 or a public weighmaster scale.
+6 Sec. 4. Section 28-1102, Arizona Revised Statutes, is amended to
+7 read:
+8 28-1102. Weighing of vehicles and loads; civil penalty
+9 A. A police or peace officer having reason to believe that the
+10 weight of a vehicle and load does not conform to this article may require
+11 the driver to:
+12 1. Stop and submit to a weighing of the vehicle and load by means of
+13 either portable or stationary scales.
+14 2. Drive the vehicle to the nearest public scales, if the scales are
+15 within two miles.
+16 B. If on weighing a vehicle and load pursuant to subsection A of
+17 this section an officer determines that the weight does not conform to this
+18 article, the officer may require the driver to stop the vehicle in a
+19 suitable place and remain standing until the portion of the load is removed
+20 as necessary to reduce the gross weight of the vehicle to the limit
+21 permitted ALLOWED under this article. The owner or operator shall care for
+22 the material unloaded at the risk of the owner or operator.
+23 C. A driver of a vehicle is guilty of a class 3 misdemeanor SUBJECT
+24 TO A CIVIL PENALTY OF $250 who either:
+25 1. Knowingly fails or refuses to stop and submit the vehicle and
+26 load to a weighing.
+27 2. Knowingly fails or refuses when directed by an officer on a
+28 weighing of the vehicle to stop the vehicle and otherwise comply with
+29 subsections A and B of this section.
+30 D. A peace officer as defined in section 41-1701 or any other peace
+31 officer designated by the director may require the weighing of a commercial
+32 vehicle by means of portable scales at any time. Failure to submit to
+33 weighing as required by this subsection is punishable by a civil penalty,
+34 the minimum of which is the minimum civil penalty for over six thousand
+35 pounds overweight as prescribed in section 28-1101, subsection B.
+36 Sec. 5. Section 28-1151, Arizona Revised Statutes, is amended to
+37 read:
+38 28-1151. Violation; civil penalty
+39 A person who operates, moves or leaves standing on a highway a
+40 vehicle or a vehicle carrying or transporting cargo in violation of an
+41 envelope permit is guilty of a class 1 misdemeanor SUBJECT TO A CIVIL
+42 PENALTY OF $750.
+43 Sec. 6. Section 28-1301, Arizona Revised Statutes, is amended to
+44 read:
+45 28-1301. Definitions
+46 In this chapter, unless the context otherwise requires:
+-15-
+
+House Amendments to S.B. 1370
+1 1. "Certified ignition interlock device" means an ignition interlock
+2 device that is certified pursuant to article 5 of this chapter.
+3 2. "Circumvent" or "circumvention" means an attempted or successful
+4 bypass of the proper functioning of a certified ignition interlock device
+5 and includes all of the following:
+6 (a) The bump start of a motor vehicle with a certified ignition
+7 interlock device.
+8 (b) The introduction of a false sample other than a deep-lung breath
+9 sample from the person driving the motor vehicle.
+10 (c) The introduction of an intentionally contaminated or a filtered
+11 breath sample.
+12 (d) The intentional disruption or blocking of a digital image
+13 identification device.
+14 (e) The continued operation of the motor vehicle after the certified
+15 ignition interlock device detects breath alcohol exceeding the presumptive
+16 limit prescribed in section 28-1381, subsection G, paragraph 3 or, if the
+17 person is under twenty-one years of age, any attempt to operate the motor
+18 vehicle with any spirituous liquor in the person's body.
+19 (f) Operating a motor vehicle without a properly functioning
+20 certified ignition interlock device.
+21 (g) Allowing a person other than the person who is required to
+22 maintain a functioning certified ignition interlock device pursuant to this
+23 chapter to breathe into the certified ignition interlock device for the
+24 purpose of providing a breath alcohol sample to start the motor vehicle or
+25 for the rolling retest.
+26 3. "Commercial motor vehicle" means a motor vehicle or combination
+27 of motor vehicles used IN COMMERCE to transport passengers or property if
+28 the motor vehicle either:
+29 (a) Has EITHER a gross combined weight rating OR A GROSS WEIGHT of
+30 twenty-six thousand one or more pounds inclusive of a towed unit with a
+31 gross vehicle weight rating OR GROSS WEIGHT of more than ten thousand
+32 pounds, WHICHEVER IS GREATER.
+33 (b) Has EITHER a gross vehicle weight rating OR A GROSS WEIGHT of
+34 twenty-six thousand one or more pounds, WHICHEVER IS GREATER.
+35 (c) Is a school bus.
+36 (d) Is a bus.
+37 (e) Is used in the transportation of materials found to be hazardous
+38 for the purposes of the hazardous materials transportation act (49 United
+39 States Code sections 5101 through 5127) and is required to be placarded
+40 under 49 Code of Federal Regulations section 172.504, as adopted by the
+41 department pursuant to chapter 14 of this title.
+42 4. "Education" means a program in which a person participates in at
+43 least sixteen hours of classroom instruction relating to alcohol or other
+44 drugs.
+45 5. "GROSS WEIGHT" HAS THE SAME MEANING PRESCRIBED IN SECTION
+46 28-5431.
+-16-
+
+House Amendments to S.B. 1370
+1 5. 6. "Ignition interlock device" means a device that is based on
+2 alcohol specific electrochemical fuel sensor technology that meets the
+3 national highway traffic safety administration specifications, that
+4 connects a breath analyzer to a motor vehicle's ignition system, that is
+5 constantly available to monitor the concentration by weight of alcohol in
+6 the breath of any person attempting to start the motor vehicle by using its
+7 ignition system and that deters starting the motor vehicle by use of its
+8 ignition system unless the person attempting to start the motor vehicle
+9 provides an appropriate breath sample for the device and the device
+10 determines that the concentration by weight of alcohol in the person's
+11 breath is below a preset level.
+12 6. 7. "Ignition interlock service provider" means a person who is
+13 an authorized representative of a manufacturer and who is under contract
+14 with the department to install or oversee the installation of ignition
+15 interlock devices by the provider's authorized agents or subcontractors and
+16 to provide services to the public related to ignition interlock devices.
+17 7. 8. "License" means any license, temporary instruction permit or
+18 temporary license issued under the laws of this state or any other state
+19 pertaining to the licensing of persons to operate motor vehicles.
+20 8. 9. "Manufacturer" means a person or an organization that is
+21 located in the United States, that is responsible for the design,
+22 construction or production of an ignition interlock device and that is
+23 certified by the department to offer ignition interlock devices for
+24 installation in motor vehicles in this state.
+25 9. 10. "Rolling retest" means a breath alcohol test that is
+26 required of a person at random intervals after the motor vehicle is started
+27 and that is in addition to the initial test required to start the motor
+28 vehicle.
+29 10. 11. "Screening" means a preliminary interview and assessment of
+30 an offender to determine if the offender requires alcohol or other drug
+31 education or treatment.
+32 11. 12. "Tampering" means an overt or conscious attempt to
+33 physically disable or otherwise disconnect the certified ignition interlock
+34 device from its power source that allows the operator to start the engine
+35 without taking and passing the requisite breath test.
+36 12. 13. "Technician" means a person who is certified and properly
+37 trained by an ignition interlock service provider to install, inspect,
+38 repair, calibrate, service or remove certified ignition interlock devices.
+39 13. 14. "Treatment" means a program consisting of at least twenty
+40 hours of participation in a group setting dealing with alcohol or other
+41 drugs in addition to the sixteen hours of education.
+42 Sec. 7. Section 28-3001, Arizona Revised Statutes, is amended to
+43 read:
+44 28-3001. Definitions
+45 In this chapter, unless the context otherwise requires:
+-17-
+
+House Amendments to S.B. 1370
+1 1. "Cancellation" means the annulment or termination of a driver
+2 license because of an error or defect or because the licensee is no longer
+3 entitled to the license.
+4 2. "Commercial driver license" means a license that is issued to an
+5 individual and that authorizes the individual to operate a class of
+6 commercial motor vehicles.
+7 3. "Commercial motor vehicle" means a motor vehicle or combination
+8 of motor vehicles that is used in commerce to transport passengers or
+9 property and that includes any of the following:
+10 (a) A motor vehicle or combination of motor vehicles that has EITHER
+11 a gross combined weight rating OR GROSS WEIGHT of twenty-six thousand one
+12 or more pounds inclusive of a towed unit with a gross vehicle weight rating
+13 OR GROSS WEIGHT of more than ten thousand pounds, WHICHEVER IS GREATER.
+14 (b) A motor vehicle that has EITHER a gross vehicle weight rating OR
+15 A GROSS WEIGHT of twenty-six thousand one or more pounds, WHICHEVER IS
+16 GREATER.
+17 (c) A bus.
+18 (d) A motor vehicle or combination of motor vehicles that is used in
+19 the transportation of materials found to be hazardous for the purposes of
+20 the hazardous materials transportation authorization act of 1994 (49 United
+21 States Code sections 5101 through 5128) and is required to be placarded
+22 under 49 Code of Federal Regulations section 172.504, as adopted by the
+23 department pursuant to chapter 14 of this title.
+24 4. "Conviction" has the same meaning prescribed in section 28-101
+25 and also means a final conviction or judgment, including an order of a
+26 juvenile court finding that a juvenile has violated a provision of this
+27 title or has committed a delinquent act that if committed by an adult
+28 constitutes any of the following:
+29 (a) Criminal damage to property pursuant to section 13-1602,
+30 subsection A, paragraph 1.
+31 (b) A felony offense in the commission of which a motor vehicle was
+32 used, including theft of a motor vehicle pursuant to section 13-1802,
+33 unlawful use of means of transportation pursuant to section 13-1803 or
+34 theft of means of transportation pursuant to section 13-1814.
+35 (c) A forfeiture of bail or collateral deposited to secure a
+36 defendant's appearance in court that has not been vacated.
+37 5. "Disqualification" means a prohibition from obtaining a
+38 commercial driver license or driving a commercial motor vehicle.
+39 6. "Employer" means a person, including the United States, a state
+40 or a political subdivision of a state, that owns or leases a commercial
+41 motor vehicle or that assigns a person to operate a commercial motor
+42 vehicle.
+43 7. "Endorsement" means an authorization that is added to an
+44 individual's driver license and that is required to permit the individual
+45 to operate certain types of vehicles.
+46 8. "Foreign" means outside the United States.
+-18-
+
+House Amendments to S.B. 1370
+1 9. "Gross vehicle weight rating" means the weight that is assigned
+2 by the vehicle manufacturer to a vehicle and that represents the maximum
+3 recommended total weight including the vehicle and the load for the
+4 vehicle.
+5 9. "GROSS WEIGHT" HAS THE SAME MEANING PRESCRIBED IN SECTION
+6 28-5431.
+7 10. "Judgment" means a final judgment and any of the following:
+8 (a) The finding by a court that an individual is responsible for a
+9 civil traffic violation.
+10 (b) An individual's admission of responsibility for a civil traffic
+11 violation.
+12 (c) The voluntary or involuntary forfeiture of deposit in connection
+13 with a civil traffic violation.
+14 (d) A default judgment entered by a court pursuant to section
+15 28-1596.
+16 11. "License class" means, for the purpose of determining the
+17 appropriate class of driver license required for the type of motor vehicle
+18 or vehicle combination a driver intends to operate or is operating, the
+19 class of driver license prescribed in section 28-3101.
+20 12. "Nondomiciled commercial driver license" means a commercial
+21 driver license issued to an individual domiciled in a foreign country or to
+22 an individual domiciled in another state if that state is prohibited from
+23 issuing commercial driver licenses.
+24 13. "Original applicant" means any of the following:
+25 (a) An applicant who has never been licensed or cannot provide
+26 evidence of licensing.
+27 (b) An applicant who is applying for a higher class of driver
+28 license than the license currently held by the applicant.
+29 (c) An applicant who has a license from a foreign country.
+30 14. "Revocation" means that the driver license and driver's
+31 privilege to drive a motor vehicle on the public highways of this state are
+32 terminated and shall not be renewed or restored, except that an application
+33 for a new license may be presented and acted on by the department after one
+34 year from the date of revocation.
+35 15. "State of domicile" means the state or jurisdiction where a
+36 person has the person's true, fixed and permanent home and principal
+37 residence and to which the person has the intention of returning after an
+38 absence.
+39 16. "Suspension" means that the driver license and driver's
+40 privilege to drive a motor vehicle on the public highways of this state are
+41 temporarily withdrawn during the period of the suspension.
+42 17. "Vehicle combination" means a motor vehicle and a vehicle in
+43 excess of ten thousand pounds gross vehicle weight that it tows, if the
+44 combined gross vehicle COMBINED weight rating is more than twenty-six
+45 thousand pounds.
+-19-
+
+House Amendments to S.B. 1370
+1 Sec. 8. Section 28-3101, Arizona Revised Statutes, is amended to
+2 read:
+3 28-3101. Driver license classes
+4 A. Except as provided in subsections B and C of this section and
+5 section 28-3102, the following driver license classes are valid:
+6 1. Class A. A class A license is valid for operating either of the
+7 following:
+8 (a) A motor vehicle that tows a vehicle with a gross vehicle weight
+9 rating of more than ten thousand pounds if the combined gross vehicle
+10 weight rating GROSS COMBINED WEIGHT RATING is twenty-six thousand one or
+11 more pounds.
+12 (b) A vehicle that requires a class B, C or D license.
+13 2. Class B. A class B license is valid for operating any of the
+14 following:
+15 (a) A single motor vehicle with a gross vehicle weight rating of
+16 twenty-six thousand one or more pounds.
+17 (b) A motor vehicle with a gross vehicle weight rating of twenty-six
+18 thousand one or more pounds that tows a vehicle with a gross vehicle weight
+19 rating of ten thousand pounds or less.
+20 (c) A vehicle that requires a class C or D license for operation.
+21 3. Class C. A class C license is valid for operating any of the
+22 following:
+23 (a) A single motor vehicle with a gross vehicle weight rating of
+24 twenty-six thousand pounds or less.
+25 (b) A motor vehicle with a gross vehicle weight rating of twenty-six
+26 thousand pounds or less that tows a vehicle with a gross vehicle weight
+27 rating of ten thousand pounds or less.
+28 (c) A motor vehicle with a gross vehicle weight rating of twenty-six
+29 thousand pounds or less that tows a vehicle with a gross vehicle weight
+30 rating of more than ten thousand pounds, if the combined gross vehicle
+31 weight rating GROSS COMBINED WEIGHT RATING is less than twenty-six thousand
+32 one pounds.
+33 (d) A vehicle that is required to be placarded for hazardous
+34 materials.
+35 (e) A bus or school bus.
+36 (f) A vehicle that requires a class D license for operation.
+37 4. Class D. A class D license is valid for operating any of the
+38 following:
+39 (a) A single motor vehicle with a gross vehicle weight rating of
+40 twenty-six thousand pounds or less, including an autocycle.
+41 (b) A motor vehicle with a gross vehicle weight rating of twenty-six
+42 thousand pounds or less that tows a vehicle with a gross vehicle weight
+43 rating of ten thousand pounds or less.
+44 (c) A motor vehicle with a gross vehicle weight rating of twenty-six
+45 thousand pounds or less that tows a vehicle with a gross vehicle weight
+46 rating of more than ten thousand pounds if the combined gross vehicle
+-20-
+
+House Amendments to S.B. 1370
+1 weight rating GROSS COMBINED WEIGHT RATING is less than twenty-six thousand
+2 one pounds.
+3 (d) A motorized touring vehicle. For the purposes of this
+4 subdivision, "motorized touring vehicle" means a motor vehicle that is all
+5 of the following:
+6 (i) Owned by a commercial entity.
+7 (ii) Rented for use during a sightseeing tour that is guided by an
+8 employee of the commercial entity that rents the motor vehicle.
+9 (iii) Designed to travel with three wheels on the ground.
+10 (iv) Capable of a maximum speed of forty-five miles per hour.
+11 5. Class G. A class G license is valid for operating a single motor
+12 vehicle with a gross vehicle weight rating of twenty-six thousand pounds or
+13 less.
+14 6. Class M. A class M license is valid for operating a motorcycle,
+15 motor driven cycle or moped but is not necessary for operating an autocycle
+16 or a motorcycle that has at least three wheels and a three-point safety
+17 belt and bucket or bench seats and that is fully enclosed or uses a roll
+18 cage frame. For the purpose of licensing a driver, the department may
+19 endorse a class M license classification on a valid class A, B, C, D or G
+20 license.
+21 B. A class A, B, C, D or G license is not valid for operating a
+22 vehicle that requires a class M license or a vehicle that requires a
+23 special endorsement unless the proper endorsement appears on the license.
+24 C. A commercial driver license is not required to operate a vehicle
+25 described in subsection A, paragraph 1, 2 or 3 of this section if the
+26 vehicle has been issued a historic vehicle license plate pursuant to
+27 section 28-2484 and the department provides in the vehicle registration
+28 record both of the following:
+29 1. That the vehicle is classified as a noncommercial vehicle and may
+30 not be used as a commercial vehicle.
+31 2. The vehicle's gross vehicle weight DECLARED GROSS WEIGHT AS
+32 DEFINED IN SECTION 28-5431 is entered as zero.
+33 Sec. 9. Section 28-5201, Arizona Revised Statutes, is amended to
+34 read:
+35 28-5201. Definitions
+36 In this chapter, unless the context otherwise requires:
+37 1. "Commercial motor vehicle" means a motor vehicle or combination
+38 of motor vehicles that is designed, used or maintained to transport
+39 passengers or property in the furtherance of a commercial enterprise on a
+40 highway in this state, that is not exempt from the gross weight fees as
+41 prescribed in section 28-5432, subsection B and that includes any of the
+42 following:
+43 (a) A single vehicle or combination of vehicles that has EITHER a
+44 gross vehicle weight rating OR A GROSS WEIGHT of twenty-six thousand one or
+45 more pounds, WHICHEVER IS GREATER, and that is used for the purposes of
+46 intrastate commerce.
+-21-
+
+House Amendments to S.B. 1370
+1 (b) A single vehicle or combination of vehicles that has a gross
+2 vehicle weight rating of ten thousand one or more pounds and that is used
+3 for the purposes of interstate commerce.
+4 (c) A school bus.
+5 (d) A bus.
+6 (e) A vehicle that transports passengers for hire and that has a
+7 design capacity for eight NINE or more persons.
+8 (f) A vehicle that is used in the transportation of materials found
+9 to be hazardous for the purposes of the hazardous materials transportation
+10 authorization act of 1994 (49 United States Code sections 5101 through
+11 5128) and that is required to be placarded under 49 Code of Federal
+12 Regulations section 172.504, as adopted by the department pursuant to this
+13 chapter.
+14 2. "Declared gross weight" has the same meaning prescribed in
+15 section 28-5431. If a declaration has not been made, declared gross weight
+16 means gross weight.
+17 3. "Gross weight" has the same meaning prescribed in section
+18 28-5431.
+19 4. "Hazardous material" means a substance that has been determined
+20 by the United States department of transportation under 49 Code of Federal
+21 Regulations to be capable of posing an unreasonable risk to health, safety
+22 and property if transported in commerce.
+23 5. "Hazardous substance" means a material and its mixtures or
+24 solutions that has HAVE been determined by the United States department of
+25 transportation under 49 Code of Federal Regulations to be capable of posing
+26 an unreasonable risk to health, safety and property if transported in
+27 commerce.
+28 6. "Hazardous waste" means a material that is subject to the
+29 hazardous waste manifest requirements of the department of environmental
+30 quality or the United States environmental protection agency.
+31 7. "Manufacturer" means a person who transports or causes to be
+32 transported or shipped by a motor vehicle a material that is represented,
+33 marked, certified or sold by a person for transportation in commerce.
+34 8. "Motor carrier" means a person who operates or causes to be
+35 operated a commercial motor vehicle on a public highway.
+36 9. "Motor vehicle" means any vehicle, machine, truck tractor,
+37 trailer or semitrailer that is propelled or drawn by mechanical power and
+38 that is used on a public highway in the transportation of passengers or
+39 property in the furtherance of a commercial enterprise.
+40 10. "Person" means a public or private corporation, company,
+41 partnership, firm, association or society of persons, the federal
+42 government and its departments or agencies, this state or any of its
+43 agencies, departments, political subdivisions, counties, towns or municipal
+44 corporations or a natural person.
+45 11. "Public highway" means a public street, alley, road, highway or
+46 thoroughfare of any kind in this state that is used by the public or that
+-22-
+
+House Amendments to S.B. 1370
+1 is open to the use of the public as a matter of right, for the purpose of
+2 vehicular travel.
+3 12. "Shipper" means a person who offers a material for motor vehicle
+4 transportation in commerce.
+5 13. "Transportation" means a movement of person or property by a
+6 motor vehicle and any loading, unloading or storage incidental to the
+7 movement.
+8 14. "Vehicle combination" has the same meaning prescribed in section
+9 28-5431.
+10 Sec. 10. Section 28-5242, Arizona Revised Statutes, is amended to
+11 read:
+12 28-5242. Registration requirements; interstate or foreign
+13 commerce; enforcement; civil penalty; violations;
+14 classification
+15 A. A motor carrier shall not operate in this state a motor vehicle
+16 involved in interstate or foreign commerce or require or allow a driver to
+17 operate a motor vehicle involved in interstate or foreign commerce unless
+18 the motor carrier is registered pursuant to 49 United States Code sections
+19 13901 and 13902. A motor carrier domiciled outside of the United States
+20 shall have proof of the registration in the vehicle when operating in this
+21 state.
+22 B. A motor carrier shall not operate in this state a motor vehicle
+23 involved in interstate or foreign commerce or require or allow a driver to
+24 operate a motor vehicle involved in interstate or foreign commerce beyond
+25 the scope of the motor carrier's registration issued pursuant to 49 United
+26 States Code sections 13901 and 13902.
+27 C. A person who violates subsection A or B of this section is guilty
+28 of a class 2 misdemeanor SUBJECT TO A CIVIL PENALTY OF $500.
+29 D. The department or a law enforcement officer authorized pursuant
+30 to section 28-5204 may place a motor vehicle under an out-of-service order
+31 until either the cargo is removed from the vehicle or the officer obtains
+32 proof that the motor carrier is registered pursuant to 49 United States
+33 Code sections 13901 and 13902.
+34 E. A motor carrier shall not operate a motor vehicle or allow a
+35 driver to operate a motor vehicle subject to an out-of-service order issued
+36 pursuant to this section until the reason for the out-of-service order has
+37 been remedied. A motor carrier or driver who violates this subsection is
+38 guilty of a class 1 misdemeanor."
+39 Amend title to conform
+LEO BIASIUCCI
+1370BIASIUCCI SE.docx
+03/17/2025
+11:08 PM
+C: JR
+-23-
+
+- 24 -

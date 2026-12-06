@@ -1,0 +1,162 @@
+Title: 
+Official Title: 
+Source: versions - SENATE - Carroll flr amend (ref Bill) adopted
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+Bill Number: S.B. 1128
+Carroll Floor Amendment
+Reference to: printed bill
+Amendment drafted by: Leg Council
+FLOOR AMENDMENT EXPLANATION
+1. Prohibits the Director of the Arizona Department of Environmental Quality, when
+considering any revisions to the state implementation plan or rules for the adoption
+of the state implementation plan, from considering any emissions that emanate
+from outside the borders of the United States.
+2. Allows the Arizona Attorney General to file suit on behalf of Arizona against the
+U.S. Environmental Protection Agency (EPA), rather than any person outside of
+Arizona whose emissions result in damages to the air quality of Arizona, if the EPA
+does not approve a demonstration that establishes that any area of Arizona would
+achieve and maintain the applicable national ambient air quality standard but for
+emissions emanating outside of the United States.
+3. Removes the requirement that a person be held liable for damages for the person's
+harm to the air quality of Arizona in proportion to the harm cause by all persons
+located outside of Arizona.
+4. Contains a statement of legislative findings.
+5. Makes technical and conforming changes.
+Amendment explanation prepared by Sawyer Bessler
+03/03/2025
+
+Fifty-seventh Legislature Carroll
+First Regular Session S.B. 1128
+CARROLL FLOOR AMENDMENT
+SENATE AMENDMENTS TO S.B. 1128
+(Reference to printed bill)
+Amendment instruction key:
+[GREEN UNDERLINING IN BRACKETS] indicates text added to statute or
+previously enacted session law.
+[Green underlining in brackets] indicates text added to new session law
+or text restoring existing law.
+[GREEN STRIKEOUT IN BRACKETS] indicates new text removed from statute
+or previously enacted session law.
+[Green strikeout in brackets] indicates text removed from existing statute,
+previously enacted session law or new session law.
+<<Green carets>> indicate a section added to the bill.
+<<Green strikeout in carets>> indicates a section removed from the bill.
+1 The bill as proposed to be amended is reprinted as follows:
+2 Section 1. Section 49-404, Arizona Revised Statutes, is amended to
+3 read:
+4 49-404. State implementation plan
+5 A. The director shall maintain a state implementation plan that
+6 provides for implementation, maintenance and enforcement of national
+7 ambient air quality standards and protection of visibility as required by
+8 the clean air act.
+9 B. The director may adopt rules that describe procedures for
+10 adoption of revisions to the state implementation plan.
+11 C. WHEN CONSIDERING ANY REVISIONS TO THE STATE IMPLEMENTATION PLAN
+12 OR RULES FOR THE ADOPTION OF THE STATE IMPLEMENTATION PLAN, THE DIRECTOR
+13 SHALL[:
+14 1.] CONSIDER ALL OF THE FOLLOWING:
+15 [1.] [(a)] THE BEST INTERESTS OF THE TAXPAYER.
+16 [2.] [(b)] ALL CAUSAL FACTORS THAT AFFECT AIR QUALITY, INCLUDING
+17 BOTH OF THE FOLLOWING:
+18 [(a)] [(i)] [TRANSPORTATION] [THE TRANSPORT OF] EMISSIONS THAT
+19 ORIGINATE [OUTSIDE OF THIS] [FROM ANOTHER DOMESTIC] STATE.
+20 [(b)] [(ii)] THE EFFECTS OF SOLAR RADIATION AND ANY ASSOCIATED
+21 HEAT INCREASES.
+22 [2. NOT CONSIDER ANY EMISSIONS THAT EMANATE FROM OUTSIDE THE
+23 BORDERS OF THE UNITED STATES.]
+24 C. D. The state implementation plan and all revisions adopted
+25 before September 30, 1992 remain in effect according to their terms,
+26 except to the extent otherwise provided by the clean air act, inconsistent
+27 with any provision of the clean air act, or revised by the
+28 administrator. No control requirement in effect, or required to be
+29 adopted by an order, settlement agreement or plan in effect, before the
+
+Senate Amendments to S.B. 1128
+1 enactment of the clean air act in any area which THAT is a nonattainment
+2 or maintenance area for any air pollutant may be modified after enactment
+3 in any manner unless the modification insures ENSURES equivalent or
+4 greater emission reductions of the air pollutant. The director shall
+5 evaluate and adopt revisions to the plan in conformity with federal
+6 regulations and guidelines promulgated by the administrator for those
+7 purposes until the rules required by subsection B OF THIS SECTION are
+8 effective.
+9 Sec. 2. Title 49, chapter 3, article 1, Arizona Revised Statutes,
+10 is amended by adding section 49-407.01, to read:
+11 49-407.01. Attorney general; suits on behalf of this state
+12 A. THE ATTORNEY GENERAL MAY FILE SUIT ON BEHALF OF THIS STATE
+13 AGAINST [ANY PERSON OUTSIDE OF THIS STATE WHOSE EMISSIONS RESULT IN
+14 DAMAGES TO THE AIR QUALITY OF THIS STATE.
+15 B. A COURT MAY AWARD REASONABLE ATTORNEY FEES AND OTHER LITIGATION
+16 EXPENSES TO THE PREVAILING PARTY IN ANY ACTION FILED PURSUANT TO THIS
+17 SECTION.
+18 C. IF A COURT FINDS THAT A PERSON LOCATED OUTSIDE OF THIS STATE HAS
+19 CAUSED HARM TO THE AIR QUALITY OF THIS STATE, THE PERSON SHALL BE HELD
+20 LIABLE FOR DAMAGES FOR THE PERSON'S HARM TO THIS STATE IN PROPORTION TO
+21 THE HARM CAUSED BY ALL PERSONS LOCATED OUTSIDE OF THIS STATE. POTENTIAL
+22 DAMAGES A COURT MAY AWARD PURSUANT TO THIS SECTION SHALL INCLUDE THE
+23 PERSON'S REASONABLE SHARE OF ALL OF THE FOLLOWING:
+24 1. THE ADMINISTRATIVE AND REGULATORY COSTS OF BRINGING AN AREA INTO
+25 ATTAINMENT THAT WOULD NOT BE NEEDED BUT FOR EMISSIONS ORIGINATING OUTSIDE
+26 OF THIS STATE.
+27 2. THE COSTS TO THE REGULATED COMMUNITY OF BRINGING AN AREA INTO
+28 ATTAINMENT THAT WOULD NOT BE NEEDED BUT FOR EMISSIONS ORIGINATING OUTSIDE
+29 OF THIS STATE.
+30 3. THE DEVELOPMENT AND ENFORCEMENT OF A NONATTAINMENT AREA PLAN OR
+31 MAINTENANCE PLAN THAT THIS STATE WOULD NOT NEED BUT FOR EMISSIONS
+32 ORIGINATING OUTSIDE OF THIS STATE.
+33 4. THE COSTS TO THE REGULATED COMMUNITY TO COMPLY WITH A
+34 NONATTAINMENT AREA PLAN OR MAINTENANCE PLAN THAT THIS STATE WOULD NOT NEED
+35 BUT FOR EMISSIONS ORIGINATING OUTSIDE OF THIS STATE.
+36 5. COMPLIANCE WITH OTHER AIR QUALITY STANDARDS IMPOSED ON THIS
+37 STATE PURSUANT TO FEDERAL LAW THAT THIS STATE WOULD NOT NEED BUT FOR
+38 EMISSIONS ORIGINATING OUTSIDE OF THIS STATE.
+39 D. THIS SECTION DOES NOT LIMIT THE ATTORNEY GENERAL FROM SEEKING
+40 DAMAGES FROM A PERSON THAT DAMAGES THE AIR QUALITY OF THIS STATE AND THAT
+41 IS LOCATED IN THIS STATE IF OTHERWISE ALLOWED BY LAW.
+42 E. THIS SECTION DOES NOT LIMIT ANY OTHER PERSON FROM SEEKING
+43 DAMAGES FROM ANY OUT-OF-STATE PERSON IF OTHERWISE ALLOWED BY LAW.] [THE
+44 UNITED STATES ENVIRONMENTAL PROTECTION AGENCY IF THE AGENCY DOES NOT
+45 APPROVE A DEMONSTRATION THAT ESTABLISHES THAT ANY AREA OF THIS STATE WOULD
+46 ACHIEVE AND MAINTAIN THE APPLICABLE NATIONAL AMBIENT AIR QUALITY STANDARD
+47 BUT FOR EMISSIONS EMANATING OUTSIDE OF THE UNITED STATES.]
+-2-
+
+Senate Amendments to S.B. 1128
+1 <<Sec. 3. Legislative findings
+2 [The legislature finds that:
+3 1. More than eighty percent of the zone in the Maricopa
+4 nonattainment area comes from emissions emanating outside of the United
+5 States that are outside of the control of this state.
+6 2. This state and other intermountain states in the region have
+7 continued to reduce precursor emissions but ozone levels remain stagnant
+8 or in some cases have increased.
+9 3. This state would attain the 2015 national ambient air quality
+10 standard for ozone but for emissions emanating from outside of the United
+11 States.
+12 4. This state is further impacted not only from wildfires
+13 originating in this state, but also fires from outside of this state,
+14 specifically in California, where years of neglect and improper forest
+15 management has led to large fires whose smoke impacts our region.
+16 5. The United States environmental protection agency is required to
+17 approve a state implementation plan that establishes that the state would
+18 attain and maintain the relevant air quality standard but for emissions
+19 emanating from outside this state pursuant to 42 United States Code
+20 section 7509a.
+21 6. The United States environmental protection agency has adopted an
+22 interpretation of 42 United States Code section 7509a that is contrary to
+23 the plain text of the statute.
+24 7. If 42 United States Code section 7509a were applied as written,
+25 the Maricopa nonattainment area would attain and maintain the 2015
+26 national ambient air quality standard for ozone.]>>
+27 Enroll and engross to conform
+28 Amend title to conform
+FRANK CARROLL
+1128FloorCARROLL.docx
+02/28/2025
+3:42 PM
+C: CT
+-3-

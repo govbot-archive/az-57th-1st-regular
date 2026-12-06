@@ -1,0 +1,1035 @@
+Title: 
+Official Title: 
+Source: versions - SENATE - Kavanagh flr amend (ref Bill) adopted
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+Bill Number: S.B. 1743
+Kavanagh Floor Amendment
+Reference to: printed bill
+Amendment drafted by: Leg Council
+FLOOR AMENDMENT EXPLANATION
+1. Continues the Arizona Department of Housing (ADOH) until July 1, 2027, retroactive
+to July 1, 2025.
+2. Modifies the list of information that ADOH must include in the Department's annual
+report to the Governor and the Legislature to include specified outcome-based
+metrics for ADOH-funded projects and initiatives.
+3. Requires ADOH, as a condition of funding for ADOH funded emergency shelter and
+transitional housing programs, to adopt policies and procedures for responding to
+the alleged sale, manufacture or possession of dangerous or narcotic drugs,
+including signage identifying a facility as a drug-free zone.
+4. Outlines the order of priority in which Housing Trust Fund (HTF) monies must be
+awarded during the first four months of each fiscal year, as follows:
+a) constructing or renovating emergency shelter facilities, or for operational
+expenses for emergency shelter services;
+b) constructing or renovating transitional housing units; and
+c) constructing or renovating other types of shelter or housing as determined by
+ADOH to best serve the needs of individuals who are seriously mentally ill and
+chronically resistant to treatment.
+5. Allows HTF monies that have not been awarded according to the priority list, after
+the four month period, to be spent based on stakeholder feedback.
+6. Requires ADOH to establish:
+a) a comprehensive performance measurement system;
+b) secure wire transfer protocols to mitigate fraud risks; and
+c) a complaint resolution tracking system.
+7. Directs ADOH to require staff to complete a conflict of interest form each year and
+to review each completed form to determine if any substantial interest disclosures
+exist, as outlined.
+8. Outlines review and reporting requirements, including quarterly reporting to the
+President of Senate and Speaker of the House of Representatives regarding the
+use of monies in the HTF.
+Amendment explanation prepared by Kaytie Sherman
+06/18/2025
+
+Fifty-seventh Legislature Kavanagh
+First Regular Session S.B. 1743
+KAVANAGH FLOOR AMENDMENT
+SENATE AMENDMENTS TO S.B. 1743
+(Reference to printed bill)
+Amendment instruction key:
+[GREEN UNDERLINING IN BRACKETS] indicates text added to statute or
+previously enacted session law.
+[Green underlining in brackets] indicates text added to new session law
+or text restoring existing law.
+[GREEN STRIKEOUT IN BRACKETS] indicates new text removed from statute
+or previously enacted session law.
+[Green strikeout in brackets] indicates text removed from existing statute,
+previously enacted session law or new session law.
+<<Green carets>> indicate a section added to the bill.
+<<Green strikeout in carets>> indicates a section removed from the bill.
+1 The bill as proposed to be amended is reprinted as follows:
+2 Section 1. Title 8, chapter 4, article 4, Arizona Revised Statutes,
+3 is amended by adding section 8-521.03, to read:
+4 8-521.03. Extended foster care comprehensive service model;
+5 extended foster care success coaching program;
+6 quality review committee; reporting requirements;
+7 fund; definitions
+8 A. WITHIN TEN DAYS AFTER THE EFFECTIVE DATE OF THIS SECTION, THE
+9 DEPARTMENT SHALL PREPARE A SCOPE OF WORK FOR AN EXTENDED FOSTER CARE
+10 COMPREHENSIVE SERVICE MODEL THAT INCLUDES SUPPORTIVE SERVICES AND REQUIRED
+11 CASE MANAGEMENT PROVIDED BY CONTRACTED COMMUNITY PROVIDERS FOR YOUNG
+12 ADULTS WHO PARTICIPATE IN THE EXTENDED FOSTER CARE PROGRAM. THE EXTENDED
+13 FOSTER CARE COMPREHENSIVE SERVICE MODEL SCOPE OF WORK SHALL INCLUDE:
+14 1. WEEKLY ENGAGEMENT WITH EACH YOUNG ADULT.
+15 2. LIFE SKILLS TRAINING.
+16 3. MENTAL AND PHYSICAL HEALTH AND WELL-BEING.
+17 4. RELATIONAL PERMANENCY.
+18 5. EDUCATION AND ENROLLMENT ASSISTANCE.
+19 6. ASSISTANCE WITH ACCESSING SAFE HOUSING ATTAINMENT AND STABILITY
+20 FOR YOUNG ADULTS.
+21 7. CAREER AND EMPLOYMENT PLANNING AND READINESS.
+22 8. ASSISTANCE WITH ACCESSING TRANSPORTATION SERVICES FOR YOUNG
+23 ADULTS.
+24 9. FLEXIBLE FUNDING TO SUPPORT THE UNIQUE NEEDS OF THE YOUNG ADULT,
+25 INCLUDING EDUCATIONAL SERVICES AND JOB TRAINING OR WORKFORCE DEVELOPMENT.
+26 B. THE EXTENDED FOSTER CARE COMPREHENSIVE SERVICE MODEL SHALL
+27 INCLUDE AN EXTENDED FOSTER CARE SUCCESS COACHING PROGRAM FOR YOUNG ADULTS
+28 IN THE EXTENDED FOSTER CARE PROGRAM. EACH EXTENDED FOSTER CARE SUCCESS
+29 COACH SHALL HAVE A CASELOAD OF NOT MORE THAN TWENTY YOUNG ADULTS. THE
+
+Senate Amendments to S.B. 1743
+1 EXTENDED FOSTER CARE SUCCESS COACHING PROGRAM SHALL BE BASED ON A PRACTICE
+2 THAT IS YOUTH DRIVEN AND SHALL DO THE FOLLOWING:
+3 1. PROMOTE PERMANENT CONNECTIONS.
+4 2. SUPPORT THE DEVELOPMENT OF AN EDUCATIONAL FOUNDATION AND SKILL
+5 SET THAT ENABLES YOUNG ADULTS TO GAIN AND MAINTAIN EMPLOYMENT TO SUPPORT
+6 THEIR FINANCIAL NEEDS.
+7 3. ASSIST YOUNG ADULTS TO RESIDE IN SAFE, STABLE AND SECURE
+8 HOUSING.
+9 4. LINK YOUNG ADULTS TO APPROPRIATE SERVICES THAT ADDRESS PHYSICAL
+10 AND BEHAVIORAL HEALTH NEEDS.
+11 5. BUILD SKILLS FOR DEVELOPING PERSONAL AGENCY.
+12 6. ENSURE THAT YOUNG ADULTS HAVE THE COGNITIVE AND SOCIAL-EMOTIONAL
+13 COMPETENCIES ESSENTIAL TO SURVIVAL.
+14 C. THE DEPARTMENT SHALL SUPERVISE AND MONITOR THE SUCCESS OF THE
+15 EXTENDED FOSTER CARE SUCCESS COACHING PROGRAM.
+16 D. EACH EXTENDED FOSTER CARE SUCCESS COACH SHALL:
+17 1. SUCCESSFULLY COMPLETE A DEPARTMENT-ADMINISTERED FOSTER CARE
+18 SUCCESS COACH TRAINING PROGRAM.
+19 2. POSSESS A BACHELOR'S OR ASSOCIATE'S DEGREE OR HAVE EQUIVALENT
+20 CREDITS EQUAL TO AN ASSOCIATE'S DEGREE. IN LIEU OF A DEGREE OR CREDITS,
+21 AN EXTENDED FOSTER CARE SUCCESS COACH MAY POSSESS SKILLS THAT THE COACH
+22 ACQUIRED THROUGH ALTERNATIVE ROUTES SUCH AS RELEVANT JOB TRAINING,
+23 COMMUNITY COLLEGE ATTENDANCE, MILITARY SERVICE OR AN APPRENTICESHIP.
+24 3. HAVE EXPERIENCE WORKING WITH YOUTH OR YOUNG ADULTS.
+25 4. EXHIBIT THE BELIEF THAT ALL YOUNG ADULTS HAVE THE CAPACITY TO BE
+26 SUCCESSFUL IN LIFE.
+27 E. THE EXTENDED FOSTER CARE SUCCESS COACHING PROGRAM SHALL:
+28 1. OPERATE FROM AN EVIDENCE-BASED FRAMEWORK.
+29 2. ENSURE THAT THE YOUNG ADULTS SERVED ARE AWARE OF THEIR RIGHTS TO
+30 NORMALCY.
+31 3. ASSIST YOUNG ADULTS TO ADVOCATE WITH CAREGIVERS TO EXPERIENCE
+32 ACTIVITIES AND OPPORTUNITIES THAT MEET INDIVIDUAL INTERESTS.
+33 4. SUPPORT CAREGIVERS IN IDENTIFYING ROOT CAUSES OF BEHAVIORS THAT
+34 PRESENT BARRIERS TO TRANSITION AND PROVIDE OPPORTUNITIES THAT ASSIST YOUNG
+35 ADULTS IN HEALING AND ADDRESSING UNDERLYING TRAUMA.
+36 5. DEVELOP FEEDBACK THAT ALLOWS YOUNG ADULTS TO COMMUNICATE THEIR
+37 NEEDS AND SATISFACTION WITH PROVIDED SERVICES.
+38 6. DELIVER INTERVENTIONS THAT ARE TAILORED TO EACH YOUNG ADULT'S
+39 STRENGTHS AND EXPERIENCES.
+40 F. THE DEPARTMENT SHALL SOLICIT AGENCIES TO ADMINISTER THE EXTENDED
+41 FOSTER CARE COMPREHENSIVE SERVICE MODEL WITHIN THIRTY DAYS AFTER THE
+42 EFFECTIVE DATE OF THIS SECTION AND SELECT AN AGENCY WITHIN NINETY DAYS
+43 AFTER THE EFFECTIVE DATE OF THIS SECTION. THE DEPARTMENT SHALL IMPLEMENT
+44 THE EXTENDED FOSTER CARE COMPREHENSIVE SERVICE MODEL WITHIN ONE HUNDRED
+45 FIFTY DAYS AFTER THE EFFECTIVE DATE OF THIS SECTION.
+-2-
+
+Senate Amendments to S.B. 1743
+1 G. THE DEPARTMENT SHALL ESTABLISH AN EXTENDED FOSTER CARE QUALITY
+2 REVIEW COMMITTEE WITHIN THE DEPARTMENT CONSISTING OF DEPARTMENT STAFF
+3 MEMBERS. THE COMMITTEE SHALL CONFIRM THAT A YOUNG ADULT WHO PARTICIPATES
+4 IN THE EXTENDED FOSTER CARE PROGRAM MEETS ALL OF THE FOLLOWING:
+5 1. THE ELIGIBILITY CRITERIA.
+6 2. HAS CONNECTIONS TO SUPPORTIVE ADULTS WHO ARE ACTIVELY INVOLVED
+7 IN THE YOUNG ADULT'S LIFE.
+8 3. HAS A PERSON-CENTERED CASE AND TRANSITION PLAN THAT SUPPORTS THE
+9 YOUNG ADULT'S IDENTIFIED GOALS AND FUTURE PLANNING.
+10 4. IS ACQUIRING INDIVIDUALIZED SKILLS TO DEVELOP THE TOOLS THAT ARE
+11 NEEDED TO THRIVE OUTSIDE OF THE EXTENDED FOSTER CARE PROGRAM.
+12 H. ON OR BEFORE NOVEMBER 1 OF EACH YEAR, THE DEPARTMENT SHALL
+13 SUBMIT TO THE JOINT LEGISLATIVE BUDGET COMMITTEE, THE SENATE HEALTH AND
+14 HUMAN SERVICES COMMITTEE, OR ITS SUCCESSOR COMMITTEE, AND THE HOUSE OF
+15 REPRESENTATIVES HEALTH AND HUMAN SERVICES COMMITTEE, OR ITS SUCCESSOR
+16 COMMITTEE, A REPORT ON THE EXTENDED FOSTER CARE COMPREHENSIVE SERVICE
+17 MODEL. THE REPORT SHALL INCLUDE DATA AND STATISTICS ON:
+18 1. THE SUPPORT AND SERVICES TO BE OFFERED BY THE EXTENDED FOSTER
+19 CARE COMPREHENSIVE SERVICE MODEL.
+20 2. THE EXTENDED FOSTER CARE PROGRAM'S ELIGIBILITY REQUIREMENTS.
+21 3. THE YOUNG ADULT'S PROGRAM RESPONSIBILITIES.
+22 4. CASE AND TRANSITION PLANNING OPPORTUNITIES.
+23 5. HEALTH INSURANCE COVERAGE FOR YOUNG ADULTS IN THE EXTENDED
+24 FOSTER CARE PROGRAM.
+25 6. EDUCATIONAL OPPORTUNITIES FOR YOUNG ADULTS IN THE EXTENDED
+26 FOSTER CARE PROGRAM.
+27 7. OPPORTUNITIES FOR MENTORS THROUGH THE EXTENDED FOSTER CARE
+28 PROGRAM.
+29 8. TRANSPORTATION SERVICES FOR YOUNG ADULTS IN THE EXTENDED FOSTER
+30 CARE PROGRAM, INCLUDING OBTAINING A DRIVER LICENSE.
+31 9. HOUSING, INCLUDING SEMISUPERVISED LIVING ARRANGEMENTS IF THOSE
+32 ARRANGEMENTS BEST MEET THE YOUNG ADULT'S NEEDS.
+33 I. THE DEPARTMENT SHALL PROVIDE TO THE JOINT LEGISLATIVE BUDGET
+34 COMMITTEE A QUARTERLY REPORT THAT INCLUDES ALL OF THE FOLLOWING:
+35 1. THE NUMBER OF YOUNG ADULTS SERVED IN THE EXTENDED FOSTER CARE
+36 COMPREHENSIVE SERVICE MODEL.
+37 2. THE YOUNG ADULT'S PARTICIPATION IN REGULAR REVIEWS WITH EXTENDED
+38 FOSTER CARE STAFF.
+39 3. OTHER PERFORMANCE MEASURES AS UPDATED BY THE EXTENDED FOSTER
+40 CARE QUALITY REVIEW COMMITTEE AND AS DETERMINED BY THE CHAIRPERSON OF THE
+41 JOINT LEGISLATIVE BUDGET COMMITTEE.
+42 J. THE EXTENDED FOSTER CARE COMPREHENSIVE SERVICE MODEL FUND IS
+43 ESTABLISHED CONSISTING OF LEGISLATIVE APPROPRIATIONS. THE DEPARTMENT
+44 SHALL ADMINISTER THE FUND. MONIES IN THE FUND ARE CONTINUOUSLY
+45 APPROPRIATED AND ARE EXEMPT FROM THE PROVISIONS OF SECTION 35-190 RELATING
+-3-
+
+Senate Amendments to S.B. 1743
+1 TO LAPSING OF APPROPRIATIONS. THE DEPARTMENT SHALL USE MONIES IN THE FUND
+2 FOR THE PURPOSES PRESCRIBED IN THIS SECTION.
+3 K. FOR THE PURPOSES OF THIS SECTION:
+4 1. "DEPARTMENT" MEANS THE DEPARTMENT OF CHILD SAFETY.
+5 2. "YOUNG ADULT" MEANS A PERSON WHO IS AT LEAST SEVENTEEN AND
+6 ONE-HALF YEARS OF AGE AND UNDER TWENTY-ONE YEARS OF AGE AND WHO
+7 PARTICIPATES OR WILL PARTICIPATE IN THE EXTENDED FOSTER CARE PROGRAM
+8 ESTABLISHED PURSUANT TO SECTION 8-521.02.
+9 Sec. 2. Section 36-573, Arizona Revised Statutes, is amended to
+10 read:
+11 36-573. Annual report; group home incident reports; contracts
+12 On or before January 1, 2024 and each year thereafter, the
+13 department of economic security shall provide an annual report to the
+14 chairpersons of the health and human services committees of the senate and
+15 the house of representatives, or their successor committees, the directors
+16 of the Arizona health care cost containment system and the department of
+17 health services and the designated entity conducting the developmental
+18 disabilities group home monitoring pilot program pursuant to section
+19 36-595.03 and shall provide a copy of the report to the secretary of
+20 state. The report shall include at least the following information:
+21 1. The number of incident reports that were received from group
+22 homes in the preceding two years:
+23 (a) Categorized by level of severity.
+24 (b) That resulted in any type of contract sanction.
+25 (c) That involved medication errors. The report shall include the
+26 total number of times medication was distributed to clients.
+27 (d) That resulted in changes to a behavioral treatment plan.
+28 (e) That required additional staff training mandated by the
+29 division after review of the incident report.
+30 (f) That involved law enforcement.
+31 (g) Aggregated by service provider and individual group home
+32 without identifying the specific location or name of the home.
+33 2. With respect to group home contracts and expenditures:
+34 (a) The number of group home contracts by service provider.
+35 (b) For each group home contract, the annual amount the division
+36 paid the service provider for the group home services provided.
+37 (c) The cost per client by service provider.
+38 (d) The number of any type of contract sanction broken down by
+39 reason for the sanction.
+40 (e) The number of service providers from whom the division recouped
+41 payments for group home services in the preceding year for medicaid fraud.
+42 3. The number of medicaid fraud investigations of service providers
+43 of group home services.
+-4-
+
+Senate Amendments to S.B. 1743
+1 Sec. 3. Section 36-595.03, Arizona Revised Statutes, is amended to
+2 read:
+3 36-595.03. Developmental disabilities group home monitoring
+4 program; clients with complex needs; designated
+5 entity duties; expedited referral system;
+6 reporting requirements; program review;
+7 definition
+8 A. The developmental disabilities group home monitoring pilot
+9 program is established in the department. SUBJECT TO AVAILABLE
+10 APPROPRIATIONS, the department shall oversee the pilot program for three
+11 years and contract with the entity that has been designated by this state
+12 to operate the protection and advocacy system for persons with
+13 developmental disabilities in this state pursuant to the developmental
+14 disabilities assistance and bill of rights act of 2000 (42 United States
+15 Code sections 15041 through 15045) to conduct the pilot program.
+16 B. The scope of the pilot program shall require the designated
+17 entity, at a minimum, to SHALL do all of the following beginning January
+18 1, 2023 2026:
+19 1. Monitor in person the group homes that provide services to
+20 clients with complex needs to determine, at a minimum, whether:
+21 (a) The client with complex needs receives the services identified
+22 in the client's person-centered service plan OF THE CLIENT WITH COMPLEX
+23 NEEDS, including medication monitoring and habilitation treatment, as
+24 applicable.
+25 (b) The provision of services identified in the person-centered
+26 service plan of the client with complex needs has been effective in
+27 addressing the client's complex needs.
+28 (c) The services have resulted in a reduction in A BEHAVIOR
+29 TREATMENT PLAN IS IN PLACE, IS COMPLIANT WITH DEPARTMENT RULES AND HAS HAD
+30 A POSITIVE IMPACT ON behaviors that interfered with the ability of the
+31 client with complex needs to live safely in the community.
+32 (d) All physical interventions used by the group home staff have
+33 complied with the behavioral treatment plan of the client with complex
+34 needs and applicable state laws.
+35 2. Investigate quality of care complaints received by the
+36 designated entity pursuant to subsection C of this section concerning any
+37 group home funded by the department.
+38 2. USE A MONITORING TOOL TO ASSESS WHETHER THE FOLLOWING CRITERIA
+39 WERE SATISFIED:
+40 (a) THE CLIENT WITH COMPLEX NEEDS RECEIVED THE PHYSICAL HEALTH AND
+41 BEHAVIORAL HEALTH SERVICES THAT THE CLIENT REQUIRES AS OUTLINED BY THE
+42 CLIENT'S HEALTH CARE PROVIDERS AND PERSON-CENTERED SERVICE PLAN, INCLUDING
+43 REGULAR PHYSICAL ACTIVITY WITH MODIFICATION FOR THE CLIENT'S PHYSICAL
+44 DISABILITY, IF ANY.
+-5-
+
+Senate Amendments to S.B. 1743
+1 (b) THE CLIENT WITH COMPLEX NEEDS HAD THE CLIENT'S DIETARY
+2 REQUIREMENTS MET, INCLUDING COMPLIANCE WITH ALL DIETARY ORDERS FROM THE
+3 CLIENT'S HEALTH CARE PROVIDERS.
+4 (c) THE FOOD PROVIDED IN THE GROUP HOME MET GENERALLY ACCEPTED
+5 DIETARY STANDARDS AND GUIDELINES FOR HEALTHY AMERICANS IN ACCORDANCE WITH
+6 THE UNITED STATES DEPARTMENT OF AGRICULTURE DIETARY GUIDELINES.
+7 (d) THE GUARDIAN OF THE CLIENT WITH COMPLEX NEEDS AND THE CLIENT,
+8 AS APPLICABLE, WERE INCLUDED IN ALL DECISIONS MADE REGARDING THE CLIENT
+9 AND INFORMED OF ANY CHANGES TO THE CLIENT'S REGULAR ACTIVITIES OR DAILY
+10 ROUTINE.
+11 (e) GROUP HOME DIRECT CARE STAFF DEMONSTRATED THE KNOWLEDGE AND
+12 SKILLS REQUIRED TO MEET THE MEDICAL AND BEHAVIORAL HEALTH CARE NEEDS OF
+13 THE CLIENT WITH COMPLEX NEEDS AS OUTLINED IN THE CLIENT'S PERSON-CENTERED
+14 SERVICE PLAN AND BEHAVIOR TREATMENT PLAN, IF APPLICABLE.
+15 (f) THE CLIENT WITH COMPLEX NEEDS HAD ACCESS TO AND USED ALL
+16 PRESCRIBED ADAPTIVE EQUIPMENT.
+17 (g) GROUP HOME DIRECT CARE STAFF WORKED WITH THE BEHAVIORAL HEALTH
+18 PROVIDERS SERVING THE CLIENT WITH COMPLEX NEEDS AS ALLOWED BY THE CLIENT
+19 OR CLIENT'S GUARDIAN AND AS OUTLINED IN THE CLIENT'S PERSON-CENTERED
+20 SERVICE PLAN AND BEHAVIOR TREATMENT PLAN, IF APPLICABLE.
+21 (h) THE GROUP HOME OF THE CLIENT WITH COMPLEX NEEDS COMPLIED WITH
+22 APPLICABLE INCIDENT REPORTING POLICIES, INCLUDING DOCUMENTING AND
+23 REPORTING PHYSICAL INTERVENTIONS AND ANY OTHER EMERGENCY MEASURES TAKEN.
+24 3. COMPLETE FOLLOW-UP MONITORING REVIEWS FOR GROUP HOMES THAT WERE
+25 MONITORED PURSUANT TO PARAGRAPH 1 OF THIS SUBSECTION AND THAT THE
+26 DESIGNATED ENTITY IDENTIFIED AS HAVING SIGNIFICANT QUALITY OF CARE
+27 CONCERNS.
+28 3. 4. Compile AND COMPLETE BOTH OF THE FOLLOWING:
+29 (a) MONTHLY REPORTS TO THE DEPARTMENT DETAILING THE RESULTS OF ALL
+30 MONITORING FROM THE PREVIOUS MONTH, INCLUDING IDENTIFIED SYSTEMIC ISSUES
+31 AND RECOMMENDATIONS FOR IMPROVEMENT.
+32 (b) A comprehensive ANNUAL report of all observations and outcomes
+33 during the preceding year.
+34 C. On or before January 1, 2023 2026, the department shall
+35 establish an expedited referral system to ensure that copies of all
+36 INCIDENT REPORTS, quality of care complaints, INVESTIGATION RECORDS AND
+37 CLIENT SERVICE REQUESTS FOR EACH GROUP HOME MONITORED PURSUANT TO
+38 SUBSECTION B, PARAGRAPH 1 OF THIS SECTION are forwarded to the designated
+39 entity for investigation REVIEW AND ANALYSIS pursuant to this section.
+40 The department shall identify quality of care complaints related to abuse,
+41 neglect and client safety as priorities for investigation. If the
+42 designated entity substantiates an allegation in a quality of care
+43 complaint IDENTIFIES CONCERNS DURING ITS FOLLOW-UP MONITORING REVIEWS, the
+44 information shall be provided to the department, which shall share the
+45 allegation with the service provider, and the independent oversight
+-6-
+
+Senate Amendments to S.B. 1743
+1 committee on persons with developmental disabilities established by
+2 section 41-3801.
+3 D. The department shall:
+4 1. Educate service providers on the requirements of the
+5 developmental disabilities group home monitoring pilot program and the
+6 role of the designated entity.
+7 2. PROVIDE THE DESIGNATED ENTITY WITH ACCESS TO ALL NECESSARY
+8 INFORMATION TO COMPLETE THE MONITORING REQUIREMENTS PURSUANT TO SUBSECTION
+9 B OF THIS SECTION.
+10 3. PROVIDE THE DESIGNATED ENTITY WITH QUARTERLY WRITTEN REPORTS
+11 RESPONDING TO THE ISSUES IDENTIFIED IN THE DESIGNATED ENTITY'S MONTHLY
+12 REPORTS FROM THE PREVIOUS QUARTER, INCLUDING IDENTIFYING THE ACTIONS TAKEN
+13 IN RESPONSE TO THE IDENTIFIED SYSTEMIC ISSUES AND RECOMMENDATIONS RECEIVED
+14 FROM THE DESIGNATED ENTITY.
+15 4. PUBLISH ON THE DEPARTMENT'S PUBLIC WEBSITE ALL OF THE FOLLOWING:
+16 (a) ALL OF THE DESIGNATED ENTITY'S MONTHLY AND ANNUAL REPORTS
+17 PURSUANT TO SUBSECTION B, PARAGRAPH 4 OF THIS SECTION.
+18 (b) ALL QUARTERLY REPORTS FROM THE DEPARTMENT PURSUANT TO PARAGRAPH
+19 3 OF THIS SUBSECTION.
+20 (c) THE MONITORING TOOL AND RELATED INSTRUCTIONS USED BY THE
+21 DESIGNATED ENTITY TO MONITOR GROUP HOMES PURSUANT TO THIS SECTION.
+22 E. On or before December 31, 2025 JANUARY 15, 2026 AND EACH
+23 JANUARY 15 THEREAFTER, the designated entity shall report to the governor,
+24 the president of the senate and the speaker of the house of
+25 representatives, and provide a copy of the report to the secretary of
+26 state AND THE INDEPENDENT OVERSIGHT COMMITTEE ON PERSONS WITH
+27 DEVELOPMENTAL DISABILITIES ESTABLISHED BY SECTION 41-3801, regarding the
+28 observations and outcomes of the pilot program, including systemic issues
+29 that were identified, the quality of services provided to persons with
+30 developmental disabilities who have complex needs in this state and any
+31 recommendations for service improvements.
+32 F. ON OR BEFORE JANUARY 1, 2030, THE HEALTH AND HUMAN SERVICES
+33 COMMITTEES, OR THEIR SUCCESSOR COMMITTEES, IN THE SENATE AND THE HOUSE OF
+34 REPRESENTATIVES SHALL:
+35 1. REVIEW THE REPORTS SUBMITTED PURSUANT TO SUBSECTION E OF THIS
+36 SECTION AND THE DEPARTMENT'S RESPONSES PURSUANT TO SUBSECTION D, PARAGRAPH
+37 3 OF THIS SECTION TO THE DESIGNATED ENTITY'S MONTHLY REPORTS, INCLUDING
+38 OBSERVATIONS AND OUTCOMES OF THE PROGRAM, SYSTEMIC ISSUES THAT WERE
+39 IDENTIFIED, THE QUALITY OF SERVICES PROVIDED TO PERSONS WITH DEVELOPMENTAL
+40 DISABILITIES WHO HAVE COMPLEX NEEDS IN THIS STATE, ANY RECOMMENDATIONS FOR
+41 SERVICE IMPROVEMENTS AND ACTIONS TAKEN BY THE DEPARTMENT.
+42 2. DETERMINE WHETHER THE PROGRAM SHOULD BE CONTINUED, MODIFIED OR
+43 DISCONTINUED.
+44 F. G. For the purposes of this section, "client with complex
+45 needs" OR "CLIENT" means a client with dual disorders, including
+46 psychiatric disorders and developmental disabilities, who engages in
+-7-
+
+Senate Amendments to S.B. 1743
+1 behaviors that are disruptive, socially inappropriate or harmful or
+2 dangerous to self or others, that interfere with functioning and quality
+3 of life or that may cause destruction of property.
+4 Sec. 4. Section 41-608, Arizona Revised Statutes, is amended to
+5 read:
+6 41-608. Veterans' donations fund; transfer; grants
+7 A. The veterans' donations fund is established consisting of
+8 monies, gifts and contributions donated to the department and monies
+9 deposited pursuant to sections 28-2414, 28-2428, 28-2431, 28-2447,
+10 28-2454, 28-2470.10, 28-2473, 28-2474, 28-2475, 28-2476 and 43-620. The
+11 department shall administer the fund. Monies in the fund are continuously
+12 appropriated. The monies in the fund are exempt from the provisions of
+13 section 35-190 relating to lapsing of appropriations. THE DEPARTMENT
+14 SHALL ANNUALLY TRANSFER FIFTEEN PERCENT OF ALL REVENUES RECEIVED BY THE
+15 DEPARTMENT THAT ARE DEPOSITED IN THE VETERANS' DONATIONS FUND PURSUANT TO
+16 THIS SECTION TO THE SUBACCOUNT ESTABLISHED PURSUANT TO SECTION 41-608.01
+17 IN THE STATE HOMES FOR VETERANS TRUST FUND. The department shall adopt
+18 rules or policies for grants of less than $5,000 that encourage as much
+19 competition as practicable.
+20 B. The director or the director's designee may solicit and receive
+21 donations, including in-kind donations, from the public for veterans. The
+22 director shall deposit, pursuant to sections 35-146 and 35-147, the
+23 monetary donations in the veterans' donations fund. Monies in the fund
+24 are subject to state auditing procedures. Except for monies deposited
+25 pursuant to sections 28-2431 and 28-2447, the donations may be used for
+26 the benefit of the veterans within this state as grants, subject to
+27 chapter 24 of this title, if applicable.
+28 C. The director shall establish a separate subaccount in the
+29 veterans' donations fund for the deposit of monies received pursuant to
+30 section 28-2431, subsection C. The monies in the subaccount shall be used
+31 for the construction and maintenance of the enduring freedom memorial
+32 authorized pursuant to section 41-1363 for placement in Wesley Bolin
+33 Plaza.
+34 D. The director shall establish a separate subaccount in the
+35 veterans' donations fund for the deposit of monies received pursuant to
+36 section 28-2447, subsection F. The monies in the subaccount shall be used
+37 for the benefit of women veterans in this state, including providing
+38 shelter to homeless women veterans as grants, subject to chapter 24 of
+39 this title, if applicable.
+40 E. The director shall establish a separate subaccount in the
+41 veterans' donations fund for the deposit of monies received pursuant to
+42 section 28-2454, subsection C. The first $32,000 in the subaccount shall
+43 be reimbursed to the person that provides the $32,000 pursuant to section
+44 28-2454, subsection A. The director shall annually allocate monies from
+45 the subaccount to a foundation that is qualified under section 501(c)(3)
+46 of the United States internal revenue code for federal income tax purposes
+-8-
+
+Senate Amendments to S.B. 1743
+1 and that is the nation's oldest and largest provider of need-based
+2 scholarships to children of United States military members. The
+3 foundation must:
+4 1. Have been in existence for at least fifty-two years.
+5 2. Have provided more than thirty-three thousand scholarships that
+6 are valued at almost $90,000,000.
+7 3. Have a mission that includes honoring marines and educating
+8 their children.
+9 4. Award scholarship monies to children of marines and navy
+10 corpsmen who were killed or wounded in combat or who have demonstrated
+11 financial need.
+12 F. The director shall establish a separate subaccount in the
+13 veterans' donations fund for the deposit of monies received pursuant to
+14 section 28-2470.10, subsection C. The first $32,000 in the subaccount
+15 shall be reimbursed to the person that provides the $32,000 pursuant to
+16 section 28-2470.10, subsection A. The director shall annually allocate
+17 monies from the subaccount to a foundation that is qualified under section
+18 501(c)(3) of the United States internal revenue code for federal income
+19 tax purposes. The foundation must:
+20 1. Have been in existence for at least twenty years.
+21 2. Have a mission that includes providing college scholarships to:
+22 (a) The sons and daughters of those who have served the United
+23 States honorably as soldiers in the United States army.
+24 (b) The spouses of enlisted soldiers on active duty in the United
+25 States army.
+26 3. Envision increasing its fundraising and visibility to encourage
+27 more applicants to apply for scholarships and to provide larger
+28 scholarships to an increasing number of deserving applicants to both:
+29 (a) Reward army families for the sacrifices that army soldiers make
+30 every day to serve their nation.
+31 (b) Help the spouses and children of army soldiers become leaders
+32 in society.
+33 4. Award scholarship monies to:
+34 (a) Children of former United States army members who were killed
+35 while serving in the United States army or who received an honorable
+36 discharge or medical discharge.
+37 (b) Children of UNITED STATES ARMY MEMBERS IN GOOD STANDING SERVING
+38 IN regular active duty, active duty reserve or active duty national guard
+39 United States army members in good standing.
+40 (c) Spouses of enlisted UNITED STATES ARMY MEMBERS IN GOOD STANDING
+41 SERVING IN regular active duty, active duty reserve or active duty
+42 national guard United States army members in good standing.
+43 G. The director shall inventory and account for the use of any
+44 tangible personal property donated to the fund.
+45 H. THE DEPARTMENT MAY USE UP TO $150,000 FROM THE VETERANS'
+46 DONATIONS FUND EACH FISCAL YEAR TO ADMINISTER THIS SECTION. IN ADDITION
+-9-
+
+Senate Amendments to S.B. 1743
+1 TO ANY OTHER FULL-TIME EQUIVALENT POSITIONS AUTHORIZED BY LAW, THE
+2 DEPARTMENT IS AUTHORIZED TWO FULL-TIME EQUIVALENT POSITIONS TO ADMINISTER
+3 THIS SECTION.
+4 H. I. On notice from the director, the state treasurer shall
+5 invest and divest monies in the fund as provided by section 35-313, and
+6 monies earned from investment shall be credited to the fund.
+7 Sec. 5. Section 41-608.01, Arizona Revised Statutes, is amended to
+8 read:
+9 41-608.01. State homes for veterans trust fund; purpose;
+10 subaccount
+11 A. The state homes for veterans trust fund is established. The
+12 director shall administer the fund for the sole purpose of operating and
+13 maintaining state-operated nursing and domiciliary homes for Arizona
+14 veterans.
+15 B. The fund consists of monies deposited by the director from
+16 monies generated by operating the Arizona veterans' homes, and monies
+17 deposited pursuant to section 41-603.01 AND MONIES TRANSFERRED BY THE
+18 DEPARTMENT PURSUANT TO SECTION 41-608.
+19 C. THE DIRECTOR SHALL ESTABLISH A SEPARATE SUBACCOUNT IN THE FUND
+20 FOR MONIES DEPOSITED PURSUANT TO SECTION 41-608, SUBSECTION A. THE MONIES
+21 IN THE SUBACCOUNT SHALL BE USED FOR ANY OF THE FOLLOWING PURPOSES:
+22 1. TO SUPPORT THE VARIOUS NEEDS OF THE VETERANS RESIDING AT THE
+23 NURSING AND DOMICILIARY HOMES.
+24 2. TO PURCHASE ANY NECESSARY EQUIPMENT FOR THE NURSING AND
+25 DOMICILIARY HOMES.
+26 3. FOR ANY NECESSARY IMPROVEMENTS FOR THE NURSING AND DOMICILIARY
+27 HOMES.
+28 4. FOR ANY ONGOING MAINTENANCE REQUIRED FOR THE NURSING AND
+29 DOMICILIARY HOMES.
+30 C. D. Monies in the fund are subject to annual appropriation by
+31 the legislature. The fund is exempt from the provisions of section 35-190
+32 relating to lapsing of appropriations. Any monies in the fund remaining
+33 unexpended or unencumbered at the end of the fiscal year do not revert to
+34 the state general fund.
+35 D. E. On notice from the director, the state treasurer shall
+36 invest and divest monies in the fund AND SUBACCOUNT as provided by section
+37 35-313, and monies earned from investment shall be credited to the fund
+38 AND SUBACCOUNT.
+39 Sec. 6. Title 41, chapter 14, article 1, Arizona Revised Statutes,
+40 is amended by adding section 41-1970, to read:
+41 41-1970. Out-of-school time grant program; fund; report;
+42 definitions
+43 A. THE OUT-OF-SCHOOL TIME GRANT PROGRAM IS ESTABLISHED IN THE
+44 DEPARTMENT TO EXPAND OUT-OF-SCHOOL TIME CHILD CARE FOR CHILDREN WHO ARE AT
+45 LEAST FIVE AND NOT OLDER THAN TWELVE YEARS OF AGE AND WHO REQUIRE CHILD
+-10-
+
+Senate Amendments to S.B. 1743
+1 CARE EITHER WHEN THE CHILDREN ARE OUT-OF-SCHOOL OR DURING PERIODS OF TIME
+2 WHEN SCHOOL INSTRUCTION IS NOT BEING CONDUCTED.
+3 B. THE GRANT PROGRAM SHALL:
+4 1. INCREASE THE NUMBER OF ELIGIBLE PUPILS WITH ACCESS TO CHILD CARE
+5 BEFORE SCHOOL, AFTER SCHOOL OR DURING PERIODS OF TIME WHEN SCHOOL
+6 INSTRUCTION IS NOT BEING CONDUCTED.
+7 2. INCREASE ACCESS TO AND THE AFFORDABILITY OF CHILD CARE FOR
+8 CHILDREN AND THEIR FAMILIES.
+9 3. ENABLE EMPLOYERS TO ATTRACT AND RETAIN A TALENTED WORKFORCE.
+10 4. REDUCE THE COST OF CHILD CARE TO PARTICIPATING FAMILIES BY AT
+11 LEAST TWO-THIRDS.
+12 C. THE DEPARTMENT SHALL DO ALL OF THE FOLLOWING:
+13 1. DEVELOP AN ANNUAL GRANT APPLICATION PROCESS.
+14 2. PROVIDE GRANTS TO ASSIST WITH THE COSTS OF CHILD CARE TO
+15 ELIGIBLE GRANTEES WHO PARTICIPATE IN THE GRANT PROGRAM.
+16 3. MONITOR ELIGIBLE GRANTEES TO ENSURE GRANT PROGRAM AND FISCAL
+17 COMPLIANCE.
+18 4. DEVELOP METRICS TO MEASURE THE SUCCESS OF THE GRANT PROGRAM.
+19 5. ALLOCATE AT LEAST THIRTY PERCENT OF GRANT MONIES FOR ELIGIBLE
+20 GRANTEES IN RURAL COMMUNITIES, WHICH MAY BE USED IN ANY LOCATION IN THIS
+21 STATE IF THERE ARE INSUFFICIENT GRANT APPLICATIONS FROM RURAL COMMUNITIES.
+22 D. THE OUT-OF-SCHOOL TIME GRANT PROGRAM FUND IS ESTABLISHED
+23 CONSISTING OF LEGISLATIVE APPROPRIATIONS. THE DEPARTMENT MAY NOT USE MORE
+24 THAN FIVE PERCENT OF THE MONIES DEPOSITED IN THE FUND TO ADMINISTER THE
+25 FUND. MONIES IN THE FUND ARE CONTINUOUSLY APPROPRIATED AND ARE EXEMPT FROM
+26 THE PROVISIONS OF SECTION 35-190 RELATING TO LAPSING OF APPROPRIATIONS.
+27 E. ON OR BEFORE AUGUST 1, 2026 AND EACH YEAR THEREAFTER, THE
+28 DEPARTMENT SHALL SUBMIT AN ANNUAL REPORT TO THE GOVERNOR, THE PRESIDENT OF
+29 THE SENATE AND THE SPEAKER OF THE HOUSE OF REPRESENTATIVES AND SHALL
+30 PROVIDE A COPY OF THIS REPORT TO THE SECRETARY OF STATE. THE REPORT SHALL
+31 INCLUDE ALL OF THE FOLLOWING:
+32 1. THE TOTAL NUMBER OF CHILDREN WHO ARE SERVED BY THE OUT-OF-SCHOOL
+33 TIME GRANT PROGRAM, CATEGORIZED BY AGE OF THE CHILD AND THE COUNTY WHERE
+34 THE CHILD IS SERVED. THE INFORMATION PROVIDED PURSUANT TO THIS PARAGRAPH
+35 MAY NOT INCLUDE ANY INFORMATION THAT IDENTIFIES OR CAN BE USED TO IDENTIFY
+36 A CHILD.
+37 2. THE LOCATIONS OF PROGRAMS, CATEGORIZED BY COUNTY.
+38 3. THE NUMBER OF NEW AND SUSTAINED CHILD CARE SLOTS.
+39 F. THE DEPARTMENT MAY DEVELOP POLICIES AND PROCEDURES THAT ARE
+40 NECESSARY TO IMPLEMENT THIS SECTION.
+41 G. FOR THE PURPOSES OF THIS SECTION:
+42 1. "ELIGIBLE GRANTEE" MEANS A NONPROFIT ORGANIZATION, PUBLIC SCHOOL
+43 AND PUBLIC OR PRIVATE CHILD CARE PROVIDER THAT HAS DEMONSTRATED EXPERIENCE
+44 PROVIDING CHILD CARE BEFORE SCHOOL, AFTER SCHOOL OR DURING PERIODS OF TIME
+45 WHEN SCHOOL INSTRUCTION IS NOT BEING CONDUCTED.
+-11-
+
+Senate Amendments to S.B. 1743
+1 2. "ELIGIBLE PUPILS" MEANS CHILDREN WHO ARE AT LEAST FIVE AND NOT
+2 OLDER THAN TWELVE YEARS OF AGE AND WHO COME FROM A HOUSEHOLD EARNING
+3 $150,000 OR LESS PER YEAR.
+4 <<Sec. 7. Repeal
+5 [Section 41-3025.06, Arizona Revised Statutes, is repealed.>>
+6 <<Sec. 8. Title 41, chapter 27, article 2, Arizona Revised
+7 Statutes, is amended by adding section 41-3027.09, to read:
+8 41-3027.09. Arizona department of housing; termination July
+9 1, 2027
+10 [A. THE ARIZONA DEPARTMENT OF HOUSING TERMINATES ON JULY 1, 2027.
+11 B. TITLE 41, CHAPTER 37 AND THIS SECTION ARE REPEALED ON JANUARY 1,
+12 2028.]>>
+13 <<Sec. 9. Section 41-3953, Arizona Revised Statutes, is amended to
+14 read:
+15 41-3953. Department powers and duties; definition
+16 A. The department is responsible for establishing policies,
+17 procedures and programs that the department is authorized to conduct to
+18 address the affordable housing issues confronting this state, including
+19 housing issues of [low income] [LOW-INCOME] families, [moderate income]
+20 [MODERATE-INCOME] families, housing affordability, special needs
+21 populations and decaying housing stock. Among other things, the
+22 department shall provide to qualified housing participants and political
+23 subdivisions of this state financial, advisory, consultative, planning,
+24 training and educational assistance for the development of safe, decent
+25 and affordable housing, including housing for low and moderate income
+26 households. The department is responsible for maintaining and enforcing
+27 standards of quality and safety for manufactured homes, mobile homes and
+28 factory-built buildings.
+29 B. Under the direction of the director, the department shall:
+30 1. Establish guidelines applicable to the programs and activities
+31 of the department for the construction and financing of affordable housing
+32 and housing for low and moderate income households in this state. These
+33 guidelines shall meet or exceed all applicable state or local building and
+34 health and safety code requirements and, if applicable, the national
+35 manufactured home construction and safety standards act of 1974 and title
+36 VI of the housing and community development act of 1974 (P.L. [93-383]
+37 [96-399], as amended by P.L. 95-128, 96-153 and 96-339). Guidelines
+38 established pursuant to this paragraph do not apply to the department's
+39 activities prescribed in section 35-726, subsection E.
+40 2. Accept and allocate any monies as from time to time may be
+41 appropriated by the legislature for the purposes set forth in this
+42 article.
+43 3. Perform other duties necessary to administer this chapter.
+44 4. Perform the duties prescribed in sections 35-726 and 35-728.
+45 5. Stimulate and encourage all local, state, regional and federal
+46 governmental agencies and all private persons and enterprises that have
+-12-
+
+Senate Amendments to S.B. 1743
+1 similar and related objectives and purposes, cooperate with the agencies,
+2 persons and enterprises and correlate department plans, programs and
+3 operations with those of the agencies, persons and enterprises.
+4 6. Conduct research on its own initiative or at the request of the
+5 governor, the legislature or state or local agencies pertaining to any
+6 department objectives.
+7 7. Provide information and advice on request of any local, state or
+8 federal agencies, private persons and business enterprises on matters
+9 within the scope of department activities.
+10 8. Consult with and make recommendations to the governor and the
+11 legislature on all matters concerning department objectives.
+12 9. Make annual reports to the governor and the legislature on its
+13 activities, including the geographic location of its activities, its
+14 finances and the scope of its operations. [THE ANNUAL REPORTS SUBMITTED
+15 PURSUANT TO THIS PARAGRAPH SHALL ALSO INCLUDE ALL OF THE FOLLOWING
+16 OUTCOME-BASED METRICS FOR DEPARTMENT-FUNDED PROJECTS AND INITIATIVES:
+17 (a) THE NUMBER OF AFFORDABLE HOUSING UNITS DEVELOPED IN THIS STATE.
+18 (b) THE NUMBER OF INDIVIDUALS HOUSED IN PERMANENT SUPPORTIVE HOUSING
+19 ENVIRONMENTS IN THE PAST YEAR AND RELATED HOUSING OUTCOMES FOR THOSE
+20 EXITING PERMANENT SUPPORTIVE HOUSING FOR WHICH THE DEPARTMENT HAS CONVEYED
+21 FUNDING.
+22 (c) ANY IMPROVEMENTS IN HOUSING ACCESSIBILITY FOR UNDERSERVED AND
+23 RURAL POPULATIONS IN THIS STATE.]
+24 10. Maintain and enforce standards of quality and safety for
+25 manufactured homes, mobile homes and factory-built buildings and enforce
+26 rules adopted by the board pursuant to section 41-4010.
+27 [11. AS A CONDITION OF FUNDING FOR EMERGENCY SHELTER AND
+28 TRANSITIONAL HOUSING PROGRAMS THAT RECEIVE GRANTS OR OTHER SOURCES OF
+29 FUNDING FROM THE DEPARTMENT, ADOPT POLICIES AND PROCEDURES CONCERNING
+30 RESPONDING TO AN ALLEGED SALE, MANUFACTURE OR POSSESSION OF DANGEROUS
+31 DRUGS AND NARCOTIC DRUGS AS DEFINED IN SECTION 13-3401. THESE POLICIES
+32 SHALL INCLUDE CLEAR SIGNAGE ON THE FACILITIES DENOTING A DRUG-FREE ZONE.]
+33 C. Under the direction of the director, the department may:
+34 1. Assist in securing construction and mortgage financing from
+35 public and private sector sources.
+36 2. Assist mortgage financing programs established by industrial
+37 development authorities and political subdivisions of this state.
+38 3. Assist in the acquisition and use of federal housing assistance
+39 programs pertinent to enhance the economic feasibility of a proposed
+40 residential development.
+41 4. Assist in the compliance of a proposed residential development
+42 with applicable federal, state and local codes and ordinances.
+43 5. Prepare and publish planning and development guidelines for the
+44 establishment and delivery of housing assistance programs.
+45 6. Contract with a federal agency to carry out financial work on
+46 the federal agency's behalf and accept payment for the work.
+-13-
+
+Senate Amendments to S.B. 1743
+1 7. Subcontract for the financial work prescribed in paragraph 6 of
+2 this subsection and make payments for that subcontracted work based on the
+3 expectation that the federal agency will pay for that work.
+4 8. Accept payment from a federal agency for work prescribed in
+5 paragraph 6 of this subsection and deposit those payments in the Arizona
+6 department of housing program fund established by section 41-3957.
+7 9. Contract for the services of outside advisers, consultants and
+8 aides reasonably necessary or desirable to enable the department to
+9 adequately perform its duties.
+10 10. Contract for and incur obligations reasonably necessary or
+11 desirable within the general scope of department activities and operations
+12 to enable the department to adequately perform its duties.
+13 11. Use any media of communication, publication and exhibition in
+14 the dissemination of information, advertising and publicity in any field
+15 of its purposes, objectives or duties.
+16 12. Adopt rules deemed necessary or desirable to govern its
+17 procedures and business.
+18 13. Contract with other agencies in furtherance of any department
+19 program.
+20 14. Use monies, facilities or services to provide contributions
+21 under federal or other programs that further the objectives and programs
+22 of the department.
+23 15. Accept gifts, grants, matching monies or direct payments from
+24 public or private agencies or private persons and enterprises for the
+25 conduct of programs that are consistent with the general purposes and
+26 objectives of this article and deposit these monies in the Arizona
+27 department of housing program fund established by section 41-3957.
+28 16. Establish and collect fees and receive reimbursement of costs
+29 in connection with any programs or duties performed by the department and
+30 deposit the fees and cost reimbursements in the Arizona department of
+31 housing program fund established by section 41-3957.
+32 17. Provide staff support to the board of manufactured housing.
+33 D. For the purposes of this section, the department is exempt from
+34 chapter 23 of this title.
+35 E. The department is the designated state public housing agency as
+36 defined in the United States housing act of 1937 (42 United States Code
+37 sections 1401 through 1440) for the purpose of accepting federal housing
+38 assistance monies and may participate in the housing assistance payments
+39 program. Federal monies may be secured for all areas of this state
+40 subject only to the limitations prescribed in subsection F of this
+41 section.
+42 F. For areas of this state where an existing public housing
+43 authority has not been established pursuant to section 36-1404, subsection
+44 A, the department acting as a public housing agency may undertake all
+45 activities under the section 8 tenant-based rental housing assistance
+46 payment program, except that the department shall not undertake a section
+-14-
+
+Senate Amendments to S.B. 1743
+1 8 tenant-based rental housing assistance payment program within the
+2 boundaries of a city, town or county unless authorized by resolution of
+3 the governing body of the city, town or county. If the department accepts
+4 monies for a section 8 tenant-based rental housing assistance payment
+5 program for areas of this state where an existing public housing authority
+6 has been established pursuant to section 36-1404, subsection A, the
+7 department shall only accept and secure federal monies to provide housing
+8 for the seriously mentally ill or other populations with disabilities.
+9 The department may accept and secure federal monies for undertaking all
+10 contract administrator activities authorized under a section 8
+11 project-based rental housing assistance payment program in all areas of
+12 this state and this participation does not require the authorization of
+13 any local governing body.
+14 G. The department shall not itself directly own, construct, operate
+15 or rehabilitate any housing units, except as may be necessary to protect
+16 the department's collateral or security interest arising out of any
+17 department programs.
+18 H. Notwithstanding any other provision of this section, the
+19 department may obligate monies as loans or grants applicable to programs
+20 and activities of the department for the purpose of providing housing
+21 opportunities for low or moderate income households or for housing
+22 affordability or to prevent or combat decaying housing stock. Unless
+23 otherwise required by federal or state law, any loan repayments shall be
+24 deposited in the Arizona department of housing program fund established by
+25 section 41-3957.
+26 I. For any construction project financed by the department pursuant
+27 to subsection C of this section, except for contract administration
+28 activities in connection with the project-based section 8 program, the
+29 department shall notify a city, town, county or tribal government that a
+30 project is planned for its jurisdiction and, before proceeding, shall seek
+31 comment from the governing body of the city, town, county or tribal
+32 government or an official authorized by the governing body of the city,
+33 town, county or tribal government. The department shall not interfere
+34 with or attempt to override the local jurisdiction's planning, zoning or
+35 land use regulations.
+36 J. The department has the administrative responsibility through its
+37 hearing officer function concerning alleged violations of the Arizona
+38 mobile home parks residential landlord and tenant act under title 33,
+39 chapter 11.
+40 K. The [ARIZONA] department [OF HOUSING] shall act consistently
+41 with the minimum standards of the United States department of housing and
+42 urban development so as to be designated the [ "]state inspector[" ] for
+43 manufactured homes and related industries. The [ARIZONA] department [OF
+44 HOUSING] shall implement all existing laws and regulations established by
+45 the federal government, its agencies and this state for that purpose.
+-15-
+
+Senate Amendments to S.B. 1743
+1 [L. FOR THE PURPOSES OF THIS SECTION, "PERMANENT SUPPORTIVE
+2 HOUSING" MEANS LONG-TERM HOUSING ASSISTANCE PAIRED WITH SUPPORTIVE
+3 SERVICES THAT ARE AIMED AT INDIVIDUALS EXPERIENCING HOMELESSNESS OR
+4 INDIVIDUALS WITH SPECIAL NEEDS.]>>
+5 <<Sec. 10. Section 41-3955, Arizona Revised Statutes, is amended to
+6 read:
+7 41-3955. Housing trust fund; purpose; annual report
+8 A. The housing trust fund is established, and the director shall
+9 administer the fund. The fund consists of monies from unclaimed property
+10 deposited in the fund pursuant to section 44-313, monies transferred
+11 pursuant to section 35-751 and investment earnings.
+12 B. On notice from the department, the state treasurer shall invest
+13 and divest monies in the fund as provided by section 35-313, and monies
+14 earned from investment shall be credited to the fund.
+15 C. Except as provided in subsection D of this section, fund monies
+16 shall be spent on approval of the department for developing projects and
+17 programs connected with providing housing opportunities for low and
+18 moderate income households and for housing affordability programs.
+19 [Pursuant to section 44-313, subsection A,] A portion of fund monies shall
+20 be used exclusively for housing in rural areas.
+21 D. Fund monies may be spent on constructing or renovating
+22 facilities and on housing assistance, including support services[, for
+23 persons who have been determined to be seriously mentally ill and to be
+24 chronically resistant to treatment]. [FUND MONIES SHALL BE AWARDED IN THE
+25 FOLLOWING ORDER OF PRIORITY FOR THE FIRST FOUR MONTHS OF EACH FISCAL YEAR:
+26 1. CONSTRUCTING OR RENOVATING EMERGENCY SHELTER FACILITIES OR FOR
+27 ANY OPERATIONAL EXPENSES FOR EMERGENCY SHELTER SERVICES.
+28 2. CONSTRUCTING OR RENOVATING TRANSITIONAL HOUSING UNITS.
+29 3. CONSTRUCTING OR RENOVATING OTHER TYPES OF SHELTER OR HOUSING AS
+30 DETERMINED BY THE DEPARTMENT TO BEST SERVE THE NEEDS OF INDIVIDUALS WHO
+31 HAVE BEEN DETERMINED TO BE SERIOUSLY MENTALLY ILL AND CHRONICALLY
+32 RESISTANT TO TREATMENT.]
+33 E. For the purposes of subsection C of this section, in approving
+34 the expenditure of monies, the director shall give priority to funding
+35 projects that provide for operating, constructing or renovating facilities
+36 for housing for low-income families and that provide housing and shelter
+37 to families that have children.
+38 [F. AFTER THE FOUR-MONTH PERIOD PRESCRIBED IN SUBSECTION D OF THIS
+39 SECTION, FUND MONIES THAT HAVE NOT BEEN AWARDED OR ENCUMBERED PURSUANT TO
+40 THE PRIORITY LIST PRESCRIBED IN SUBSECTION D OF THIS SECTION MAY BE SPENT
+41 BASED ON STAKEHOLDER FEEDBACK.
+42 G. THE DEPARTMENT SHALL SUBMIT FOR REVIEW BY THE JOINT LEGISLATIVE
+43 BUDGET COMMITTEE ALL PROGRAMS ESTABLISHED BY THE DEPARTMENT AND FUNDED BY
+44 THE HOUSING TRUST FUND PURSUANT TO THIS SECTION.]
+45 [F.] [H.] The director shall report annually to the legislature on
+46 the status of the housing trust fund. The report shall include a summary
+-16-
+
+Senate Amendments to S.B. 1743
+1 of facilities for which funding was provided during the preceding fiscal
+2 year and shall show the cost and geographic location of each facility and
+3 the number of individuals benefiting from the operation, construction or
+4 renovation of the facility. The report shall also include the number of
+5 individuals who benefit from housing assistance pursuant to subsection D
+6 of this section. The report shall be submitted to the president of the
+7 senate and the speaker of the house of representatives, and a copy
+8 provided to the secretary of state, not later than September 1 of each
+9 year.
+10 [G.] [I.] Monies in the housing trust fund are exempt from the
+11 provisions of section 35-190 relating to lapsing of appropriations.
+12 [H.] [J.] An amount not to exceed ten percent of the housing trust
+13 fund monies may be appropriated annually by the legislature to the
+14 department for administrative costs in providing services relating to the
+15 housing trust fund.
+16 [I.] [K.] For any construction project financed by the department
+17 pursuant to this section, the department shall notify a city, town, county
+18 or tribal government that a project is planned for its jurisdiction and,
+19 before proceeding, shall seek comment from the governing body of the city,
+20 town, county or tribal government or an official authorized by the
+21 governing body of the city, town, county or tribal government. The
+22 department shall not interfere with or attempt to override the local
+23 jurisdiction's planning , zoning or land use regulations.>>
+24 Sec. 11. Section 41-3955.02, Arizona Revised Statutes, is amended
+25 to read:
+26 41-3955.02. Military transitional housing fund; purposes;
+27 annual report; definition
+28 A. The military transitional housing fund is established consisting
+29 of LEGISLATIVE APPROPRIATIONS AND monies allocated from any federal
+30 sources, including monies provided by affordable housing legislation and
+31 unused or undesignated donations and undesignated federal monies for which
+32 military transitional housing is eligible. The director shall administer
+33 the fund. Monies in the fund are continuously appropriated. Monies shall
+34 be deposited in the fund by order of the governor and shall be spent on
+35 newly constructed transitional housing, in cooperation with veteran owned
+36 and operated nonprofit organizations and for-profit organizations that
+37 serve military members who are transitioning to veteran status. MONIES
+38 MAY ALSO BE USED FOR SUPPORTIVE SERVICES AND TRANSITIONAL UNIT
+39 REHABILITATION FOR VETERANS. Monies in the fund are exempt from the
+40 provisions of section 35-190 relating to lapsing of appropriations.
+41 B. Fund monies shall be spent for developing projects and programs
+42 to provide transitional housing opportunities for military members
+43 separating from the military to be housed in newly constructed housing
+44 facilities AND REHABILITATED HOUSING FOR VETERANS. Monies cannot be spent
+45 on unoccupied hotels and motels designated for homeless veterans. Fund
+46 monies may only be spent for the specific purpose of providing
+-17-
+
+Senate Amendments to S.B. 1743
+1 transitional housing for military members who will be separating or who
+2 have recently separated from the military OR FOR VETERANS and may be spent
+3 on purchasing and constructing transitional housing facilities for
+4 military members who are transitioning into civilian life AND
+5 REHABILITATING HOUSING UNITS FOR VETERANS.
+6 C. On or before September 1 of each year, the director shall submit
+7 a report on the status of the military transitional housing fund,
+8 including a summary of facilities for which funding was provided during
+9 the preceding fiscal year, the cost and geographic location of each
+10 facility and the number of individuals benefiting from the operation,
+11 purchase or construction of the facility, to the president of the senate
+12 and the speaker of the house of representatives and provide a copy of the
+13 report to the secretary of state.
+14 D. The department may use not more than ten percent of the fund
+15 monies annually to administer the fund.
+16 E. For any construction project financed by the department pursuant
+17 to this section, the department shall notify a city, town, county or
+18 tribal government that a project is planned for its jurisdiction and,
+19 before proceeding, shall seek comment from the governing body of the city,
+20 town, county or tribal government or an official authorized by the
+21 governing body of the city, town, county or tribal government. The
+22 department may not interfere with or attempt to override the local
+23 jurisdiction's planning, zoning or land use regulations.
+24 F. For the purposes of this section, "undesignated federal monies"
+25 means federal stimulus monies and monies originating from federal
+26 affordable housing legislation, the United States department of veterans
+27 affairs or the United States department of housing and urban development
+28 that have not been allocated or approved for a specific purpose or project
+29 within three months after the applicable expenditure deadline for the
+30 monies.
+31 <<Sec. 12. Title 41, chapter 37, article 2, Arizona Revised
+32 Statutes, is amended by adding section 41-3956, to read:
+33 41-3956. Comprehensive performance measurement system;
+34 tracking system; wire transfer protocols;
+35 reporting requirements; definitions
+36 [A. THE DEPARTMENT SHALL:
+37 1. ESTABLISH AND IMPLEMENT A COMPREHENSIVE PERFORMANCE MEASUREMENT
+38 SYSTEM THAT REQUIRES ALL OF THE FOLLOWING:
+39 (a) ANNUAL GOALS WITH MEASURABLE BENCHMARKS FOR EACH HOUSING
+40 PROGRAM IN THIS STATE.
+41 (b) MECHANISMS FOR DATA COLLECTION AND REVIEW TO ASSESS THE
+42 EFFECTIVENESS OF THE HOUSING PROGRAMS ADMINISTERED BY THE DEPARTMENT.
+43 (c) QUARTERLY REPORTING TO THE PRESIDENT OF THE SENATE AND THE
+44 SPEAKER OF THE HOUSE OF REPRESENTATIVES REGARDING PROGRAM PERFORMANCE
+45 OUTCOMES, SUGGESTED IMPROVEMENTS FOR AFFORDABLE HOUSING, REDUCTIONS IN
+46 HOMELESSNESS AND OTHER KEY METRICS.
+-18-
+
+Senate Amendments to S.B. 1743
+1 2. ESTABLISH SECURE WIRE TRANSFER PROTOCOLS TO MITIGATE FRAUD
+2 RISKS, INCLUDING ALL OF THE FOLLOWING:
+3 (a) DUAL AUTHORIZATION FOR ALL WIRE TRANSFERS THAT EXCEED $10,000.
+4 (b) WORKING WITHIN THE DEPARTMENT'S AUTHORITY TO IMPLEMENT
+5 REAL-TIME FRAUD DETECTION AND REPORTING MEASURES THAT ARE INTEGRATED INTO
+6 THE FINANCIAL MANAGEMENT SYSTEM.
+7 (c) MANDATORY RECONCILIATION AND AUDITING OF ALL WIRE TRANSFERS ON
+8 A MONTHLY BASIS.
+9 3. ENGAGE THE BOARD OF MANUFACTURED HOUSING TO REVIEW REGULATORY
+10 FEES ASSOCIATED WITH MANUFACTURED HOUSING IN THIS STATE TO ENSURE
+11 ALIGNMENT WITH REGULATORY COSTS. ANY FEE CHANGES SHALL BE APPROVED BY THE
+12 BOARD OF MANUFACTURED HOUSING ESTABLISHED BY SECTION 41-4009. ALL
+13 COMPLAINTS RELATED TO MANUFACTURED HOUSING MUST BE RESOLVED WITHIN THE
+14 UNITED STATES DEPARTMENT OF HOUSING AND URBAN DEVELOPMENT GUIDELINES
+15 PURSUANT TO 24 CODE OF FEDERAL REGULATIONS PART 3288.
+16 4. ESTABLISH A TRACKING SYSTEM THAT MONITORS COMPLAINT RESOLUTION
+17 TIMELINES. THE DEPARTMENT SHALL PROVIDE QUARTERLY REPORTS REGARDING ANY
+18 UNRESOLVED COMPLAINTS TO THE BOARD OF MANUFACTURED HOUSING, THE PRESIDENT
+19 OF THE SENATE AND THE SPEAKER OF THE HOUSE OF REPRESENTATIVES.
+20 5. REQUIRE ALL STAFF TO COMPLETE A CONFLICT OF INTEREST DISCLOSURE
+21 FORM ANNUALLY, REVIEW ALL FORMS TO DETERMINE WHETHER THERE ARE ANY
+22 SUBSTANTIAL INTEREST DISCLOSURES AND MAINTAIN A SPECIAL FILE OF ALL
+23 SUBSTANTIAL INTEREST DISCLOSURES.
+24 B. THE DEPARTMENT SHALL REPORT ANY INSTANCE OF FRAUDULENT ACTIVITY
+25 INVOLVING STATE MONIES TO THE GOVERNOR, THE JOINT LEGISLATIVE BUDGET
+26 COMMITTEE AND THE AUDITOR GENERAL WITHIN TEN BUSINESS DAYS. THE
+27 DEPARTMENT SHALL INITIATE RESTITUTION EFFORTS WITHIN THIRTY DAYS AFTER
+28 IDENTIFYING THE FRAUDULENT ACTIVITY.
+29 C. FOR THE PURPOSES OF THIS SECTION:
+30 1. "COMPREHENSIVE PERFORMANCE MEASUREMENT SYSTEM" MEANS A
+31 SYSTEMATIC PROCESS FOR TRACKING, EVALUATING AND REPORTING ON PROGRAM
+32 OUTCOMES, INCLUDING ESTABLISHING GOALS, PERFORMANCE BENCHMARKS AND
+33 MEASURABLE OUTCOMES.
+34 2. "WIRE TRANSFER PROTOCOLS" MEANS SECURE PROCESSES AND STANDARDS
+35 TO PREVENT UNAUTHORIZED FINANCIAL TRANSFERS.]>>
+36 Sec. 13. Laws 2022, chapter 316, section 4 is amended to read:
+37 Sec. 4. Delayed repeal
+38 Section 36-595.03, Arizona Revised Statutes, as added AMENDED by
+39 this act, is repealed from and after December 31, 2026 2030.
+40 Sec. 14. Laws 2023, chapter 141, section 3, as amended by Laws
+41 2024, chapter 217, section 2, is amended to read:
+42 Sec. 3. Homeless shelter and services fund; annual report;
+43 delayed repeal; transfer of monies
+44 A. The homeless shelter and services fund is established consisting
+45 of legislative appropriations, other monies directed to be deposited in
+46 the fund and investment earnings on monies in the fund. The Arizona
+-19-
+
+Senate Amendments to S.B. 1743
+1 department of housing shall administer the fund. Monies in the fund are
+2 continuously appropriated.
+3 B. The Arizona department of housing shall use monies in the fund
+4 for the purposes prescribed in this section. Monies in the fund shall be
+5 used to award grants pursuant to title 41, chapter 23, Arizona Revised
+6 Statutes, to counties, cities, towns, Indian tribes and nonprofit
+7 organizations for programs that provide shelter and services to
+8 unsheltered persons who are experiencing homelessness.
+9 C. Monies in the fund are exempt from the provisions of section
+10 35-190, Arizona Revised Statutes, relating to lapsing of appropriations.
+11 D. On or before December 31, 2024 OF EACH FISCAL YEAR, the Arizona
+12 department of housing shall submit a report to the governor, the president
+13 of the senate and the speaker of the house of representatives describing
+14 all grants awarded in that year.
+15 E. From and after June 30, 2025 2027, this section is repealed and
+16 any unexpended and unencumbered monies remaining in the homeless shelter
+17 and services fund established by this section are transferred to the state
+18 general fund.
+19 <<Sec. 15. Quarterly reporting; delayed repeal
+20 [A. The Arizona department of housing shall provide quarterly
+21 reports to the president of the senate and the speaker of the house of
+22 representatives regarding the use of monies from the housing trust fund
+23 pursuant to section 41-3955, Arizona Revised Statutes, as amended by this
+24 act, that include all of the following:
+25 1. Details on all financial transactions in the housing trust fund.
+26 2. Detailed information on recipients of monies from the housing
+27 trust fund and any projected and realized results and analyses of the
+28 performance of the housing trust fund in comparison to the goals of the
+29 housing trust fund.
+30 B. The Arizona department of housing shall also conduct a review of
+31 approved and paid payment requests since July 1, 2021 to identify any
+32 improper payments made to grantees and how to recover those monies. The
+33 status of the review and recovery activities shall be outlined in the
+34 quarterly reports pursuant to subsection A of this section.
+35 C. This section is repealed from and after December 31, 2026.]>>
+36 Sec. 16. Department of economic security; drug testing; TANF
+37 cash benefits recipients
+38 During fiscal year 2025-2026, the department of economic security
+39 shall screen and test each adult recipient who is otherwise eligible for
+40 temporary assistance for needy families cash benefits and who the
+41 department has reasonable cause to believe engages in the illegal use of
+42 controlled substances. Any recipient who tests positive for the use of a
+43 controlled substance that was not prescribed for the recipient by a
+44 licensed health care provider is ineligible to receive benefits for a
+45 period of one year.
+-20-
+
+Senate Amendments to S.B. 1743
+1 <<Sec. 17. Purpose
+2 [Pursuant to section 41-2955, subsection B, Arizona Revised
+3 Statutes, the legislature continues the Arizona department of housing to
+4 address the affordable housing issues confronting this state, including
+5 housing issues of low and moderate income families, housing affordability,
+6 housing for special needs populations and decaying housing stock, to
+7 maintain standards of quality and safety for manufactured homes,
+8 factory-built buildings, mobile homes and accessory structures and to
+9 adjudicate complaints regarding and ensure compliance with the Arizona
+10 mobile home parks residential landlord and tenant act.]>>
+11 <<Sec. 18. Retroactivity
+12 [Sections 7 and 8 of this act apply retroactively to from and after
+13 July 1, 2025.]>>
+14 <<Sec. 19. Effective date
+15 [Section 41-3955, Arizona Revised Statutes, as amended by this act,
+16 is effective from and after December 31, 2025.]>>
+17 Enroll and engross to conform
+18 Amend title to conform
+JOHN KAVANAGH
+1743FloorKAVANAGH.docx
+06/19/2025
+9:23 AM
+C: JR
+-21-

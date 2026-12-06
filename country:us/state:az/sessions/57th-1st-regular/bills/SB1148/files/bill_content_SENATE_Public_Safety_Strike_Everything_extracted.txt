@@ -1,0 +1,183 @@
+Title: 
+Official Title: 
+Source: versions - SENATE - Public Safety - Strike Everything
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+Fifty-seventh Legislature Public Safety
+First Regular Session S.B. 1148
+COMMITTEE ON PUBLIC SAFETY
+SENATE AMENDMENTS TO S.B. 1148
+(Reference to printed bill)
+1 Strike everything after the enacting clause and insert:
+2 "Section 1. Section 38-865, Arizona Revised Statutes, is amended to
+3 read:
+4 38-865. Definitions
+5 In this article, unless the context otherwise requires:
+6 1. "Annuity account" means an account that is established for each
+7 participant to record the deposit of participant contributions, employer
+8 contributions and interest, dividends or other accumulations credited on
+9 behalf of the participant.
+10 2. "Board" means the board of trustees of the public safety
+11 personnel retirement system established by section 38-848.
+12 3. "Compensation":
+13 (a) For participants as defined in paragraph 7, subdivision (a) of
+14 this section and section 38-865.01, has the same meaning prescribed in
+15 section 38-842.
+16 (b) For participants as defined in paragraph 7, subdivision (b) of
+17 this section, means salary as defined in section 38-881.
+18 4. "Defined contribution plan" means the public safety personnel
+19 defined contribution retirement plan established pursuant to this article.
+20 5. "Employer" has the same meaning prescribed in section 38-842 or
+21 38-881, as applicable.
+22 6. "Employer contribution" means an amount deposited by an employer,
+23 from the employer's own monies, in the participant's annuity account on a
+24 periodic basis coinciding with the participant's regular pay period.
+25 7. "Participant" means:
+26 (a) A member as defined in section 38-842, paragraph 31, subdivision
+27 (a), excluding subdivision (a), item (vi), who is one of the following:
+28 (i) An employee who is hired on or after July 1, 2017, who makes the
+29 irrevocable election to participate solely in the defined contribution plan
+30 established pursuant to this article and who was not an active, an inactive
+31 or a retired member of the system or a member of the system with a
+32 disability on June 30, 2017.
+33 (ii) An employee who is hired on or after July 1, 2017, who is not
+34 covered by the federal old age and survivors insurance system and who makes
+35 the irrevocable election to participate in the system or is enrolled in the
+36 system pursuant to section 38-842.01, subsection A.
+37 (b) A member as defined in section 38-881, paragraph 27, subdivision
+38 (a) who is one of the following:
+39 (i) An employee who is hired on or after July 1, 2018, who is not in
+40 a designated position as defined in section 38-881, paragraph 13,
+41 subdivision (g) and who was not an active, an inactive or a retired member
+
+Senate Amendments to S.B. 1148
+1 of the corrections officer retirement plan or a member of the corrections
+2 officer retirement plan with a disability on June 30, 2018.
+3 (ii) An employee who is hired on or after July 1, 2018, who is in a
+4 designated position as defined in section 38-881, paragraph 13, subdivision
+5 (g), who makes the irrevocable election pursuant to section 38-881.01 to
+6 participate solely in the defined contribution plan established pursuant to
+7 this article and who was not an active, an inactive or a retired member of
+8 the corrections officer retirement plan or a member of the corrections
+9 officer retirement plan with a disability on June 30, 2018.
+10 (iii) AN EMPLOYEE WHO IS HIRED ON OR AFTER JULY 1, 2026, WHO IS IN A
+11 DESIGNATED POSITION AS DEFINED IN SECTION 38-881, PARAGRAPH 13, SUBDIVISION
+12 (a), ITEM (i) AND WHO WAS NOT AN ACTIVE, AN INACTIVE OR A RETIRED MEMBER OF
+13 THE CORRECTIONS OFFICER RETIREMENT PLAN OR A MEMBER OF THE CORRECTIONS
+14 OFFICER RETIREMENT PLAN WITH A DISABILITY ON JUNE 30, 2026.
+15 8. "Pensionable compensation" means the amount of the participant's
+16 annual compensation that does not exceed the limitation specified in
+17 section 38-843.04 or 38-895.01, as applicable.
+18 9. "System" means the public safety personnel retirement system
+19 established by article 4 of this chapter.
+20 Sec. 2. Section 38-867, Arizona Revised Statutes, is amended to
+21 read:
+22 38-867. Contributions; member; employer; pickup
+23 A. Each participant in the defined contribution plan shall
+24 contribute the following percentage of the participant's gross pensionable
+25 compensation by salary reduction that shall be deposited in the
+26 participant's annuity account:
+27 1. For a participant as defined in section 38-865, paragraph 7,
+28 subdivision (a), item (ii), three percent.
+29 2. For a participant as defined in section 38-865, paragraph 7,
+30 subdivision (a), item (i), nine percent.
+31 3. For a participant as defined in section 38-865, paragraph 7,
+32 subdivision (b), ITEMS (i) AND (ii), seven percent.
+33 4. FOR A PARTICIPANT AS DEFINED IN SECTION 38-865, PARAGRAPH 7,
+34 SUBDIVISION (b), ITEM (iii), SEVEN AND ONE-HALF PERCENT.
+35 B. A participant as defined in section 38-865 may make a onetime
+36 irrevocable election, before the participant is eligible to participate in
+37 any qualified plan of the employer, to contribute more than the percentage
+38 of the participant's gross pensionable compensation specified in this
+39 section, up to the amount allowable under section 415(c) of the internal
+40 revenue code. A participant as defined in section 38-865, paragraph 7,
+41 subdivision (b), ITEM (i) OR (ii) may make a onetime irrevocable election,
+42 before the participant is eligible to participate in any qualified plan of
+43 the employer, to contribute less than the percentage of the participant's
+44 gross pensionable compensation specified in this section but may not elect
+45 to contribute less than five percent of the participant's gross pensionable
+46 compensation. The election made pursuant to this subsection shall be the
+47 participant's contribution rate for the remainder of the participant's
+48 employment.
+-2-
+
+Senate Amendments to S.B. 1148
+1 C. Although designated as employee contributions, all participant
+2 contributions made to the defined contribution plan shall be picked up and
+3 paid by the employer in lieu of contributions by the employee. The
+4 contributions picked up by an employer may be made through a reduction in
+5 the participant's compensation. A participant in the defined contribution
+6 plan may not choose to receive the contributed amounts directly instead of
+7 the employer paying the amounts to the defined contribution plan. All
+8 participant contributions that are picked up by the employer as provided in
+9 this subsection shall be treated as employer contributions under section
+10 414(h) of the internal revenue code, shall be excluded from the
+11 participant's gross income for federal and state income tax purposes and
+12 are includable in the gross income of the participant or the participant's
+13 beneficiaries only in the taxable year in which they are distributed.
+14 D. Each employer shall annually make a contribution equal to the
+15 following percentages of each participant's gross pensionable compensation:
+16 1. For a participant as defined in section 38-865, paragraph 7,
+17 subdivision (a), item (ii), three percent.
+18 2. For a participant as defined in section 38-865, paragraph 7,
+19 subdivision (a), item (i), nine percent.
+20 3. For a participant as defined in section 38-865, paragraph 7,
+21 subdivision (b), five percent.
+22 4. BEGINNING JULY 1, 2026, FOR A PARTICIPANT AS DEFINED IN SECTION
+23 38-865, PARAGRAPH 7, SUBDIVISION (b), WHO IS IN A DESIGNATED POSITION AS
+24 DEFINED IN SECTION 38-881, PARAGRAPH 13, SUBDIVISION (a), ITEM (i), THE
+25 FOLLOWING PERCENTAGES BASED ON THE PARTICIPANT'S YEARS OF SERVICE:
+26 (a) UP TO THREE YEARS OF SERVICE, TEN PERCENT.
+27 (b) THREE YEARS BUT NOT MORE THAN TEN YEARS OF SERVICE, SEVENTEEN
+28 AND ONE-HALF PERCENT.
+29 (c) TEN YEARS BUT NOT MORE THAN FIFTEEN YEARS OF SERVICE, TWENTY
+30 PERCENT.
+31 (d) FIFTEEN OR MORE YEARS OF SERVICE, TWENTY-TWO AND ONE-HALF
+32 PERCENT.
+33 E. The pro rata share of the amount paid in subsection D of this
+34 section shall be paid on each date that a participant contribution is made
+35 and shall be credited to the participant's annuity account.
+36 F. Each participant as defined in section 38-865, paragraph 7,
+37 subdivision (a), item (i) and subdivision (b) and each employer shall
+38 contribute:
+39 1. To the public safety personnel defined contribution retirement
+40 plan disability program established by article 4.2 of this chapter.
+41 2. For participants who make an election pursuant to section 38-869,
+42 an equal amount for the group health benefits plan payments as specified in
+43 section 38-869 as determined by actuarial valuations reported by the board
+44 to the employer and local board, which shall be deposited in a separate
+45 account established pursuant to section 38-869.
+46 G. A participant's contributions and earnings on those contributions
+47 are immediately vested.
+48 H. A participant as defined in section 38-865, paragraph 7,
+49 subdivision (a) or section 38-865.01 is fully vested in the defined
+-3-
+
+Senate Amendments to S.B. 1148
+1 contribution plan after ten years of service, with employer contributions
+2 vesting at a rate of ten percent per year. If a participant described in
+3 this subsection dies or is determined to be eligible for an accidental or
+4 catastrophic disability pension pursuant to section 38-844 before
+5 completing ten years of service, the employer contributions are immediately
+6 fully vested.
+7 I. A participant as defined in section 38-865, paragraph 7,
+8 subdivision (b) is fully vested in the defined contribution plan after
+9 three years of service, with the employer contributions vesting at the
+10 following rates:
+11 1. Twenty-five percent after the first year of service.
+12 2. Fifty percent after the second year of service.
+13 3. One hundred percent after the third year of service.
+14 J. If a participant as defined in section 38-865, paragraph 7,
+15 subdivision (b) dies or is determined to be eligible for an accidental or
+16 total and permanent disability pension pursuant to section 38-886 before
+17 completing three years of service, the employer contributions are
+18 immediately fully vested."
+19 Amend title to conform
+1148PS.docx
+02/17/2025
+08:58 AM
+C: MH
+-4-

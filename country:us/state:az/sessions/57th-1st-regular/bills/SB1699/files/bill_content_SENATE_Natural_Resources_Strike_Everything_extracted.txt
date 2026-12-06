@@ -1,0 +1,113 @@
+Title: 
+Official Title: 
+Source: versions - SENATE - Natural Resources - Strike Everything
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+Fifty-seventh Legislature Natural Resources
+First Regular Session S.B. 1699
+COMMITTEE ON NATURAL RESOURCES
+SENATE AMENDMENTS TO S.B. 1699
+(Reference to printed bill)
+1 Strike everything after the enacting clause and insert:
+2 "Section 1. Title 49, chapter 3, article 1, Arizona Revised
+3 Statutes, is amended by adding section 49-414, to read:
+4 49-414. Air quality permitting coordination committee; annual
+5 report
+6 A. THE AIR QUALITY PERMITTING COORDINATION COMMITTEE IS ESTABLISHED
+7 CONSISTING OF THE FOLLOWING MEMBERS:
+8 1. THE DIRECTOR OF THE DEPARTMENT OF ENVIRONMENTAL QUALITY OR THE
+9 DIRECTOR'S DESIGNEE.
+10 2. THE DIRECTOR OF THE MARICOPA COUNTY AIR QUALITY DEPARTMENT OR THE
+11 DIRECTOR'S DESIGNEE.
+12 3. THE DIRECTOR OF THE PIMA COUNTY DEPARTMENT OF ENVIRONMENTAL
+13 QUALITY OR THE DIRECTOR'S DESIGNEE.
+14 4. THE DIRECTOR OF THE PINAL COUNTY AIR QUALITY OR THE DIRECTOR'S
+15 DESIGNEE.
+16 B. THE COMMITTEE SHALL MEET QUARTERLY TO DO ALL OF THE FOLLOWING:
+17 1. REVIEW THE AIR QUALITY PERMITS AND PRACTICES ISSUED BY EACH
+18 ENTITY.
+19 2. ENSURE AIR QUALITY PERMIT CONSISTENCY ACROSS EACH JURISDICTION.
+20 3. SHARE BEST PRACTICES ON AIR QUALITY ISSUES.
+21 C. ON OR BEFORE DECEMBER 31, 2026 AND ANNUALLY THEREAFTER, THE
+22 COMMITTEE SHALL SUBMIT A REPORT OF THE COMMITTEE'S ACTIVITIES, FINDINGS AND
+23 RECOMMENDATIONS FOR ADMINISTRATIVE OR LEGISLATIVE ACTION TO THE GOVERNOR,
+24 THE PRESIDENT OF THE SENATE, THE SPEAKER OF THE HOUSE OF REPRESENTATIVES,
+25 THE CHAIRPERSON OF THE SENATE NATURAL RESOURCES COMMITTEE AND THE HOUSE OF
+26 REPRESENTATIVES NATURAL RESOURCES, ENERGY AND WATER COMMITTEE, OR THEIR
+27 SUCCESSOR COMMITTEES, AND PROVIDE A COPY OF THIS REPORT TO THE SECRETARY OF
+28 STATE.
+29 Sec. 2. Air quality emissions; general permits; plantwide
+30 applicability; rules; delayed repeal
+31 A. On or before January 1, 2026, the department of environmental
+32 quality and each county that issues air quality permits shall review air
+33 quality permits issued by the department of environmental quality or a
+34 county in this state.
+35 B. On or before July 1, 2026, the department of environmental
+36 quality and each county that issues air quality permits shall:
+37 1. Adopt equivalent general air quality permits for any source
+38 category in the entity's jurisdiction if all of the following conditions
+39 apply:
+
+Senate Amendments to S.B. 1699
+1 (a) Another county authority or the department of environmental
+2 quality issues a general permit for the source.
+3 (b) There are three or more potential qualifying sources in the
+4 entity's jurisdiction.
+5 (c) The entity does not already have a general permit for the
+6 source.
+7 2. Adopt general air quality permits for the following source
+8 categories if there are more than three potential qualifying source
+9 facilities in the entity's jurisdiction and the entity does not already
+10 have a general permit for the source:
+11 (a) Aggregate processing operations.
+12 (b) Bulk gasoline facilities.
+13 (c) Cotton gins.
+14 (d) Grain operations.
+15 (e) Internal combustion engines in nonemergency vehicles.
+16 (f) Landfill operations.
+17 (g) Mineral processing operations.
+18 (h) Oil and gas facilities.
+19 (i) Printing operations.
+20 (j) Remediation projects.
+21 (k) Wood processing operations.
+22 3. Develop and publish plantwide applicability limits guidance for
+23 facilities emissions. Each entity shall publish the guidance on the
+24 entity's website and provide a copy to any person on request. For the
+25 purposes of this paragraph, the guidance shall:
+26 (a) Reference and incorporate relevant portions of the United States
+27 environmental protection agency plantwide applicability limit guidance
+28 dated August 4, 2020.
+29 (b) Describe the process for determining plantwide applicability
+30 limits.
+31 (c) Promote consistency across all jurisdictions.
+32 4. Develop and publish general air quality permits guidance. Each
+33 entity shall publish the guidance on the entity's website, identify and
+34 notify any potential facility that may qualify for a general permit,
+35 provide individual consultation on request and provide a copy to any person
+36 on request. For the purposes of this paragraph, the guidance shall:
+37 (a) Ensure consistent formatting and terminology for all general
+38 permits.
+39 (b) Specify any applicable state implementation plan-approved rules.
+40 (c) Include clear eligibility criteria.
+41 (d) Outline a standardized monitoring procedure.
+42 D. The air quality permitting coordination committee established by
+43 section 49-414, Arizona Revised Statutes, as added by this act, shall
+44 include information on the following in the committee's report due on or
+45 before December 31, 2026:
+46 1. Progress on general air quality permits standardization.
+47 2. Plantwide applicability limits program implementation.
+-2-
+
+Senate Amendments to S.B. 1699
+1 3. Recommendations for future actions on plantwide applicability
+2 limits and the standardization of general air quality permits.
+3 E. This section is repealed from and after December 31, 2027."
+4 Amend title to conform
+1699NR.docx
+02/12/2025
+01:36 PM
+C: CT
+-3-

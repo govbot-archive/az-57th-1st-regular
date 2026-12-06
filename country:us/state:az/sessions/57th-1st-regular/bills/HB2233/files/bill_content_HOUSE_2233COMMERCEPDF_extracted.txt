@@ -1,0 +1,690 @@
+Title: 
+Official Title: 
+Source: versions - HOUSE - 2233COMMERCE.PDF
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+Fifty-seventh Legislature
+First Regular Session
+COMMITTEE ON COMMERCE
+HOUSE OF REPRESENTATIVES AMENDMENTS TO H.B. 2233
+(Reference to printed bill)
+Amendment instruction key:
+[GREEN UNDERLINING IN BRACKETS] indicates text added to statute or
+previously enacted session law.
+[Green underlining in brackets] indicates text added to new session law
+or text restoring existing law.
+[GREEN STRIKEOUT IN BRACKETS] indicates new text removed from statute
+or previously enacted session law.
+[Green strikeout in brackets] indicates text removed from existing statute,
+previously enacted session law or new session law.
+<<Green carets>> indicate a section added to the bill.
+<<Green strikeout in carets>> indicates a section removed from the bill.
+1 The bill as proposed to be amended is reprinted as follows:
+2 Section 1. Section 23-491, Arizona Revised Statutes, is amended to
+3 read:
+4 23-491. Definitions
+5 In this article, unless the context otherwise requires:
+6 1. "Authorized representative" means the elevator chief and
+7 elevator inspector employed by the division.
+8 2. "Certificate" means a certificate of inspection issued by the
+9 division.
+10 3. "Commission" means the industrial commission of Arizona.
+11 4. "Conveyance":
+12 (a) Means an elevator, dumbwaiter, escalator, moving walk, manlift,
+13 personnel hoist, material hoist, stage lift and special purpose personnel
+14 elevator. , excluding
+15 (b) DOES NOT INCLUDE conveyances located at mines and THAT ARE
+16 subject to regulation and inspection by the state mine inspector pursuant
+17 to title 27, chapter 3.
+18 5. "Director" means the director of the division of occupational
+19 safety and health.
+20 6. "Division" means the division of occupational safety and health
+21 of the industrial commission.
+22 7. "Dumbwaiter" means a hoisting and lowering mechanism with a car
+23 of limited capacity and size that moves in guides in a substantially
+24 vertical direction and that is used exclusively for carrying material.
+25 8. "Elevator" means a hoisting and lowering mechanism equipped with
+26 a car or platform that moves in guides in substantially vertical direction
+27 and that serves two or more floors of a building or structure.
+
+House Amendments to H.B. 2233
+1 9. "Elevator company" means a person that is engaged in the
+2 business of erecting, constructing, installing, altering, servicing,
+3 repairing or maintaining conveyances.
+4 10. "ELEVATOR CONTRACTOR" MEANS A PERSON THAT HAS BEEN ISSUED AN
+5 ELEVATOR CONTRACTOR'S LICENSE PURSUANT TO TITLE 32, CHAPTER 10 AND THAT
+6 EMPLOYS AT LEAST ONE ELEVATOR MECHANIC.
+7 11. "ELEVATOR MECHANIC" MEANS AN INDIVIDUAL WHO IS QUALIFIED
+8 [PURSUANT TO RULES ADOPTED BY THE REGISTRAR OF CONTRACTORS] TO ENGAGE IN
+9 ERECTING, CONSTRUCTING, INSTALLING, ALTERING, SERVICING,
+10 REPAIRING[,TESTING] OR MAINTAINING CONVEYANCES.
+11 10. 12. "Escalator" means a power driven POWER-DRIVEN, inclined,
+12 continuous stairway used for raising or lowering passengers.
+13 11. 13. "Interested party" means the commission and its agents and
+14 the owner or operator who has been issued a correction order.
+15 12. 14. "Manlift" means a device consisting THAT CONSISTS of a
+16 power driven POWER-DRIVEN endless belt moving in one direction only and
+17 provided with steps or platforms and attached handholds for the
+18 transportation of AND THAT TRANSPORTS personnel from floor to floor.
+19 13. 15. "Material hoist":
+20 (a) Means a hoist for raising and lowering materials only. and
+21 prohibiting the hoisting of
+22 (b) DOES NOT INCLUDE A DEVICE THAT HOISTS persons.
+23 14. 16. "Moving walk" means a type of passenger carrying
+24 PASSENGER-CARRYING device on which passengers stand or walk and in which
+25 the passenger carrying PASSENGER-CARRYING surface remains parallel to its
+26 direction of motion and is uninterrupted.
+27 15. 17. "Owner" or "operator":
+28 (a) Means an individual or organization, including this state and
+29 all political subdivisions of this state, who THAT has title to, controls
+30 or has the duty to control the operation of one or more conveyances. , but
+31 shall
+32 (b) DOES not include an individual or organization THAT IS engaged
+33 in mining or metallurgical operations whose operation is subject to
+34 regulation and inspection by the state mine inspector pursuant to title
+35 27, chapter 3.
+36 16. 18. "Personnel hoist":
+37 (a) Means a mechanism for use THAT IS USED in connection with the
+38 construction, alteration, maintenance[, TESTING] or demolition of a
+39 building, structure or other work, THAT IS used for hoisting and lowering
+40 workers and materials and THAT IS equipped with a car that moves on guide
+41 members during its vertical movement. The term
+42 (b) Includes a hoistway of a personnel hoist.
+43 17. 19. "Private elevator inspector" means an individual who is
+44 authorized by the commission under section 23-491.16 to conduct
+45 inspections under this article.
+46 18. 20. "Special purpose personnel elevator" means a passenger,
+47 hand powered HAND-POWERED, counterweighted device or an electric powered
+-2-
+
+House Amendments to H.B. 2233
+1 ELECTRIC-POWERED device that travels vertically in guides and that serves
+2 two or more landings.
+3 19. 21. "Stage lift" means a hoisting and lowering mechanism
+4 equipped with a platform that moves in guides in a substantially vertical
+5 direction and that serves one or more landings.
+6 Sec. 2. Section 23-491.02, Arizona Revised Statutes, is amended to
+7 read:
+8 23-491.02. Owners and operators; duties
+9 Every EACH owner and operator of a conveyance shall:
+10 1. Construct, furnish, maintain and provide safe and adequate
+11 devices with which to safely and properly convey or move all persons and
+12 material utilizing USING the services offered by the owner or operator of
+13 such device DEVICES.
+14 2. Comply with all standards and regulations issued pursuant to
+15 this article.
+16 3. Ensure that a THE conveyance is inspected at all of the
+17 following times:
+18 (a) Before placing a THE conveyance in operation after the initial
+19 installation of the conveyance.
+20 (b) After modification or alteration of a THE conveyance.
+21 (c) After the inspection pursuant to subdivision (a) OF THIS
+22 PARAGRAPH, annually or as otherwise directed by the commission.
+23 4. ENSURE THAT THE CONVEYANCE IS INSTALLED, SERVICED OR REPAIRED BY
+24 AN ELEVATOR CONTRACTOR AND ELEVATOR MECHANIC IN ACCORDANCE WITH THIS
+25 ARTICLE AND THE RULES ADOPTED PURSUANT TO THIS ARTICLE.
+26 Sec. 3. Section 32-1101, Arizona Revised Statutes, is amended to
+27 read:
+28 32-1101. Definitions
+29 A. In this chapter, unless the context otherwise requires:
+30 1. "Advertisement":
+31 (a) Means any written or oral publication, dissemination,
+32 solicitation or circulation that is intended to directly or indirectly
+33 induce any person to enter into an agreement for contracting services with
+34 a contractor. , including
+35 (b) INCLUDES business cards and telephone directory display
+36 advertisements.
+37 2. "Commercial contractor" is synonymous with the terms "commercial
+38 builder", "industrial builder" and "public works builder" and means any
+39 person, firm, partnership, corporation, association or other organization,
+40 or a combination of any of them, that, for compensation, undertakes to or
+41 offers to undertake to, purports to have the capacity to undertake to,
+42 submits a bid or responds to a request for qualification or a request for
+43 proposals for construction services to, does himself or by or through
+44 others, or directly or indirectly supervises others, except within
+45 residential property lines, to:
+46 (a) Construct, alter, repair, add to, subtract from, improve, move,
+47 wreck or demolish any building, highway, road, railroad, excavation or
+-3-
+
+House Amendments to H.B. 2233
+1 other structure, project, development or improvement, or to do any part
+2 thereof, including the erection of scaffolding or any other structure or
+3 work in connection with the construction.
+4 (b) Connect such a structure or improvements to utility service
+5 lines and metering devices and the sewer line.
+6 (c) Provide mechanical or structural service for any such structure
+7 or improvements.
+8 3. "Contractor":
+9 (a) Is synonymous with the term "builder" and means any person,
+10 firm, partnership, corporation, association or other organization, or a
+11 combination of any of them, that, for compensation, undertakes to or
+12 offers to undertake to, purports to have the capacity to undertake to,
+13 submits a bid or responds to a request for qualification or a request for
+14 proposals for construction services to, does himself or by or through
+15 others, or directly or indirectly supervises others to:
+16 (i) Construct, alter, repair, add to, subtract from, improve, move,
+17 wreck or demolish any building, highway, road, railroad, excavation or
+18 other structure, project, development or improvement, or to do any part
+19 thereof, including the erection of scaffolding or any other structure or
+20 work in connection with the construction.
+21 (ii) Connect such a structure or improvements to utility service
+22 lines and metering devices and the sewer line.
+23 (iii) Provide mechanical or structural service for any such
+24 structure or improvements.
+25 (b) Includes subcontractors, specialty contractors, floor covering
+26 contractors, hardscape contractors and consultants who represent that they
+27 are able to supervise or manage a construction project for the property
+28 owner's benefit, including hiring and firing specialty contractors,
+29 scheduling work on the project and selecting and purchasing construction
+30 material.
+31 4. "CONVEYANCE" HAS THE SAME MEANING PRESCRIBED IN SECTION 23-491.
+32 4. 5. "Dual licensed contractor" is synonymous with the term
+33 "commercial and residential builder" and means any person, firm,
+34 partnership, corporation, association or other organization, or a
+35 combination of any of them, that for compensation undertakes to or offers
+36 to undertake to, purports to have the capacity to undertake to, submits a
+37 bid or responds to a request for qualification or a request for proposals
+38 for construction services to, does himself or by or through others, or
+39 directly or indirectly supervises others under a single license on
+40 commercial or residential property to:
+41 (a) Construct, alter, repair, add to, subtract from, improve, move,
+42 wreck or demolish any building, excavation or other structure or
+43 improvement, including any appurtenances, or to do any part thereof.
+44 (b) Connect such a structure or improvements to utility service
+45 lines and metering devices and the sewer line.
+46 (c) Provide mechanical or structural service for any such structure
+47 or improvements.
+-4-
+
+House Amendments to H.B. 2233
+1 6. "ELEVATOR" HAS THE SAME MEANING PRESCRIBED IN SECTION 23-491.
+2 7. "ELEVATOR CONTRACTOR" MEANS A PERSON THAT IS ISSUED AN ELEVATOR
+3 CONTRACTOR'S LICENSE AND THAT EMPLOYS AT LEAST ONE ELEVATOR MECHANIC.
+4 8. "ELEVATOR MECHANIC" MEANS AN INDIVIDUAL WHO IS QUALIFIED
+5 [PURSUANT TO RULES ADOPTED BY THE REGISTRAR OF CONTRACTORS] TO ENGAGE IN
+6 ERECTING, CONSTRUCTING, INSTALLING, ALTERING, SERVICING, REPAIRING[,
+7 TESTING] OR MAINTAINING ELEVATORS AND RELATED CONVEYANCES.
+8 5. 9. "License" means an authorization for the person who is
+9 listed on the electronic, paper or other records maintained by the
+10 registrar to act in the capacity of a contractor.
+11 6. 10. "Named on a license" means required to be identified AS
+12 REQUIRED pursuant to section 32-1122, subsection B.
+13 7. 11. "Person" means a corporation, company, partnership, firm,
+14 association, trust, society or natural person.
+15 8. 12. "Qualifying party" means a person who is responsible for a
+16 licensee's actions and conduct performed under the license and who either:
+17 (a) Has an ownership interest in the license.
+18 (b) Is regularly employed by the licensee.
+19 9. 13. "Registrar" means the registrar of contractors.
+20 10. 14. "Residential contractor":
+21 (a) Is synonymous with the term "residential builder" and means any
+22 person, firm, partnership, corporation, association or other organization,
+23 or a combination of any of them, that for compensation undertakes to or
+24 offers to undertake to, purports to have the capacity to undertake to,
+25 submits a bid or responds to a request for qualification or a request for
+26 proposals for construction services to, or does himself or by or through
+27 others, within residential property lines:
+28 (i) Construct, alter, repair, add to, subtract from, improve, move,
+29 wreck or demolish any residential structure, such as houses, townhouses,
+30 condominiums or cooperative units and any appurtenances on or within
+31 residential property lines.
+32 (ii) Connect such a residential structure to utility service lines,
+33 metering devices or sewer lines.
+34 (iii) Provide mechanical or structural service for any such
+35 residential structure.
+36 (b) Does not include an owner making improvements to the owner's
+37 property pursuant to section 32-1121, subsection A, paragraph 5.
+38 B. Only contractors as defined in this section are licensed and
+39 regulated by this chapter.
+40 Sec. 4. Section 32-1121, Arizona Revised Statutes, as amended by
+41 Laws 2019, chapter 140, section 1, is amended to read:
+42 32-1121. Persons not required to be licensed; penalties;
+43 applicability
+44 A. This chapter does not apply to:
+45 1. An authorized representative of the United States government,
+46 this state or any county, incorporated city or town, reclamation district,
+-5-
+
+House Amendments to H.B. 2233
+1 irrigation district or other municipality or political subdivision of this
+2 state.
+3 2. Trustees of an express trust that is not formed for the purpose
+4 of conducting business as a contractor or officers of a court, if they are
+5 acting within the terms of their trust or office.
+6 3. Public utilities operating under regulation of the corporation
+7 commission or construction, repair or operation incidental to discovering
+8 or producing petroleum or gas, or drilling, testing, abandoning or
+9 otherwise operating a petroleum or gas well, if performed by an owner or
+10 lessee.
+11 4. Any materialman, manufacturer or retailer that furnishes
+12 finished products, materials or articles of merchandise and that does not
+13 install or attach such items or installs or attaches such items if the
+14 total value of the sales contract or transaction involving such items and
+15 the cost of the installation or attachment of such items to a structure
+16 does not exceed $1,000, including labor, materials and all other items,
+17 but excluding any electrical fixture or appliance that was designed by the
+18 manufacturer, that is unaltered, unchanged or unmodified by any person,
+19 that can be plugged into a common household electrical outlet using a
+20 two-pronged or three-pronged electrical connector or that has internal
+21 batteries that do not exceed twelve volts in a single, series or parallel
+22 configuration and that does not use any other form of energy, including
+23 natural gas, propane or other petroleum or gaseous fuel, to operate or is
+24 attached by a nail, screw or other fastening device to the frame or
+25 foundation of any residential structure. The materialman, manufacturer or
+26 retailer shall inform the purchaser that the installation may also be
+27 performed by a licensed contractor whose name and address the purchaser
+28 may request.
+29 5. Owners of property who improve such property or who build or
+30 improve structures or appurtenances on such property and who do the work
+31 themselves, with their own employees or with duly licensed contractors, if
+32 the structure, group of structures or appurtenances, including the
+33 improvements thereto, are intended for occupancy solely by the owner and
+34 are not intended for occupancy by members of the public as the owner's
+35 employees or business visitors and the structures or appurtenances are not
+36 intended for sale or for rent. In all actions brought under this chapter,
+37 except an action against an owner-occupant as defined in section 33-1002,
+38 proof of the sale or rent or the offering for sale or rent of any such
+39 structure by the owner-builder within one year after completion or
+40 issuance of a certificate of occupancy is prima facie evidence that such a
+41 project was undertaken for the purpose of sale or rent. For the purposes
+42 of this paragraph, "sale" or "rent" includes any arrangement by which the
+43 owner receives compensation in money, provisions, chattels or labor from
+44 the occupancy or the transfer of the property or the structures on the
+45 property.
+46 6. Owners of property who are acting as developers and who build
+47 structures or appurtenances to structures on their property for the
+-6-
+
+House Amendments to H.B. 2233
+1 purpose of sale or rent and who contract for such a project with a general
+2 contractor licensed pursuant to this chapter and owners of property who
+3 are acting as developers, who improve structures or appurtenances to
+4 structures on their property for the purpose of sale or rent and who
+5 contract for such a project with a general contractor or specialty
+6 contractors licensed pursuant to this chapter. To qualify for the
+7 exemption under this paragraph, the licensed contractors' names and
+8 license numbers shall be included in all sales documents.
+9 7. Architects or engineers who are engaging in their professional
+10 practice as defined in chapter 1 of this title and who hire or offer to
+11 hire the services of a contractor for preconstruction activities relating
+12 to investigation and discovery, including:
+13 (a) Subsurface utility location and designation services.
+14 (b) Potholing.
+15 (c) Drilling for any of the following:
+16 (i) Soil samples.
+17 (ii) Rock samples.
+18 (iii) Pavement samples.
+19 (d) Locating existing features of a building or structure,
+20 including existing electrical, mechanical, plumbing and structural
+21 members.
+22 8. A person licensed, certified or registered pursuant to title 3,
+23 chapter 20 or a person working under the direct supervision of a person
+24 certified or qualified pursuant to title 3, chapter 20 to the extent the
+25 person is engaged in pest management.
+26 9. The sale or installation of finished products, materials or
+27 articles of merchandise that are not fabricated into and do not become a
+28 permanent fixed part of the structure. This exemption does not apply if a
+29 local building permit is required, if the total price of the finished
+30 product, material or article of merchandise, including labor but excluding
+31 any electrical fixture or appliance that was designed by the manufacturer,
+32 that is unaltered, unchanged or unmodified by any person, that can be
+33 plugged into a common household electrical outlet using a two-pronged or
+34 three-pronged electrical connector or that has internal batteries that do
+35 not exceed twelve volts in a single, series or parallel configuration and
+36 that does not use any other form of energy, including natural gas, propane
+37 or other petroleum or gaseous fuel, to operate or is attached by a nail,
+38 screw or other fastening device to the frame or foundation of any
+39 residential structure, is more than $1,000 or if the removal of the
+40 finished product, material or article of merchandise causes material
+41 damage to the structure or renders the structure unfit for its intended
+42 use.
+43 10. Employees of the owners of condominiums, townhouses,
+44 cooperative units or apartment complexes of four units or less or the
+45 owners' management agent or employees of the management agent repairing or
+46 maintaining structures owned by them.
+-7-
+
+House Amendments to H.B. 2233
+1 11. Any person who engages in the activities regulated by this
+2 chapter, as an employee of an exempt property owner or as an employee with
+3 wages as the person's sole compensation. [THIS PARAGRAPH DOES NOT APPLY
+4 TO WORK THAT IS DONE BY AN ELEVATOR CONTRACTOR OR ELEVATOR MECHANIC,
+5 INCLUDING THE INSTALLATION, SERVICE AND REPAIR OF ELEVATORS OR ELEVATOR
+6 EQUIPMENT. THE INSTALLATION, SERVICE AND REPAIR OF ELEVATORS OR ELEVATOR
+7 EQUIPMENT DO NOT INCLUDE ROUTINE WORK THAT IS CONDUCTED BY AN EMPLOYEE OF
+8 AN ELEVATOR CONTRACTOR AND THAT DOES NOT INVOLVE THE ACTUAL PHYSICAL
+9 INSTALLATION, MAINTENANCE AND REPAIR OF ELEVATORS.]
+10 12. A surety company or companies that are authorized to transact
+11 business in this state and that undertake to complete a contract on which
+12 they issued a performance or completion bond if all construction work is
+13 performed by duly licensed contractors.
+14 13. Insurance companies that are authorized to transact business in
+15 this state and that undertake to perform repairs resulting from casualty
+16 losses pursuant to the provisions of a policy if all construction work is
+17 performed by duly licensed contractors.
+18 14. Any person other than a licensed contractor engaging in any work
+19 or operation on one undertaking or project by one or more contracts, for
+20 which the aggregate contract price, including labor, materials and all
+21 other items, but excluding any electrical fixture or appliance that was
+22 designed by the manufacturer, that is unaltered, unchanged or unmodified
+23 by any person, that can be plugged into a common household electrical
+24 outlet using a two-pronged or three-pronged electrical connector or that
+25 has internal batteries that do not exceed twelve volts in a single, series
+26 or parallel configuration and that does not use any other form of energy,
+27 including natural gas, propane or other petroleum or gaseous fuel, to
+28 operate or is attached by a nail, screw or other fastening device to the
+29 frame or foundation of any residential structure, is less than
+30 $1,000. The work or operations that are exempt under this paragraph shall
+31 be of a casual or minor nature. This exemption does not apply:
+32 (a) In any case in which the performance of the work requires a
+33 local building permit.
+34 (b) In any case in which the work or construction is only a part of
+35 a larger or major operation, whether undertaken by the same or a different
+36 contractor, or in which a division of the operation is made in contracts
+37 of amounts less than $1,000, excluding any electrical fixture or appliance
+38 that was designed by the manufacturer, that is unaltered, unchanged or
+39 unmodified by any person, that can be plugged into a common household
+40 electrical outlet using a two-pronged or three-pronged electrical
+41 connector or that has internal batteries that do not exceed twelve volts
+42 in a single, series or parallel configuration and that does not use any
+43 other form of energy, including natural gas, propane or other petroleum or
+44 gaseous fuel, to operate or is attached by a nail, screw or other
+45 fastening device to the frame or foundation of any residential structure,
+46 for the purpose of evasion of this chapter or otherwise.
+-8-
+
+House Amendments to H.B. 2233
+1 (c) To a person who uses any form of advertising to the public in
+2 which the person's unlicensed status is not disclosed by including the
+3 words "not a licensed contractor" in the advertisement.
+4 15. A person who is licensed, certified or registered pursuant to
+5 title 41, chapter 37, article 4 and who is not otherwise required to be
+6 licensed under this chapter or an employee of such person.
+7 16. A person who functions as a gardener by performing lawn, garden,
+8 shrub and tree maintenance.
+9 17. Alarm agents as defined in section 32-101.
+10 18. Cable television, satellite television and telecommunications
+11 providers, including data and related services of cable television,
+12 satellite television and telecommunications providers including
+13 contractors and subcontractors of cable television, satellite television
+14 and telecommunications providers if the work of the contractors and
+15 subcontractors is limited to installing low-voltage cable, telephone
+16 services, internet services and data service. Installation INSTALLING
+17 does not include digging, trenching, grading, horizontal boring,
+18 compacting or filling earthen or other material before the service drop of
+19 the commercial or residential structure.
+20 B. A person who is licensed to perform work in a particular trade
+21 pursuant to this chapter is not required to obtain and maintain a separate
+22 license for mechanical or structural service work the person performs
+23 within the scope of that trade.
+24 C. Any person who does not have an exemption from licensure
+25 pursuant to subsection A, paragraph 14, subdivision (c) of this section is
+26 subject to prosecution for a violation of section 44-1522. The attorney
+27 general may investigate the act or practice and take appropriate action
+28 pursuant to title 44, chapter 10, article 7.
+29 D. The exemptions from licensure pursuant to subsection A,
+30 paragraphs 4, 9 and 14 of this section do not apply to [either] [ANY] of
+31 the following:
+32 1. All fire safety and mechanical, electrical and plumbing work
+33 that is done in connection with fire safety installation and fire safety
+34 maintenance and repair. For the purposes of this paragraph, "fire safety
+35 installation" means hardwired or interconnected smoke alarms and fire
+36 sprinklers and does not include an individual device that is attached by a
+37 nail, screw or other fastening device to the frame or foundation of any
+38 residential unit. For the purposes of this paragraph, fire safety
+39 maintenance and repair does not include routine work that is conducted by
+40 an employee of an apartment or condominium complex and that is incidental
+41 to the fire safety equipment.
+42 2. All work done, including installing, maintaining and repairing
+43 devices, appliances or equipment, that involves connecting to any supply
+44 of natural gas, propane or other petroleum or gaseous fuel. This
+45 paragraph does not impact the effect of section 36-1624.01.
+46 [3. ALL WORK THAT IS DONE BY AN ELEVATOR CONTRACTOR OR ELEVATOR
+47 MECHANIC, INCLUDING THE INSTALLATION, SERVICE, TESTING AND REPAIRS OF
+-9-
+
+House Amendments to H.B. 2233
+1 ELEVATORS OR ELEVATOR EQUIPMENT. THE INSTALLATION, SERVICE, TESTING AND
+2 REPAIR OF ELEVATORS OR ELEVATOR EQUIPMENT DO NOT INCLUDE ROUTINE WORK THAT
+3 IS CONDUCTED BY AN EMPLOYEE OF AN ELEVATOR CONTRACTOR AND THAT DOES NOT
+4 INVOLVE THE ACTUAL PHYSICAL INSTALLATION, MAINTENANCE, TESTING AND REPAIR
+5 OF ELEVATORS.]
+6 Sec. 5. Section 32-1121, Arizona Revised Statutes, as amended by
+7 Laws 2019, chapter 145, section 5, is amended to read:
+8 32-1121. Persons not required to be licensed; penalties;
+9 applicability
+10 A. This chapter does not apply to:
+11 1. An authorized representative of the United States government,
+12 this state or any county, incorporated city or town, reclamation district,
+13 irrigation district or other municipality or political subdivision of this
+14 state.
+15 2. Officers of a court or trustees of an express trust that is not
+16 formed for the purpose of conducting business as a contractor, if they are
+17 acting within the terms of their office or trust.
+18 3. Public utilities operating under regulation of the corporation
+19 commission or construction, repair or operation incidental to discovering
+20 or producing petroleum or gas, or the drilling, testing, abandoning or
+21 other operation of a petroleum or gas well, if performed by an owner or
+22 lessee.
+23 4. Except as provided in subsection D of this section, any
+24 materialman, manufacturer or retailer who informs the purchaser that the
+25 installation may also be performed by a licensed contractor whose name and
+26 address the purchaser may request and, who furnishes finished products,
+27 materials or articles of merchandise and who EITHER:
+28 (a) Does not install or attach such items.
+29 (b) Installs or attaches such items if the total value of the sales
+30 contract or transaction involving such items and the cost of the
+31 installation or attachment of such items to a structure does not exceed
+32 $1,000, including labor, materials and all other items, but excluding any
+33 electrical fixture or appliance that meets all of the following:
+34 (i) Was designed by the manufacturer.
+35 (ii) Is unaltered, unchanged or unmodified by any person.
+36 (iii) Can be plugged into a common electrical outlet.
+37 5. Owners of property who improve such property or who build or
+38 improve structures or appurtenances on such property and who do the work
+39 themselves, with their own employees or with duly licensed contractors, if
+40 the structure, group of structures or appurtenances, including the
+41 improvements thereto, are intended for occupancy solely by the owner and
+42 are not intended for occupancy by members of the public as the owner's
+43 employees or business visitors and the structures or appurtenances are not
+44 intended for sale or for rent. In all actions brought under this chapter,
+45 except an action against an owner-occupant as defined in section 33-1002,
+46 proof of the sale or rent or the offering for sale or rent of any such
+47 structure by the owner-builder within one year after completion or
+-10-
+
+House Amendments to H.B. 2233
+1 issuance of a certificate of occupancy is prima facie evidence that such
+2 project was undertaken for the purpose of sale or rent. For the purposes
+3 of this paragraph, "sale" or "rent" includes any arrangement by which the
+4 owner receives compensation in money, provisions, chattels or labor from
+5 the occupancy or the transfer of the property or the structures on the
+6 property.
+7 6. Owners of property who are acting as developers and who build
+8 structures or appurtenances to structures on their property for the
+9 purpose of sale or rent and who contract for such a project with a general
+10 contractor licensed pursuant to this chapter and owners of property who
+11 are acting as developers, who improve structures or appurtenances to
+12 structures on their property for the purpose of sale or rent and who
+13 contract for such a project with a general contractor or specialty
+14 contractors licensed pursuant to this chapter. To qualify for the
+15 exemption under this paragraph, the licensed contractors' names and
+16 license numbers must be included in all sales documents.
+17 7. Architects or engineers who are engaging in their professional
+18 practice as defined in chapter 1 of this title and who hire or offer to
+19 hire the services of a contractor for preconstruction activities relating
+20 to investigation and discovery, including:
+21 (a) Subsurface utility location and designation services.
+22 (b) Potholing.
+23 (c) Drilling for any of the following:
+24 (i) Soil samples.
+25 (ii) Rock samples.
+26 (iii) Pavement samples.
+27 (d) Locating existing features of a building or structure,
+28 including existing electrical, mechanical, plumbing and structural
+29 members.
+30 8. A person licensed, certified or registered pursuant to title 3,
+31 chapter 20 or a person working under the direct supervision of a person
+32 certified or qualified pursuant to title 3, chapter 20 to the extent the
+33 person is engaged in pest management.
+34 9. Except as provided in subsection D of this section, the sale or
+35 installation of finished products, materials or articles of merchandise
+36 that are not fabricated into and do not become a permanent fixed part of
+37 the structure. This exemption does not apply if a local building permit
+38 is required, if the removal of the finished product, material or article
+39 of merchandise causes damage to the structure or renders the structure
+40 unfit for its intended use or if the total price of the finished product,
+41 material or article of merchandise is more than $1,000, including labor
+42 but excluding any electrical fixture or appliance that meets all of the
+43 following:
+44 (a) Was designed by the manufacturer.
+45 (b) Is unaltered, unchanged or unmodified by any person.
+46 (c) Can be plugged into a common electrical outlet.
+-11-
+
+House Amendments to H.B. 2233
+1 10. Employees of the owners of condominiums, townhouses,
+2 cooperative units or apartment complexes of four units or less or the
+3 owners' management agent or employees of the management agent repairing or
+4 maintaining structures owned by them.
+5 11. Any person who engages in the activities regulated by this
+6 chapter, as an employee of an exempt property owner or as an employee with
+7 wages as the person's sole compensation. [THIS PARAGRAPH DOES NOT APPLY
+8 TO WORK THAT IS DONE BY AN ELEVATOR CONTRACTOR OR ELEVATOR MECHANIC,
+9 INCLUDING THE INSTALLATION, SERVICE AND REPAIR OF ELEVATORS OR ELEVATOR
+10 EQUIPMENT. THE INSTALLATION, SERVICE AND REPAIR OF ELEVATORS OR ELEVATOR
+11 EQUIPMENT DO NOT INCLUDE ROUTINE WORK THAT IS CONDUCTED BY AN EMPLOYEE OF
+12 AN ELEVATOR CONTRACTOR AND THAT DOES NOT INVOLVE THE ACTUAL PHYSICAL
+13 INSTALLATION, MAINTENANCE AND REPAIR OF ELEVATORS.]
+14 12. A surety company or companies that are authorized to transact
+15 business in this state and that undertake to complete a contract on which
+16 they issued a performance or completion bond, if construction work is
+17 performed by duly licensed contractors.
+18 13. Insurance companies that are authorized to transact business in
+19 this state and that undertake to perform repairs resulting from casualty
+20 losses pursuant to the provisions of a policy, if construction work is
+21 performed by duly licensed contractors.
+22 14. Except as provided in subsection D of this section, any person
+23 other than a licensed contractor engaging in any work or operation on one
+24 undertaking or project by one or more contracts, for which the aggregate
+25 contract price is less than $1,000, including labor, materials and all
+26 other items, but excluding any electrical fixture or appliance that was
+27 designed by the manufacturer, that is unaltered, unchanged or unmodified
+28 by any person and that can be plugged into a common electrical
+29 outlet. The work or operations that are exempt under this paragraph must
+30 be of a casual or minor nature. This exemption does not apply:
+31 (a) In any case in which the performance of the work requires a
+32 local building permit.
+33 (b) In any case in which the work or construction is only a part of
+34 a larger or major operation, whether undertaken by the same or a different
+35 contractor, or in which a division of the operation is made in contracts
+36 of amounts less than $1,000, excluding any electrical fixture or appliance
+37 that was designed by the manufacturer, that is unaltered, unchanged or
+38 unmodified by any person and that can be plugged into a common electrical
+39 outlet.
+40 (c) To a person who utilizes any form of advertising to the public
+41 in which the person's unlicensed status is not disclosed by including the
+42 words "not a licensed contractor" in the advertisement.
+43 15. A person who is licensed, certified or registered pursuant to
+44 title 41, chapter 37, article 4 and who is not otherwise required to be
+45 licensed under this chapter or an employee of such person.
+46 16. A person who functions as a gardener by performing lawn, garden,
+47 shrub and tree maintenance.
+-12-
+
+House Amendments to H.B. 2233
+1 17. Alarm agents as defined in section 32-101.
+2 B. A person who is licensed to perform work in a particular trade
+3 pursuant to this chapter is not required to obtain and maintain a separate
+4 license for mechanical or structural service work performed within the
+5 scope of such trade by such person.
+6 C. Any person who does not have an exemption from licensure
+7 pursuant to subsection A, paragraph 14, subdivision (c) of this section is
+8 subject to prosecution for a violation of section 44-1522. The attorney
+9 general may investigate the act or practice and take appropriate action
+10 pursuant to title 44, chapter 10, article 7.
+11 D. The exemptions from licensure pursuant to subsection A,
+12 paragraphs 4, 9 and 14 of this section do not apply to [either] [ANY] of
+13 the following:
+14 1. All fire safety and mechanical, electrical and plumbing work
+15 that is done in connection with fire safety installation and fire safety
+16 maintenance and repair. For the purposes of this paragraph, "fire safety
+17 installation" means hardwired or interconnected smoke alarms and fire
+18 sprinklers and does not include an individual device that is attached by a
+19 nail, screw or other fastening device to the frame or foundation of any
+20 residential unit. For the purposes of this paragraph, fire safety
+21 maintenance and repair does not include routine work that is conducted by
+22 an employee of an apartment or condominium complex and that is incidental
+23 to the fire safety equipment.
+24 2. All work that is done, including the installation, maintenance
+25 and repair of devices, appliances or equipment, that involves the
+26 connecting to any supply of natural gas, propane or other petroleum or
+27 gaseous fuel. Nothing in this paragraph impacts the effect of section
+28 36-1624.01.
+29 [3. ALL WORK THAT IS DONE BY AN ELEVATOR CONTRACTOR OR ELEVATOR
+30 MECHANIC, INCLUDING THE INSTALLATION, SERVICE, TESTING AND REPAIRS OF
+31 ELEVATORS OR ELEVATOR EQUIPMENT. THE INSTALLATION, SERVICE, TESTING AND
+32 REPAIR OF ELEVATORS OR ELEVATOR EQUIPMENT DO NOT INCLUDE ROUTINE WORK THAT
+33 IS CONDUCTED BY AN EMPLOYEE OF AN ELEVATOR CONTRACTOR AND THAT DOES NOT
+34 INVOLVE THE ACTUAL PHYSICAL INSTALLATION, MAINTENANCE, TESTING AND REPAIR
+35 OF ELEVATORS.]
+36 E. A joint venture or other combination of persons, firms,
+37 partnerships, corporations, associations or other organizations is not
+38 required to obtain a separate contractor's license in its own name if all
+39 of the following apply:
+40 1. At least one member of the joint venture or combination holds a
+41 contractor's license in good standing with the registrar.
+42 2. Each member of the joint venture or combination that acts as a
+43 contractor holds a license in good standing with the registrar.
+44 3. Each licensed member of the joint venture or combination only
+45 performs work within the scope of that member's contractor's license or
+46 licenses.
+-13-
+
+House Amendments to H.B. 2233
+1 Sec. 6. Section 32-1151, Arizona Revised Statutes, is amended to
+2 read:
+3 32-1151. Engaging in contracting without license prohibited;
+4 elevator contractors
+5 A. It is unlawful for any person, firm, partnership, corporation,
+6 association or other organization, or a combination of any of them, to
+7 engage in the business of, submit a bid or respond to a request for
+8 qualification or a request for proposals for construction services as, act
+9 or offer to act in the capacity of or purport to have the capacity of a
+10 contractor without having a contractor's license in good standing in the
+11 name of the person, firm, partnership, corporation, association or other
+12 organization as provided in this chapter, unless the person, firm,
+13 partnership, corporation, association or other organization is exempt as
+14 provided in this chapter. Evidence of securing a permit from a
+15 governmental agency or the employment of a person on a construction
+16 project shall be accepted in any court as prima facie evidence of
+17 existence of a contract.
+18 B. IT IS [UNLAWFUL] [A VIOLATION OF THIS CHAPTER] FOR A PERSON TO
+19 CONDUCT THE FOLLOWING ACTIVITIES UNLESS THE PERSON IS AN ELEVATOR MECHANIC
+20 WHO IS WORKING UNDER THE DIRECT SUPERVISION OF A LICENSED ELEVATOR
+21 CONTRACTOR:
+22 1. ERECT, CONSTRUCT, ALTER, REPLACE, MAINTAIN, REMOVE[, TEST] OR
+23 DISMANTLE ANY ELEVATOR OR RELATED CONVEYANCE CONTAINED WITHIN BUILDINGS OR
+24 STRUCTURES IN THIS STATE.
+25 2. WIRE ANY ELEVATOR OR RELATED CONVEYANCE FROM THE MAINLINE FEEDER
+26 TERMINALS ON THE CONTROLLER.
+27 C. SUBSECTION B OF THIS SECTION DOES NOT APPLY TO THE REMOVAL OR
+28 DISMANTLING OF CONVEYANCES THAT ARE DESTROYED AS A RESULT OF A DEMOLITION
+29 OF A SECURED BUILDING OR STRUCTURE OR FOR WHICH THE HOISTWAY OR WELLWAY IS
+30 DEMOLISHED BACK TO THE BASIC SUPPORT STRUCTURE WHEREBY NO ACCESS IS
+31 ALLOWED TO THE BASIC SUPPORT STRUCTURE TO ENDANGER THE SAFETY AND WELFARE
+32 OF A PERSON.
+33 Enroll and engross to conform
+34 Amend title to conform
+And, as so amended, it do pass
+JEFF WENINGER
+CHAIRMAN
+2233COMMERCE.docx
+02/11/2025
+05:21 PM
+H: PB/ls
+-14-
